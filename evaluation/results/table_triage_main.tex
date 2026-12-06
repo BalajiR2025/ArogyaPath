@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{Triage performance on the dev split (95\% bootstrap CIs, $B=1000$).}
+\label{tab:triage_main}
+\small
+\begin{tabular}{lcccccr}
+\toprule
+System & RED Recall (\%) & Under (\%) & Over (\%) & Weighted $\kappa$ & Macro-F1 & p50 / p95 (ms) \\
+\midrule
+S0: Zero-shot LLM & 73.3 [62.7, 84.5] & 26.7 & 4.0 & 0.693 & 0.688 & 4.9 / 7.3 \\
+S1: Guideline LLM & 90.0 [82.0, 96.9] & 25.3 & 8.0 & 0.603 & 0.638 & 3.6 / 4.6 \\
+S2: Rules + Keywords & 93.3 [86.3, 98.5] & 2.7 & 20.0 & 0.725 & 0.582 & 2.5 / 4.0 \\
+S3: ArogyaPath (Full) & 93.3 [86.3, 98.5] & 2.7 & 21.3 & 0.667 & 0.569 & 8.2 / 13.1 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\footnotesize{Paired McNemar RED detection: S3 vs S0: $p=0.0004883$; S3 vs S1: $p=0.5$.}
+\end{table}

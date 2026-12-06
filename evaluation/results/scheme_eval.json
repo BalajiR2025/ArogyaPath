@@ -1,0 +1,33 @@
+{
+  "run_date": "2026-12-05T08:36:38.478458+00:00",
+  "seed": 42,
+  "eligibility": {
+    "n_households": 150,
+    "exact_set_accuracy": 1.0,
+    "per_scheme_accuracy": {
+      "cmchis": 1.0,
+      "mrmbs": 1.0,
+      "pmjay": 1.0
+    }
+  },
+  "rag": {
+    "n_questions": 100,
+    "indexed_chunks": 6,
+    "in_corpus_count": 80,
+    "out_of_corpus_count": 20,
+    "citation_precision": 0.4595,
+    "citation_hit_rate": 0.425,
+    "correct_refusal_rate": 0.95,
+    "annotation_csv": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\answers_for_annotation.csv",
+    "model": {
+      "provider": "gemini",
+      "model_name": "sim-gemini-v1",
+      "model_version": "offline_simulated",
+      "temperature": 0.0,
+      "seed": 42,
+      "cache_dir": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\cache\\llm",
+      "cache_hits": 0,
+      "cache_misses": 75
+    }
+  }
+}

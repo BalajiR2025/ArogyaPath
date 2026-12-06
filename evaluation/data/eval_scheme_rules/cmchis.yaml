@@ -1,0 +1,25 @@
+id: cmchis
+name: Chief Minister's Comprehensive Health Insurance Scheme (Synthetic Eval)
+name_ta: முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (மதிப்பீடு)
+level: state
+criteria:
+  mode: all
+  conditions:
+    - field: state
+      op: eq
+      value: Tamil Nadu
+    - field: annual_income_inr
+      op: lte
+      value: 120000
+    - field: ration_card_type
+      op: in
+      value: [PHH, AAY]
+documents_required:
+  - Family Ration Card (PHH or AAY)
+  - Income Certificate
+  - Aadhaar Card
+how_to_apply: Visit District CMCHIS Kiosk (synthetic eval rule)
+source_url: https://example.invalid/eval/cmchis
+last_verified: "2026-11-15"
+status: draft
+reviewed_by: null

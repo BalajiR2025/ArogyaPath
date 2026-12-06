@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering
+\caption{S3 ablation study on the dev split.}
+\label{tab:ablation}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Variant & RED Recall (\%) & $\Delta$ RED (pp) & Under (\%) & Over (\%) & Weighted $\kappa$ \\
+\midrule
+S3: Full System & 93.3 & -- & 2.7 & 21.3 & 0.667 \\
+A1: w/o Keyword Short-Circuit & 53.3 & -40.0 & 18.7 & 21.3 & 0.409 \\
+A2: w/o Escalate-Only Check & 93.3 & +0.0 & 2.7 & 21.3 & 0.667 \\
+A3: w/o Clarifying Questions & 93.3 & +0.0 & 23.3 & 2.7 & 0.734 \\
+A4: w/o Tanglish Normalisation & 93.3 & +0.0 & 2.7 & 20.0 & 0.725 \\
+\bottomrule
+\end{tabular}
+\end{table}

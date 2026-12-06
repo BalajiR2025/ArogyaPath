@@ -1,0 +1,25 @@
+id: mrmbs
+name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (Synthetic Eval)
+name_ta: டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதியுதவி திட்டம் (மதிப்பீடு)
+level: state
+criteria:
+  mode: all
+  conditions:
+    - field: state
+      op: eq
+      value: Tamil Nadu
+    - field: pregnant
+      op: is_true
+      value: null
+    - field: age_years
+      op: gte
+      value: 19
+documents_required:
+  - PICME Registration Number
+  - Mother and Child Protection (MCP) Card
+  - Bank Passbook
+how_to_apply: Register via Village Health Nurse or PHC (synthetic eval rule)
+source_url: https://example.invalid/eval/mrmbs
+last_verified: "2026-11-15"
+status: draft
+reviewed_by: null

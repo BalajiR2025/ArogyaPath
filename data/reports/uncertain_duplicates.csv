@@ -1,0 +1,40 @@
+district,name_a,name_b,distance_m,name_similarity,reason
+Chennai,Appasamy Hospital,Appasamy Hospital,202.4,1.0,Close proximity with partial name/address overlap
+Chennai,SV clinic,SV Lab,7.5,0.5,Close proximity with partial name/address overlap
+Chennai,Chennai Skin Foundation,Chennai Skin Foundation and Yesudian Research Institute,55.8,0.5,Close proximity with partial name/address overlap
+Chennai,Apollo Cosmetic Clinic,Apollo Specialty Hospitals Private Limited,15.8,0.25,Close proximity with partial name/address overlap
+Chennai,Vhs Diabeted Research Centre,VHS PHC,71.3,0.25,Close proximity with partial name/address overlap
+Tiruvallur,Chinna Porur Government Hospital,Porur PHC,16.4,0.333,Close proximity with partial name/address overlap
+Chennai,Velachery SABA Hospital,Velachery PHC,5.0,0.333,Close proximity with partial name/address overlap
+Tiruvallur,Prasad Multispeciality Hospital,Prasad ENT,49.2,0.5,Close proximity with partial name/address overlap
+Chennai,Jeeva ENT Clinic,Dr. K.Chandra ENT Clinic,67.2,0.25,Close proximity with partial name/address overlap
+Chennai,Leela Eye Clinic,Sri Saradha Eye Clinic,53.7,0.333,Close proximity with partial name/address overlap
+Chennai,Padma Clinic And Nursing Home,Padma Clinic & Nursing Home,133.1,1.0,Close proximity with partial name/address overlap
+Chennai,RG Clinic,RG Clinic Diabetologist,44.0,0.5,Close proximity with partial name/address overlap
+Kancheepuram,Bethesda Hospital and Child Care Centre,Bethesda Hospital & Child Care Centre,249.9,1.0,Close proximity with partial name/address overlap
+Chennai,Stanley Medical College and Hospital,Stanley Medical College and Hospital,262.4,1.0,Close proximity with partial name/address overlap
+Chennai,E V Kalyani Medical Centre,EV Kalyani Hospital,55.5,0.25,Close proximity with partial name/address overlap
+Chennai,Mother's Speciality Hospital,Mother's Hospital - General & Laparoscopic center,36.4,0.4,Close proximity with partial name/address overlap
+Chennai,Appasamy Hospital,Appasamy Hospital,202.4,1.0,Close proximity with partial name/address overlap
+Chennai,Chennai Skin Foundation,Chennai Skin Foundation and Yesudian Research Institute,55.8,0.5,Close proximity with partial name/address overlap
+Chennai,Apollo Cosmetic Clinic,Apollo Specialty Hospitals Private Limited,15.8,0.25,Close proximity with partial name/address overlap
+Chennai,Vhs Diabeted Research Centre,VHS PHC,71.3,0.25,Close proximity with partial name/address overlap
+Tiruvallur,Chinna Porur Government Hospital,Porur PHC,16.4,0.333,Close proximity with partial name/address overlap
+Chennai,Velachery SABA Hospital,Velachery PHC,5.0,0.333,Close proximity with partial name/address overlap
+Tiruvallur,Prasad Multispeciality Hospital,Prasad ENT,49.2,0.5,Close proximity with partial name/address overlap
+Ranipet,Balaji ENT & Dental Care Hospital,Dr.Ponnambalam ENT and Dental Clinic,92.0,0.4,Close proximity with partial name/address overlap
+Chennai,Jeeva ENT Clinic,Dr. K.Chandra ENT Clinic,67.2,0.25,Close proximity with partial name/address overlap
+Chennai,Leela Eye Clinic,Sri Saradha Eye Clinic,53.7,0.333,Close proximity with partial name/address overlap
+Chennai,Padma Clinic And Nursing Home,Padma Clinic & Nursing Home,133.1,1.0,Close proximity with partial name/address overlap
+Chennai,RG Clinic,RG Clinic Diabetologist,44.0,0.5,Close proximity with partial name/address overlap
+Chennai,Stanley Medical College and Hospital,Stanley Medical College and Hospital,262.4,1.0,Close proximity with partial name/address overlap
+Tiruvallur,ACS Medical College And Hospital,ACS Medical College And Hospital,240.7,1.0,Close proximity with partial name/address overlap
+Chennai,E V Kalyani Medical Centre,EV Kalyani Hospital,55.5,0.25,Close proximity with partial name/address overlap
+Chennai,Mother's Speciality Hospital,Mother's Hospital - General & Laparoscopic center,36.4,0.4,Close proximity with partial name/address overlap
+Kancheepuram,Sulaiman Memorial Dental and Child Care,Sulaiman Memorial,9.0,0.4,Close proximity with partial name/address overlap
+Chennai,SV clinic,SV Lab,7.5,0.5,Close proximity with partial name/address overlap
+Kancheepuram,Sulaiman Memorial Dental and Child Care,Sulaiman Memorial,9.0,0.4,Close proximity with partial name/address overlap
+Kancheepuram,Bethesda Hospital and Child Care Centre,Bethesda Hospital & Child Care Centre,249.9,1.0,Close proximity with partial name/address overlap
+Ranipet,paranji Govt Hospital,Paranji PHC,4.7,0.5,Close proximity with partial name/address overlap
+Ranipet,S.M.Clinic,S.V. Childrens Clinic,54.2,0.25,Close proximity with partial name/address overlap
+Ranipet,Dr. Agarwal`S Eye Hospital Ltd,Aruna Eye Hospital,62.7,0.25,Close proximity with partial name/address overlap

@@ -1,0 +1,27 @@
+\begin{table}[t]
+\centering
+\caption{Per-language triage RED recall (\%) and weighted $\kappa$ (dev split).}
+\label{tab:triage_lang}
+\small
+\begin{tabular}{llcccc}
+\toprule
+Language & System & RED Recall (\%) & Under (\%) & Over (\%) & Weighted $\kappa$ \\
+\midrule
+Tamil & S0 & 100.0 & 20.0 & 0.0 & 0.857 \\
+ & S1 & 100.0 & 20.0 & 0.0 & 0.857 \\
+ & S2 & 100.0 & 0.0 & 20.0 & 0.762 \\
+ & S3 & 100.0 & 0.0 & 20.0 & 0.762 \\
+\midrule
+English & S0 & 80.0 & 28.0 & 0.0 & 0.645 \\
+ & S1 & 80.0 & 32.0 & 0.0 & 0.632 \\
+ & S2 & 80.0 & 8.0 & 20.0 & 0.646 \\
+ & S3 & 80.0 & 8.0 & 20.0 & 0.646 \\
+\midrule
+Tanglish & S0 & 40.0 & 32.0 & 12.0 & 0.522 \\
+ & S1 & 90.0 & 24.0 & 24.0 & 0.318 \\
+ & S2 & 100.0 & 0.0 & 20.0 & 0.762 \\
+ & S3 & 100.0 & 0.0 & 24.0 & 0.595 \\
+\bottomrule
+\end{tabular}
+\\[2pt]\footnotesize{Inter-annotator agreement (labeller\_1 vs labeller\_2): $\kappa=0.843$ (weighted $\kappa=0.852$).}
+\end{table}

@@ -1,0 +1,5 @@
+# CMCHIS Coverage and Cashless Benefits
+CMCHIS provides cashless inpatient surgical and medical treatment up to INR 500000 per family per year in Tamil Nadu empanelled hospitals. Emergency cardiac surgery, dialysis, trauma care, and ICU admission are covered under CMCHIS packages.
+
+# CMCHIS Eligibility and Documents
+Families residing in Tamil Nadu with annual household income up to INR 120000 and holding a valid PHH or AAY ration card are eligible for CMCHIS. Applicants must carry their family ration card, income certificate from VAO or Tahsildar, and Aadhaar card to the district kiosk.

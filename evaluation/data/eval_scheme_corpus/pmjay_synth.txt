@@ -1,0 +1,5 @@
+# PMJAY Cashless Inpatient Entitlement
+Ayushman Bharat PM-JAY provides cashless secondary and tertiary inpatient care up to INR 500000 per family per year across public and empanelled private hospitals nationwide. Pre-hospitalization diagnostics for 3 days and post-hospitalization medicines for 15 days are included.
+
+# PMJAY Beneficiary Verification
+Eligible SECC and AAY ration card households can verify entitlement at the Ayushman Mitra helpdesk using their ration card or Aadhaar card without any enrollment fee. Helpline 14555 assists beneficiaries with hospital empanelment queries.

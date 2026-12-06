@@ -1,0 +1,21 @@
+{
+  "run_date": "2026-12-05T08:36:38.499340+00:00",
+  "input_csv": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\data\\usability_sample.csv",
+  "synthetic_sample": true,
+  "conditions": {
+    "A_baseline": {
+      "n": 12,
+      "mean_duration_sec": 53.18,
+      "sd_duration_sec": 8.05,
+      "mean_sus_score": 61.46,
+      "sd_sus_score": 3.61
+    },
+    "B_arogyapath": {
+      "n": 12,
+      "mean_duration_sec": 22.8,
+      "sd_duration_sec": 4.98,
+      "mean_sus_score": 89.38,
+      "sd_sus_score": 2.85
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "run_date": "2026-12-05T08:36:38.496519+00:00",
+  "n_scenarios": 50,
+  "recommender": {
+    "top1_appropriate_rate": 0.9,
+    "top3_appropriate_rate": 1.0
+  },
+  "nearest_first": {
+    "top1_appropriate_rate": 0.2,
+    "top3_appropriate_rate": 1.0
+  },
+  "extra_distance_km": {
+    "mean": 8.29,
+    "median": 11.18,
+    "max": 15.04
+  }
+}

@@ -1,0 +1,74 @@
+[
+  {
+    "logged_at": "2026-12-05T08:36:26.591870+00:00",
+    "system": "S0",
+    "ablation": "none",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S0_none_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:27.900289+00:00",
+    "system": "S1",
+    "ablation": "none",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S1_none_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:28.995353+00:00",
+    "system": "S2",
+    "ablation": "none",
+    "provider": "none",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S2_none_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:30.956780+00:00",
+    "system": "S3",
+    "ablation": "none",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S3_none_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:32.868512+00:00",
+    "system": "S3",
+    "ablation": "A1",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S3_A1_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:34.569430+00:00",
+    "system": "S3",
+    "ablation": "A2",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S3_A2_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:36.496667+00:00",
+    "system": "S3",
+    "ablation": "A3",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S3_A3_dev.json"
+  },
+  {
+    "logged_at": "2026-12-05T08:36:38.063409+00:00",
+    "system": "S3",
+    "ablation": "A4",
+    "provider": "gemini",
+    "data_sha256": "31378a86816a74725de3f952d71b0ea422fe1bc73371a84127c6b8c9d79b0eca",
+    "artifacts_sha256": "4ac9f91cbd155468c99b680f59822c3982ad8441042d432bce00fc2c2c53602f",
+    "result_file": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\triage_S3_A4_dev.json"
+  }
+]

@@ -1,0 +1,21 @@
+id: pmjay
+name: Ayushman Bharat PM-JAY (Synthetic Eval)
+name_ta: ஆயுஷ்மான் பாரத் PM-JAY (மதிப்பீடு)
+level: central
+criteria:
+  mode: all
+  conditions:
+    - field: income_band
+      op: in
+      value: [bpl, below_72k]
+    - field: ration_card_type
+      op: in
+      value: [AAY, PHH]
+documents_required:
+  - Ration Card / SECC Record
+  - Aadhaar Card
+how_to_apply: Verify at Empanelled Hospital Ayushman Mitra Desk (synthetic eval rule)
+source_url: https://example.invalid/eval/pmjay
+last_verified: "2026-11-15"
+status: draft
+reviewed_by: null

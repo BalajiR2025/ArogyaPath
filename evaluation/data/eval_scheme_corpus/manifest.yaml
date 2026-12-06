@@ -1,0 +1,25 @@
+documents:
+  - filename: cmchis_synth.txt
+    scheme_code: cmchis
+    scheme_name: Chief Minister Comprehensive Health Insurance Scheme (Synthetic Eval)
+    scheme_level: state
+    language: en
+    doc_title: CMCHIS Synthetic Coverage & Eligibility Guide
+    source_url: https://example.invalid/eval/cmchis-guide
+    last_verified: "2026-11-15T00:00:00Z"
+  - filename: mrmbs_synth.txt
+    scheme_code: mrmbs
+    scheme_name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (Synthetic Eval)
+    scheme_level: state
+    language: ta
+    doc_title: MRMBS Synthetic Tamil Maternity Guide
+    source_url: https://example.invalid/eval/mrmbs-guide
+    last_verified: "2026-11-15T00:00:00Z"
+  - filename: pmjay_synth.txt
+    scheme_code: pmjay
+    scheme_name: Ayushman Bharat PM-JAY (Synthetic Eval)
+    scheme_level: central
+    language: en
+    doc_title: PMJAY Synthetic Inpatient Entitlement Summary
+    source_url: https://example.invalid/eval/pmjay-guide
+    last_verified: "2026-11-15T00:00:00Z"
