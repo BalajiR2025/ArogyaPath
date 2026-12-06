@@ -1,0 +1,75 @@
+@import "tailwindcss";
+@import "leaflet/dist/leaflet.css";
+
+:root {
+  font-size: 16px;
+  font-family: 'Plus Jakarta Sans', 'Inter', 'Noto Sans Tamil', system-ui, -apple-system, sans-serif;
+  --ap-primary: #0B5D6B;
+  --ap-primary-hover: #084752;
+  --ap-primary-soft: #E6F3F5;
+  --ap-canvas: #F7FAFC;
+  --ap-surface: #FFFFFF;
+  --ap-ink: #0F172A;
+  --ap-muted: #475569;
+  --ap-emergency: #B91C1C;
+  --ap-emergency-hover: #991B1B;
+  --ap-card-shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 8px 24px -6px rgba(11, 93, 107, 0.08);
+}
+
+html {
+  background-color: var(--ap-canvas);
+  color: var(--ap-ink);
+  scroll-behavior: smooth;
+}
+
+/* Keep Tamil script at least as large and comfortably spaced as English */
+html[lang="ta"] body {
+  font-size: 1.03125rem;
+  line-height: 1.62;
+}
+
+html[data-text-size="large"] {
+  font-size: 19px;
+}
+
+html[data-text-size="xlarge"] {
+  font-size: 22px;
+}
+
+.ap-card {
+  background-color: var(--ap-surface);
+  border: 1px solid #E2E8F0;
+  border-radius: 16px;
+  box-shadow: var(--ap-card-shadow);
+}
+
+.ap-motion {
+  transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, border-color 180ms ease;
+}
+
+/* Respect user reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .ap-motion,
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* Ensure Leaflet attribution links meet WCAG link-in-text-block contrast & underline */
+.leaflet-container .leaflet-control-attribution a {
+  color: #0B5D6B;
+  text-decoration: underline;
+}
+
+/* Ensure strong visible keyboard focus rings for WCAG AA accessibility */
+:focus-visible {
+  outline: 3px solid #0284C7;
+  outline-offset: 2px;
+}
