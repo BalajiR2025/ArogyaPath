@@ -1,0 +1,106 @@
+category: pregnancy
+rules:
+  - id: PREG_001
+    category: pregnancy
+    when:
+      age_group: any
+      sex: any
+      pregnant: true
+      all_symptoms: []
+      any_symptom: [vaginal_bleeding_pregnancy]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Vaginal bleeding during pregnancy is an obstetric emergency. Call 108 immediately."
+    message_ta:
+      text: "கர்ப்ப காலத்தில் ரத்தப்போக்கு அவசர நிலை. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PREG_002
+    category: pregnancy
+    when:
+      age_group: any
+      sex: any
+      pregnant: true
+      all_symptoms: []
+      any_symptom: [severe_abdominal_pain_pregnancy, pregnancy_preeclampsia_signs]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Severe pregnancy pain or pre-eclampsia warning signs. Call 108 immediately."
+    message_ta:
+      text: "கர்ப்ப காலத்தில் கடுமையான வலி அல்லது தலைவலி/பார்வை மங்குதல் உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PREG_003
+    category: pregnancy
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [postpartum_heavy_bleeding]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Heavy bleeding after childbirth is life-threatening. Call 108 immediately."
+    message_ta:
+      text: "பிரசவத்திற்கு பின் அதிக ரத்தப்போக்கு உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PREG_004
+    category: pregnancy
+    when:
+      age_group: any
+      sex: any
+      pregnant: true
+      all_symptoms: []
+      any_symptom: [reduced_fetal_movement, preterm_water_break, labour_pain_active]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Active labour, water break, or reduced baby movement requires immediate hospital transfer. Call 108."
+    message_ta:
+      text: "பிரசவ வலி, பனிக்குடம் உடைதல் அல்லது குழந்தை அசைவு குறைவு. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PREG_005
+    category: pregnancy
+    when:
+      age_group: any
+      sex: f
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [postpartum_fever]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Postpartum fever requires urgent facility evaluation within hours."
+    message_ta:
+      text: "பிரசவத்திற்கு பின் காய்ச்சல் உள்ளது. சில மணி நேரத்திற்குள் மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

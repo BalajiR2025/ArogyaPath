@@ -1,0 +1,20 @@
+id: pmjay
+name: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
+name_ta: ஆயுஷ்மான் பாரத் பிரதம மந்திரி மக்கள் ஆரோக்கிய திட்டம் (PM-JAY)
+level: central
+criteria:
+  mode: all
+  conditions:
+    - field: income_band
+      op: to_verify
+      value: TO VERIFY
+    - field: ration_card_type
+      op: to_verify
+      value: TO VERIFY
+documents_required:
+  - TO VERIFY
+how_to_apply: TO VERIFY
+source_url: TO VERIFY
+last_verified: TO VERIFY
+status: draft
+reviewed_by: null

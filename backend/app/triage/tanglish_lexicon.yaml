@@ -1,0 +1,231 @@
+version: 1
+# Common Tanglish symptom/context mappings (all marked review: needed for native speaker check)
+mappings:
+  - tanglish: "nenju vali"
+    canonical_en: "chest pain"
+    ontology_id: chest_pain
+    review: needed
+  - tanglish: "maarbu vali"
+    canonical_en: "chest pain"
+    ontology_id: chest_pain
+    review: needed
+  - tanglish: "moochu thinaral"
+    canonical_en: "shortness of breath"
+    ontology_id: shortness_of_breath
+    review: needed
+  - tanglish: "moochuthinaral"
+    canonical_en: "shortness of breath"
+    ontology_id: shortness_of_breath
+    review: needed
+  - tanglish: "moochu vida kashtam"
+    canonical_en: "difficulty breathing"
+    ontology_id: shortness_of_breath
+    review: needed
+  - tanglish: "moochu vida mudiyavillai"
+    canonical_en: "unable to breathe"
+    ontology_id: shortness_of_breath
+    review: needed
+  - tanglish: "moochu illai"
+    canonical_en: "not breathing"
+    ontology_id: not_breathing
+    review: needed
+  - tanglish: "suyaninaivu illai"
+    canonical_en: "unconscious"
+    ontology_id: unresponsive
+    review: needed
+  - tanglish: "unarvu illai"
+    canonical_en: "unresponsive"
+    ontology_id: unresponsive
+    review: needed
+  - tanglish: "valippu"
+    canonical_en: "seizure fits"
+    ontology_id: seizure_fits
+    review: needed
+  - tanglish: "mayakkam"
+    canonical_en: "fainting"
+    ontology_id: fainting_syncope
+    review: needed
+  - tanglish: "vervai kottuthu"
+    canonical_en: "cold sweat"
+    ontology_id: cold_sweat
+    review: needed
+  - tanglish: "vervai"
+    canonical_en: "sweating"
+    ontology_id: cold_sweat
+    review: needed
+  - tanglish: "adhiga rathapokku"
+    canonical_en: "severe bleeding"
+    ontology_id: severe_bleeding
+    review: needed
+  - tanglish: "rathapokku"
+    canonical_en: "bleeding"
+    ontology_id: severe_bleeding
+    review: needed
+  - tanglish: "ratha vaanthi"
+    canonical_en: "vomiting blood"
+    ontology_id: vomiting_blood
+    review: needed
+  - tanglish: "ratham"
+    canonical_en: "blood"
+    ontology_id: null
+    review: needed
+  - tanglish: "vaanthi"
+    canonical_en: "vomiting"
+    ontology_id: persistent_vomiting
+    review: needed
+  - tanglish: "paambu kadi"
+    canonical_en: "snake bite"
+    ontology_id: snake_bite
+    review: needed
+  - tanglish: "pambu kadi"
+    canonical_en: "snake bite"
+    ontology_id: snake_bite
+    review: needed
+  - tanglish: "paambu"
+    canonical_en: "snake"
+    ontology_id: snake_bite
+    review: needed
+  - tanglish: "visham"
+    canonical_en: "poison"
+    ontology_id: poison_ingestion
+    review: needed
+  - tanglish: "poochi marunthu"
+    canonical_en: "pesticide poison"
+    ontology_id: poison_ingestion
+    review: needed
+  - tanglish: "naai kadi"
+    canonical_en: "dog bite"
+    ontology_id: animal_bite
+    review: needed
+  - tanglish: "thel kadi"
+    canonical_en: "scorpion sting"
+    ontology_id: scorpion_sting
+    review: needed
+  - tanglish: "thondai veekkam"
+    canonical_en: "throat swelling"
+    ontology_id: anaphylaxis_swelling
+    review: needed
+  - tanglish: "thondai vali"
+    canonical_en: "sore throat"
+    ontology_id: mild_sore_throat
+    review: needed
+  - tanglish: "kaichal"
+    canonical_en: "fever"
+    ontology_id: high_fever
+    review: needed
+  - tanglish: "adhiga kaichal"
+    canonical_en: "high fever"
+    ontology_id: high_fever
+    review: needed
+  - tanglish: "thalaivali"
+    canonical_en: "headache"
+    ontology_id: null
+    review: needed
+  - tanglish: "thalai sutral"
+    canonical_en: "dizziness"
+    ontology_id: severe_dizziness
+    review: needed
+  - tanglish: "vayiru vali"
+    canonical_en: "abdominal pain"
+    ontology_id: severe_abdominal_pain
+    review: needed
+  - tanglish: "vayitrupokku"
+    canonical_en: "watery diarrhea"
+    ontology_id: watery_diarrhea
+    review: needed
+  - tanglish: "sali"
+    canonical_en: "cold"
+    ontology_id: mild_cough_cold
+    review: needed
+  - tanglish: "irumal"
+    canonical_en: "cough"
+    ontology_id: mild_cough_cold
+    review: needed
+  - tanglish: "udambu vali"
+    canonical_en: "body ache"
+    ontology_id: mild_body_ache
+    review: needed
+  - tanglish: "karpathil"
+    canonical_en: "in pregnancy"
+    ontology_id: null
+    review: needed
+  - tanglish: "kuzhanthai"
+    canonical_en: "child"
+    ontology_id: null
+    review: needed
+  - tanglish: "kuzhanthaikku"
+    canonical_en: "for child"
+    ontology_id: null
+    review: needed
+  - tanglish: "mugam konuthu"
+    canonical_en: "face droop"
+    ontology_id: face_droop
+    review: needed
+  - tanglish: "pechu kularuthu"
+    canonical_en: "slurred speech"
+    ontology_id: slurred_speech
+    review: needed
+  - tanglish: "sorvu"
+    canonical_en: "lethargic"
+    ontology_id: child_lethargic
+    review: needed
+  - tanglish: "lesana"
+    canonical_en: "mild"
+    ontology_id: null
+    review: needed
+  - tanglish: "romba"
+    canonical_en: "very severe"
+    ontology_id: null
+    review: needed
+  - tanglish: "jaasthi"
+    canonical_en: "severe"
+    ontology_id: null
+    review: needed
+  - tanglish: "illai"
+    canonical_en: "no"
+    ontology_id: null
+    review: needed
+  - tanglish: "illa"
+    canonical_en: "no"
+    ontology_id: null
+    review: needed
+  - tanglish: "kidayathu"
+    canonical_en: "no"
+    ontology_id: null
+    review: needed
+
+# Known Tanglish grammar/filler tokens that should not trigger an LLM normalisation fallback
+known_connectors:
+  - irukku
+  - iruku
+  - irukirar
+  - varuthu
+  - aaguthu
+  - aanaal
+  - anaal
+  - matrum
+  - kooda
+  - udan
+  - mattum
+  - konjam
+  - rendu
+  - naal
+  - naala
+  - kaal
+  - kai
+  - la
+  - ku
+  - sari
+  - udambu
+  - kadichiduchu
+  - kudichitar
+  - edukkuraar
+  - nirkavillai
+  - pakkam
+  - oru
+  - periya
+  - kaalaiyilirunthu
+  - kashtam
+  - mudiyavillai
+  - ezhundhirukkavillai
+  - mayakkathil

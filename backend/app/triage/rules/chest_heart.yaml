@@ -1,0 +1,106 @@
+category: chest_heart
+rules:
+  - id: CHEST_001
+    category: chest_heart
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [chest_pain, cold_sweat]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Chest pain with cold sweats is a cardiac red flag. Call 108 immediately."
+    message_ta:
+      text: "நெஞ்சு வலியுடன் குளிர்ந்த வியர்வை உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: CHEST_002
+    category: chest_heart
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [chest_pain, pain_radiating_arm_jaw]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Chest pain spreading to arm or jaw is a cardiac emergency. Call 108 immediately."
+    message_ta:
+      text: "நெஞ்சு வலி கை அல்லது தாடைக்கு பரவுகிறது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: CHEST_003
+    category: chest_heart
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [chest_pain, known_heart_disease]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Chest pain in a person with known heart disease requires immediate 108 transfer."
+    message_ta:
+      text: "இதய நோய் உள்ளவருக்கு நெஞ்சு வலி உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: CHEST_004
+    category: chest_heart
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [chest_pain, fainting_syncope]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Chest pain or fainting requires urgent emergency evaluation. Call 108 now."
+    message_ta:
+      text: "நெஞ்சு வலி அல்லது மயக்கம் உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: CHEST_005
+    category: chest_heart
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [palpitations, severe_dizziness, sudden_leg_swelling]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Palpitations, severe dizziness, or sudden leg swelling needs prompt doctor review within hours."
+    message_ta:
+      text: "நெஞ்சு படபடப்பு, தலைசுற்றல் அல்லது கால் வீக்கம் உள்ளது. விரைவில் மருத்துவரை அணுகவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

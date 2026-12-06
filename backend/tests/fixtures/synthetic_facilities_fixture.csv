@@ -1,0 +1,6 @@
+name,type,confidence_tier,lat,lon,district,phone,open_24x7,capabilities,schemes_accepted,source_url,last_verified
+SYNTHETIC District General Hospital Alpha,district,listed,11.1271,78.6569,Tiruchirappalli,+91-0000000001,true,emergency;trauma;maternity;cemonc;paediatric;icu;blood_bank;ambulance,CMCHIS;PMJAY;MUDHALVAR,https://example.invalid/facilities/synthetic-alpha,2026-11-15T00:00:00Z
+SYNTHETIC Medical College Hospital Beta,medical_college,listed,11.1480,78.6900,Tiruchirappalli,+91-0000000002,true,emergency;trauma;maternity;cemonc;paediatric;icu;dialysis;blood_bank;ambulance,CMCHIS;PMJAY,https://example.invalid/facilities/synthetic-beta,2026-11-20T00:00:00Z
+SYNTHETIC Taluk Hospital Gamma,taluk,listed,11.0800,78.6200,Tiruchirappalli,+91-0000000003,true,emergency;maternity;paediatric;ambulance,CMCHIS;PMJAY,https://example.invalid/facilities/synthetic-gamma,2026-11-10T00:00:00Z
+SYNTHETIC Community Health Centre Delta,CHC,listed,11.2100,78.5900,Tiruchirappalli,+91-0000000004,true,emergency;maternity;ambulance,CMCHIS,https://example.invalid/facilities/synthetic-delta,2026-10-01T00:00:00Z
+SYNTHETIC Primary Health Centre Epsilon,PHC,listed,11.0500,78.7200,Tiruchirappalli,+91-0000000005,false,emergency;maternity,CMCHIS,https://example.invalid/facilities/synthetic-epsilon,2026-11-01T00:00:00Z

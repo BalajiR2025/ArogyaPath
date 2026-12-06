@@ -1,0 +1,80 @@
+"""Tests for Alembic initial migration up and down across all 16 tables."""
+
+from pathlib import Path
+
+from alembic import command
+from alembic.config import Config
+from sqlalchemy import create_engine, inspect, text
+
+EXPECTED_TABLES = {
+    "users",
+    "consents",
+    "households",
+    "members",
+    "cases",
+    "triage_sessions",
+    "rule_hits",
+    "rules",
+    "facilities",
+    "facility_capabilities",
+    "schemes",
+    "scheme_rules",
+    "scheme_chunks",
+    "pathway_steps",
+    "reminders",
+    "audit_log",
+}
+
+
+def test_alembic_upgrade_and_downgrade(tmp_path: Path) -> None:
+    backend_dir = Path(__file__).resolve().parents[1]
+    db_file = tmp_path / "alembic_test.db"
+    db_url = f"sqlite:///{db_file.as_posix()}"
+
+    alembic_cfg = Config(str(backend_dir / "alembic.ini"))
+    alembic_cfg.set_main_option("script_location", str(backend_dir / "alembic"))
+    alembic_cfg.set_main_option("sqlalchemy.url", db_url)
+
+    command.upgrade(alembic_cfg, "head")
+
+    engine = create_engine(db_url)
+    try:
+        inspector = inspect(engine)
+        tables = set(inspector.get_table_names())
+        assert EXPECTED_TABLES.issubset(tables)
+
+        # Verify required indexes
+        assert any(
+            idx["name"] == "ix_triage_sessions_case_id"
+            for idx in inspector.get_indexes("triage_sessions")
+        )
+        assert any(
+            idx["name"] == "ix_rule_hits_case_id" for idx in inspector.get_indexes("rule_hits")
+        )
+        assert any(
+            idx["name"] == "ix_facilities_lat_lon" for idx in inspector.get_indexes("facilities")
+        )
+        assert any(idx["name"] == "ix_rules_status" for idx in inspector.get_indexes("rules"))
+
+        # Verify SQLite append-only audit triggers exist
+        with engine.connect() as conn:
+            trigger_names = {
+                row[0]
+                for row in conn.execute(
+                    text("SELECT name FROM sqlite_master WHERE type = 'trigger'")
+                ).fetchall()
+            }
+            assert {"trg_audit_log_no_update", "trg_audit_log_no_delete"}.issubset(trigger_names)
+
+        # Downgrade to base and confirm all 16 tables are removed
+        command.downgrade(alembic_cfg, "base")
+        inspector_after = inspect(create_engine(db_url))
+        tables_after = set(inspector_after.get_table_names())
+        assert EXPECTED_TABLES.isdisjoint(tables_after)
+
+        # Re-upgrade cleanly
+        command.upgrade(alembic_cfg, "head")
+        tables_reup = set(inspect(engine).get_table_names())
+        assert EXPECTED_TABLES.issubset(tables_reup)
+    finally:
+        engine.dispose()

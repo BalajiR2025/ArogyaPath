@@ -1,0 +1,119 @@
+version: 2
+need_capabilities:
+  trauma:
+    - emergency
+    - trauma
+  maternity:
+    - maternity
+    - cemonc
+  child:
+    - paediatric
+    - emergency
+  cardiac:
+    - emergency
+    - icu
+  neurology:
+    - emergency
+    - icu
+    - neurology
+  respiratory:
+    - emergency
+    - respiratory
+  toxicology:
+    - emergency
+    - toxicology
+  surgery:
+    - emergency
+    - surgery
+  opd:
+    - general_medicine
+    - opd_clinic
+  general:
+    - emergency
+
+category_to_need:
+  pregnancy:
+    need: maternity
+    capabilities: [maternity, cemonc]
+  child_under_5:
+    need: child
+    capabilities: [paediatric, emergency]
+  chest_heart:
+    need: cardiac
+    capabilities: [emergency, icu, cardiology]
+  bleeding_injury:
+    need: trauma
+    capabilities: [emergency, trauma, surgery]
+  brain:
+    need: neurology
+    capabilities: [emergency, icu, neurology]
+  breathing:
+    need: respiratory
+    capabilities: [emergency, respiratory]
+  poisoning_bites:
+    need: toxicology
+    capabilities: [emergency, toxicology]
+  other:
+    need: general
+    capabilities: [emergency, general_medicine]
+
+body_system_to_need:
+  cardiovascular: cardiac
+  neurological: neurology
+  respiratory: respiratory
+  toxicology: toxicology
+  trauma_bleeding: trauma
+  obstetric: maternity
+  pediatric: child
+  gastrointestinal: general
+  urinary: general
+  infectious_general: opd
+
+symptom_to_need:
+  vaginal_bleeding_pregnancy: maternity
+  severe_abdominal_pain_pregnancy: maternity
+  reduced_fetal_movement: maternity
+  pregnancy_preeclampsia_signs: maternity
+  preterm_water_break: maternity
+  postpartum_heavy_bleeding: maternity
+  postpartum_fever: maternity
+  labour_pain_active: maternity
+  unable_to_drink_breastfeed: child
+  vomits_everything: child
+  child_lethargic: child
+  sunken_eyes_dehydration: child
+  inconsolable_crying: child
+  non_blanching_rash: child
+  ear_pain_discharge_child: child
+  umbilical_redness_newborn: child
+  chest_pain: cardiac
+  pain_radiating_arm_jaw: cardiac
+  cold_sweat: cardiac
+  palpitations: cardiac
+  fainting_syncope: cardiac
+  known_heart_disease: cardiac
+  face_droop: neurology
+  slurred_speech: neurology
+  one_sided_weakness: neurology
+  seizure_fits: neurology
+  unresponsive: neurology
+  sudden_severe_headache: neurology
+  not_breathing: respiratory
+  shortness_of_breath: respiratory
+  choking_airway_obstruction: respiratory
+  stridor: respiratory
+  severe_bleeding: trauma
+  major_trauma: trauma
+  head_injury: trauma
+  loc_after_injury: trauma
+  deep_large_burn: trauma
+  suspected_fracture: trauma
+  snake_bite: toxicology
+  poison_ingestion: toxicology
+  drug_overdose: toxicology
+  scorpion_sting: toxicology
+  animal_bite: toxicology
+  anaphylaxis_swelling: toxicology
+  mild_cough_cold: opd
+  mild_sore_throat: opd
+  mild_body_ache: opd

@@ -1,0 +1,127 @@
+category: breathing
+rules:
+  - id: BREATH_001
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [not_breathing]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Patient is not breathing or gasping. Call 108 immediately."
+    message_ta:
+      text: "நோயாளி மூச்சு விடவில்லை. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BREATH_002
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [choking_airway_obstruction]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Suspected airway obstruction or choking. Call 108 immediately."
+    message_ta:
+      text: "தொண்டை அடைப்பு உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BREATH_003
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [cyanosis_blue_lips]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Blue lips or tongue indicates severe lack of oxygen. Call 108 immediately."
+    message_ta:
+      text: "உதடு அல்லது நாக்கு நீல நிறமாக உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BREATH_004
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [stridor, unable_to_speak_sentences]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Severe respiratory distress (stridor or unable to speak full sentences). Call 108 immediately."
+    message_ta:
+      text: "கடுமையான மூச்சுத்திணறல் உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BREATH_005
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [shortness_of_breath, chest_indrawing]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Breathing difficulty with chest indrawing requires emergency care. Call 108 now."
+    message_ta:
+      text: "மூச்சுத்திணறலுடன் நெஞ்சு உள்ளே இழுக்கிறது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BREATH_006
+    category: breathing
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [shortness_of_breath, wheezing, fast_breathing]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Breathing difficulty or wheezing requires medical assessment within hours."
+    message_ta:
+      text: "மூச்சுத்திணறல் அல்லது இளைப்பு உள்ளது. சில மணி நேரத்திற்குள் மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

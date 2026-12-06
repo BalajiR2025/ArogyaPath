@@ -1,0 +1,127 @@
+category: child_under_5
+rules:
+  - id: PED_001
+    category: child_under_5
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [unable_to_drink_breastfeed, vomits_everything]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Child under 5 unable to drink/breastfeed or vomiting everything. Call 108 immediately."
+    message_ta:
+      text: "குழந்தை பால்/தண்ணீர் குடிக்க முடியவில்லை அல்லது எல்லாம் வாந்தி எடுக்கிறது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PED_002
+    category: child_under_5
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [child_lethargic, non_blanching_rash]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Lethargic child or non-blanching rash is an emergency. Call 108 immediately."
+    message_ta:
+      text: "குழந்தை மிகவும் சோர்வாக உள்ளது அல்லது மறையாத தடிப்பு உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PED_003
+    category: child_under_5
+    when:
+      age_group: infant_under_3m
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [high_fever]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Fever in an infant under 3 months requires emergency hospital assessment. Call 108."
+    message_ta:
+      text: "3 மாதத்திற்குட்பட்ட குழந்தைக்கு காய்ச்சல் உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PED_004
+    category: child_under_5
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [sunken_eyes_dehydration]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Signs of severe dehydration in a young child. Call 108 immediately."
+    message_ta:
+      text: "குழந்தைக்கு கடுமையான நீர்ச்சத்து குறைபாடு உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PED_005
+    category: child_under_5
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [inconsolable_crying, watery_diarrhea]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Young child with watery diarrhea or inconsolable crying needs prompt care."
+    message_ta:
+      text: "குழந்தைக்கு வயிற்றுப்போக்கு அல்லது விடாமல் அழுகை உள்ளது. உடனே மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: PED_006
+    category: child_under_5
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [ear_pain_discharge_child, umbilical_redness_newborn]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: AMBER
+    message_en: "Ear discharge or newborn umbilical redness needs medical assessment within hours."
+    message_ta:
+      text: "காது வலி/சீழ் அல்லது தொப்புள் சிவப்பு உள்ளது. சில மணி நேரத்திற்குள் மருத்துவரை பார்க்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

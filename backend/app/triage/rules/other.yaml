@@ -1,0 +1,129 @@
+category: other
+rules:
+  - id: OTHER_001
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [unable_to_pass_urine]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Acute inability to pass urine requires urgent catheterization/emergency care. Call 108 or go immediately."
+    message_ta:
+      text: "சிறுநீர் கழிக்க முடியாமை அவசர நிலை. உடனே 108 அழைக்கவும் அல்லது மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: OTHER_002
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [high_fever]
+      duration:
+        min_hours: 72
+        max_hours: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Fever lasting 3 or more days needs facility evaluation today."
+    message_ta:
+      text: "3 நாட்களுக்கு மேல் காய்ச்சல் உள்ளது. இன்று மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: OTHER_003
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [persistent_vomiting, severe_abdominal_pain]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "Persistent vomiting or severe abdominal pain needs medical review within hours."
+    message_ta:
+      text: "தொடர் வாந்தி அல்லது கடுமையான வயிற்று வலி உள்ளது. சில மணி நேரத்திற்குள் மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: OTHER_004
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [high_fever, watery_diarrhea]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: AMBER
+    message_en: "High fever or watery diarrhea should be checked at a clinic/PHC within hours."
+    message_ta:
+      text: "அதிக காய்ச்சல் அல்லது வயிற்றுப்போக்கு உள்ளது. சில மணி நேரத்திற்குள் ஆரம்ப சுகாதார நிலையத்திற்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: OTHER_005
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [blood_in_urine, jaundice_yellow_eyes]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: AMBER
+    message_en: "Blood in urine or jaundice requires clinical testing within hours."
+    message_ta:
+      text: "சிறுநீரில் ரத்தம் அல்லது மஞ்சள் காமாலை அறிகுறி உள்ளது. மருத்துவரை அணுகவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: OTHER_006
+    category: other
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [mild_cough_cold, mild_sore_throat, mild_body_ache]
+      duration: null
+      severity: mild
+      escalate_if_high_risk: false
+    level: GREEN
+    message_en: "Mild upper respiratory or body ache symptoms without red flags. Rest, hydrate, and seek care if warning signs appear."
+    message_ta:
+      text: "லேசான சளி/உடல் வலி. ஓய்வு மற்றும் தண்ணீர் குடிக்கவும்; அபாய அறிகுறிகள் வந்தால் உடனே மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

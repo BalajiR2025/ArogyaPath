@@ -1,0 +1,23 @@
+id: cmchis
+name: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)
+name_ta: முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS)
+level: state
+criteria:
+  mode: all
+  conditions:
+    - field: state
+      op: to_verify
+      value: TO VERIFY
+    - field: income_band
+      op: to_verify
+      value: TO VERIFY
+    - field: ration_card_type
+      op: to_verify
+      value: TO VERIFY
+documents_required:
+  - TO VERIFY
+how_to_apply: TO VERIFY
+source_url: TO VERIFY
+last_verified: TO VERIFY
+status: draft
+reviewed_by: null

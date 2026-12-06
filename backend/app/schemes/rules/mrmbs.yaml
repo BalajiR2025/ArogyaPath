@@ -1,0 +1,23 @@
+id: mrmbs
+name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)
+name_ta: டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதியுதவி திட்டம்
+level: state
+criteria:
+  mode: all
+  conditions:
+    - field: state
+      op: to_verify
+      value: TO VERIFY
+    - field: pregnant
+      op: to_verify
+      value: TO VERIFY
+    - field: age_group
+      op: to_verify
+      value: TO VERIFY
+documents_required:
+  - TO VERIFY
+how_to_apply: TO VERIFY
+source_url: TO VERIFY
+last_verified: TO VERIFY
+status: draft
+reviewed_by: null

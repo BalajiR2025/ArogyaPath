@@ -1,0 +1,226 @@
+"""Scheme eligibility, RAG Q&A, document checklist, and PDF card endpoints."""
+
+from pathlib import Path
+from typing import Literal
+
+from fastapi import APIRouter, Depends, HTTPException, Query, Request, Response, status
+from fastapi.security import HTTPAuthorizationCredentials
+from sqlalchemy.orm import Session
+
+from app.core.audit import AuditRepository
+from app.core.config import Settings
+from app.core.database import get_db
+from app.core.security import bearer_scheme, decode_access_token
+from app.llm.base import LLMProvider
+from app.schemes.card import generate_scheme_card_pdf
+from app.schemes.eligibility import (
+    HouseholdProfile,
+    SchemeRuleSpec,
+    evaluate_all_schemes,
+    load_scheme_rules,
+)
+from app.schemes.embeddings import (
+    EmbeddingBackend,
+    HashingEmbeddingBackend,
+    get_sentence_transformer_backend,
+)
+from app.schemes.indexer import ChunkRecord, load_saved_index
+from app.schemes.rag import SchemeAskResponse, answer_scheme_question
+from app.schemas.scheme import (
+    SchemeAskRequest,
+    SchemeChecklistResponse,
+    SchemeEligibilityResponse,
+)
+
+router = APIRouter(prefix="/schemes", tags=["schemes"])
+
+
+def _resolve_actor(
+    request: Request,
+    credentials: HTTPAuthorizationCredentials | None = Depends(bearer_scheme),
+) -> tuple[str, str]:
+    """Identify caller for audit logging without blocking anonymous public scheme queries."""
+    if credentials and credentials.scheme.lower() == "bearer":
+        settings: Settings = request.app.state.settings
+        try:
+            principal = decode_access_token(
+                credentials.credentials,
+                secret=settings.jwt_secret,
+                algorithm=settings.jwt_algorithm,
+            )
+            return principal.subject_id, principal.role.value
+        except Exception:
+            pass
+    return "anonymous", "anonymous"
+
+
+def _get_scheme_rules(request: Request) -> list[SchemeRuleSpec]:
+    override = getattr(request.app.state, "scheme_rules", None)
+    return override if override is not None else load_scheme_rules()
+
+
+def _find_scheme(request: Request, scheme_id: str) -> SchemeRuleSpec:
+    for spec in _get_scheme_rules(request):
+        if spec.id == scheme_id:
+            return spec
+    raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Scheme not found")
+
+
+@router.post("/eligibility", response_model=SchemeEligibilityResponse)
+def check_scheme_eligibility(
+    profile: HouseholdProfile,
+    request: Request,
+    actor_info: tuple[str, str] = Depends(_resolve_actor),
+    db: Session = Depends(get_db),
+) -> SchemeEligibilityResponse:
+    """Deterministically evaluate household eligibility across all active schemes."""
+    rules = _get_scheme_rules(request)
+    verdicts = evaluate_all_schemes(profile, rules=rules)
+
+    actor_id, actor_role = actor_info
+    AuditRepository(db).log(
+        actor=actor_id,
+        actor_role=actor_role,
+        action="schemes.eligibility_checked",
+        payload={
+            "scheme_ids": [v.scheme_id for v in verdicts],
+            "statuses": {v.scheme_id: v.status for v in verdicts},
+        },
+        commit=True,
+    )
+    return SchemeEligibilityResponse(results=verdicts)
+
+
+@router.post("/ask", response_model=SchemeAskResponse)
+def ask_scheme_question(
+    body: SchemeAskRequest,
+    request: Request,
+    actor_info: tuple[str, str] = Depends(_resolve_actor),
+    db: Session = Depends(get_db),
+) -> SchemeAskResponse:
+    """Answer a Tamil or English scheme question using grounded hybrid RAG."""
+    settings: Settings = request.app.state.settings
+    llm_provider: LLMProvider | None = getattr(request.app.state, "llm_provider", None)
+
+    scheme_index_tuple: tuple[object, list[ChunkRecord]] | None = getattr(
+        request.app.state, "scheme_index_data", None
+    )
+    if scheme_index_tuple is None:
+        index_dir = Path(settings.schemes_index_dir)
+        try:
+            scheme_index_tuple = load_saved_index(index_dir)
+            request.app.state.scheme_index_data = scheme_index_tuple
+        except FileNotFoundError:
+            scheme_index_tuple = None
+
+    if scheme_index_tuple is None:
+        resp = SchemeAskResponse(
+            answer=(
+                f"Official scheme index is not built yet. Please contact the scheme helpline: {settings.schemes_helpline}"
+                if body.language == "en"
+                else f"அதிகாரப்பூர்வ திட்ட ஆவண அட்டவணை இன்னும் உருவாக்கப்படவில்லை. உதவிக்கு: {settings.schemes_helpline}"
+            ),
+            language=body.language,
+            refused=True,
+            helpline=settings.schemes_helpline,
+            best_similarity=0.0,
+            citations=[],
+            used_chunk_ids=[],
+        )
+    else:
+        faiss_idx, records = scheme_index_tuple
+        backend: EmbeddingBackend | None = getattr(
+            request.app.state, "scheme_embedding_backend", None
+        )
+        if backend is None:
+            if getattr(faiss_idx, "d", None) == 256:
+                backend = HashingEmbeddingBackend(dimension=256)
+            else:
+                backend = get_sentence_transformer_backend(settings.schemes_embedding_model)
+            request.app.state.scheme_embedding_backend = backend
+
+        resp = answer_scheme_question(
+            body.question,
+            language=body.language,
+            scheme_code=body.scheme_code,
+            faiss_index=faiss_idx,  # type: ignore[arg-type]
+            records=records,
+            embedding_backend=backend,
+            llm_provider=llm_provider,
+            similarity_threshold=settings.schemes_similarity_threshold,
+            helpline=settings.schemes_helpline,
+            timeout=settings.llm_timeout_seconds,
+        )
+
+    actor_id, actor_role = actor_info
+    AuditRepository(db).log(
+        actor=actor_id,
+        actor_role=actor_role,
+        action="schemes.question_asked",
+        payload={
+            "language": body.language,
+            "scheme_code": body.scheme_code,
+            "refused": resp.refused,
+            "best_similarity": resp.best_similarity,
+            "used_chunk_ids": resp.used_chunk_ids,
+        },
+        commit=True,
+    )
+    return resp
+
+
+@router.get("/{scheme_id}/checklist", response_model=SchemeChecklistResponse)
+def get_scheme_checklist(
+    scheme_id: str,
+    request: Request,
+    actor_info: tuple[str, str] = Depends(_resolve_actor),
+    db: Session = Depends(get_db),
+) -> SchemeChecklistResponse:
+    """Return required documents, application instructions, and verification metadata."""
+    spec = _find_scheme(request, scheme_id)
+    actor_id, actor_role = actor_info
+    AuditRepository(db).log(
+        actor=actor_id,
+        actor_role=actor_role,
+        action="schemes.checklist_viewed",
+        payload={"scheme_id": spec.id},
+        commit=True,
+    )
+    return SchemeChecklistResponse(
+        scheme_id=spec.id,
+        scheme_name=spec.name,
+        scheme_name_ta=spec.name_ta,
+        level=spec.level,
+        documents_required=spec.documents_required,
+        how_to_apply=spec.how_to_apply,
+        source_url=spec.source_url,
+        last_verified=spec.last_verified,
+        status=spec.status,
+    )
+
+
+@router.get("/{scheme_id}/card.pdf")
+def get_scheme_card_pdf(
+    scheme_id: str,
+    request: Request,
+    lang: Literal["en", "ta"] = Query(default="en"),
+    actor_info: tuple[str, str] = Depends(_resolve_actor),
+    db: Session = Depends(get_db),
+) -> Response:
+    """Generate a one-page printable Tamil/English readiness card PDF with QR code."""
+    spec = _find_scheme(request, scheme_id)
+    pdf_bytes = generate_scheme_card_pdf(spec, language=lang)
+
+    actor_id, actor_role = actor_info
+    AuditRepository(db).log(
+        actor=actor_id,
+        actor_role=actor_role,
+        action="schemes.card_generated",
+        payload={"scheme_id": spec.id, "language": lang},
+        commit=True,
+    )
+    return Response(
+        content=pdf_bytes,
+        media_type="application/pdf",
+        headers={"Content-Disposition": f'inline; filename="{spec.id}_card_{lang}.pdf"'},
+    )

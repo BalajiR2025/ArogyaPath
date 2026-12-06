@@ -1,0 +1,14 @@
+[
+  {
+    "chunk_id": "92ac69c1-ba74-41af-a1be-968297d95c43",
+    "scheme_id": "486f7389-117e-47db-951a-5f7bf5970e7f",
+    "scheme_code": "cmchis",
+    "language": "en",
+    "page": 1,
+    "chunk_index": 0,
+    "doc_title": "CMCHIS Cardiac Note",
+    "source_url": "https://cmchis.example.invalid/cardiac-note.txt",
+    "last_verified": "2026-04-01T00:00:00+00:00",
+    "content": "# CMCHIS Cardiac Coverage\n\nEligible families with valid ration card receive cashless emergency cardiac care."
+  }
+]

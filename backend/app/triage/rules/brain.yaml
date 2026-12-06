@@ -1,0 +1,127 @@
+category: brain
+rules:
+  - id: BRAIN_001
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [unresponsive]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Patient is unconscious or unresponsive. Call 108 immediately."
+    message_ta:
+      text: "நோயாளி சுயநினைவின்றி இருக்கிறார். உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BRAIN_002
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [seizure_fits]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Active or recent seizure/fits requires emergency stabilization. Call 108 now."
+    message_ta:
+      text: "வலிப்பு ஏற்பட்டுள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BRAIN_003
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [face_droop, one_sided_weakness, slurred_speech]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Possible acute stroke (face droop, limb weakness, or slurred speech). Call 108 immediately."
+    message_ta:
+      text: "பக்கவாத அறிகுறிகள் உள்ளன. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BRAIN_004
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [sudden_severe_headache, neck_stiffness]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Sudden severe headache with stiff neck requires immediate emergency care. Call 108."
+    message_ta:
+      text: "கடுமையான தலைவலியுடன் கழுத்து விறைப்பு உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BRAIN_005
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: [high_fever, confusion_agitation]
+      any_symptom: []
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "High fever with confusion or drowsiness is a neurological emergency. Call 108 now."
+    message_ta:
+      text: "அதிக காய்ச்சலுடன் குழப்பம் உள்ளது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: BRAIN_006
+    category: brain
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [sudden_severe_headache, photophobia, sudden_vision_loss, confusion_agitation]
+      duration: null
+      severity: any
+      escalate_if_high_risk: true
+    level: AMBER
+    message_en: "New neurological symptoms or severe headache need urgent facility assessment within hours."
+    message_ta:
+      text: "கடுமையான தலைவலி அல்லது பார்வை மாற்றம் உள்ளது. சில மணி நேரத்திற்குள் மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1

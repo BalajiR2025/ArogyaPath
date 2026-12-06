@@ -1,0 +1,106 @@
+category: poisoning_bites
+rules:
+  - id: TOX_001
+    category: poisoning_bites
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [snake_bite]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Snake bite emergency. Immobilize the limb, do not cut or suck the wound, call 108 immediately."
+    message_ta:
+      text: "பாம்பு கடி அவசர நிலை. கடித்த இடத்தை அசைக்காமல் உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: TOX_002
+    category: poisoning_bites
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [poison_ingestion, drug_overdose]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Poisoning or overdose emergency. Do not induce vomiting; call 108 immediately and keep container."
+    message_ta:
+      text: "விஷம் அல்லது அதிக மாத்திரை உட்கொள்ளல். உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: TOX_003
+    category: poisoning_bites
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [anaphylaxis_swelling]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Severe allergic reaction with throat or tongue swelling. Call 108 immediately."
+    message_ta:
+      text: "தொண்டை அல்லது நாக்கு வீக்கத்துடன் கடுமையான ஒவ்வாமை. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: TOX_004
+    category: poisoning_bites
+    when:
+      age_group: under_5
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [scorpion_sting]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: RED
+    message_en: "Scorpion sting in a child under 5 can deteriorate rapidly. Call 108 immediately."
+    message_ta:
+      text: "5 வயதுக்குட்பட்ட குழந்தைக்கு தேள் கடி ஆபத்தானது. உடனே 108 அழைக்கவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
+
+  - id: TOX_005
+    category: poisoning_bites
+    when:
+      age_group: any
+      sex: any
+      pregnant: null
+      all_symptoms: []
+      any_symptom: [animal_bite, scorpion_sting]
+      duration: null
+      severity: any
+      escalate_if_high_risk: false
+    level: AMBER
+    message_en: "Wash bite wound with soap and water for 15 minutes and reach a facility for PEP/observation within hours."
+    message_ta:
+      text: "கடித்த இடத்தை சோப்பு மற்றும் தண்ணீரால் கழுவி சில மணி நேரத்திற்குள் மருத்துவமனைக்கு செல்லவும்."
+      review: needed
+    source: TO VERIFY
+    reviewed_by: null
+    status: draft
+    version: 1
