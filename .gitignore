@@ -1,0 +1,55 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Databases & logs
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+
+# Python environments, caches & test artifacts
+.venv/
+venv/
+ENV/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.hypothesis/
+.coverage
+htmlcov/
+
+# Frontend dependencies, builds & test reports
+node_modules/
+/dist/
+/build/
+frontend/dist/
+frontend/dev-dist/
+playwright-report/
+test-results/
+blob-report/
+frontend/playwright-report/
+frontend/test-results/
+.tmp/
+**/.tmp/
+
+# Local caches, raw third-party downloads & downloaded model weights
+evaluation/cache/
+data/raw/cache/
+data/raw/*.csv
+data/raw/*.json
+!data/raw/README.md
+/.cache/
+/models/
+*.bin
+*.safetensors
+*.pt
+*.onnx
+*.gguf
+
+# OS metadata
+.DS_Store
+Thumbs.db
