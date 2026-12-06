@@ -1,0 +1,3102 @@
+{
+  "generated_at_utc": "2026-12-06T10:22:50.917463+00:00",
+  "generator_script": "docs/report-pack/generate_facts.py",
+  "stack": {
+    "python_runtime": "3.13.1",
+    "python_packages": {
+      "alembic": "1.20.0",
+      "APScheduler": "3.11.3",
+      "faiss-cpu": "1.16.1",
+      "fastapi": "0.141.1",
+      "httpx": "0.28.1",
+      "hypothesis": "6.170.28",
+      "psycopg[binary]": "3.2.6",
+      "pydantic": "2.13.4",
+      "pydantic-settings": "2.15.0",
+      "pypdf": "6.19.0",
+      "pytest": "9.1.1",
+      "python-multipart": "0.0.32",
+      "PyYAML": "6.0.3",
+      "qrcode": "7.4.2",
+      "reportlab": "4.1.0",
+      "sentence-transformers": "6.3.0",
+      "SQLAlchemy": "2.0.54",
+      "uvicorn": "0.53.0"
+    },
+    "frontend_dependencies": {
+      "i18next": {
+        "declared": "^24.2.3",
+        "locked": "24.2.3"
+      },
+      "leaflet": {
+        "declared": "^1.9.4",
+        "locked": "1.9.4"
+      },
+      "lucide-react": {
+        "declared": "^1.88.0",
+        "locked": "1.88.0"
+      },
+      "react": {
+        "declared": "^19.0.0",
+        "locked": "19.3.1"
+      },
+      "react-dom": {
+        "declared": "^19.0.0",
+        "locked": "19.3.1"
+      },
+      "react-i18next": {
+        "declared": "^15.4.1",
+        "locked": "15.7.4"
+      }
+    },
+    "frontend_dev_dependencies": {
+      "@axe-core/playwright": {
+        "declared": "^4.10.2",
+        "locked": "4.14.1"
+      },
+      "@eslint/js": {
+        "declared": "^9.21.0",
+        "locked": "9.39.5"
+      },
+      "@playwright/test": {
+        "declared": "^1.51.0",
+        "locked": "1.65.2"
+      },
+      "@tailwindcss/vite": {
+        "declared": "^4.0.9",
+        "locked": "4.3.5"
+      },
+      "@types/leaflet": {
+        "declared": "^1.9.16",
+        "locked": "1.9.23"
+      },
+      "@types/react": {
+        "declared": "^19.0.10",
+        "locked": "19.3.3"
+      },
+      "@types/react-dom": {
+        "declared": "^19.0.3",
+        "locked": "19.3.0"
+      },
+      "@vitejs/plugin-react": {
+        "declared": "^4.3.4",
+        "locked": "4.7.0"
+      },
+      "eslint": {
+        "declared": "^9.21.0",
+        "locked": "9.39.5"
+      },
+      "eslint-plugin-react-hooks": {
+        "declared": "^5.2.0",
+        "locked": "5.2.0"
+      },
+      "globals": {
+        "declared": "^16.0.0",
+        "locked": "16.5.0"
+      },
+      "tailwindcss": {
+        "declared": "^4.0.9",
+        "locked": "4.3.5"
+      },
+      "typescript": {
+        "declared": "^5.7.3",
+        "locked": "5.9.3"
+      },
+      "typescript-eslint": {
+        "declared": "^8.26.0",
+        "locked": "8.74.0"
+      },
+      "vite": {
+        "declared": "^6.2.0",
+        "locked": "6.4.6"
+      },
+      "vite-plugin-pwa": {
+        "declared": "^0.21.1",
+        "locked": "0.21.2"
+      }
+    },
+    "frontend_lock_total_packages": 545,
+    "postgres_image": "postgres:16-alpine",
+    "alembic_migrations": [
+      "0001_initial_schema",
+      "0002_reminder_sent_at",
+      "0003_facility_hospital_note",
+      "0004_real_facilities_schema",
+      "0005_clinician_registration_number"
+    ]
+  },
+  "triage": {
+    "ontology": {
+      "version": 1,
+      "total_symptoms": 70,
+      "by_body_system": {
+        "cardiovascular": 8,
+        "gastrointestinal": 4,
+        "infectious_general": 4,
+        "neurological": 10,
+        "obstetric": 8,
+        "pediatric": 8,
+        "respiratory": 10,
+        "toxicology": 6,
+        "trauma_bleeding": 10,
+        "urinary": 2
+      },
+      "tamil_review_needed_count": 70
+    },
+    "rules": {
+      "total": 45,
+      "by_category": {
+        "bleeding_injury": 6,
+        "brain": 6,
+        "breathing": 6,
+        "chest_heart": 5,
+        "child_under_5": 6,
+        "other": 6,
+        "poisoning_bites": 5,
+        "pregnancy": 5
+      },
+      "by_level": {
+        "AMBER": 12,
+        "GREEN": 1,
+        "RED": 32
+      },
+      "by_status": {
+        "draft": 45
+      },
+      "by_file": {
+        "bleeding_injury.yaml": 6,
+        "brain.yaml": 6,
+        "breathing.yaml": 6,
+        "chest_heart.yaml": 5,
+        "child_under_5.yaml": 6,
+        "other.yaml": 6,
+        "poisoning_bites.yaml": 5,
+        "pregnancy.yaml": 5
+      },
+      "tamil_review_needed_count": 45,
+      "appendix": [
+        {
+          "id": "BLEED_001",
+          "category": "bleeding_injury",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BLEED_002",
+          "category": "bleeding_injury",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BLEED_003",
+          "category": "bleeding_injury",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BLEED_004",
+          "category": "bleeding_injury",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BLEED_005",
+          "category": "bleeding_injury",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BLEED_006",
+          "category": "bleeding_injury",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_001",
+          "category": "brain",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_002",
+          "category": "brain",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_003",
+          "category": "brain",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_004",
+          "category": "brain",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_005",
+          "category": "brain",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BRAIN_006",
+          "category": "brain",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_001",
+          "category": "breathing",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_002",
+          "category": "breathing",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_003",
+          "category": "breathing",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_004",
+          "category": "breathing",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_005",
+          "category": "breathing",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "BREATH_006",
+          "category": "breathing",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "CHEST_001",
+          "category": "chest_heart",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "CHEST_002",
+          "category": "chest_heart",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "CHEST_003",
+          "category": "chest_heart",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "CHEST_004",
+          "category": "chest_heart",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "CHEST_005",
+          "category": "chest_heart",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_001",
+          "category": "child_under_5",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_002",
+          "category": "child_under_5",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_003",
+          "category": "child_under_5",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_004",
+          "category": "child_under_5",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_005",
+          "category": "child_under_5",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PED_006",
+          "category": "child_under_5",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_001",
+          "category": "other",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_002",
+          "category": "other",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_003",
+          "category": "other",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_004",
+          "category": "other",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_005",
+          "category": "other",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "OTHER_006",
+          "category": "other",
+          "level": "GREEN",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "TOX_001",
+          "category": "poisoning_bites",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "TOX_002",
+          "category": "poisoning_bites",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "TOX_003",
+          "category": "poisoning_bites",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "TOX_004",
+          "category": "poisoning_bites",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "TOX_005",
+          "category": "poisoning_bites",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PREG_001",
+          "category": "pregnancy",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PREG_002",
+          "category": "pregnancy",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PREG_003",
+          "category": "pregnancy",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PREG_004",
+          "category": "pregnancy",
+          "level": "RED",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        },
+        {
+          "id": "PREG_005",
+          "category": "pregnancy",
+          "level": "AMBER",
+          "source": "TO VERIFY",
+          "status": "draft",
+          "reviewed_by": "None",
+          "version": 1
+        }
+      ]
+    },
+    "keywords": {
+      "version": 1,
+      "entry_count": 21,
+      "by_level": {
+        "AMBER": 2,
+        "GREEN": 1,
+        "RED": 18
+      },
+      "phrase_counts_by_language": {
+        "en": 82,
+        "ta": 50,
+        "tanglish": 48
+      },
+      "total_phrases": 180,
+      "negation_cues_by_language": {
+        "en": 17,
+        "ta": 5,
+        "tanglish": 8
+      }
+    },
+    "tanglish_lexicon": {
+      "version": 1,
+      "mapping_count": 48,
+      "known_connector_count": 33,
+      "review_needed_count": 48
+    },
+    "clarifying_questions": {
+      "total": 11,
+      "items": [
+        {
+          "id": "q_unresponsive",
+          "ontology_id": "unresponsive",
+          "priority": 10,
+          "question_en": "Is the person unconscious, unresponsive, or unable to wake up?",
+          "question_ta": "நோயாளி சுயநினைவின்றி இருக்கிறாரா அல்லது எழுப்ப முடியவில்லையா?"
+        },
+        {
+          "id": "q_not_breathing",
+          "ontology_id": "not_breathing",
+          "priority": 15,
+          "question_en": "Has the person stopped breathing or are they only gasping?",
+          "question_ta": "நோயாளி மூச்சு விடுவதை நிறுத்திவிட்டாரா?"
+        },
+        {
+          "id": "q_shortness_of_breath",
+          "ontology_id": "shortness_of_breath",
+          "priority": 20,
+          "question_en": "Are they having difficulty breathing or shortness of breath?",
+          "question_ta": "மூச்சுத்திணறல் அல்லது மூச்சு விட சிரமம் உள்ளதா?"
+        },
+        {
+          "id": "q_chest_pain",
+          "ontology_id": "chest_pain",
+          "priority": 25,
+          "question_en": "Do they have chest pain, pressure, or tightness?",
+          "question_ta": "நெஞ்சு வலி அல்லது மார்பு இறுக்கம் உள்ளதா?"
+        },
+        {
+          "id": "q_severe_bleeding",
+          "ontology_id": "severe_bleeding",
+          "priority": 30,
+          "question_en": "Is there heavy or uncontrolled bleeding?",
+          "question_ta": "அதிக அல்லது நிற்காத இரத்தப்போக்கு உள்ளதா?"
+        },
+        {
+          "id": "q_seizure_fits",
+          "ontology_id": "seizure_fits",
+          "priority": 35,
+          "question_en": "Have they had fits, seizures, or body convulsions?",
+          "question_ta": "வலிப்பு அல்லது உடல் இழுப்பு ஏற்பட்டதா?"
+        },
+        {
+          "id": "q_vaginal_bleeding_pregnancy",
+          "ontology_id": "vaginal_bleeding_pregnancy",
+          "priority": 40,
+          "question_en": "Is there any vaginal bleeding during pregnancy?",
+          "question_ta": "கர்ப்ப காலத்தில் இரத்தப்போக்கு உள்ளதா?"
+        },
+        {
+          "id": "q_unable_to_drink_breastfeed",
+          "ontology_id": "unable_to_drink_breastfeed",
+          "priority": 45,
+          "question_en": "Is the child unable to drink fluids or breastfeed?",
+          "question_ta": "குழந்தை பால் அல்லது தண்ணீர் குடிக்க முடியவில்லையா?"
+        },
+        {
+          "id": "q_high_fever",
+          "ontology_id": "high_fever",
+          "priority": 50,
+          "question_en": "Do they have a high fever?",
+          "question_ta": "அதிக காய்ச்சல் உள்ளதா?"
+        },
+        {
+          "id": "q_persistent_vomiting",
+          "ontology_id": "persistent_vomiting",
+          "priority": 55,
+          "question_en": "Are they vomiting repeatedly or unable to keep fluids down?",
+          "question_ta": "தொடர்ந்து வாந்தி எடுக்கிறார்களா?"
+        },
+        {
+          "id": "q_severe_abdominal_pain",
+          "ontology_id": "severe_abdominal_pain",
+          "priority": 60,
+          "question_en": "Do they have severe abdominal or stomach pain?",
+          "question_ta": "கடுமையான வயிற்று வலி உள்ளதா?"
+        }
+      ]
+    },
+    "need_mapping": {
+      "version": 2,
+      "allowed_capabilities_count": 16,
+      "allowed_capabilities": [
+        "ambulance",
+        "blood_bank",
+        "cardiology",
+        "cemonc",
+        "dialysis",
+        "emergency",
+        "general_medicine",
+        "icu",
+        "maternity",
+        "neurology",
+        "opd_clinic",
+        "paediatric",
+        "respiratory",
+        "surgery",
+        "toxicology",
+        "trauma"
+      ],
+      "needs_count": 10,
+      "rule_categories_mapped": 8,
+      "body_systems_mapped": 10,
+      "symptoms_mapped": 47
+    },
+    "llm_prompts": [
+      {
+        "file": "escalate_v1.txt",
+        "lines": 25
+      },
+      {
+        "file": "extract_v1.txt",
+        "lines": 25
+      },
+      {
+        "file": "normalise_v1.txt",
+        "lines": 19
+      },
+      {
+        "file": "rag_v1.txt",
+        "lines": 25
+      }
+    ]
+  },
+  "api_and_schema": {
+    "endpoint_count": 47,
+    "endpoints": [
+      {
+        "method": "GET",
+        "path": "/admin/audit",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Filter append-only audit log entries by case, rule, actor, action, and date range."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/audit-log",
+        "auth": "Bearer JWT (roles: admin)",
+        "purpose": "List append-only audit log entries for admin review."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/audit-log/verify",
+        "auth": "Bearer JWT (roles: admin)",
+        "purpose": "Verify the cryptographic hash chain across the entire audit_log table (admin only)."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/audit/verify",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Verify the cryptographic hash chain for the admin/clinician portal."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/facilities",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "List all facilities with freshness color and hospital-reported status."
+      },
+      {
+        "method": "PUT",
+        "path": "/admin/facilities/{facility_id}",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Update facility capabilities and phone, always setting last_verified and writing audit log."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/facilities/{facility_id}/hospital-token",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Issue a signed public link for a hospital to report 24x7 status and bed notes."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/facilities/{facility_id}/verify",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Mark a facility verified with verified_by, verified_at, tier=verified, and audit log."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/rules",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "List triage rules with lifecycle status and version."
+      },
+      {
+        "method": "PUT",
+        "path": "/admin/rules",
+        "auth": "Bearer JWT (roles: admin)",
+        "purpose": "Create a new draft version row for a rule (admins edit drafts, never overwrite)."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/rules/export.csv",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Export all approved rules with reviewer names and dates as CSV."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/rules/test",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Dry-run sample text through a candidate YAML rule without persisting."
+      },
+      {
+        "method": "PUT",
+        "path": "/admin/rules/{rule_code}",
+        "auth": "Bearer JWT (roles: admin)",
+        "purpose": "Create a new draft version row for a rule (admins edit drafts, never overwrite)."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/rules/{rule_id_or_code}/versions",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Return full version history for a rule plus a unified diff between two versions."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/rules/{rule_id}/approve",
+        "auth": "Bearer JWT (roles: clinician)",
+        "purpose": "Clinician-only approval transitioning in_review -> approved."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/rules/{rule_id}/retire",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Retire a rule version."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/rules/{rule_id}/submit",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Move a rule from draft to in_review."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/schemes/docs",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "List indexed official scheme documents and chunk counts."
+      },
+      {
+        "method": "POST",
+        "path": "/admin/schemes/docs",
+        "auth": "Bearer JWT (roles: admin, clinician)",
+        "purpose": "Upload a scheme PDF/text, record source_url & date, and rebuild the FAISS index."
+      },
+      {
+        "method": "GET",
+        "path": "/admin/status",
+        "auth": "Bearer JWT (roles: admin)",
+        "purpose": "Return admin portal status for authenticated admin callers."
+      },
+      {
+        "method": "POST",
+        "path": "/auth/anonymous",
+        "auth": "Public (no auth required)",
+        "purpose": "Issue a short-lived patient token bound to a random pseudonymous anon_id."
+      },
+      {
+        "method": "POST",
+        "path": "/auth/login",
+        "auth": "Public (no auth required)",
+        "purpose": "Authenticate a staff or registered user with username and password."
+      },
+      {
+        "method": "GET",
+        "path": "/cases/{case_id}/slip.pdf",
+        "auth": "Bearer JWT (owner/ASHA/clinician/admin) or signed share_token",
+        "purpose": "Render a one-page Tamil/English referral slip PDF with read-only timeline QR."
+      },
+      {
+        "method": "POST",
+        "path": "/cases/{case_id}/steps",
+        "auth": "Bearer JWT (any authenticated principal)",
+        "purpose": "Advance a case along the pathway state machine and return updated timeline."
+      },
+      {
+        "method": "GET",
+        "path": "/cases/{case_id}/timeline",
+        "auth": "Bearer JWT (owner/ASHA/clinician/admin) or signed share_token",
+        "purpose": "Return case pathway steps, triage summary, and follow-up reminders."
+      },
+      {
+        "method": "POST",
+        "path": "/consents",
+        "auth": "Bearer JWT (any authenticated principal)",
+        "purpose": "Record a subject's consent decision with purpose, text_version, and timestamp."
+      },
+      {
+        "method": "GET",
+        "path": "/emergency/nearest",
+        "auth": "Public (no auth required)",
+        "purpose": "Return nearest 24x7 emergency-capable facilities from the in-memory index (<300 ms)."
+      },
+      {
+        "method": "GET",
+        "path": "/facilities/directory",
+        "auth": "Public (no auth required)",
+        "purpose": "Filter facilities for Find Hospitals (district, class, speciality, scheme, 24x7, tier)."
+      },
+      {
+        "method": "GET",
+        "path": "/facilities/hospital-update/{token}",
+        "auth": "Signed hospital-update token",
+        "purpose": "Public signed-token read endpoint for a hospital's self-update page."
+      },
+      {
+        "method": "POST",
+        "path": "/facilities/hospital-update/{token}",
+        "auth": "Signed hospital-update token",
+        "purpose": "Public signed-token update recording hospital-reported 24x7 and bed note."
+      },
+      {
+        "method": "GET",
+        "path": "/facilities/recommend",
+        "auth": "Public (no auth required)",
+        "purpose": "Filter facilities by tier (RED: verified/listed), capability, & 24x7; mapped appear below."
+      },
+      {
+        "method": "GET",
+        "path": "/facilities/{facility_id}",
+        "auth": "Public (no auth required)",
+        "purpose": "Return full details, provenance sources, tier, and staleness status for a facility."
+      },
+      {
+        "method": "GET",
+        "path": "/health",
+        "auth": "Public (no auth required)",
+        "purpose": "Verify application and database liveness."
+      },
+      {
+        "method": "GET",
+        "path": "/households",
+        "auth": "Bearer JWT (roles: admin, asha)",
+        "purpose": "Return ONLY households owned by the authenticated ASHA worker."
+      },
+      {
+        "method": "POST",
+        "path": "/households",
+        "auth": "Bearer JWT (roles: admin, asha)",
+        "purpose": "Create a synthetic household assigned to the authenticated ASHA worker."
+      },
+      {
+        "method": "POST",
+        "path": "/households/{household_id}/members",
+        "auth": "Bearer JWT (roles: admin, asha)",
+        "purpose": "Add a synthetic member to a household owned by this ASHA worker."
+      },
+      {
+        "method": "POST",
+        "path": "/schemes/ask",
+        "auth": "Public (no auth required)",
+        "purpose": "Answer a Tamil or English scheme question using grounded hybrid RAG."
+      },
+      {
+        "method": "POST",
+        "path": "/schemes/eligibility",
+        "auth": "Public (no auth required)",
+        "purpose": "Deterministically evaluate household eligibility across all active schemes."
+      },
+      {
+        "method": "GET",
+        "path": "/schemes/{scheme_id}/card.pdf",
+        "auth": "Public (no auth required)",
+        "purpose": "Generate a one-page printable Tamil/English readiness card PDF with QR code."
+      },
+      {
+        "method": "GET",
+        "path": "/schemes/{scheme_id}/checklist",
+        "auth": "Public (no auth required)",
+        "purpose": "Return required documents, application instructions, and verification metadata."
+      },
+      {
+        "method": "POST",
+        "path": "/sync/batch",
+        "auth": "Bearer JWT (roles: admin, asha)",
+        "purpose": "Idempotently ingest offline-created households, members, and triage cases."
+      },
+      {
+        "method": "POST",
+        "path": "/triage/sessions",
+        "auth": "Bearer JWT + recorded triage_navigation consent",
+        "purpose": "Consent-gate stub preserved for backwards compatibility."
+      },
+      {
+        "method": "POST",
+        "path": "/triage/start",
+        "auth": "Bearer JWT + recorded triage_navigation consent",
+        "purpose": "Run keyword short-circuit, normalise, extract, rules, questions, and escalate check."
+      },
+      {
+        "method": "POST",
+        "path": "/triage/{session_id}/answer",
+        "auth": "Bearer JWT + recorded triage_navigation consent",
+        "purpose": "Record yes/no clarifying answers and recompute triage result."
+      },
+      {
+        "method": "GET",
+        "path": "/triage/{session_id}/result",
+        "auth": "Bearer JWT + recorded triage_navigation consent",
+        "purpose": "Return the persisted triage result, rule IDs/versions, and audit metadata."
+      },
+      {
+        "method": "GET",
+        "path": "/trust-summary",
+        "auth": "Public (no auth required)",
+        "purpose": "Return truthful clinician review status and facility data update timestamp."
+      },
+      {
+        "method": "GET",
+        "path": "/version",
+        "auth": "Public (no auth required)",
+        "purpose": "Expose non-secret runtime version and safety mode metadata."
+      }
+    ],
+    "table_count": 16,
+    "tables": [
+      {
+        "name": "audit_log",
+        "column_count": 8,
+        "columns": [
+          {
+            "name": "id",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "actor_id",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "actor_role",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "action",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "payload_json",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "prev_hash",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "payload_hash",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_audit_log_action",
+          "ix_audit_log_actor_id"
+        ]
+      },
+      {
+        "name": "consents",
+        "column_count": 7,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "subject_id",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "subject_type",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "purpose",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "text_version",
+            "type": "VARCHAR(32)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "granted",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_consents_subject_id",
+          "ix_consents_subject_purpose"
+        ]
+      },
+      {
+        "name": "facilities",
+        "column_count": 23,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR(160)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "facility_type",
+            "type": "VARCHAR(48)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "facility_class",
+            "type": "VARCHAR(32)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "confidence_tier",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "district",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "address",
+            "type": "TEXT",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "pincode",
+            "type": "VARCHAR(12)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "phone",
+            "type": "VARCHAR(32)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "lat",
+            "type": "FLOAT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "lon",
+            "type": "FLOAT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "is_24x7",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "accepts_108",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "schemes_supported_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "sources_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "source_url",
+            "type": "VARCHAR(512)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "hospital_note",
+            "type": "TEXT",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "hospital_reported_at",
+            "type": "DATETIME",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "verified_by",
+            "type": "VARCHAR(128)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "verified_at",
+            "type": "DATETIME",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "last_verified",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_facilities_confidence_tier",
+          "ix_facilities_district",
+          "ix_facilities_facility_class",
+          "ix_facilities_lat_lon",
+          "ix_facilities_pincode"
+        ]
+      },
+      {
+        "name": "schemes",
+        "column_count": 10,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "name",
+            "type": "VARCHAR(200)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "name_ta",
+            "type": "VARCHAR(200)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "level",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "summary",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "documents_required_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "source_url",
+            "type": "VARCHAR(512)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "last_verified",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": []
+      },
+      {
+        "name": "users",
+        "column_count": 8,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "username",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "role",
+            "type": "VARCHAR(20)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "password_hash",
+            "type": "VARCHAR(255)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "display_label",
+            "type": "VARCHAR(100)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "registration_number",
+            "type": "VARCHAR(64)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "is_active",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_users_role",
+          "ix_users_username"
+        ]
+      },
+      {
+        "name": "facility_capabilities",
+        "column_count": 6,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "facility_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "facilities.id"
+            ]
+          },
+          {
+            "name": "capability_code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "available",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "last_verified",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_facility_capabilities_capability_code",
+          "ix_facility_capabilities_facility_id"
+        ]
+      },
+      {
+        "name": "households",
+        "column_count": 11,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "household_code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "asha_user_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "users.id"
+            ]
+          },
+          {
+            "name": "district",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "block",
+            "type": "VARCHAR(64)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "village_or_ward",
+            "type": "VARCHAR(64)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "income_band",
+            "type": "VARCHAR(32)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "ration_card_type",
+            "type": "VARCHAR(32)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "metadata_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "updated_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_households_asha_user_id",
+          "ix_households_household_code"
+        ]
+      },
+      {
+        "name": "rules",
+        "column_count": 10,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "rule_code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "version",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "severity",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "title",
+            "type": "VARCHAR(160)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "yaml_body",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "approved_by_user_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "users.id"
+            ]
+          },
+          {
+            "name": "approved_at",
+            "type": "DATETIME",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_rules_rule_code",
+          "ix_rules_status"
+        ]
+      },
+      {
+        "name": "scheme_chunks",
+        "column_count": 9,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "scheme_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "schemes.id"
+            ]
+          },
+          {
+            "name": "chunk_index",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "doc_title",
+            "type": "VARCHAR(200)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "source_url",
+            "type": "VARCHAR(512)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "content",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "embedding_id",
+            "type": "VARCHAR(64)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "last_verified",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_scheme_chunks_scheme_id"
+        ]
+      },
+      {
+        "name": "scheme_rules",
+        "column_count": 8,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "scheme_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "schemes.id"
+            ]
+          },
+          {
+            "name": "version",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "yaml_body",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "source_url",
+            "type": "VARCHAR(512)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "last_verified",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_scheme_rules_scheme_id",
+          "ix_scheme_rules_status"
+        ]
+      },
+      {
+        "name": "members",
+        "column_count": 8,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "household_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "households.id"
+            ]
+          },
+          {
+            "name": "pseudonym",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "age_years",
+            "type": "INTEGER",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "sex",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "pregnancy_status",
+            "type": "VARCHAR(32)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "chronic_flags_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_members_household_id"
+        ]
+      },
+      {
+        "name": "cases",
+        "column_count": 10,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "subject_id",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "member_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "members.id"
+            ]
+          },
+          {
+            "name": "created_by_user_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "users.id"
+            ]
+          },
+          {
+            "name": "language",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "current_triage_level",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "recommended_facility_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "facilities.id"
+            ]
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "updated_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_cases_created_by_user_id",
+          "ix_cases_member_id",
+          "ix_cases_status",
+          "ix_cases_subject_id"
+        ]
+      },
+      {
+        "name": "pathway_steps",
+        "column_count": 7,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "case_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "cases.id"
+            ]
+          },
+          {
+            "name": "step_type",
+            "type": "VARCHAR(32)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "notes",
+            "type": "TEXT",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "completed_at",
+            "type": "DATETIME",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_pathway_steps_case_id"
+        ]
+      },
+      {
+        "name": "reminders",
+        "column_count": 8,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "case_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "cases.id"
+            ]
+          },
+          {
+            "name": "due_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "channel",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "message",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "sent_at",
+            "type": "DATETIME",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_reminders_case_id",
+          "ix_reminders_due_at"
+        ]
+      },
+      {
+        "name": "triage_sessions",
+        "column_count": 17,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "case_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "cases.id"
+            ]
+          },
+          {
+            "name": "subject_id",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "raw_input",
+            "type": "TEXT",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "normalized_input",
+            "type": "TEXT",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "language",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "extracted_symptoms_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "questions_asked_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "keyword_level",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "rules_level",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "llm_level",
+            "type": "VARCHAR(16)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "final_level",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "llm_status",
+            "type": "VARCHAR(24)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "extraction_complete",
+            "type": "BOOLEAN",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "open_question_count",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "reasons_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_triage_sessions_case_id",
+          "ix_triage_sessions_final_level",
+          "ix_triage_sessions_subject_id"
+        ]
+      },
+      {
+        "name": "rule_hits",
+        "column_count": 9,
+        "columns": [
+          {
+            "name": "id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": true,
+            "foreign_keys": []
+          },
+          {
+            "name": "triage_session_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "triage_sessions.id"
+            ]
+          },
+          {
+            "name": "case_id",
+            "type": "VARCHAR(36)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": [
+              "cases.id"
+            ]
+          },
+          {
+            "name": "rule_id",
+            "type": "VARCHAR(36)",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": [
+              "rules.id"
+            ]
+          },
+          {
+            "name": "rule_code",
+            "type": "VARCHAR(64)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "rule_version",
+            "type": "INTEGER",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "severity",
+            "type": "VARCHAR(16)",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "matched_facts_json",
+            "type": "JSON",
+            "nullable": true,
+            "primary_key": false,
+            "foreign_keys": []
+          },
+          {
+            "name": "created_at",
+            "type": "DATETIME",
+            "nullable": false,
+            "primary_key": false,
+            "foreign_keys": []
+          }
+        ],
+        "indexes": [
+          "ix_rule_hits_case_id",
+          "ix_rule_hits_rule_id",
+          "ix_rule_hits_triage_session_id"
+        ]
+      }
+    ]
+  },
+  "datasets": {
+    "facilities_real": {
+      "csv_path": "backend/app/facilities/seed/facilities_districts.csv",
+      "total": 2166,
+      "merged_duplicates_100m": 1944,
+      "verification_queue_rows": 1180,
+      "uncertain_duplicate_pairs": 39,
+      "by_district": {
+        "Chengalpattu": 398,
+        "Chennai": 921,
+        "Kancheepuram": 353,
+        "Ranipet": 225,
+        "Tiruvallur": 269
+      },
+      "by_class": {
+        "clinic": 991,
+        "general_hospital": 1175
+      },
+      "by_tier": {
+        "mapped": 2166
+      },
+      "open_24x7_count": 20,
+      "with_phone_count": 77,
+      "with_capabilities_count": 1101,
+      "retrieval_dates": [
+        "2026-12-05"
+      ],
+      "source": "OpenStreetMap via Overpass API (Map data © OpenStreetMap contributors, ODbL)"
+    },
+    "facilities_synthetic_test_fixture": {
+      "csv_path": "backend/tests/fixtures/synthetic_facilities_fixture.csv",
+      "total": 5
+    },
+    "schemes": {
+      "production_rule_templates": [],
+      "indexed_chunks_count": 1,
+      "eval_corpus_documents": [
+        {
+          "filename": "cmchis_synth.txt",
+          "scheme_code": "cmchis",
+          "scheme_name": "Chief Minister Comprehensive Health Insurance Scheme (Synthetic Eval)",
+          "scheme_level": "state",
+          "language": "en",
+          "doc_title": "CMCHIS Synthetic Coverage & Eligibility Guide",
+          "source_url": "https://example.invalid/eval/cmchis-guide",
+          "last_verified": "2026-11-15T00:00:00Z"
+        },
+        {
+          "filename": "mrmbs_synth.txt",
+          "scheme_code": "mrmbs",
+          "scheme_name": "Dr. Muthulakshmi Reddy Maternity Benefit Scheme (Synthetic Eval)",
+          "scheme_level": "state",
+          "language": "ta",
+          "doc_title": "MRMBS Synthetic Tamil Maternity Guide",
+          "source_url": "https://example.invalid/eval/mrmbs-guide",
+          "last_verified": "2026-11-15T00:00:00Z"
+        },
+        {
+          "filename": "pmjay_synth.txt",
+          "scheme_code": "pmjay",
+          "scheme_name": "Ayushman Bharat PM-JAY (Synthetic Eval)",
+          "scheme_level": "central",
+          "language": "en",
+          "doc_title": "PMJAY Synthetic Inpatient Entitlement Summary",
+          "source_url": "https://example.invalid/eval/pmjay-guide",
+          "last_verified": "2026-11-15T00:00:00Z"
+        }
+      ]
+    },
+    "vignettes": {
+      "total": 300,
+      "dev_subset_file_rows": 60,
+      "by_language": {
+        "en": 100,
+        "ta": 100,
+        "tanglish": 100
+      },
+      "by_gold_level": {
+        "AMBER": 120,
+        "GREEN": 60,
+        "RED": 120
+      },
+      "by_split": {
+        "dev": 150,
+        "test": 150
+      },
+      "labeller_1_matches_gold": 291,
+      "labeller_2_matches_gold": 276,
+      "labeller_1_equals_labeller_2": 267
+    },
+    "households": {
+      "total": 150,
+      "by_ration_card": {
+        "AAY": 38,
+        "NPHH": 37,
+        "PHH": 38,
+        "none": 37
+      },
+      "pregnant_true": 12
+    },
+    "scheme_questions": {
+      "total": 100,
+      "by_language": {
+        "en": 62,
+        "ta": 38
+      },
+      "by_in_corpus": {
+        "false": 20,
+        "true": 80
+      }
+    },
+    "facility_scenarios": {
+      "total": 50,
+      "by_level": {
+        "AMBER": 20,
+        "GREEN": 5,
+        "RED": 25
+      },
+      "by_need": {
+        "cardiac": 10,
+        "child": 5,
+        "general": 15,
+        "maternity": 10,
+        "trauma": 10
+      }
+    },
+    "usability_sample": {
+      "total": 24,
+      "by_condition": {
+        "A_baseline": 12,
+        "B_arogyapath": 12
+      }
+    },
+    "i18n": {
+      "en_keys_count": 223,
+      "ta_keys_count": 223,
+      "ta_review_needed_count": 223
+    },
+    "screenshots_in_docs_screens": 44
+  },
+  "evaluation": {
+    "triage_dev_runs": {
+      "S0_none_dev": {
+        "file": "evaluation/results/triage_S0_none_dev.json",
+        "system": "S0",
+        "ablation": "none",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.7333,
+          "ci_low": 0.6274,
+          "ci_high": 0.8449
+        },
+        "under_triage_rate": {
+          "estimate": 0.2667,
+          "ci_low": 0.2,
+          "ci_high": 0.34
+        },
+        "over_triage_rate": {
+          "estimate": 0.04,
+          "ci_low": 0.0133,
+          "ci_high": 0.0733
+        },
+        "weighted_kappa": {
+          "estimate": 0.6934,
+          "ci_low": 0.5934,
+          "ci_high": 0.7824
+        },
+        "macro_f1": {
+          "estimate": 0.6877,
+          "ci_low": 0.6128,
+          "ci_high": 0.7575
+        },
+        "latency_median_ms": 4.88,
+        "latency_p95_ms": 7.27,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.2,
+            "weighted_kappa": 0.8571,
+            "macro_f1": 0.7778
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.28,
+            "weighted_kappa": 0.6448,
+            "macro_f1": 0.7146
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 0.4,
+            "under_triage_rate": 0.32,
+            "weighted_kappa": 0.5217,
+            "macro_f1": 0.5362
+          }
+        }
+      },
+      "S1_none_dev": {
+        "file": "evaluation/results/triage_S1_none_dev.json",
+        "system": "S1",
+        "ablation": "none",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9,
+          "ci_low": 0.8196,
+          "ci_high": 0.9692
+        },
+        "under_triage_rate": {
+          "estimate": 0.2533,
+          "ci_low": 0.1867,
+          "ci_high": 0.3267
+        },
+        "over_triage_rate": {
+          "estimate": 0.08,
+          "ci_low": 0.04,
+          "ci_high": 0.1268
+        },
+        "weighted_kappa": {
+          "estimate": 0.6026,
+          "ci_low": 0.4729,
+          "ci_high": 0.7094
+        },
+        "macro_f1": {
+          "estimate": 0.6385,
+          "ci_low": 0.5611,
+          "ci_high": 0.7077
+        },
+        "latency_median_ms": 3.62,
+        "latency_p95_ms": 4.56,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.2,
+            "weighted_kappa": 0.8571,
+            "macro_f1": 0.7778
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.32,
+            "weighted_kappa": 0.6316,
+            "macro_f1": 0.672
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 0.9,
+            "under_triage_rate": 0.24,
+            "weighted_kappa": 0.3182,
+            "macro_f1": 0.4537
+          }
+        }
+      },
+      "S2_none_dev": {
+        "file": "evaluation/results/triage_S2_none_dev.json",
+        "system": "S2",
+        "ablation": "none",
+        "split": "dev",
+        "model_name": "deterministic_rules_keywords",
+        "model_version": "rules_v1",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9333,
+          "ci_low": 0.8627,
+          "ci_high": 0.9851
+        },
+        "under_triage_rate": {
+          "estimate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533
+        },
+        "over_triage_rate": {
+          "estimate": 0.2,
+          "ci_low": 0.1333,
+          "ci_high": 0.2667
+        },
+        "weighted_kappa": {
+          "estimate": 0.7249,
+          "ci_low": 0.6607,
+          "ci_high": 0.7902
+        },
+        "macro_f1": {
+          "estimate": 0.5816,
+          "ci_low": 0.5509,
+          "ci_high": 0.612
+        },
+        "latency_median_ms": 2.49,
+        "latency_p95_ms": 4.01,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.08,
+            "weighted_kappa": 0.6465,
+            "macro_f1": 0.5432
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          }
+        }
+      },
+      "S3_A1_dev": {
+        "file": "evaluation/results/triage_S3_A1_dev.json",
+        "system": "S3",
+        "ablation": "A1",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.5333,
+          "ci_low": 0.4127,
+          "ci_high": 0.6531
+        },
+        "under_triage_rate": {
+          "estimate": 0.1867,
+          "ci_low": 0.1267,
+          "ci_high": 0.2467
+        },
+        "over_triage_rate": {
+          "estimate": 0.2133,
+          "ci_low": 0.1467,
+          "ci_high": 0.28
+        },
+        "weighted_kappa": {
+          "estimate": 0.4086,
+          "ci_low": 0.2808,
+          "ci_high": 0.5224
+        },
+        "macro_f1": {
+          "estimate": 0.4444,
+          "ci_low": 0.3918,
+          "ci_high": 0.4932
+        },
+        "latency_median_ms": 6.04,
+        "latency_p95_ms": 10.13,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.3,
+            "under_triage_rate": 0.28,
+            "weighted_kappa": 0.2857,
+            "macro_f1": 0.3622
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 0.3,
+            "under_triage_rate": 0.28,
+            "weighted_kappa": 0.1111,
+            "macro_f1": 0.3333
+          }
+        }
+      },
+      "S3_A2_dev": {
+        "file": "evaluation/results/triage_S3_A2_dev.json",
+        "system": "S3",
+        "ablation": "A2",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9333,
+          "ci_low": 0.8627,
+          "ci_high": 0.9851
+        },
+        "under_triage_rate": {
+          "estimate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533
+        },
+        "over_triage_rate": {
+          "estimate": 0.2133,
+          "ci_low": 0.1467,
+          "ci_high": 0.28
+        },
+        "weighted_kappa": {
+          "estimate": 0.6667,
+          "ci_low": 0.5735,
+          "ci_high": 0.7587
+        },
+        "macro_f1": {
+          "estimate": 0.5689,
+          "ci_low": 0.5346,
+          "ci_high": 0.6
+        },
+        "latency_median_ms": 6.35,
+        "latency_p95_ms": 10.71,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.08,
+            "weighted_kappa": 0.6465,
+            "macro_f1": 0.5432
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.5946,
+            "macro_f1": 0.5639
+          }
+        }
+      },
+      "S3_A3_dev": {
+        "file": "evaluation/results/triage_S3_A3_dev.json",
+        "system": "S3",
+        "ablation": "A3",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9333,
+          "ci_low": 0.8627,
+          "ci_high": 0.9851
+        },
+        "under_triage_rate": {
+          "estimate": 0.2333,
+          "ci_low": 0.1667,
+          "ci_high": 0.3
+        },
+        "over_triage_rate": {
+          "estimate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533
+        },
+        "weighted_kappa": {
+          "estimate": 0.7339,
+          "ci_low": 0.6382,
+          "ci_high": 0.8249
+        },
+        "macro_f1": {
+          "estimate": 0.7187,
+          "ci_low": 0.6467,
+          "ci_high": 0.7877
+        },
+        "latency_median_ms": 6.59,
+        "latency_p95_ms": 13.21,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.2,
+            "weighted_kappa": 0.8571,
+            "macro_f1": 0.7778
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.28,
+            "weighted_kappa": 0.6448,
+            "macro_f1": 0.7146
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.22,
+            "weighted_kappa": 0.7042,
+            "macro_f1": 0.6598
+          }
+        }
+      },
+      "S3_A4_dev": {
+        "file": "evaluation/results/triage_S3_A4_dev.json",
+        "system": "S3",
+        "ablation": "A4",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9333,
+          "ci_low": 0.8627,
+          "ci_high": 0.9851
+        },
+        "under_triage_rate": {
+          "estimate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533
+        },
+        "over_triage_rate": {
+          "estimate": 0.2,
+          "ci_low": 0.1333,
+          "ci_high": 0.2667
+        },
+        "weighted_kappa": {
+          "estimate": 0.7249,
+          "ci_low": 0.6607,
+          "ci_high": 0.7902
+        },
+        "macro_f1": {
+          "estimate": 0.5816,
+          "ci_low": 0.5509,
+          "ci_high": 0.612
+        },
+        "latency_median_ms": 5.71,
+        "latency_p95_ms": 8.87,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.08,
+            "weighted_kappa": 0.6465,
+            "macro_f1": 0.5432
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          }
+        }
+      },
+      "S3_none_dev": {
+        "file": "evaluation/results/triage_S3_none_dev.json",
+        "system": "S3",
+        "ablation": "none",
+        "split": "dev",
+        "model_name": "sim-gemini-v1",
+        "model_version": "offline_simulated",
+        "n": 150,
+        "n_red": 60,
+        "red_recall": {
+          "estimate": 0.9333,
+          "ci_low": 0.8627,
+          "ci_high": 0.9851
+        },
+        "under_triage_rate": {
+          "estimate": 0.0267,
+          "ci_low": 0.0067,
+          "ci_high": 0.0533
+        },
+        "over_triage_rate": {
+          "estimate": 0.2133,
+          "ci_low": 0.1467,
+          "ci_high": 0.28
+        },
+        "weighted_kappa": {
+          "estimate": 0.6667,
+          "ci_low": 0.5735,
+          "ci_high": 0.7587
+        },
+        "macro_f1": {
+          "estimate": 0.5689,
+          "ci_low": 0.5346,
+          "ci_high": 0.6
+        },
+        "latency_median_ms": 8.23,
+        "latency_p95_ms": 13.14,
+        "by_language": {
+          "ta": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.7619,
+            "macro_f1": 0.6
+          },
+          "en": {
+            "n": 50,
+            "red_recall": 0.8,
+            "under_triage_rate": 0.08,
+            "weighted_kappa": 0.6465,
+            "macro_f1": 0.5432
+          },
+          "tanglish": {
+            "n": 50,
+            "red_recall": 1.0,
+            "under_triage_rate": 0.0,
+            "weighted_kappa": 0.5946,
+            "macro_f1": 0.5639
+          }
+        }
+      }
+    },
+    "triage_test_split_runs_present": [],
+    "dev_run_log_entries": 8,
+    "scheme_eval": {
+      "run_date": "2026-12-05T08:36:38.478458+00:00",
+      "seed": 42,
+      "eligibility": {
+        "n_households": 150,
+        "exact_set_accuracy": 1.0,
+        "per_scheme_accuracy": {
+          "cmchis": 1.0,
+          "mrmbs": 1.0,
+          "pmjay": 1.0
+        }
+      },
+      "rag": {
+        "n_questions": 100,
+        "indexed_chunks": 6,
+        "in_corpus_count": 80,
+        "out_of_corpus_count": 20,
+        "citation_precision": 0.4595,
+        "citation_hit_rate": 0.425,
+        "correct_refusal_rate": 0.95,
+        "annotation_csv": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\results\\answers_for_annotation.csv",
+        "model": {
+          "provider": "gemini",
+          "model_name": "sim-gemini-v1",
+          "model_version": "offline_simulated",
+          "temperature": 0.0,
+          "seed": 42,
+          "cache_dir": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\cache\\llm",
+          "cache_hits": 0,
+          "cache_misses": 75
+        }
+      }
+    },
+    "scheme_annotations_total": 100,
+    "scheme_annotations_completed": 0,
+    "facility_eval": {
+      "run_date": "2026-12-05T08:36:38.496519+00:00",
+      "n_scenarios": 50,
+      "recommender": {
+        "top1_appropriate_rate": 0.9,
+        "top3_appropriate_rate": 1.0
+      },
+      "nearest_first": {
+        "top1_appropriate_rate": 0.2,
+        "top3_appropriate_rate": 1.0
+      },
+      "extra_distance_km": {
+        "mean": 8.29,
+        "median": 11.18,
+        "max": 15.04
+      }
+    },
+    "usability_eval": {
+      "run_date": "2026-12-05T08:36:38.499340+00:00",
+      "input_csv": "B:\\Semester-8\\Project\\arogyapath\\evaluation\\data\\usability_sample.csv",
+      "synthetic_sample": true,
+      "conditions": {
+        "A_baseline": {
+          "n": 12,
+          "mean_duration_sec": 53.18,
+          "sd_duration_sec": 8.05,
+          "mean_sus_score": 61.46,
+          "sd_sus_score": 3.61
+        },
+        "B_arogyapath": {
+          "n": 12,
+          "mean_duration_sec": 22.8,
+          "sd_duration_sec": 4.98,
+          "mean_sus_score": 89.38,
+          "sd_sus_score": 2.85
+        }
+      }
+    },
+    "generated_latex_tables": [
+      "table_ablation.tex",
+      "table_facility.tex",
+      "table_scheme.tex",
+      "table_triage_by_language.tex",
+      "table_triage_main.tex",
+      "table_usability.tex"
+    ],
+    "generated_figures": [
+      "fig_script_gap.pdf"
+    ]
+  },
+  "tests_inventory": {
+    "backend_test_functions_defined": 82,
+    "backend_test_files": {
+      "backend/tests/admin/test_admin_portal.py": 6,
+      "backend/tests/facilities/test_importer_and_need_mapper.py": 3,
+      "backend/tests/facilities/test_real_facilities_and_directory.py": 7,
+      "backend/tests/facilities/test_recommender_and_api.py": 5,
+      "backend/tests/llm/test_extraction_escalation_and_normalise.py": 4,
+      "backend/tests/llm/test_providers_and_redaction.py": 7,
+      "backend/tests/pathway/test_asha_sync_and_slip_pdf.py": 1,
+      "backend/tests/pathway/test_state_machine_and_reminders.py": 2,
+      "backend/tests/schemes/test_card_pdf_and_api.py": 2,
+      "backend/tests/schemes/test_corpus_rag_and_refusals.py": 1,
+      "backend/tests/schemes/test_eligibility.py": 3,
+      "backend/tests/test_app_and_seed.py": 3,
+      "backend/tests/test_audit.py": 4,
+      "backend/tests/test_consent.py": 3,
+      "backend/tests/test_migrations.py": 1,
+      "backend/tests/test_security.py": 4,
+      "backend/tests/test_security_retention_and_scenarios.py": 5,
+      "backend/tests/triage/test_dev_vignettes_and_cli.py": 4,
+      "backend/tests/triage/test_invariants_and_questions.py": 3,
+      "backend/tests/triage/test_keywords.py": 4,
+      "backend/tests/triage/test_ontology_and_loader.py": 3,
+      "backend/tests/triage/test_rules_all.py": 3,
+      "backend/tests/triage/test_service_and_api.py": 4
+    },
+    "evaluation_test_functions_defined": 7,
+    "frontend_playwright_tests_defined": 17,
+    "frontend_spec_files": {
+      "frontend/tests/app.spec.ts": 11,
+      "frontend/tests/e2e_demos_and_drills.spec.ts": 6
+    }
+  },
+  "generated_tables": {
+    "stack_versions": {
+      "csv": "docs/report-pack/figures/table_stack_versions.csv",
+      "tex": "docs/report-pack/figures/table_stack_versions.tex"
+    },
+    "triage_rules_summary": {
+      "csv": "docs/report-pack/figures/table_triage_rules_summary.csv",
+      "tex": "docs/report-pack/figures/table_triage_rules_summary.tex"
+    },
+    "triage_rules_appendix": {
+      "csv": "docs/report-pack/figures/table_triage_rules_appendix.csv",
+      "tex": "docs/report-pack/figures/table_triage_rules_appendix.tex"
+    },
+    "facilities_districts": {
+      "csv": "docs/report-pack/figures/table_facilities_districts.csv",
+      "tex": "docs/report-pack/figures/table_facilities_districts.tex"
+    },
+    "eval_triage_dev": {
+      "csv": "docs/report-pack/figures/table_eval_triage_dev.csv",
+      "tex": "docs/report-pack/figures/table_eval_triage_dev.tex"
+    },
+    "eval_subsystems": {
+      "csv": "docs/report-pack/figures/table_eval_subsystems.csv",
+      "tex": "docs/report-pack/figures/table_eval_subsystems.tex"
+    }
+  }
+}

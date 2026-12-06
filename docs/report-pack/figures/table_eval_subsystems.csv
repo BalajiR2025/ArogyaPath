@@ -1,0 +1,5 @@
+Subsystem Benchmark,Metric,Observed Value,Caveat / Status
+Scheme Eligibility (n=150 synthetic),Exact set accuracy,1.000,Synthetic eval YAML
+"Scheme RAG (n=100, in-corpus=80)",Citation hit / refusal,0.425 / 0.950,offline_simulated LLM; hallucination PENDING
+Facility Recommender (n=50 Trichy),Top-1 appropriate (vs nearest),0.90 vs 0.20,Synthetic fixture benchmark
+Usability Sample (n=12/arm),Mean SUS (B vs A),89.38 vs 61.46,synthetic_sample=true; human study PENDING

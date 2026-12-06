@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="360" viewBox="0 0 960 360" style="background:#F7FAFC;font-family:'Segoe UI',Arial,sans-serif">
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#334155"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="960" height="360" fill="#F7FAFC"/>
+  <text x="24" y="34" font-size="18" font-weight="800" fill="#0B5D6B">Deployment Topology (Docker Compose Local & Free-Tier Container Targets)</text>
+  <rect x="24" y="55" width="912" height="276" rx="16" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+<text x="42" y="82" font-size="13" font-weight="700" fill="#475569">Container / Runtime Services (docker-compose.yml & docs/deployment.md)</text>
+<rect x="50" y="120" width="230" height="82" rx="12" fill="#FFFFFF" stroke="#0B5D6B" stroke-width="2"/>
+  <text x="165" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">frontend service</text>
+  <text x="165" y="166" text-anchor="middle" font-size="11.5" fill="#475569">React Vite (:5173) / Nginx (:4173)</text>
+<rect x="350" y="120" width="250" height="82" rx="12" fill="#FFFFFF" stroke="#0B5D6B" stroke-width="2"/>
+  <text x="475" y="146" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">backend service (:8000)</text>
+  <text x="475" y="166" text-anchor="middle" font-size="11.5" fill="#475569">Alembic upgrade head + Uvicorn</text>
+<rect x="670" y="76" width="240" height="72" rx="12" fill="#EFF6FF" stroke="#1E40AF" stroke-width="2"/>
+  <text x="790" y="102" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">postgres:16-alpine (:5432)</text>
+  <text x="790" y="122" text-anchor="middle" font-size="11.5" fill="#475569">or SQLite file in local dev</text>
+<rect x="670" y="166" width="240" height="68" rx="12" fill="#FFFFFF" stroke="#0B5D6B" stroke-width="2"/>
+  <text x="790" y="192" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">Scheme FAISS Index</text>
+  <text x="790" y="212" text-anchor="middle" font-size="11.5" fill="#475569">index_data/schemes.faiss + meta</text>
+<rect x="670" y="248" width="240" height="68" rx="12" fill="#FFFBEB" stroke="#D97706" stroke-width="2"/>
+  <text x="790" y="274" text-anchor="middle" font-size="14" font-weight="700" fill="#0F172A">External / Local LLM</text>
+  <text x="790" y="294" text-anchor="middle" font-size="11.5" fill="#475569">Gemini API or Ollama (:11434)</text>
+<line x1="280" y1="161" x2="350" y2="161" stroke="#334155" stroke-width="2"  marker-end="url(#arrowhead)"/>
+  <rect x="271.8" y="144" width="86.4" height="16" rx="4" fill="#FFFFFF" opacity="0.9"/><text x="315" y="156" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">HTTP / Proxy</text>
+<line x1="600" y1="140" x2="670" y2="112" stroke="#334155" stroke-width="2"  marker-end="url(#arrowhead)"/>
+  
+<line x1="600" y1="165" x2="670" y2="200" stroke="#334155" stroke-width="2"  marker-end="url(#arrowhead)"/>
+  
+<line x1="600" y1="188" x2="670" y2="282" stroke="#B45309" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowhead)"/>
+  <rect x="573.2" y="218" width="123.60000000000001" height="16" rx="4" fill="#FFFFFF" opacity="0.9"/><text x="635" y="230" text-anchor="middle" font-size="10.5" font-weight="600" fill="#1E293B">Optional (I2 safe)</text>
+</svg>

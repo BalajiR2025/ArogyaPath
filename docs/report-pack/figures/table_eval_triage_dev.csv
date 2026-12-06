@@ -1,0 +1,9 @@
+System (Ablation),Model Mode,RED Recall,Under-Triage,Weighted Kappa,Macro F1,p95 (ms)
+S0 (none),offline_simulated,0.733,0.267,0.693,0.688,7.27
+S1 (none),offline_simulated,0.900,0.253,0.603,0.638,4.56
+S2 (none),rules_v1,0.933,0.027,0.725,0.582,4.01
+S3 (none),offline_simulated,0.933,0.027,0.667,0.569,13.14
+S3 (A1),offline_simulated,0.533,0.187,0.409,0.444,10.13
+S3 (A2),offline_simulated,0.933,0.027,0.667,0.569,10.71
+S3 (A3),offline_simulated,0.933,0.233,0.734,0.719,13.21
+S3 (A4),offline_simulated,0.933,0.027,0.725,0.582,8.87

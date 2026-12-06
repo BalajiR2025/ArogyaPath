@@ -1,0 +1,15 @@
+\begin{table}[htbp]
+\centering
+\caption{Summary of non-triage subsystem evaluation artifacts on synthetic benchmarks.}
+\label{tab:eval_subsystems}
+\begin{tabular}{llll}
+\toprule
+Subsystem Benchmark & Metric & Observed Value & Caveat / Status \\
+\midrule
+Scheme Eligibility (n=150 synthetic) & Exact set accuracy & 1.000 & Synthetic eval YAML \\
+Scheme RAG (n=100, in-corpus=80) & Citation hit / refusal & 0.425 / 0.950 & offline\_simulated LLM; hallucination PENDING \\
+Facility Recommender (n=50 Trichy) & Top-1 appropriate (vs nearest) & 0.90 vs 0.20 & Synthetic fixture benchmark \\
+Usability Sample (n=12/arm) & Mean SUS (B vs A) & 89.38 vs 61.46 & synthetic\_sample=true; human study PENDING \\
+\bottomrule
+\end{tabular}
+\end{table}

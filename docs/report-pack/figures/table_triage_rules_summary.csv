@@ -1,0 +1,9 @@
+Category,Total,RED,AMBER,GREEN,Draft
+bleeding_injury,6,5,1,0,6
+brain,6,5,1,0,6
+breathing,6,5,1,0,6
+chest_heart,5,4,1,0,5
+child_under_5,6,4,2,0,6
+other,6,1,4,1,6
+poisoning_bites,5,4,1,0,5
+pregnancy,5,4,1,0,5
