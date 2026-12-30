@@ -1,22 +1,50 @@
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { CheckCircleIcon, DocumentIcon, InfoIcon } from "../components/Icons";
+import { Badge, Button, Chip } from "../components/ui";
 import {
   askSchemeQuestion,
   checkSchemeEligibility,
   getSchemeCardPdfUrl,
+  getSchemeCatalog,
   getSchemeChecklist,
+  submitSchemeAskFeedback,
 } from "../services/api";
 import type {
   AppLanguage,
   EligibilityVerdict,
   SchemeAskResponse,
+  SchemeAudience,
+  SchemeCatalogItem,
   SchemeChecklistResponse,
+  SchemeSector,
 } from "../types/api";
 
 interface SchemesPageProps {
   lang: AppLanguage;
 }
+
+const AUDIENCE_OPTIONS: Array<{ value: "" | SchemeAudience; labelEn: string; labelTa: string }> = [
+  { value: "", labelEn: "All groups", labelTa: "அனைவரும்" },
+  { value: "low_income", labelEn: "Low income", labelTa: "குறைந்த வருமானம்" },
+  { value: "maternity", labelEn: "Maternity", labelTa: "மகப்பேறு" },
+  { value: "senior", labelEn: "Senior", labelTa: "மூத்த குடிமக்கள்" },
+  { value: "children", labelEn: "Children", labelTa: "குழந்தைகள்" },
+  { value: "employees", labelEn: "Employees", labelTa: "தொழிலாளர்கள்" },
+  { value: "anyone", labelEn: "Anyone", labelTa: "யார் வேண்டுமானாலும்" },
+];
+
+const SUGGESTION_CHIPS_EN = [
+  "What does CMCHIS cover?",
+  "Am I eligible for maternity benefit?",
+  "What is the cover range of Arogya Sanjeevani?",
+];
+
+const SUGGESTION_CHIPS_TA = [
+  "CMCHIS திட்டத்தில் என்ன சிகிச்சைகள் கிடைக்கும்?",
+  "மகப்பேறு நிதியுதவி பெற தகுதி என்ன?",
+  "ஆரோக்கிய சஞ்சீவனி காப்பீட்டின் கவரேஜ் எவ்வளவு?",
+];
 
 export function SchemesPage({ lang }: SchemesPageProps) {
   const { t } = useTranslation();
@@ -29,9 +57,32 @@ export function SchemesPage({ lang }: SchemesPageProps) {
   const [verdicts, setVerdicts] = useState<EligibilityVerdict[]>([]);
   const [question, setQuestion] = useState("");
   const [askResponse, setAskResponse] = useState<SchemeAskResponse | null>(null);
+  const [feedbackSent, setFeedbackSent] = useState<"yes" | "no" | null>(null);
   const [checklist, setChecklist] = useState<SchemeChecklistResponse | null>(null);
   const [loadingElig, setLoadingElig] = useState(false);
   const [loadingAsk, setLoadingAsk] = useState(false);
+
+  const [sectorFilter, setSectorFilter] = useState<"all" | SchemeSector>("all");
+  const [audienceFilter, setAudienceFilter] = useState<"" | SchemeAudience>("");
+  const [catalogItems, setCatalogItems] = useState<SchemeCatalogItem[]>([]);
+  const [infoNotice, setInfoNotice] = useState("");
+  const [showCompare, setShowCompare] = useState(false);
+
+  useEffect(() => {
+    let cancelled = false;
+    getSchemeCatalog({ sector: sectorFilter, audience: audienceFilter })
+      .then((res) => {
+        if (cancelled) return;
+        setCatalogItems(res.items);
+        setInfoNotice(lang === "ta" ? res.info_notice_ta : res.info_notice_en);
+      })
+      .catch(() => {
+        if (!cancelled) setCatalogItems([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [sectorFilter, audienceFilter, lang]);
 
   async function handleEligibilitySubmit(e: React.FormEvent) {
     e.preventDefault();
@@ -50,15 +101,30 @@ export function SchemesPage({ lang }: SchemesPageProps) {
     }
   }
 
-  async function handleAskSubmit(e: React.FormEvent) {
-    e.preventDefault();
-    if (!question.trim()) return;
+  async function runAsk(qText: string) {
+    if (!qText.trim()) return;
     setLoadingAsk(true);
+    setFeedbackSent(null);
     try {
-      const res = await askSchemeQuestion(question.trim(), lang);
+      const res = await askSchemeQuestion(qText.trim(), lang);
       setAskResponse(res);
     } finally {
       setLoadingAsk(false);
+    }
+  }
+
+  async function handleAskSubmit(e: React.FormEvent) {
+    e.preventDefault();
+    await runAsk(question);
+  }
+
+  async function handleFeedback(helpful: boolean) {
+    if (!question.trim()) return;
+    setFeedbackSent(helpful ? "yes" : "no");
+    try {
+      await submitSchemeAskFeedback(question.trim(), helpful);
+    } catch {
+      // non-fatal
     }
   }
 
@@ -67,6 +133,8 @@ export function SchemesPage({ lang }: SchemesPageProps) {
     setChecklist(res);
   }
 
+  const chips = lang === "ta" ? SUGGESTION_CHIPS_TA : SUGGESTION_CHIPS_EN;
+
   return (
     <div className="space-y-6" data-testid="schemes-page">
       <h1 className="text-2xl font-extrabold text-slate-900 flex items-center gap-2.5">
@@ -74,10 +142,7 @@ export function SchemesPage({ lang }: SchemesPageProps) {
         <span>{t("schemes.heading")}</span>
       </h1>
 
-      <form
-        onSubmit={handleEligibilitySubmit}
-        className="ap-card p-6 space-y-4"
-      >
+      <form onSubmit={handleEligibilitySubmit} className="ap-card p-6 space-y-4">
         <h2 className="text-xl font-extrabold text-slate-900">{t("schemes.wizardTitle")}</h2>
 
         <div className="grid gap-4 sm:grid-cols-2">
@@ -266,46 +331,241 @@ export function SchemesPage({ lang }: SchemesPageProps) {
         </section>
       ) : null}
 
+      <section className="ap-card p-6 space-y-4" data-testid="schemes-catalog-section">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <div>
+            <h2 className="text-xl font-extrabold text-slate-900">
+              {lang === "ta"
+                ? "அரசு & தனியார் மருத்துவத் திட்டங்கள் (தகவல் பட்டியல்)"
+                : "Government & Private Health Programmes"}
+            </h2>
+            {infoNotice ? (
+              <p className="text-xs font-semibold text-slate-600 mt-1" data-testid="schemes-info-notice">
+                {infoNotice}
+              </p>
+            ) : null}
+          </div>
+          <button
+            type="button"
+            data-testid="toggle-compare-btn"
+            onClick={() => setShowCompare((prev) => !prev)}
+            className="min-h-[44px] px-4 rounded-xl border-2 border-[#0B5D6B] text-[#0B5D6B] font-bold text-sm hover:bg-teal-50"
+          >
+            {showCompare
+              ? lang === "ta"
+                ? "பட்டியல் காட்டு"
+                : "Show cards"
+              : lang === "ta"
+                ? "அருகருகே ஒப்பிடு"
+                : "Side-by-side comparison"}
+          </button>
+        </div>
+
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Scheme sector filter">
+          {(["all", "government", "private"] as const).map((sec) => (
+            <button
+              key={sec}
+              type="button"
+              data-testid={`sector-filter-${sec}`}
+              onClick={() => setSectorFilter(sec)}
+              className={`min-h-[44px] px-4 rounded-xl font-bold text-sm border-2 ${
+                sectorFilter === sec
+                  ? "bg-[#0B5D6B] text-white border-[#0B5D6B]"
+                  : "bg-white text-slate-800 border-slate-300"
+              }`}
+            >
+              {sec === "all"
+                ? lang === "ta"
+                  ? "அனைத்தும்"
+                  : "All"
+                : sec === "government"
+                  ? lang === "ta"
+                    ? "அரசு"
+                    : "Government"
+                  : lang === "ta"
+                    ? "தனியார்"
+                    : "Private"}
+            </button>
+          ))}
+        </div>
+
+        <div className="flex flex-wrap gap-2" role="group" aria-label="Who is it for filter">
+          {AUDIENCE_OPTIONS.map((opt) => (
+            <button
+              key={opt.value || "all-groups"}
+              type="button"
+              data-testid={`audience-filter-${opt.value || "all"}`}
+              onClick={() => setAudienceFilter(opt.value)}
+              className={`min-h-[40px] px-3 rounded-full font-semibold text-xs border ${
+                audienceFilter === opt.value
+                  ? "bg-slate-900 text-white border-slate-900"
+                  : "bg-slate-50 text-slate-700 border-slate-300"
+              }`}
+            >
+              {lang === "ta" ? opt.labelTa : opt.labelEn}
+            </button>
+          ))}
+        </div>
+
+        {showCompare ? (
+          <div className="overflow-x-auto" data-testid="schemes-comparison-table">
+            <table className="w-full text-left border-collapse text-sm">
+              <thead>
+                <tr className="border-b-2 border-slate-300 bg-slate-50">
+                  <th className="p-2.5 font-extrabold">Plan / Programme</th>
+                  <th className="p-2.5 font-extrabold">Sector</th>
+                  <th className="p-2.5 font-extrabold">Provider</th>
+                  <th className="p-2.5 font-extrabold">Cover Range</th>
+                  <th className="p-2.5 font-extrabold">Eligibility</th>
+                  <th className="p-2.5 font-extrabold">Waiting Periods</th>
+                  <th className="p-2.5 font-extrabold">Exclusions</th>
+                </tr>
+              </thead>
+              <tbody>
+                {catalogItems.map((it) => (
+                  <tr key={it.id} className="border-b border-slate-200 align-top">
+                    <td className="p-2.5 font-bold">
+                      {lang === "ta" && it.name_ta ? it.name_ta : it.name}
+                    </td>
+                    <td className="p-2.5">{it.scheme_sector} ({it.scheme_sub_type})</td>
+                    <td className="p-2.5">{it.provider}</td>
+                    <td className="p-2.5">{it.cover_range}</td>
+                    <td className="p-2.5">{it.eligibility}</td>
+                    <td className="p-2.5">{it.waiting_periods}</td>
+                    <td className="p-2.5">{it.exclusions}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        ) : (
+          <ul className="grid gap-4 sm:grid-cols-2" data-testid="schemes-catalog-list">
+            {catalogItems.map((it) => (
+              <li
+                key={it.id}
+                data-testid={`catalog-card-${it.id}`}
+                className="rounded-2xl border border-[#E2E8F0] bg-white p-5 space-y-2.5 shadow-xs"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <Badge tone={it.scheme_sector === "government" ? "teal" : "info"}>
+                    {it.scheme_sector} · {it.scheme_sub_type.replace(/_/g, " ")}
+                  </Badge>
+                  <span className="text-xs text-slate-500">Verified: {it.last_verified}</span>
+                </div>
+                <h3 className="text-base font-extrabold text-slate-900">
+                  {lang === "ta" && it.name_ta ? it.name_ta : it.name}
+                </h3>
+                <p className="text-xs font-semibold text-slate-600">{it.provider}</p>
+                <p className="text-sm text-slate-800">
+                  {lang === "ta" && it.what_it_covers_ta ? it.what_it_covers_ta : it.what_it_covers}
+                </p>
+                <dl className="text-xs space-y-1 text-slate-700 pt-1">
+                  <div>
+                    <dt className="inline font-bold">Cover range: </dt>
+                    <dd className="inline">{it.cover_range}</dd>
+                  </div>
+                  <div>
+                    <dt className="inline font-bold">Eligibility: </dt>
+                    <dd className="inline">{it.eligibility}</dd>
+                  </div>
+                  <div>
+                    <dt className="inline font-bold">Waiting periods: </dt>
+                    <dd className="inline">{it.waiting_periods}</dd>
+                  </div>
+                  <div>
+                    <dt className="inline font-bold">Exclusions: </dt>
+                    <dd className="inline">{it.exclusions}</dd>
+                  </div>
+                  <div>
+                    <dt className="inline font-bold">Documents: </dt>
+                    <dd className="inline">{it.documents_required.join(", ")}</dd>
+                  </div>
+                </dl>
+                <div className="flex flex-wrap gap-3 pt-1 text-xs font-bold">
+                  {it.brochure_url ? (
+                    <a
+                      href={it.brochure_url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-[#0B5D6B] underline"
+                    >
+                      Official brochure
+                    </a>
+                  ) : null}
+                  {it.source_url !== "TO VERIFY" ? (
+                    <a
+                      href={it.source_url}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="text-slate-700 underline"
+                    >
+                      Official source
+                    </a>
+                  ) : null}
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+
       <form
         onSubmit={handleAskSubmit}
-        className="bg-white rounded-2xl border-2 border-slate-300 p-5 space-y-3 shadow-sm"
+        className="bg-white rounded-2xl border border-[#E2E8F0] p-6 space-y-4 shadow-[0_1px_3px_rgba(15,23,42,0.06),0_8px_24px_-6px_rgba(11,93,107,0.08)]"
       >
         <label htmlFor="scheme-ask-input" className="block text-xl font-extrabold text-slate-900">
           {t("schemes.askTitle")}
         </label>
+
+        <div className="flex flex-wrap gap-2" data-testid="scheme-suggestion-chips">
+          {chips.map((chip) => (
+            <Chip
+              key={chip}
+              onClick={() => {
+                setQuestion(chip);
+                void runAsk(chip);
+              }}
+            >
+              {chip}
+            </Chip>
+          ))}
+        </div>
+
         <input
           id="scheme-ask-input"
           type="text"
           value={question}
           onChange={(e) => setQuestion(e.target.value)}
           placeholder={t("schemes.askPlaceholder")}
-          className="w-full min-h-[56px] px-3 rounded-xl border-2 border-slate-400 text-slate-900 font-medium"
+          className="w-full min-h-[56px] px-4 rounded-xl border border-slate-300 text-slate-900 font-medium focus:outline-none focus:ring-2 focus:ring-[#0284C7]"
         />
-        <button
+        <Button
           type="submit"
+          variant="primary"
+          size="lg"
+          fullWidth
           disabled={loadingAsk || !question.trim()}
           data-testid="scheme-ask-btn"
-          className="w-full min-h-[56px] px-5 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-extrabold text-lg disabled:opacity-50"
         >
           {t("schemes.askBtn")}
-        </button>
+        </Button>
 
         {askResponse ? (
           <div
             data-testid="scheme-ask-result"
-            className={`p-4 rounded-xl border-2 space-y-2 ${
+            className={`p-4 rounded-xl border-2 space-y-3 ${
               askResponse.refused
                 ? "bg-amber-50 border-amber-500 text-amber-950"
                 : "bg-slate-50 border-slate-300 text-slate-900"
             }`}
           >
-            <p className="font-bold">{askResponse.answer}</p>
+            <p className="font-bold whitespace-pre-line">{askResponse.answer}</p>
             <p className="text-sm font-semibold">
               {t("schemes.helplineLabel")}: {askResponse.helpline}
             </p>
             {askResponse.citations.length > 0 ? (
               <div>
-                <h4 className="text-sm font-extrabold">{t("schemes.citationsTitle")}</h4>
+                <h3 className="text-sm font-extrabold">{t("schemes.citationsTitle")}</h3>
                 <ul className="list-disc pl-5 text-sm space-y-1">
                   {askResponse.citations.map((c) => (
                     <li key={c.chunk_id}>
@@ -315,6 +575,56 @@ export function SchemesPage({ lang }: SchemesPageProps) {
                 </ul>
               </div>
             ) : null}
+
+            {askResponse.refused && askResponse.closest_schemes && askResponse.closest_schemes.length > 0 ? (
+              <div className="pt-2 border-t border-amber-300 space-y-1">
+                <p className="text-xs font-extrabold">
+                  {lang === "ta" ? "தொடர்புடைய திட்டங்கள்:" : "Closest schemes:"}
+                </p>
+                <ul className="list-disc pl-5 text-xs space-y-0.5">
+                  {askResponse.closest_schemes.map((s) => (
+                    <li key={s.id}>
+                      {s.name} ({s.scheme_sector})
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ) : null}
+
+            <div className="flex flex-wrap items-center gap-2 pt-2 border-t border-slate-200">
+              <span className="text-xs font-bold text-slate-700">
+                {lang === "ta" ? "இது உதவியதா?" : "Did this help?"}
+              </span>
+              <button
+                type="button"
+                data-testid="scheme-helpful-yes"
+                onClick={() => void handleFeedback(true)}
+                className={`px-3 py-1 rounded-lg text-xs font-bold border ${
+                  feedbackSent === "yes"
+                    ? "bg-emerald-700 text-white border-emerald-700"
+                    : "bg-white text-slate-800 border-slate-300"
+                }`}
+              >
+                {lang === "ta" ? "ஆம்" : "Yes"}
+              </button>
+              <button
+                type="button"
+                data-testid="scheme-helpful-no"
+                onClick={() => void handleFeedback(false)}
+                className={`px-3 py-1 rounded-lg text-xs font-bold border ${
+                  feedbackSent === "no"
+                    ? "bg-rose-700 text-white border-rose-700"
+                    : "bg-white text-slate-800 border-slate-300"
+                }`}
+              >
+                {lang === "ta" ? "இல்லை" : "No"}
+              </button>
+              {feedbackSent ? (
+                <span className="text-xs font-semibold text-emerald-800">
+                  {lang === "ta" ? "நன்றி!" : "Thank you for your feedback."}
+                </span>
+              ) : null}
+            </div>
           </div>
         ) : null}
       </form>

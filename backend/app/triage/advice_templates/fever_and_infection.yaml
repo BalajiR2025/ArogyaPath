@@ -1,0 +1,38 @@
+complaint_area: fever_and_infection
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Fever with red-flag signs (such as non-blanching rash, stiff neck, confusion, or fits) needs immediate hospital care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): காய்ச்சலுடன் அபாய அறிகுறிகள் (மறையாத தடிப்பு, கழுத்து இறுக்கம், குழப்பம் அல்லது வலிப்பு) இருப்பதால் உடனடி மருத்துவமனை சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 or go to the nearest 24x7 emergency hospital immediately."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது அருகிலுள்ள 24x7 அவசர மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Purple/red rash that does not fade on pressure, stiff neck, drowsiness, fits, or breathing difficulty."
+    warning_signs_ta: "அழுத்தினால் மறையாத தடிப்பு, கழுத்து இறுக்கம், மயக்கம், வலிப்பு அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "Immediately — go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency Hospital"
+    facility_type_ta: "24x7 அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Persistent or high fever needs a same-day doctor check and lab testing if advised."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): அதிக காய்ச்சல் அல்லது தொடரும் காய்ச்சலுக்கு இன்று மருத்துவர் பரிசோதனை தேவை."
+    what_to_do_now_en: "Keep drinking fluids and visit a clinic or hospital today for evaluation."
+    what_to_do_now_ta: "போதுமான நீர் அருந்தி, இன்றுக்குள் மருத்துவமனை அல்லது கிளினிக்கிற்குச் சென்று பரிசோதிக்கவும்."
+    warning_signs_en: "Non-blanching rash, severe headache/neck stiffness, persistent vomiting, confusion, or trouble breathing."
+    warning_signs_ta: "மறையாத தடிப்பு, கழுத்து இறுக்கம், தொடர் வாந்தி, குழப்பம் அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately if any warning sign appears."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே செல்லவும்."
+    facility_type_en: "Primary Health Centre (PHC) / CHC / General Hospital"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) / CHC / பொது மருத்துவமனை"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild fever or cold-like symptoms without emergency warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): அபாய அறிகுறிகள் இல்லாத லேசான காய்ச்சல் அல்லது சளி அறிகுறிகள்."
+    what_to_do_now_en: "Rest, stay hydrated, and visit a doctor if fever lasts beyond 2 days or worsens."
+    what_to_do_now_ta: "ஓய்வெடுத்து நீர் அருந்தவும்; காய்ச்சல் 2 நாட்களுக்கு மேல் நீடித்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "High persistent fever, rash, stiff neck, severe weakness, repeated vomiting, or breathlessness."
+    warning_signs_ta: "அதிக காய்ச்சல், தடிப்பு, கழுத்து இறுக்கம், மிகுந்த சோர்வு, தொடர் வாந்தி அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "If fever rises, lasts more than 48 hours, or any warning sign develops."
+    when_to_go_to_hospital_ta: "காய்ச்சல் அதிகரித்தால், 48 மணி நேரத்திற்கு மேல் நீடித்தால் அல்லது அபாய அறிகுறி தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Drink plenty of clean fluids (water, ORS, soups), rest in light clothing, and use lukewarm sponging if uncomfortable."
+    home_care_ta: "போதுமான நீர் மற்றும் ORS அருந்தவும், இலகுவான உடை அணிந்து நன்கு ஓய்வெடுக்கவும்."

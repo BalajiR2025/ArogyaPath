@@ -12,7 +12,10 @@ class Facility(Base):
     """Health facility metadata with verification timestamp and coordinates."""
 
     __tablename__ = "facilities"
-    __table_args__ = (Index("ix_facilities_lat_lon", "lat", "lon"),)
+    __table_args__ = (
+        Index("ix_facilities_lat_lon", "lat", "lon"),
+        Index("ix_facilities_district_major_class", "district", "is_major", "facility_class"),
+    )
 
     id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
     code: Mapped[str] = mapped_column(String(64), unique=True, nullable=False)
@@ -31,6 +34,7 @@ class Facility(Base):
     lat: Mapped[float] = mapped_column(Float, nullable=False)
     lon: Mapped[float] = mapped_column(Float, nullable=False)
     is_24x7: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_major: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False, index=True)
     accepts_108: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
     schemes_supported_json: Mapped[list[str] | None] = mapped_column(JSON, nullable=True)
     sources_json: Mapped[list[dict[str, str]] | None] = mapped_column(JSON, nullable=True)

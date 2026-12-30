@@ -1,0 +1,14 @@
+# Arogya Sanjeevani Standard Health Insurance Policy (IRDAI) & Private Programmes
+Source: https://irdai.gov.in/health-insurance
+
+## Arogya Sanjeevani Policy
+Arogya Sanjeevani is a standard individual and family-floater health insurance policy mandated by IRDAI across general and health insurers in India. Sum insured ranges from Rs 50,000 to Rs 10,00,000. It covers 24-hour inpatient hospitalisation, day-care procedures, 30 days pre-hospitalisation, 60 days post-hospitalisation, AYUSH inpatient care, and road ambulance up to Rs 2,000, with a mandatory 5% co-payment. Initial waiting period is 30 days (accidents covered from day 1), specified diseases 24-48 months, and pre-existing diseases (PED) 36 months.
+ஆரோக்கிய சஞ்சீவனி என்பது IRDAI ஒழுங்குபடுத்தப்பட்ட தரநிலை மருத்துவக் காப்பீட்டுத் திட்டம். ரூ.50,000 முதல் ரூ.10 லட்சம் வரை கவரேஜ், 5% இணை-செலுத்துதல் (co-payment), 30 நாள் ஆரம்ப காத்திருப்பு காலம் மற்றும் 36 மாத முன்-இருக்கும் நோய்கள் (PED) காத்திருப்பு காலம் உண்டு.
+
+## Senior Citizens Red Carpet (Star Health)
+Star Health Senior Citizens Red Carpet covers senior citizens aged 60 to 75 years (Rs 1 lakh to Rs 25 lakh sum insured) with 12-month PED waiting period and co-payment terms.
+மூத்த குடிமக்கள் ரெட் கார்பெட் (60-75 வயது) ரூ.1 லட்சம் முதல் ரூ.25 லட்சம் வரை கவரேஜ் வழங்குகிறது.
+
+## Hospital & Trust Programmes (CMC Vellore & Sankara Nethralaya)
+CMC Vellore Concessional / Charity Care provides need-based subsidised or free treatment assessed by Medical Social Workers with income/ration proof. Sankara Nethralaya Chennai provides free or subsidised cataract, retina, glaucoma, and paediatric eye care for low-income patients.
+சி.எம்.சி வேலூர் சலுகை சிகிச்சை மற்றும் சங்கர நேத்ராலயா இலவச/சலுகை கண் சிகிச்சை பொருளாதாரத்தில் பின்தங்கிய நோயாளிகளுக்கு உதவுகிறது.

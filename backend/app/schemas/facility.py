@@ -25,6 +25,7 @@ class FacilityDetailResponse(BaseModel):
     lat: float
     lon: float
     is_24x7: bool
+    is_major: bool = False
     accepts_108: bool
     capabilities: list[str] = Field(default_factory=list)
     schemes_accepted: list[str] = Field(default_factory=list)

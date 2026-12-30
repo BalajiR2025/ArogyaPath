@@ -1,0 +1,62 @@
+complaint_area: child_under_5
+questions:
+  - id: ql_ped_unable_drink
+    text_en: "Is the child unable to drink fluids or breastfeed?"
+    text_ta: "குழந்தை பால் அல்லது தண்ணீர் குடிக்க முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: unable_to_drink_breastfeed
+    informs_rules: [PED_001]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_ped_vomits_everything
+    text_en: "Does the child vomit up everything they drink or eat?"
+    text_ta: "குழந்தை குடித்த எதையும் உடனே வாந்தி எடுக்கிறதா?"
+    answer_type: yes_no
+    ontology_feature: vomits_everything
+    informs_rules: [PED_001]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_ped_lethargic
+    text_en: "Is the child unusually drowsy, floppy, or hard to wake?"
+    text_ta: "குழந்தை மிகவும் சோர்வாக அல்லது எழுப்ப முடியாத நிலையில் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: child_lethargic
+    informs_rules: [PED_002]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_ped_chest_indrawing
+    text_en: "Is the lower chest wall pulling inward when the child breathes in?"
+    text_ta: "குழந்தை மூச்சு இழுக்கும்போது நெஞ்சின் கீழ்பகுதி உள்ளே செல்கிறதா?"
+    answer_type: yes_no
+    ontology_feature: chest_indrawing
+    informs_rules: [PED_003]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_ped_sunken_eyes
+    text_en: "Does the child have sunken eyes or very dry mouth from dehydration?"
+    text_ta: "குழந்தையின் கண்கள் குழி விழுந்து அல்லது வாய் மிகவும் வறண்டு உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: sunken_eyes_dehydration
+    informs_rules: [PED_005]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 35
+    is_red_flag: false
+    review: needed
+  - id: ql_ped_inconsolable
+    text_en: "Is the child crying continuously and cannot be comforted?"
+    text_ta: "குழந்தை சமாதானப்படுத்த முடியாமல் தொடர்ந்து அழுகிறதா?"
+    answer_type: choice
+    ontology_feature: inconsolable_crying
+    informs_rules: [PED_006]
+    applies_when: {age_group: under_5, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

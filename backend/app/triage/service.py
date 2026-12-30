@@ -12,6 +12,7 @@ from app.core.audit import AuditRepository
 from app.core.config import Settings
 from app.core.security import Principal
 from app.llm.base import DEFAULT_TIMEOUT_SECONDS, LLMError, LLMInvalidJSONError, LLMProvider, LLMTimeoutError
+from app.llm.conversation import parse_free_text_answer, select_or_rephrase_question
 from app.llm.escalate import run_escalate_only_check
 from app.llm.extraction import extract_symptoms
 from app.llm.redaction import redact_pii
@@ -21,15 +22,23 @@ from app.pathway.state_machine import encode_step_metadata
 from app.schemas.triage import (
     OpenQuestionSummary,
     RuleHitSummary,
+    StructuredAdviceSummary,
     TriageAnswerRequest,
     TriageResultResponse,
     TriageStartRequest,
 )
+from app.triage.advice import build_structured_advice
 from app.triage.engine import evaluate_rules
 from app.triage.keywords import apply_keyword_matches, match_keywords
 from app.triage.loader import load_rules
 from app.triage.normalise import normalise_input
-from app.triage.questions import QUESTION_BANK, enforce_green_invariant, select_next_questions
+from app.triage.questions import (
+    DEFAULT_ADAPTIVE_MAX_QUESTIONS,
+    QUESTION_BANK,
+    enforce_green_invariant,
+    load_question_library,
+    select_adaptive_questions,
+)
 from app.triage.schemas import (
     ClarifyingQuestion,
     Features,
@@ -169,11 +178,13 @@ class TriageService:
         timeout_seconds: float = DEFAULT_TIMEOUT_SECONDS,
         rules: list[RuleSpec] | None = None,
         allow_draft_rules: bool = True,
+        max_questions: int = DEFAULT_ADAPTIVE_MAX_QUESTIONS,
     ) -> None:
         self.llm_provider = llm_provider
         self.timeout_seconds = timeout_seconds
         self._explicit_rules = rules
         self.allow_draft_rules = allow_draft_rules
+        self.max_questions = max(1, max_questions)
         self.rules = rules if rules is not None else load_rules()
 
     def _resolve_rules(self, db: Session | None) -> tuple[list[RuleSpec], bool]:
@@ -257,6 +268,7 @@ class TriageService:
                 "llm_status": llm_status,
                 "llm_failed": False,
                 "draft_rules_used": draft_rules_used,
+                "detected_areas": [],
                 "latency_ms": latency_ms,
             }
 
@@ -331,7 +343,7 @@ class TriageService:
 
         det_level = max_level(rules_level, keywords_level)
 
-        # 5. Clarifying questions (max 3 per session)
+        # 5. Adaptive conversational clarifying questions (default max 8; RED stops immediately)
         t_q = time.perf_counter()
 
         def _probe(candidate: Features) -> TriageLevel:
@@ -340,12 +352,25 @@ class TriageService:
             )
             return max_level(lvl, keywords_level)
 
-        open_questions = select_next_questions(
+        open_questions, detected_areas = select_adaptive_questions(
             kw_features if llm_failed else merged_features,
+            raw_text=normalised_text,
             current_level=max_level(kw_rules_level, keywords_level) if llm_failed else det_level,
             asked_question_ids=asked_question_ids,
             level_probe=_probe,
+            max_questions=self.max_questions,
         )
+        if not llm_failed and open_questions and self.llm_provider is not None:
+            open_questions, select_failed = select_or_rephrase_question(
+                open_questions,
+                language=language,
+                raw_text=normalised_text,
+                llm_provider=self.llm_provider,
+                timeout=self.timeout_seconds,
+            )
+            if select_failed:
+                # I2: fall back deterministically to library wording
+                llm_used = True
         latency_ms["questions_ms"] = round((time.perf_counter() - t_q) * 1000.0, 2)
 
         # 6. Escalate-only LLM check (never returns a level; maps ontology IDs via rules)
@@ -403,6 +428,16 @@ class TriageService:
             llm_failed=llm_failed,
             i3_upgraded=i3_upgraded,
         )
+        advice = build_structured_advice(
+            level=final_level,
+            detected_areas=detected_areas,
+            features=merged_features,
+            reasons=reasons,
+            language=language,
+            llm_provider=self.llm_provider if not open_questions else None,
+            llm_failed=llm_failed,
+            timeout=self.timeout_seconds,
+        )
         latency_ms["total_ms"] = round((time.perf_counter() - total_start) * 1000.0, 2)
 
         return {
@@ -413,6 +448,7 @@ class TriageService:
             "rule_hits": rule_hits,
             "open_questions": open_questions,
             "reasons": reasons,
+            "advice": advice.model_dump(mode="json"),
             "features": merged_features,
             "normalised_text": normalised_text,
             "unmapped_terms": unmapped_terms,
@@ -421,6 +457,7 @@ class TriageService:
             "llm_status": llm_status,
             "llm_failed": llm_failed,
             "draft_rules_used": draft_rules_used,
+            "detected_areas": detected_areas,
             "latency_ms": latency_ms,
         }
 
@@ -481,7 +518,12 @@ class TriageService:
             "unmapped_terms": outcome["unmapped_terms"],
             "latency_ms": outcome["latency_ms"],
             "asked_question_ids": [],
+            "retried_question_ids": [],
+            "history_snapshots": [],
+            "max_questions": self.max_questions,
+            "detected_areas": outcome.get("detected_areas", []),
             "open_questions": [q.model_dump(mode="json") for q in outcome["open_questions"]],
+            "advice": outcome.get("advice"),
         }
 
         session = TriageSession(
@@ -537,33 +579,123 @@ class TriageService:
         principal: Principal,
         payload: TriageAnswerRequest,
     ) -> TriageResultResponse:
-        """Apply clarifying answers, re-evaluate rules/escalate/invariants, and log I4 audit."""
+        """Apply chip or free-text answers, retry unclear once, re-evaluate, and log I4 audit."""
         stored = dict(session.extracted_symptoms_json or {})
         meta = dict(stored.pop("_meta", {}))
         features = Features.model_validate(stored)
         asked_ids = list(meta.get("asked_question_ids", []))
+        retried_ids = list(meta.get("retried_question_ids", []))
+        snapshots = list(meta.get("history_snapshots", []))
         qa_history = list(session.questions_asked_json or [])
 
+        # Snapshot pre-answer state so Undo can restore cleanly.
+        snapshots.append(
+            {
+                "features": features.model_dump(mode="json"),
+                "asked_question_ids": list(asked_ids),
+                "retried_question_ids": list(retried_ids),
+                "qa_history": list(qa_history),
+            }
+        )
+
+        lib_by_id = {q.id: q for q in load_question_library()}
+        open_by_id = {q["id"]: q for q in meta.get("open_questions", []) if isinstance(q, dict) and "id" in q}
+
         symptoms = dict(features.symptoms)
+        duration_hours = features.duration_hours
+        retry_question: ClarifyingQuestion | None = None
+
         for item in payload.answers:
-            entry = QUESTION_BY_ID.get(item.question_id)
-            if entry is None:
+            legacy_entry = QUESTION_BY_ID.get(item.question_id)
+            lib_entry = lib_by_id.get(item.question_id)
+            if legacy_entry is not None:
+                feature_id = legacy_entry.ontology_id
+                q_obj = ClarifyingQuestion(
+                    id=legacy_entry.id,
+                    ontology_id=legacy_entry.ontology_id,
+                    question_en=legacy_entry.question_en,
+                    question_ta={"text": legacy_entry.question_ta, "review": "needed"},
+                    max_potential_level=TriageLevel.AMBER,
+                )
+            elif lib_entry is not None:
+                feature_id = lib_entry.ontology_feature
+                q_obj = ClarifyingQuestion(
+                    id=lib_entry.id,
+                    ontology_id=lib_entry.ontology_feature,
+                    question_en=lib_entry.text_en,
+                    question_ta={"text": lib_entry.text_ta, "review": lib_entry.review},
+                    max_potential_level=TriageLevel.RED if lib_entry.is_red_flag else TriageLevel.AMBER,
+                    complaint_area=lib_entry.complaint_area,
+                    answer_type=lib_entry.answer_type,
+                    informs_rules=list(lib_entry.informs_rules),
+                    is_red_flag=lib_entry.is_red_flag,
+                )
+            else:
                 continue
-            symptoms[entry.ontology_id] = (
-                PresenceState.PRESENT if item.answer else PresenceState.ABSENT
-            )
-            if item.question_id not in asked_ids:
-                asked_ids.append(item.question_id)
-            qa_history.append(
-                {
-                    "question_id": item.question_id,
-                    "ontology_id": entry.ontology_id,
-                    "answer": item.answer,
-                }
-            )
+
+            if item.answer is not None:
+                if feature_id not in {"duration_hours", "severity"}:
+                    symptoms[feature_id] = (
+                        PresenceState.PRESENT if item.answer else PresenceState.ABSENT
+                    )
+                if item.question_id not in asked_ids:
+                    asked_ids.append(item.question_id)
+                qa_history.append(
+                    {"question_id": item.question_id, "ontology_id": feature_id, "answer": item.answer}
+                )
+            elif item.duration_hours is not None:
+                duration_hours = item.duration_hours
+                if item.question_id not in asked_ids:
+                    asked_ids.append(item.question_id)
+                qa_history.append(
+                    {
+                        "question_id": item.question_id,
+                        "ontology_id": feature_id,
+                        "duration_hours": item.duration_hours,
+                    }
+                )
+            elif item.free_text:
+                state, parsed_dur, extra_sym, _ = parse_free_text_answer(
+                    item.free_text,
+                    question=q_obj,
+                    llm_provider=self.llm_provider,
+                    timeout=self.timeout_seconds,
+                )
+                for sid, st_val in extra_sym.items():
+                    if symptoms.get(sid, PresenceState.UNKNOWN) == PresenceState.UNKNOWN:
+                        symptoms[sid] = st_val
+                if parsed_dur is not None:
+                    duration_hours = parsed_dur
+                if feature_id not in {"duration_hours", "severity"} and state != PresenceState.UNKNOWN:
+                    symptoms[feature_id] = state
+
+                is_unclear = (state == PresenceState.UNKNOWN) and (parsed_dur is None) and not extra_sym
+                if is_unclear and item.question_id not in retried_ids:
+                    retried_ids.append(item.question_id)
+                    raw_open = open_by_id.get(item.question_id)
+                    retry_question = (
+                        ClarifyingQuestion.model_validate(raw_open).model_copy(update={"clarification_retry": True})
+                        if raw_open
+                        else q_obj.model_copy(update={"clarification_retry": True})
+                    )
+                else:
+                    if item.question_id not in asked_ids:
+                        asked_ids.append(item.question_id)
+                    qa_history.append(
+                        {
+                            "question_id": item.question_id,
+                            "ontology_id": feature_id,
+                            "free_text": redact_pii(item.free_text),
+                            "parsed_state": state.value,
+                        }
+                    )
 
         updated_features = features.model_copy(
-            update={"symptoms": symptoms, "extraction_complete": True}
+            update={
+                "symptoms": symptoms,
+                "duration_hours": duration_hours,
+                "extraction_complete": True,
+            }
         )
         outcome = self._run_pipeline(
             raw_text=session.raw_input,
@@ -573,6 +705,9 @@ class TriageService:
             skip_llm_extraction=True,
             db=db,
         )
+        if retry_question is not None and outcome["final_level"] != TriageLevel.RED:
+            rest = [q for q in outcome["open_questions"] if q.id != retry_question.id]
+            outcome["open_questions"] = [retry_question, *rest]
 
         new_stored = outcome["features"].model_dump(mode="json")
         new_stored["_meta"] = {
@@ -582,7 +717,12 @@ class TriageService:
             "unmapped_terms": list(meta.get("unmapped_terms", [])),
             "latency_ms": outcome["latency_ms"],
             "asked_question_ids": asked_ids,
+            "retried_question_ids": retried_ids,
+            "history_snapshots": snapshots,
+            "max_questions": self.max_questions,
+            "detected_areas": outcome.get("detected_areas", list(meta.get("detected_areas", []))),
             "open_questions": [q.model_dump(mode="json") for q in outcome["open_questions"]],
+            "advice": outcome.get("advice"),
         }
 
         session.extracted_symptoms_json = new_stored
@@ -616,6 +756,83 @@ class TriageService:
                 "answers": [a.model_dump(mode="json") for a in payload.answers],
                 "asked_question_ids": asked_ids,
             },
+        )
+        db.commit()
+        db.refresh(session)
+        return self._to_response(session)
+
+    def undo_last_answer(
+        self,
+        db: Session,
+        *,
+        session: TriageSession,
+        principal: Principal,
+    ) -> TriageResultResponse:
+        """Revert the most recent answer snapshot and recompute triage result (audit-logged)."""
+        stored = dict(session.extracted_symptoms_json or {})
+        meta = dict(stored.pop("_meta", {}))
+        snapshots = list(meta.get("history_snapshots", []))
+        if not snapshots:
+            return self._to_response(session, db=db)
+
+        prev = snapshots.pop()
+        restored_features = Features.model_validate(prev["features"])
+        asked_ids = list(prev.get("asked_question_ids", []))
+        retried_ids = list(prev.get("retried_question_ids", []))
+        qa_history = list(prev.get("qa_history", []))
+
+        outcome = self._run_pipeline(
+            raw_text=session.raw_input,
+            language=session.language,
+            base_features=restored_features,
+            asked_question_ids=asked_ids,
+            skip_llm_extraction=True,
+            db=db,
+        )
+        new_stored = outcome["features"].model_dump(mode="json")
+        new_stored["_meta"] = {
+            "llm_used": bool(meta.get("llm_used")) or outcome["llm_used"],
+            "draft_rules_used": outcome["draft_rules_used"],
+            "used_llm_normalisation": bool(meta.get("used_llm_normalisation")),
+            "unmapped_terms": list(meta.get("unmapped_terms", [])),
+            "latency_ms": outcome["latency_ms"],
+            "asked_question_ids": asked_ids,
+            "retried_question_ids": retried_ids,
+            "history_snapshots": snapshots,
+            "max_questions": self.max_questions,
+            "detected_areas": outcome.get("detected_areas", list(meta.get("detected_areas", []))),
+            "open_questions": [q.model_dump(mode="json") for q in outcome["open_questions"]],
+            "advice": outcome.get("advice"),
+        }
+
+        session.extracted_symptoms_json = new_stored
+        session.questions_asked_json = qa_history
+        session.keyword_level = outcome["keywords_level"].value
+        session.rules_level = outcome["rules_level"].value
+        session.llm_level = (
+            outcome["escalation_level"].value
+            if outcome["escalation_level"] is not None
+            else None
+        )
+        session.final_level = outcome["final_level"].value
+        session.llm_status = outcome["llm_status"]
+        session.extraction_complete = outcome["features"].extraction_complete
+        session.open_question_count = len(outcome["open_questions"])
+        session.reasons_json = outcome["reasons"]
+
+        case = db.get(Case, session.case_id)
+        if case is not None:
+            case.current_triage_level = outcome["final_level"].value
+
+        db.execute(delete(RuleHit).where(RuleHit.triage_session_id == session.id))
+        self._persist_rule_hits(db, session=session, rule_hits=outcome["rule_hits"])
+        self._write_audit_entry(
+            db,
+            principal=principal,
+            action="triage.undone",
+            session=session,
+            outcome=outcome,
+            inputs={"asked_question_ids": asked_ids},
         )
         db.commit()
         db.refresh(session)
@@ -688,9 +905,23 @@ class TriageService:
                 if isinstance(q.get("question_ta"), dict)
                 else str(q.get("question_ta", "")),
                 max_potential_level=TriageLevel(q["max_potential_level"]),
+                complaint_area=str(q.get("complaint_area", "general")),
+                answer_type=q.get("answer_type", "yes_no"),
+                informs_rules=list(q.get("informs_rules", [])),
+                is_red_flag=bool(q.get("is_red_flag", False)),
+                rephrased_text=q.get("rephrased_text"),
+                clarification_retry=bool(q.get("clarification_retry", False)),
             )
             for q in open_q_raw
         ]
+        raw_symptoms = stored.get("symptoms") or {}
+        understood = {
+            str(k): str(v)
+            for k, v in raw_symptoms.items()
+            if str(v) in {"present", "absent"}
+        }
+        asked_ids = list(meta.get("asked_question_ids", []))
+        snapshots = list(meta.get("history_snapshots", []))
 
         rule_hits: list[RuleHitSummary] = []
         if db is not None:
@@ -727,6 +958,23 @@ class TriageService:
                     for row in rows
                 ]
 
+        raw_advice = meta.get("advice")
+        if isinstance(raw_advice, dict):
+            advice_summary = StructuredAdviceSummary.model_validate(raw_advice)
+        else:
+            stored_clean = dict(stored)
+            stored_clean.pop("_meta", None)
+            advice_obj = build_structured_advice(
+                level=TriageLevel(session.final_level),
+                detected_areas=list(meta.get("detected_areas", [])),
+                features=Features.model_validate(stored_clean),
+                reasons=list(session.reasons_json or []),
+                language=session.language,
+                llm_provider=None,
+                llm_failed=False,
+            )
+            advice_summary = StructuredAdviceSummary.model_validate(advice_obj.model_dump(mode="json"))
+
         return TriageResultResponse(
             session_id=session.id,
             case_id=session.case_id,
@@ -734,6 +982,12 @@ class TriageService:
             reasons=list(session.reasons_json or []),
             rule_hits=rule_hits,
             open_questions=open_questions,
+            understood_summary=understood,
+            advice=advice_summary,
+            questions_asked_count=len(asked_ids),
+            max_questions=int(meta.get("max_questions", DEFAULT_ADAPTIVE_MAX_QUESTIONS)),
+            can_undo=len(snapshots) > 0,
+            detected_areas=list(meta.get("detected_areas", [])),
             llm_used=bool(meta.get("llm_used", False)),
             llm_status=session.llm_status,
             draft_rules_used=bool(meta.get("draft_rules_used", False)),

@@ -74,30 +74,91 @@ export function FacilityMap({
         .addTo(map);
     }
 
+    const markerLayer = L.layerGroup().addTo(map);
+
+    function renderMarkers() {
+      markerLayer.clearLayers();
+      const zoom = map.getZoom();
+      const cellSize = zoom >= 14 ? 0 : zoom >= 12 ? 0.025 : zoom >= 10 ? 0.09 : 0.25;
+
+      if (cellSize === 0 || facilities.length <= 25) {
+        for (const fac of facilities) {
+          const palette = markerPalette(fac.confidence_tier, emergencyTone);
+          const distanceLine =
+            typeof fac.distance_km === "number"
+              ? `<br/>${fac.distance_km} km (~${fac.estimated_minutes ?? "?"} min)`
+              : fac.district
+                ? `<br/>${fac.district}`
+                : "";
+          L.circleMarker([fac.lat, fac.lon], {
+            radius: 8,
+            color: palette.stroke,
+            fillColor: palette.fill,
+            fillOpacity: 0.9,
+          })
+            .bindPopup(`<strong>${fac.name}</strong>${distanceLine}`)
+            .addTo(markerLayer);
+        }
+        return;
+      }
+
+      const buckets = new Map<string, MapFacilityPoint[]>();
+      for (const fac of facilities) {
+        const key = `${Math.floor(fac.lat / cellSize)}:${Math.floor(fac.lon / cellSize)}`;
+        const arr = buckets.get(key);
+        if (arr) arr.push(fac);
+        else buckets.set(key, [fac]);
+      }
+
+      for (const group of buckets.values()) {
+        if (group.length === 1) {
+          const fac = group[0];
+          const palette = markerPalette(fac.confidence_tier, emergencyTone);
+          const distanceLine =
+            typeof fac.distance_km === "number"
+              ? `<br/>${fac.distance_km} km (~${fac.estimated_minutes ?? "?"} min)`
+              : fac.district
+                ? `<br/>${fac.district}`
+                : "";
+          L.circleMarker([fac.lat, fac.lon], {
+            radius: 8,
+            color: palette.stroke,
+            fillColor: palette.fill,
+            fillOpacity: 0.9,
+          })
+            .bindPopup(`<strong>${fac.name}</strong>${distanceLine}`)
+            .addTo(markerLayer);
+        } else {
+          const avgLat = group.reduce((s, p) => s + p.lat, 0) / group.length;
+          const avgLon = group.reduce((s, p) => s + p.lon, 0) / group.length;
+          const clusterMarker = L.circleMarker([avgLat, avgLon], {
+            radius: Math.min(20, 10 + Math.floor(Math.log2(group.length) * 2.5)),
+            color: "#084752",
+            fillColor: "#0B5D6B",
+            fillOpacity: 0.85,
+            weight: 2,
+          })
+            .bindTooltip(`${group.length} facilities`, { direction: "top" })
+            .addTo(markerLayer);
+          clusterMarker.on("click", () => {
+            map.setView([avgLat, avgLon], Math.min(16, zoom + 2));
+          });
+        }
+      }
+    }
+
     for (const fac of facilities) {
       bounds.extend([fac.lat, fac.lon]);
-      const palette = markerPalette(fac.confidence_tier, emergencyTone);
-      const distanceLine =
-        typeof fac.distance_km === "number"
-          ? `<br/>${fac.distance_km} km (~${fac.estimated_minutes ?? "?"} min)`
-          : fac.district
-            ? `<br/>${fac.district}`
-            : "";
-      L.circleMarker([fac.lat, fac.lon], {
-        radius: 8,
-        color: palette.stroke,
-        fillColor: palette.fill,
-        fillOpacity: 0.9,
-      })
-        .bindPopup(`<strong>${fac.name}</strong>${distanceLine}`)
-        .addTo(map);
     }
 
     if (facilities.length > 0) {
       map.fitBounds(bounds, { padding: [28, 28], maxZoom: 13 });
     }
+    renderMarkers();
+    map.on("zoomend", renderMarkers);
 
     return () => {
+      map.off("zoomend", renderMarkers);
       map.remove();
     };
   }, [userLat, userLon, facilities, emergencyTone]);

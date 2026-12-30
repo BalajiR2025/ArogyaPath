@@ -1,0 +1,52 @@
+complaint_area: pregnancy
+questions:
+  - id: ql_preg_vaginal_bleeding
+    text_en: "Is there any vaginal bleeding during pregnancy?"
+    text_ta: "கர்ப்ப காலத்தில் இரத்தப்போக்கு உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: vaginal_bleeding_pregnancy
+    informs_rules: [PREG_001]
+    applies_when: {age_group: any, sex: any, pregnant: true}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_preg_preeclampsia
+    text_en: "Are there severe headache, blurred vision, or sudden swelling of face/hands?"
+    text_ta: "கடுமையான தலைவலி, மங்கலான பார்வை அல்லது முகம்/கை வீக்கம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: pregnancy_preeclampsia_signs
+    informs_rules: [PREG_002]
+    applies_when: {age_group: any, sex: any, pregnant: true}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_preg_abdominal_pain
+    text_en: "Is there severe abdominal or pelvic pain during pregnancy?"
+    text_ta: "கர்ப்ப காலத்தில் கடுமையான அடிவயிற்று வலி உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: severe_abdominal_pain_pregnancy
+    informs_rules: [PREG_003]
+    applies_when: {age_group: any, sex: any, pregnant: true}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_preg_water_break
+    text_en: "Has water broken early or is there active labour pain?"
+    text_ta: "குறைமாதத்தில் பனிக்குடம் உடைந்ததா அல்லது பிரசவ வலி உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: preterm_water_break
+    informs_rules: [PREG_004]
+    applies_when: {age_group: any, sex: any, pregnant: true}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_preg_fetal_movement
+    text_en: "Have you noticed reduced baby movement today?"
+    text_ta: "இன்று குழந்தையின் அசைவு குறைந்துள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: reduced_fetal_movement
+    informs_rules: [PREG_005]
+    applies_when: {age_group: any, sex: any, pregnant: true}
+    priority: 30
+    is_red_flag: false
+    review: needed

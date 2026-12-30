@@ -2,9 +2,14 @@ import type {
   AdminFacilityResponse,
   AshaAuthState,
   AppLanguage,
+  AshaDashboardResponse,
   AuditEntryResponse,
   AuditVerificationResponse,
+  AuthConfigResponse,
+  AuthProfileResponse,
   CaseTimelineResponse,
+  ClinicianCaseItem,
+  ClinicianFeedbackResponse,
   EligibilityVerdict,
   EmergencyNearestResponse,
   FacilityDirectoryResponse,
@@ -12,20 +17,30 @@ import type {
   HospitalSelfReportResponse,
   HouseholdProfile,
   HouseholdResponse,
+  LLMProviderHealthItem,
   MemberResponse,
   RecommendationResponse,
   RuleTestResponse,
   RuleVersionResponse,
   RuleVersionsDiffResponse,
+  SchemeAudience,
   SchemeAskResponse,
+  SchemeCatalogResponse,
   SchemeChecklistResponse,
+  SchemeSector,
+  RefusedSchemeQuestionItem,
   SchemeDocSummaryResponse,
+  StaffMemberResponse,
+  StaffRole,
   SyncBatchPayload,
   SyncBatchResponse,
   TriageLevel,
   TriageResultResponse,
+  TriageRouteResponse,
   TriageStartRequest,
   TrustSummaryResponse,
+  VignetteLabelResponse,
+  VignetteQueueResponse,
 } from "../types/api";
 import { getAshaAuth, getAuthState, saveAshaAuth, saveAuthState } from "./offlineCache";
 
@@ -135,9 +150,24 @@ export async function startTriageSession(payload: TriageStartRequest): Promise<T
   });
 }
 
+export async function routeFirstMessage(
+  text: string,
+  language: "en" | "ta" | "tg" = "en"
+): Promise<TriageRouteResponse> {
+  return apiFetch<TriageRouteResponse>("/triage/route", {
+    method: "POST",
+    body: JSON.stringify({ text, language }),
+  });
+}
+
 export async function answerTriageQuestions(
   sessionId: string,
-  answers: Array<{ question_id: string; answer: boolean }>
+  answers: Array<{
+    question_id: string;
+    answer?: boolean | null;
+    free_text?: string | null;
+    duration_hours?: number | null;
+  }>
 ): Promise<TriageResultResponse> {
   const token = activeBearerToken();
   if (!token) {
@@ -147,6 +177,17 @@ export async function answerTriageQuestions(
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
     body: JSON.stringify({ answers }),
+  });
+}
+
+export async function undoLastTriageAnswer(sessionId: string): Promise<TriageResultResponse> {
+  const token = activeBearerToken();
+  if (!token) {
+    throw new ApiHttpError(401, "Missing or expired session token");
+  }
+  return apiFetch<TriageResultResponse>(`/triage/${encodeURIComponent(sessionId)}/undo`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
   });
 }
 
@@ -187,6 +228,7 @@ export async function searchFacilityDirectory(params: {
   speciality?: string;
   scheme?: string;
   is_24x7?: boolean;
+  is_major?: boolean;
   confidence_tier?: string;
   limit?: number;
   offset?: number;
@@ -197,10 +239,15 @@ export async function searchFacilityDirectory(params: {
   if (params.speciality) qs.set("speciality", params.speciality);
   if (params.scheme) qs.set("scheme", params.scheme);
   if (typeof params.is_24x7 === "boolean") qs.set("is_24x7", String(params.is_24x7));
+  if (typeof params.is_major === "boolean") qs.set("is_major", String(params.is_major));
   if (params.confidence_tier) qs.set("confidence_tier", params.confidence_tier);
   qs.set("limit", String(params.limit ?? 40));
   qs.set("offset", String(params.offset ?? 0));
   return apiFetch<FacilityDirectoryResponse>(`/facilities/directory?${qs.toString()}`);
+}
+
+export async function listFacilityDistricts(): Promise<string[]> {
+  return apiFetch<string[]>("/facilities/districts");
 }
 
 export async function getTrustSummary(): Promise<TrustSummaryResponse> {
@@ -217,6 +264,17 @@ export async function checkSchemeEligibility(
   return data.results;
 }
 
+export async function getSchemeCatalog(params?: {
+  sector?: "all" | SchemeSector;
+  audience?: SchemeAudience | "";
+}): Promise<SchemeCatalogResponse> {
+  const qs = new URLSearchParams();
+  if (params?.sector) qs.set("sector", params.sector);
+  if (params?.audience) qs.set("audience", params.audience);
+  const query = qs.toString();
+  return apiFetch<SchemeCatalogResponse>(`/schemes/catalog${query ? `?${query}` : ""}`);
+}
+
 export async function askSchemeQuestion(
   question: string,
   language: AppLanguage
@@ -224,6 +282,17 @@ export async function askSchemeQuestion(
   return apiFetch<SchemeAskResponse>("/schemes/ask", {
     method: "POST",
     body: JSON.stringify({ question, language }),
+  });
+}
+
+export async function submitSchemeAskFeedback(
+  question: string,
+  helpful: boolean,
+  schemeCode?: string
+): Promise<void> {
+  await apiFetch<void>("/schemes/ask/feedback", {
+    method: "POST",
+    body: JSON.stringify({ question, helpful, scheme_code: schemeCode ?? null }),
   });
 }
 
@@ -323,11 +392,142 @@ export function getCaseSlipPdfUrl(
 export async function loginStaffUser(
   username: string,
   password: string
-): Promise<{ access_token: string; user_id: string; username: string; role: string }> {
+): Promise<{
+  access_token: string;
+  user_id: string;
+  username: string;
+  email?: string | null;
+  role: string;
+  display_label?: string | null;
+  council?: string | null;
+  registration_number?: string | null;
+  verified_by_admin?: boolean;
+}> {
   return apiFetch("/auth/login", {
     method: "POST",
     body: JSON.stringify({ username, password }),
   });
+}
+
+export async function getAuthConfig(): Promise<AuthConfigResponse> {
+  return apiFetch("/auth/config");
+}
+
+export async function loginWithGoogle(idToken: string): Promise<{
+  access_token: string;
+  user_id: string;
+  username: string;
+  email?: string | null;
+  role: string;
+  display_label?: string | null;
+  council?: string | null;
+  registration_number?: string | null;
+  verified_by_admin?: boolean;
+}> {
+  return apiFetch("/auth/google", {
+    method: "POST",
+    body: JSON.stringify({ id_token: idToken }),
+  });
+}
+
+export async function getAuthMe(token: string): Promise<AuthProfileResponse> {
+  return apiFetch("/auth/me", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function listAdminStaff(token: string): Promise<StaffMemberResponse[]> {
+  return apiFetch("/admin/staff", { headers: { Authorization: `Bearer ${token}` } });
+}
+
+export async function addAdminStaff(
+  token: string,
+  payload: {
+    email: string;
+    role: StaffRole;
+    full_name?: string | null;
+    council?: string | null;
+    registration_number?: string | null;
+    is_verified?: boolean;
+    is_active?: boolean;
+  }
+): Promise<StaffMemberResponse> {
+  return apiFetch("/admin/staff", {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function updateAdminStaff(
+  token: string,
+  staffId: string,
+  payload: {
+    role?: StaffRole;
+    full_name?: string | null;
+    council?: string | null;
+    registration_number?: string | null;
+    is_verified?: boolean;
+    is_active?: boolean;
+  }
+): Promise<StaffMemberResponse> {
+  return apiFetch(`/admin/staff/${encodeURIComponent(staffId)}`, {
+    method: "PATCH",
+    headers: { Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function deleteAdminStaff(token: string, staffId: string): Promise<void> {
+  const response = await fetch(`${API_BASE}/admin/staff/${encodeURIComponent(staffId)}`, {
+    method: "DELETE",
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+}
+
+export async function listClinicianCases(token: string): Promise<ClinicianCaseItem[]> {
+  return apiFetch("/clinician/cases", { headers: { Authorization: `Bearer ${token}` } });
+}
+
+export async function submitClinicianCaseFeedback(
+  token: string,
+  sessionId: string,
+  payload: { judgment: "agree" | "should_be_higher" | "should_be_lower"; comment?: string }
+): Promise<ClinicianFeedbackResponse> {
+  return apiFetch(`/clinician/cases/${encodeURIComponent(sessionId)}/feedback`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function listBlindVignettes(token: string): Promise<VignetteQueueResponse> {
+  return apiFetch("/clinician/vignettes", { headers: { Authorization: `Bearer ${token}` } });
+}
+
+export async function labelBlindVignette(
+  token: string,
+  vignetteId: string,
+  payload: { chosen_level: TriageLevel; comment?: string }
+): Promise<VignetteLabelResponse> {
+  return apiFetch(`/clinician/vignettes/${encodeURIComponent(vignetteId)}/label`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+}
+
+export async function downloadBlindVignettesCsv(token: string): Promise<Blob> {
+  const response = await fetch(`${API_BASE}/clinician/vignettes/export.csv`, {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+  if (!response.ok) throw new Error(`HTTP ${response.status}`);
+  return response.blob();
+}
+
+export async function getAshaDashboard(token: string): Promise<AshaDashboardResponse> {
+  return apiFetch("/asha/dashboard", { headers: { Authorization: `Bearer ${token}` } });
 }
 
 export async function listAdminRules(token: string): Promise<RuleVersionResponse[]> {
@@ -445,6 +645,14 @@ export async function listAdminSchemeDocs(token: string): Promise<SchemeDocSumma
   return apiFetch("/admin/schemes/docs", { headers: { Authorization: `Bearer ${token}` } });
 }
 
+export async function listAdminRefusedSchemeQuestions(
+  token: string
+): Promise<RefusedSchemeQuestionItem[]> {
+  return apiFetch("/admin/schemes/refused-questions", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
 export async function uploadAdminSchemeDoc(
   token: string,
   formData: FormData
@@ -475,6 +683,12 @@ export async function queryAdminAudit(
 
 export async function verifyAdminAuditChain(token: string): Promise<AuditVerificationResponse> {
   return apiFetch("/admin/audit/verify", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function listAdminLLMProviders(token: string): Promise<LLMProviderHealthItem[]> {
+  return apiFetch("/admin/llm-providers", {
     headers: { Authorization: `Bearer ${token}` },
   });
 }

@@ -1,0 +1,82 @@
+complaint_area: head_and_nerves
+questions:
+  - id: ql_neuro_unresponsive
+    text_en: "Is the person unconscious, unresponsive, or unable to wake up?"
+    text_ta: "நோயாளி சுயநினைவின்றி இருக்கிறாரா அல்லது எழுப்ப முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: unresponsive
+    informs_rules: [BRAIN_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_seizure
+    text_en: "Have they had fits, seizures, or shaking convulsions?"
+    text_ta: "வலிப்பு அல்லது உடல் இழுப்பு ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: seizure_fits
+    informs_rules: [BRAIN_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_face_droop
+    text_en: "Is one side of the face drooping or crooked when smiling?"
+    text_ta: "முகம் ஒரு பக்கம் கோணலாகிறதா அல்லது தொங்குகிறதா?"
+    answer_type: yes_no
+    ontology_feature: face_droop
+    informs_rules: [BRAIN_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_weakness
+    text_en: "Is there sudden weakness or numbness in one arm or leg?"
+    text_ta: "ஒரு கை அல்லது காலில் திடீர் பலவீனம் அல்லது மரத்துப்போதல் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: one_sided_weakness
+    informs_rules: [BRAIN_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_slurred_speech
+    text_en: "Is their speech slurred or are they suddenly unable to speak clearly?"
+    text_ta: "பேச்சு குழறுகிறதா அல்லது தெளிவாகப் பேச முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: slurred_speech
+    informs_rules: [BRAIN_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_severe_headache
+    text_en: "Did a sudden, worst-ever severe headache start abruptly?"
+    text_ta: "திடீரென்று மிகக் கடுமையான தலைவலி ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: sudden_severe_headache
+    informs_rules: [BRAIN_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 30
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_neck_stiffness
+    text_en: "Do they have a stiff neck or pain bending the head forward?"
+    text_ta: "கழுத்து இறுக்கம் அல்லது தலையை முன்னோக்கி குனிய முடியாத நிலை உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: neck_stiffness
+    informs_rules: [BRAIN_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 35
+    is_red_flag: true
+    review: needed
+  - id: ql_neuro_confusion
+    text_en: "Are they unusually confused, drowsy, or disoriented?"
+    text_ta: "குழப்பம், மிகுந்த மந்தநிலை அல்லது சுயநினைவு தடுமாற்றம் உள்ளதா?"
+    answer_type: free_text
+    ontology_feature: confusion_agitation
+    informs_rules: [BRAIN_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

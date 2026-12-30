@@ -35,6 +35,7 @@ class FacilityRecommendation(BaseModel):
     lat: float
     lon: float
     is_24x7: bool
+    is_major: bool = False
     distance_km: float
     estimated_minutes: float
     capabilities: list[str]

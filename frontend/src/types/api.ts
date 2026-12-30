@@ -51,6 +51,24 @@ export interface OpenQuestionSummary {
   question_en: string;
   question_ta: string;
   max_potential_level: TriageLevel;
+  complaint_area?: string;
+  answer_type?: "yes_no" | "choice" | "duration" | "free_text";
+  informs_rules?: string[];
+  is_red_flag?: boolean;
+  rephrased_text?: string | null;
+  clarification_retry?: boolean;
+}
+
+export interface StructuredAdviceSummary {
+  complaint_area: string;
+  review: "needed" | "approved";
+  what_i_understood: string;
+  level_and_why: string;
+  what_to_do_now: string;
+  warning_signs: string;
+  when_to_go_to_hospital: string;
+  facility_type: string;
+  home_care?: string | null;
 }
 
 export interface TriageResultResponse {
@@ -60,10 +78,24 @@ export interface TriageResultResponse {
   reasons: string[];
   rule_hits: RuleHitSummary[];
   open_questions: OpenQuestionSummary[];
+  understood_summary?: Record<string, string>;
+  advice?: StructuredAdviceSummary | null;
+  questions_asked_count?: number;
+  max_questions?: number;
+  can_undo?: boolean;
+  detected_areas?: string[];
   llm_used: boolean;
   llm_status: string;
   latency_ms: Record<string, number>;
   created_at: string;
+}
+
+export interface TriageRouteResponse {
+  intent: "symptom" | "scheme_question" | "hospital_search" | "general_health_info" | "other";
+  target_route: string | null;
+  neutral_reply_en: string | null;
+  neutral_reply_ta: string | null;
+  matched_cues: string[];
 }
 
 export interface TriageStartRequest {
@@ -322,6 +354,7 @@ export interface FacilityDetailResponse {
   lat: number;
   lon: number;
   is_24x7: boolean;
+  is_major?: boolean;
   accepts_108: boolean;
   capabilities: string[];
   schemes_accepted: string[];
@@ -392,14 +425,74 @@ export interface SchemeCitation {
   last_verified: string;
 }
 
+export type SchemeSector = "government" | "private";
+export type SchemeSubType =
+  | "central"
+  | "state"
+  | "private_insurer"
+  | "hospital_programme"
+  | "trust_programme";
+export type SchemeAudience =
+  | "low_income"
+  | "maternity"
+  | "senior"
+  | "children"
+  | "employees"
+  | "anyone";
+
+export interface SchemeCatalogItem {
+  id: string;
+  name: string;
+  name_ta: string | null;
+  scheme_sector: SchemeSector;
+  scheme_sub_type: SchemeSubType;
+  provider: string;
+  who_is_it_for: SchemeAudience[];
+  what_it_covers: string;
+  what_it_covers_ta: string | null;
+  cover_range: string;
+  eligibility: string;
+  waiting_periods: string;
+  exclusions: string;
+  documents_required: string[];
+  brochure_url: string | null;
+  source_url: string;
+  last_verified: string;
+}
+
+export interface SchemeCatalogResponse {
+  items: SchemeCatalogItem[];
+  info_notice_en: string;
+  info_notice_ta: string;
+}
+
+export interface SchemeSuggestion {
+  id: string;
+  name: string;
+  scheme_sector: string;
+  source_url: string;
+}
+
 export interface SchemeAskResponse {
   answer: string;
   language: "en" | "ta";
   refused: boolean;
+  extractive?: boolean;
   helpline: string;
   best_similarity: number;
   citations: SchemeCitation[];
   used_chunk_ids: string[];
+  closest_schemes?: SchemeSuggestion[];
+  suggested_questions?: string[];
+}
+
+export interface RefusedSchemeQuestionItem {
+  id: string;
+  question: string;
+  language: string;
+  scheme_code: string | null;
+  best_similarity: number;
+  timestamp: string;
 }
 
 export interface SchemeChecklistResponse {
@@ -412,4 +505,125 @@ export interface SchemeChecklistResponse {
   source_url: string;
   last_verified: string;
   status: string;
+}
+
+export type StaffRole = "admin" | "clinician" | "asha";
+
+export interface AuthConfigResponse {
+  password_login_enabled: boolean;
+  google_client_id: string | null;
+}
+
+export interface AuthProfileResponse {
+  user_id: string;
+  subject_type?: string;
+  username: string | null;
+  email: string | null;
+  role: "patient" | StaffRole;
+  display_label: string | null;
+  council: string | null;
+  registration_number: string | null;
+  verified_by_admin: boolean;
+  is_active?: boolean;
+}
+
+export interface StaffMemberResponse {
+  id: string;
+  email: string;
+  role: StaffRole;
+  full_name: string | null;
+  council: string | null;
+  registration_number: string | null;
+  is_verified: boolean;
+  is_active: boolean;
+  added_by: string | null;
+  verified_by: string | null;
+  verified_at: string | null;
+  linked_user_id: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface ClinicianFeedbackResponse {
+  id: string;
+  triage_session_id: string;
+  judgment: "agree" | "should_be_higher" | "should_be_lower";
+  comment: string | null;
+  updated_at: string;
+}
+
+export interface ClinicianCaseItem {
+  session_id: string;
+  session_ref: string;
+  language: string;
+  raw_input: string;
+  extracted_symptoms: Record<string, unknown>;
+  rules_fired: Array<{ rule_code: string; rule_version: number; severity: string }>;
+  final_level: string;
+  created_at: string;
+  my_feedback: ClinicianFeedbackResponse | null;
+}
+
+export interface BlindVignetteItem {
+  id: string;
+  language: string;
+  text: string;
+  age_group: string;
+  sex: string;
+  pregnant: boolean | null;
+  my_label: TriageLevel | null;
+  my_comment: string | null;
+}
+
+export interface VignetteQueueResponse {
+  total_count: number;
+  labelled_count: number;
+  items: BlindVignetteItem[];
+}
+
+export interface VignetteLabelResponse {
+  vignette_id: string;
+  chosen_level: TriageLevel;
+  comment: string | null;
+  labelled_count: number;
+  total_count: number;
+  updated_at: string;
+}
+
+export interface AshaReminderItem {
+  id: string;
+  case_id: string;
+  due_at: string;
+  channel: string;
+  message: string;
+  status: string;
+}
+
+export interface AshaCaseSummary {
+  total_cases: number;
+  red_cases: number;
+  amber_cases: number;
+  green_cases: number;
+  open_cases: number;
+}
+
+export interface AshaDashboardResponse {
+  households: HouseholdResponse[];
+  reminders_due_today: AshaReminderItem[];
+  case_summary: AshaCaseSummary;
+}
+
+export interface LLMProviderHealthItem {
+  name: string;
+  model: string;
+  priority: number;
+  enabled: boolean;
+  external_synthetic_only: boolean;
+  has_api_key: boolean;
+  rpm_limit: number;
+  rpd_limit: number;
+  requests_used_today: number;
+  recent_failures: number;
+  circuit_open: boolean;
+  cooldown_remaining_seconds: number;
 }

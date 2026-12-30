@@ -1,0 +1,349 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Salem,Naveen Nursing Home,general_hospital,false,mapped,04298-278656;04298-290656;+91-75,"Naveen Nursing Home, Bhavani Road, Mecheri",636453,false,emergency;maternity;surgery,,https://www.openstreetmap.org/node/7842133884
+Salem,Salem Government Hospital,general_hospital,false,mapped,,"Shevapet, Fort Main Road",636002,false,emergency,,https://www.openstreetmap.org/node/7262918794
+Salem,Shri Sathyanarayana Hospital,general_hospital,false,mapped,,"5/92, Pallipalayam main road, Komarapalayam",638183,false,maternity;paediatric,,https://www.openstreetmap.org/node/8187625863
+Salem,Urban Primary Hospital,general_hospital,true,mapped,,"Valluvar Colony, Thathampatti",636014,false,emergency,,https://www.openstreetmap.org/node/13736753218
+Salem,Vinayaka Mission’s Kirupananda Variyar Medical College,general_hospital,true,mapped,+91 427 3500803,Sankari Main Road,636308,false,,,https://www.openstreetmap.org/node/6936695148
+Salem,A.G.P Hospital,general_hospital,false,mapped,,"B-31A-1, Rajaram Nagar",636007,false,,,https://www.openstreetmap.org/node/6934264318
+Salem,AP medical center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6743577988
+Salem,AVM Hospital,general_hospital,false,mapped,,"5/112, Kattu Mariamman Kovil, Amanikondalampatty, Near, Salem",636010,false,,,https://www.openstreetmap.org/node/7262919380
+Salem,Aarampa Sugathara Nilayam,general_hospital,false,mapped,,Kuttapatti,636453,false,,,https://www.openstreetmap.org/node/7842133832
+Salem,Abhi Eye Hospital,general_hospital,false,mapped,,"Pungavadi Puthur, Attur",636102,false,,,https://www.openstreetmap.org/node/7840647158
+Salem,Abi Hospital,general_hospital,false,mapped,,"Kamaraj Nagar, Salem",636102,false,,,https://www.openstreetmap.org/node/7840647207
+Salem,Adveka Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281645
+Salem,Aishwarya Hospital,general_hospital,false,mapped,,"No.1, Kalaivanar Sj., Off. Kannankuriohi Main Road, Hasthampatti",636007,false,,,https://www.openstreetmap.org/node/6937037750
+Salem,Aishwaryam Nature Cure Hospital and Yoga Centre,general_hospital,false,mapped,,"5/14/-A,State Bank Officer Colony, Junction Road",636004,false,,,https://www.openstreetmap.org/node/6915421475
+Salem,Ak Hospital,general_hospital,false,mapped,,"Kumarasamipatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770113
+Salem,Akitha Hospital,general_hospital,false,mapped,,"Annamalai Nagar, Seelanaickenpatti, Salem",636201,false,,,https://www.openstreetmap.org/node/7840837227
+Salem,Ammani Multi Speciality Hospital,general_hospital,false,mapped,,"Hasthampatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770098
+Salem,Amn Hospital,general_hospital,false,mapped,,"Attur Road, Gangavalli",636105,false,,,https://www.openstreetmap.org/node/7840647197
+Salem,Amsh Agathiyar Sidha Hospital,general_hospital,false,mapped,,Ellapalayam,636119,false,,,https://www.openstreetmap.org/node/7840647198
+Salem,Anbu Hospital,general_hospital,false,mapped,,"Gugai, Salem",636006,false,,,https://www.openstreetmap.org/node/7840770130
+Salem,Andandhammal Hospital,general_hospital,false,mapped,,Salem,636007,false,,,https://www.openstreetmap.org/node/7840770083
+Salem,Anna Hospital,general_hospital,false,mapped,,"Ammapet Zonal Office, 1st Cross Street, Vidhya Nagar, Ammapet",636003,false,,,https://www.openstreetmap.org/node/7262945631
+Salem,Annai Hospital,general_hospital,false,mapped,,"Palakkarai, Thammampatti",636113,false,,,https://www.openstreetmap.org/node/7840647142
+Salem,Annapoorna Hospital,general_hospital,false,mapped,,"Sendarapatti, Gugai, Salem",636006,false,,,https://www.openstreetmap.org/node/7840770109
+Salem,Annapoorna Medical College Hospital,general_hospital,false,mapped,,"Salem - Kochi Higway, Kombadipatti",636308,false,,,https://www.openstreetmap.org/node/7262919445
+Salem,Anugraha Hospital,general_hospital,false,mapped,,Pungavadiputhur,636102,false,,,https://www.openstreetmap.org/node/7840647168
+Salem,Anugraha Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12144440610
+Salem,Appusami Hospital,general_hospital,false,mapped,,"8, Z/A, Gandhi Road",636007,false,,,https://www.openstreetmap.org/node/6936305687
+Salem,Aravind Eye Hospital,general_hospital,false,mapped,,"64,Sankagiri Main Road,Nethimedu,Salem",636002,false,,,https://www.openstreetmap.org/node/4302899802
+Salem,Aravind Hospital,general_hospital,false,mapped,,"Nethimedu, Salem",636002,false,,,https://www.openstreetmap.org/node/7842281688
+Salem,Aravinthu Eye Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281685
+Salem,Ark Hospital,general_hospital,false,mapped,,"Arthanari Nagar, Alagapuram Periyaputhur, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770148
+Salem,Arokiyamatha Hospital,general_hospital,false,mapped,,Gangavalli,636105,false,,,https://www.openstreetmap.org/node/7840647211
+Salem,"Arokya Hospital, Pallapatty",general_hospital,false,mapped,,"3 Roads, Pallapatty, Surmangalam Main Road",636009,false,,,https://www.openstreetmap.org/node/6936189307
+Salem,Arun Hospital,general_hospital,false,mapped,,"Anna Nagar, Omalur",636455,false,,,https://www.openstreetmap.org/node/7840837201
+Salem,Balaji Skin Hospital,general_hospital,false,mapped,,"Swarnapuri, Salem",636006,false,,,https://www.openstreetmap.org/node/7840770132
+Salem,Bethel Hospital,general_hospital,false,mapped,,Salem,636354,false,,,https://www.openstreetmap.org/node/7840837266
+Salem,Bhavani Hospital,general_hospital,false,mapped,,"20, Raghavan Street Swarnapuri",636004,false,,,https://www.openstreetmap.org/node/6936421216
+Salem,Bioline laboratory,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8146111817
+Salem,C. N. Hospital,general_hospital,false,mapped,,"Kanakagagiri Panchayat, Kakkapalayam, Sankari Main Road",637504,false,,,https://www.openstreetmap.org/node/7262919437
+Salem,C.K.R. Hospital,general_hospital,false,mapped,,"#56, A/1, Rajaji Road",636007,false,,,https://www.openstreetmap.org/node/6935272553
+Salem,C.M. Hospital,general_hospital,false,mapped,,"Kasakaranur, Salem",636005,false,,,https://www.openstreetmap.org/node/7840837231
+Salem,Chellam Hospital,general_hospital,false,mapped,,"3C Vijaya Raghavachariyar Road, Off.Gandhi Road",636007,false,,,https://www.openstreetmap.org/node/6914880533
+Salem,Chinnakavur Hospital,general_hospital,false,mapped,,Salem,636406,false,,,https://www.openstreetmap.org/node/7842133861
+Salem,Chinnanur Primary Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10750043496
+Salem,Ck Hospital,general_hospital,false,mapped,,Sankari,637301,false,,,https://www.openstreetmap.org/node/7842281668
+Salem,Corporation Maternity Hospital,general_hospital,false,mapped,,Salem,636001,false,,,https://www.openstreetmap.org/node/7840770147
+Salem,D.V. Hospital,general_hospital,false,mapped,,"Bus Stop, Mettur Main Rd, Near Union Office, Kolathur",636303,false,,,https://www.openstreetmap.org/node/6937429060
+Salem,Deepam Hospital,general_hospital,false,mapped,,"2/1 Ganapathy Nagar, Cuddalore Main Road, Vazhapadi",636115,false,,,https://www.openstreetmap.org/node/7262945648
+Salem,Deepam Speciality Hospital,general_hospital,false,mapped,,"Seelanaickenpatti, Salem",636201,false,,,https://www.openstreetmap.org/node/7840837252
+Salem,Devaki Hospital,general_hospital,false,mapped,,Vazhapadi,636115,false,,,https://www.openstreetmap.org/node/7840647225
+Salem,Devi Hospital,general_hospital,false,mapped,,"136/76, New Fairlands",636016,false,,,https://www.openstreetmap.org/node/6937307978
+Salem,Dhanalakshmi Hospital,general_hospital,false,mapped,,"Papparapatti, Salem",637501,false,,,https://www.openstreetmap.org/node/7840837259
+Salem,Dharan Hospital,general_hospital,false,mapped,,"#14, Seelanakkanpatty Bye-Pass",636201,false,,,https://www.openstreetmap.org/node/6933126167
+Salem,Dhiviya Siddha Hospital,general_hospital,false,mapped,,Kannamoochi,636303,false,,,https://www.openstreetmap.org/node/7842133869
+Salem,"Dr Agarwal Vasns Eye Hospital, Salem",general_hospital,false,mapped,,"F-22, Raman Road, Avk Nagar, Opp:New Bus Stand",636004,false,,,https://www.openstreetmap.org/node/6936346133
+Salem,Dr P Ramalingam Hospital,general_hospital,false,mapped,,"Attayampatty, Salem, S. Papparapatti",636308,false,,,https://www.openstreetmap.org/node/7262919471
+Salem,Dr Sudhakar Ent Care Centre,general_hospital,false,mapped,,"Near Kalaingnar Maaligai, Opp: New Bus Stand",636004,false,,,https://www.openstreetmap.org/node/6936359687
+Salem,Dr. Agarwal Vasans Eye Hospital,general_hospital,false,mapped,,Salem,636016,false,,,https://www.openstreetmap.org/node/7840770075
+Salem,Dr. Jaganathan Hospital,general_hospital,false,mapped,,"VN Palayam, Sankari",637301,false,,,https://www.openstreetmap.org/node/7842281652
+Salem,Dr. Kanaks Skin Hair & Cosmetology Clinic,general_hospital,false,mapped,,"Swarnapuri, Salem",636004,false,opd_clinic,,https://www.openstreetmap.org/node/7840770085
+Salem,Dr. Latha's Hospital,general_hospital,false,mapped,,Salem,636001,false,,,https://www.openstreetmap.org/node/7840770067
+Salem,Dr. Malathi Anbalaya Hospital,general_hospital,false,mapped,,"Ponnammapet, Salem",636003,false,,,https://www.openstreetmap.org/node/7840837224
+Salem,Dr. Nagaraj Hospital,general_hospital,false,mapped,,"Anna Nagar, Omalur",636455,false,,,https://www.openstreetmap.org/node/7840837206
+Salem,Dr. Nalini Sridhar Hospital,general_hospital,false,mapped,,"68/20-A, Salai Road, Salem",636001,false,,,https://www.openstreetmap.org/node/7262945649
+Salem,Dr. O.S. Subramanium Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281683
+Salem,Dr. P. Sundarrajan Neuro Hospital,general_hospital,false,mapped,,"Chinna Pudur, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770076
+Salem,Dr. Pandiyarajan Hospital,general_hospital,false,mapped,,Tharamangalam,636502,false,,,https://www.openstreetmap.org/node/7840837230
+Salem,Dr. Prabhusankar Hospital,general_hospital,false,mapped,,Thalaivasal,636112,false,,,https://www.openstreetmap.org/node/7840647192
+Salem,Dr. Ramu Life Care Hospital,general_hospital,false,mapped,,"Agraharam, Thammampatti",636113,false,,,https://www.openstreetmap.org/node/7840647191
+Salem,Dr. Ramu Life Care Hospital,general_hospital,false,mapped,,Salem,636001,false,,,https://www.openstreetmap.org/node/7840770070
+Salem,Dr. S. Rajendran Children Hospital,general_hospital,false,mapped,,Salem,636004,false,opd_clinic,,https://www.openstreetmap.org/node/7840770107
+Salem,Dr. Sasi Eye Care,general_hospital,false,mapped,,"Swarnapuri, Salem",636016,false,,,https://www.openstreetmap.org/node/7840770153
+Salem,Dr. Sengodan Hospital,general_hospital,false,mapped,,Tharamangalam,636502,false,,,https://www.openstreetmap.org/node/7840837250
+Salem,Dr. Sithan Hospital,general_hospital,false,mapped,,"Papparapatti, Salem",637501,false,,,https://www.openstreetmap.org/node/7840837244
+Salem,Dr. Soodamani Hospital,general_hospital,false,mapped,,"F-92,Greenways Road,Fairland",636016,false,,,https://www.openstreetmap.org/node/6928899359
+Salem,Dr.Jairaman Homeopathy Hospital,general_hospital,false,mapped,,"Dadagapatti, Salem",636006,false,,,https://www.openstreetmap.org/node/7840837238
+Salem,Dr.Thiru Neuro Multi Speciality,general_hospital,false,mapped,,"Kamarajar Nagar Colony, Ammapet, Salem",636014,false,,,https://www.openstreetmap.org/node/7262945645
+Salem,"ESI Hospital, Salem",general_hospital,false,mapped,,"Salem, Steel Plant Road, Near District Dairy, Thalavaipatti",636302,false,,,https://www.openstreetmap.org/node/7262945630
+Salem,Eka Hospital,general_hospital,false,mapped,,Salem,636016,false,,,https://www.openstreetmap.org/node/7840770108
+Salem,Fairlands Eye Cure,general_hospital,false,mapped,,Salem,636016,false,,,https://www.openstreetmap.org/node/7840770072
+Salem,G.V.K. Hospital,general_hospital,false,mapped,,"No.6, Sivanar Street - 1 , Gugai",636006,false,,,https://www.openstreetmap.org/node/7181635497
+Salem,GJB Hospital,general_hospital,false,mapped,,Kadayampatty,636351,false,,,https://www.openstreetmap.org/node/7840837197
+Salem,GV Jayam Hospital,general_hospital,false,mapped,,Salem,636003,false,,,https://www.openstreetmap.org/node/7840837200
+Salem,Geeth Ragunath Hospital,general_hospital,false,mapped,,"No2, Gandhi Nagar Attur",636102,false,,,https://www.openstreetmap.org/node/6936677065
+Salem,Gl Hospital,general_hospital,false,mapped,,"26, Kalaimagal Street, Swarnapuri",636004,false,,,https://www.openstreetmap.org/node/6928277851
+Salem,Global Medical Center & Hospital,general_hospital,false,mapped,,"10-35, P.G.Nagar, Jagir Amma Palayam",636302,false,,,https://www.openstreetmap.org/node/6926069002
+Salem,Global Medical Centre Jagirammapalayam,general_hospital,false,mapped,,"Anna Nagar, Jagir Ammapalayam, Mallamooppampatti",636302,false,,,https://www.openstreetmap.org/node/7262945638
+Salem,Gokulam Hospital,general_hospital,false,mapped,,"Pungavadi Puthur, Salem",636102,false,,,https://www.openstreetmap.org/node/7840647205
+Salem,Gopi Memorial Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4306892896
+Salem,Goverment Hospital,general_hospital,false,mapped,,"Tirupattur Road, Salem",636122,false,,,https://www.openstreetmap.org/node/7265222598
+Salem,Government Hospital,general_hospital,false,mapped,,Sadasivapuram,636121,false,,,https://www.openstreetmap.org/node/7840647151
+Salem,Government Hospital,general_hospital,false,mapped,,Arasankadai,636602,false,,,https://www.openstreetmap.org/node/7840837236
+Salem,Government Hospital,general_hospital,false,mapped,,"2/43-Prp Complex, Pusuchatram",637018,false,,,https://www.openstreetmap.org/node/7210861817
+Salem,Government Hospital,general_hospital,false,mapped,,Malliakkarai,636107,false,,,https://www.openstreetmap.org/node/7840647146
+Salem,Government Hospital,general_hospital,false,mapped,,"Veeragoundanur, Ethapur",636117,false,,,https://www.openstreetmap.org/node/7840647152
+Salem,Government Hospital,general_hospital,false,mapped,,"Pungavadi Puthur, Attur",636102,false,,,https://www.openstreetmap.org/node/7840647161
+Salem,Government Hospital,general_hospital,false,mapped,,,636107,false,,,https://www.openstreetmap.org/node/7840647173
+Salem,Government Hospital,general_hospital,false,mapped,,Salem,636105,false,,,https://www.openstreetmap.org/node/7840647180
+Salem,Government Hospital,general_hospital,false,mapped,,Ammampalayam,636141,false,,,https://www.openstreetmap.org/node/7840647206
+Salem,Government Hospital,general_hospital,false,mapped,,Pachamalai,636110,false,,,https://www.openstreetmap.org/node/7840647212
+Salem,Government Hospital,general_hospital,false,mapped,,,636110,false,,,https://www.openstreetmap.org/node/7840647226
+Salem,Government Hospital,general_hospital,false,mapped,,Salem,636455,false,,,https://www.openstreetmap.org/node/7840837208
+Salem,Government Hospital,general_hospital,false,mapped,,Elampillai,637502,false,,,https://www.openstreetmap.org/node/7840837246
+Salem,Government Hospital,general_hospital,false,mapped,,Nangavalli,636454,false,,,https://www.openstreetmap.org/node/7842133870
+Salem,Government Hospital,general_hospital,false,mapped,,"Periyasoragai, Salem",636502,false,,,https://www.openstreetmap.org/node/7842133875
+Salem,Government Hospital,general_hospital,false,mapped,,Pakkanadu,636501,false,,,https://www.openstreetmap.org/node/7842133883
+Salem,Government Hospital,general_hospital,false,mapped,,,637104,false,,,https://www.openstreetmap.org/node/7842281641
+Salem,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1573966869
+Salem,Government Hospital Attur,general_hospital,false,mapped,,"Attur, Kamarajar Road",636102,false,,,https://www.openstreetmap.org/node/7262919363
+Salem,"Government Hospital For Pregnancy, Ammapet",general_hospital,false,mapped,,"Near Ammapet Co Operative Bank, Ammapet-Kumaragiri Road, Ammapet",636003,false,,,https://www.openstreetmap.org/node/7262945641
+Salem,Government Hospital K.N.Pudur,general_hospital,false,mapped,,"Govt Phc K N Pudur, K.N.Pudur, Bommidi Main Road",636354,false,,,https://www.openstreetmap.org/node/7262595368
+Salem,Government Hospital Vadugai,general_hospital,false,mapped,,"G.P.H.C,Vadugapatti, Near Government High School, Vadugapatti Main Road Street",637301,false,,,https://www.openstreetmap.org/node/7262800522
+Salem,"Government Hospital, Dadapuram",general_hospital,false,mapped,,Avaniperur East,637105,false,,,https://www.openstreetmap.org/node/7262919434
+Salem,"Government Hospital, Edapadi",general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/way/823992701
+Salem,"Government Hospital, Gangavalli",general_hospital,false,mapped,,"9/458A, Attur Rd, Gangavalli",636105,false,,,https://www.openstreetmap.org/node/7262919413
+Salem,"Government Hospital, Hasthampatti",general_hospital,false,mapped,,"Kumarasamypatty, Cherry Road",636007,false,,,https://www.openstreetmap.org/node/7262945617
+Salem,"Government Hospital, Jalakandapuram",general_hospital,false,mapped,,"Near Kvb Bank, Tharamangalam Main Road, Jalakandapuram",636501,false,,,https://www.openstreetmap.org/node/7265222580
+Salem,"Government Hospital, K.R.Thoppur",general_hospital,false,mapped,,"Near Kavadi Aranganathar Kovil, Konagapadi, Konagapadi Street",636502,false,,,https://www.openstreetmap.org/node/7262945629
+Salem,"Government Hospital, Karumandurai",general_hospital,false,mapped,,Chinnakalrayan Hills Therkkunadu,636138,false,,,https://www.openstreetmap.org/node/7262595440
+Salem,"Government Hospital, Kothampadi",general_hospital,false,mapped,,Kothampadi,636109,false,,,https://www.openstreetmap.org/node/7262919357
+Salem,"Government Hospital, Panamarathupatti",general_hospital,false,mapped,,"Near Government School, Panamarathupatti, Salem Main Road",636201,false,,,https://www.openstreetmap.org/node/7262919457
+Salem,"Government Hospital, Semmandapatty",general_hospital,false,mapped,,Semmandapatti,636309,false,,,https://www.openstreetmap.org/node/7262949145
+Salem,"Government Hospital, Tharamangalam",general_hospital,false,mapped,,"Near Government Hr. Sec. School, Tharamangalam, Jalagandapuram Main Road",636502,false,,,https://www.openstreetmap.org/node/7262945621
+Salem,"Government Hospital, Valapady",general_hospital,false,mapped,,"Near Police Station, Valapady, Salem to Attur Main Road",636115,false,,,https://www.openstreetmap.org/node/7262919374
+Salem,"Government hospital,Belur",general_hospital,false,mapped,,"Old Bus Stand Near, Belur, Yethapur Main Road",636104,false,,,https://www.openstreetmap.org/node/7265222567
+Salem,Govt hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1974110126
+Salem,Grace Hospital,general_hospital,false,mapped,,,636601,false,,,https://www.openstreetmap.org/node/7840837205
+Salem,Guru Women And Children Hospital,general_hospital,false,mapped,,"First Agraharam, Salem",636001,false,,,https://www.openstreetmap.org/node/7262919356
+Salem,JP Nature Cure Hospital Siddha and Naturopathy,general_hospital,false,mapped,,Jalakandapuram,636501,false,,,https://www.openstreetmap.org/node/7842133820
+Salem,JV Children's Clinic,general_hospital,false,mapped,,Mettur,636401,false,opd_clinic,,https://www.openstreetmap.org/node/7842133822
+Salem,Jaaidev Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7169887393
+Salem,Janani Medical Centre Hospital,general_hospital,false,mapped,,"Suramangalam, Salem",636030,false,,,https://www.openstreetmap.org/node/7840837196
+Salem,Janani Sree Eye Hospital,general_hospital,false,mapped,,"MGR Nagar, Gugai, Salem",636006,false,,,https://www.openstreetmap.org/node/7840770128
+Salem,K.N. Nataraj Hospital,general_hospital,false,mapped,,"193/127, 2nd Agraharam, Salem",636001,false,,,https://www.openstreetmap.org/node/7262945615
+Salem,KRS Hospital and Diabetic Centre,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281686
+Salem,KS Siddha & Varma Hospital,general_hospital,false,mapped,,Anna Nagar,636009,false,,,https://www.openstreetmap.org/node/7840770080
+Salem,KS Siddha Hospital,general_hospital,false,mapped,,Salem,636007,false,,,https://www.openstreetmap.org/node/7840770104
+Salem,KSB Speciality Hospital,general_hospital,false,mapped,,Salem,636001,false,,,https://www.openstreetmap.org/node/7840770142
+Salem,Kallampalayam Government Hospital,general_hospital,false,mapped,,,637303,false,,,https://www.openstreetmap.org/node/7842281678
+Salem,Kalyani Memorial Hospital,general_hospital,false,mapped,,Attur,636102,false,,,https://www.openstreetmap.org/node/7840647174
+Salem,Kamala Hospital,general_hospital,false,mapped,,Kadayampatti,636351,false,,,https://www.openstreetmap.org/node/7840837226
+Salem,Kannan Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281654
+Salem,Kathir Eye Hospital,general_hospital,false,mapped,,Sankari,637301,false,,,https://www.openstreetmap.org/node/7842281666
+Salem,Kathir Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1522268832
+Salem,Kattabomma Hospital,general_hospital,false,mapped,,"Veerapandiar Nagar, Meyyanur, Salem",636005,false,,,https://www.openstreetmap.org/node/7840770090
+Salem,Kavery Hospital,general_hospital,false,mapped,,Gangavalli,636105,false,,,https://www.openstreetmap.org/node/7840647219
+Salem,Kavin Eniyan Hospital,general_hospital,false,mapped,,"Alagapuram Periyaputhur, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770100
+Salem,Kerrison Memorial Hospital,general_hospital,false,mapped,,"1/236,Bretts Road",636007,false,,,https://www.openstreetmap.org/node/6936447984
+Salem,Kiran Diabetic Hospital,general_hospital,false,mapped,,Gorimedu,636008,false,,,https://www.openstreetmap.org/node/7840837218
+Salem,"Kiruba Hospital, Salem",general_hospital,false,mapped,,"5, Rajaji Road",636007,false,,,https://www.openstreetmap.org/node/4305484395
+Salem,Konlampatty Enocall Hospital,general_hospital,false,mapped,,"Parvathipuram, Indian Bank Colony, Arisipalayam, Salem",636009,false,,,https://www.openstreetmap.org/node/7840770093
+Salem,Krishna Fertility and Laparoscopy Hospital,general_hospital,false,mapped,,"Parvathipuram, Peramanur, Salem",636009,false,,,https://www.openstreetmap.org/node/7840770066
+Salem,Krishna Hospital,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/4516539598
+Salem,Krishna Speciality Hospital,general_hospital,false,mapped,,Salem,636016,false,,,https://www.openstreetmap.org/node/7840770150
+Salem,"Kurinji Hospital, Salem",general_hospital,false,mapped,,Teejay Hospital Road 5 Roads,636016,false,,,https://www.openstreetmap.org/node/6933523233
+Salem,L.R. Hospital,general_hospital,false,mapped,,",Deevattipatti",636351,false,opd_clinic,,https://www.openstreetmap.org/node/6933607245
+Salem,Lakshitha Hospital,general_hospital,false,mapped,,"VOC Nagar, Attur",636141,false,,,https://www.openstreetmap.org/node/7840647169
+Salem,Lakshmi Hospital,general_hospital,false,mapped,,Sankari,637301,false,,,https://www.openstreetmap.org/node/7262800450
+Salem,Lakshmi Hospital,general_hospital,false,mapped,,"Ammapet, Salem",636003,false,,,https://www.openstreetmap.org/node/7840837211
+Salem,"Lakshmi Hospital, Salem",general_hospital,false,mapped,,"#84, Trichy Main Road,Sanjeevarayanpet",636006,false,,,https://www.openstreetmap.org/node/6934880425
+Salem,Lavanya Hospital,general_hospital,false,mapped,,"Ram Nagar, Meyyanur, Salem",636005,false,,,https://www.openstreetmap.org/node/7840770136
+Salem,Life Care Hospital,general_hospital,false,mapped,,"Sendarapatti, Gugai, Salem",636006,false,,,https://www.openstreetmap.org/node/7840770111
+Salem,London Ortho Speciality Hospital,general_hospital,false,mapped,,"Anna Park , Omalur Main, Road",636009,false,,,https://www.openstreetmap.org/node/6934271135
+Salem,"Lotus Eye Care Hospital, Salem",general_hospital,false,mapped,,"# 5212 , Peramanur East, ,Behind Mithila Hotel",636007,false,,,https://www.openstreetmap.org/node/6934271121
+Salem,M G Diabetes Speciality and Research Centre,general_hospital,false,mapped,,"255 A Advaith Ashram Road, Fairlands",636004,false,,,https://www.openstreetmap.org/node/6934271116
+Salem,M. Thathanur Primary Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11338259914
+Salem,M.J. Hospital,general_hospital,false,mapped,,"365-A, Suramangalm Main Road, Tiruvagoundanur",636005,false,,,https://www.openstreetmap.org/node/7262945620
+Salem,MVS Hospital,general_hospital,false,mapped,,"Attur, Gandhi Nagar",636102,false,,,https://www.openstreetmap.org/node/6934271037
+Salem,Mahadevas Ayurvedic Hospital,general_hospital,false,mapped,,"Chinna Pudur, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770078
+Salem,Malar Hospital,general_hospital,false,mapped,,Vazhapadi,636115,false,,,https://www.openstreetmap.org/node/7840647222
+Salem,Malar Hospital,general_hospital,false,mapped,,Chinnakolapatti,636008,false,,,https://www.openstreetmap.org/node/7840837245
+Salem,Malar Maternity Hospital & Arul Eye Care,general_hospital,false,mapped,,"Hasthampatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770073
+Salem,Malligai Nursing Home,general_hospital,false,mapped,,Attayampatti,637501,false,opd_clinic,,https://www.openstreetmap.org/node/7840837217
+Salem,Manima Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8170165710
+Salem,Manipal Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4416232390
+Salem,Manipal Hospital,general_hospital,false,mapped,,"Salem Bangalore Highway, Salem, Dalmia Board",636012,false,,,https://www.openstreetmap.org/node/7265222587
+Salem,Meenachi Hospital,general_hospital,false,mapped,,Siruvachur,636112,false,,,https://www.openstreetmap.org/node/7840647184
+Salem,Mettur Govt Hospital,general_hospital,false,mapped,,"W Main Rd, METTUR",636401,false,,,https://www.openstreetmap.org/node/7262595421
+Salem,Mugamadhu Absal Hospital,general_hospital,false,mapped,,Gangavalli,636105,false,,,https://www.openstreetmap.org/node/7840647196
+Salem,Mugil Hospital,general_hospital,false,mapped,,Mettur,636401,false,,,https://www.openstreetmap.org/node/7842133880
+Salem,Muthu Eyecare Hospital,general_hospital,false,mapped,,Idappadi,637105,false,opd_clinic,,https://www.openstreetmap.org/node/7842281635
+Salem,Mythili Hospital,general_hospital,false,mapped,,Attayampatti,637501,false,,,https://www.openstreetmap.org/node/7840837240
+Salem,N.S. Kumudham Hospital,general_hospital,false,mapped,,"Jothi Nagar, Attur, Dr. Varadha Rasalu Street",636102,false,,,https://www.openstreetmap.org/node/7262919368
+Salem,NS Hospital,general_hospital,false,mapped,,,636001,false,,,https://www.openstreetmap.org/node/7840770115
+Salem,Nalam Hospital,general_hospital,false,mapped,,"257/1, Thammannan Road, Rathinasamypuram, Salem",636009,false,,,https://www.openstreetmap.org/node/7262945612
+Salem,Nalam Hospital,general_hospital,false,mapped,,"Velanatham, Attayampatti",637501,false,,,https://www.openstreetmap.org/node/7840837202
+Salem,Nathan Super Speciality Hospital,general_hospital,false,mapped,,"Advaitha Ashram Road, OppositeNew Bus Stand, OppositeHoly Flower School",636004,false,,,https://www.openstreetmap.org/node/6934340617
+Salem,Neelambaal Hospital,general_hospital,false,mapped,,Salem,636001,false,,,https://www.openstreetmap.org/node/7840770119
+Salem,Neomed Hospital,general_hospital,false,mapped,,"127/1 Varalakshmi Tower, Gandhi Road",636007,false,,,https://www.openstreetmap.org/node/6934340633
+Salem,Neuro Foundation,general_hospital,false,mapped,,,636009,false,,,https://www.openstreetmap.org/node/7840770118
+Salem,Niharika Hospital,general_hospital,false,mapped,,"Vazhapppady Main Road, Salem",636115,false,,,https://www.openstreetmap.org/node/6934340670
+Salem,Nithish Ge And Multi Speciality Hospital,general_hospital,false,mapped,,"163-167,Arisipalayam Main Road,4 Roads",636007,false,,,https://www.openstreetmap.org/node/6928858576
+Salem,Nivetha Hospital,general_hospital,false,mapped,,Idappadi,637101,false,opd_clinic,,https://www.openstreetmap.org/node/7842281648
+Salem,Nursery Hospital,general_hospital,false,mapped,,Alathur,637303,false,,,https://www.openstreetmap.org/node/7842281673
+Salem,Obuli Hospital,general_hospital,false,mapped,,"Sankar Nagar, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770133
+Salem,Ohm Sakthi Hospital,general_hospital,false,mapped,,Veeraganur,636116,false,,,https://www.openstreetmap.org/node/7840647187
+Salem,Omalur Government Hospital,general_hospital,false,mapped,,"Near Omalur Police Station, Omalur, Kadaiveethi",636016,false,,,https://www.openstreetmap.org/node/7265222566
+Salem,Pachiappa Hospital,general_hospital,false,mapped,,"Poolampatti Road, Edappady",637101,false,,,https://www.openstreetmap.org/node/7262919412
+Salem,Panchayat Hospital,general_hospital,false,mapped,,Kandhasamypudhur,636107,false,,,https://www.openstreetmap.org/node/7840647185
+Salem,Pannerselvam Hospital,general_hospital,false,mapped,,Thalaivasal,636112,false,,,https://www.openstreetmap.org/node/7840647155
+Salem,Parusuraman Hospital,general_hospital,false,mapped,,Jalakandapuram,636501,false,,,https://www.openstreetmap.org/node/7842133827
+Salem,Pathanjali Ayurvedha Hospital,general_hospital,false,mapped,,,636004,false,,,https://www.openstreetmap.org/node/7840770144
+Salem,Ponnammapettai PHC,general_hospital,false,mapped,,"Ponnamapet Corporation School, Puthumariyamman Kovil Street",636003,false,,,https://www.openstreetmap.org/node/7262945628
+Salem,Pp Hospital,general_hospital,false,mapped,,"417, Trichy Main Road",636006,false,,,https://www.openstreetmap.org/node/6936709061
+Salem,Prabushankar Hospital,general_hospital,false,mapped,,Thalaivasal,636112,false,,,https://www.openstreetmap.org/node/7840647215
+Salem,Pramilagurunathan Hospital,general_hospital,false,mapped,,"Sewapet, Salem",636009,false,,,https://www.openstreetmap.org/node/7840770091
+Salem,Pranav Hospitals Pvt Ltd,general_hospital,false,mapped,,"108/38, Brindavan Road Opp New Bus Stand Near Ponnusamy Gounder Kalyan Mandapam",636004,false,,,https://www.openstreetmap.org/node/6934958833
+Salem,Prasath Hospital,general_hospital,false,mapped,,Mettur,636401,false,,,https://www.openstreetmap.org/node/7842133879
+Salem,Primary Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10750043497
+Salem,Priyam Speciality Hospital,general_hospital,false,mapped,,"Jarikondalampatti, Salem, Bangalore Bye Pass Road",636010,false,,,https://www.openstreetmap.org/node/7262919467
+Salem,Prn Critical Care Centre And Hospitals,general_hospital,false,mapped,,"82-B/2, Peramanoor Main Road",636007,false,,,https://www.openstreetmap.org/node/6914896270
+Salem,Providence Hospital,general_hospital,false,mapped,,,636601,false,,,https://www.openstreetmap.org/node/7840837225
+Salem,"R.K. Hospital, Salem",general_hospital,false,mapped,,Five Roads,636004,false,,,https://www.openstreetmap.org/node/6914896198
+Salem,RJR Hospital,general_hospital,false,mapped,,"Sona Nagar, Salem",636016,false,,,https://www.openstreetmap.org/node/7840770140
+Salem,RK Clinic,general_hospital,false,mapped,,"Udayarpalayam, Attur",636102,false,opd_clinic,,https://www.openstreetmap.org/node/7840647143
+Salem,RSP Siddha and Varma Hospital,general_hospital,false,mapped,,"Fairlands, Salem",636016,false,,,https://www.openstreetmap.org/node/7840770065
+Salem,Radhai Speciality Clinics,general_hospital,false,mapped,,"Hasthampatti, Salem",636007,false,opd_clinic,,https://www.openstreetmap.org/node/7840770102
+Salem,Rajaam Hospital,general_hospital,false,mapped,,"Karuppur, Salem, Vellalapatty Main Road",636012,false,,,https://www.openstreetmap.org/node/6935224410
+Salem,Rajamma Hospital,general_hospital,false,mapped,,,636403,false,,,https://www.openstreetmap.org/node/7842133849
+Salem,Rajammal Hospital,general_hospital,false,mapped,,"No-226/464, Tvk Road Ammapet",636003,false,,,https://www.openstreetmap.org/node/6934706904
+Salem,Rajeshwaran Hospital,general_hospital,false,mapped,,Jalakandapuram,636501,false,,,https://www.openstreetmap.org/node/7842133874
+Salem,Rajkumar Clinic,general_hospital,false,mapped,,Jalakandapuram,636501,false,opd_clinic,,https://www.openstreetmap.org/node/7842133835
+Salem,Ramalingam Hospital,general_hospital,false,mapped,,"Meyyanur, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770095
+Salem,Ramana Surgical Hospital,general_hospital,false,mapped,,"Hasthampatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770139
+Salem,Rasi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10188915792
+Salem,Revathi Hospital,general_hospital,false,mapped,,"Near Ramakrishna Park, Seerangapalayam, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770129
+Salem,Rishan Hospital,general_hospital,false,mapped,,Salem,636458,false,,,https://www.openstreetmap.org/node/7842133847
+Salem,Rishi Nethralaya,general_hospital,false,mapped,,"83,Cherry Road,Near GovernmentArts College, Kumarasamypatty",636007,false,,,https://www.openstreetmap.org/node/6931858186
+Salem,Rk Memorial Hospital,general_hospital,false,mapped,,"Ranipet, Attur",636102,false,,,https://www.openstreetmap.org/node/7840647144
+Salem,Rps Hospital,general_hospital,false,mapped,,"3/392 C, Trichy Main Road Seelanaickenpatty",636201,true,,,https://www.openstreetmap.org/node/4516488490
+Salem,S K S Hospital India Pvt Ltd,general_hospital,false,mapped,,"No. 23 Sks Hospital Road, Alagapuram",636004,false,,,https://www.openstreetmap.org/node/4305411590
+Salem,S Palaniandi Mudaliar Memorial Hospital,general_hospital,false,mapped,,"29, Cuddalore Main Road Ammapet",636003,false,,,https://www.openstreetmap.org/node/4305485194
+Salem,S S Medical Centre,general_hospital,false,mapped,,"14-1, Arthanari Nagar Opposite to New Bus Stand, Swarnapuri",636004,false,,,https://www.openstreetmap.org/node/7210948167
+Salem,S. P. Eye Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281647
+Salem,S.K.A Hospital,general_hospital,false,mapped,,"Chinnamettur, Mettur",636401,false,,,https://www.openstreetmap.org/node/7842133850
+Salem,S.P.S. Hospital,general_hospital,false,mapped,,Salem,636007,false,,,https://www.openstreetmap.org/node/7840770096
+Salem,SIMS Chellum Hospital,general_hospital,false,mapped,,"31/3C, Vijayaragavachariyar Road Off.Gandhi Road",636007,false,,,https://www.openstreetmap.org/node/7262945653
+Salem,SKM Hospital,general_hospital,false,mapped,,"Chinnamanali, Salem",637101,false,,,https://www.openstreetmap.org/node/7842281644
+Salem,SNS Clinic,general_hospital,false,mapped,,Veerakkalpudur,636403,false,opd_clinic,,https://www.openstreetmap.org/node/7842133817
+Salem,SP Hospital,general_hospital,false,mapped,,O. Ramasamy Nagar,637301,false,,,https://www.openstreetmap.org/node/7842281687
+Salem,SR Hospital,general_hospital,false,mapped,,Elampillai,637502,false,,,https://www.openstreetmap.org/node/7840837220
+Salem,SS Clinic,general_hospital,false,mapped,,"Pungavadi Puthur, Attur",636102,false,opd_clinic,,https://www.openstreetmap.org/node/7840647195
+Salem,SSS Hospital,general_hospital,false,mapped,,Vanavasi,636457,false,,,https://www.openstreetmap.org/node/7842133818
+Salem,Sakthi Sivam Hospital,general_hospital,false,mapped,,"Pungavadiputhur, Gandhi Nagar",636102,false,,,https://www.openstreetmap.org/node/7840647203
+Salem,Salem Camp GH,general_hospital,true,mapped,,"Salem Camp, Mettur",636456,false,,,https://www.openstreetmap.org/node/10750043500
+Salem,Salem Gopi Hospitals,general_hospital,false,mapped,,"23 B, Ramakrishna Road",636007,false,,,https://www.openstreetmap.org/node/6936245992
+Salem,Salem Medical Centre,general_hospital,false,mapped,,"Kannankurichi Main Road, Salem",636007,false,,,https://www.openstreetmap.org/node/7262945640
+Salem,Sankari Hospital,general_hospital,false,mapped,,Sankari,637301,false,,,https://www.openstreetmap.org/node/7842281642
+Salem,"Saraswathi Hospital, Valapady",general_hospital,false,mapped,,Vazhapadi,636115,false,,,https://www.openstreetmap.org/node/7840647213
+Salem,Saravana E.N.T Hospital,general_hospital,false,mapped,,"Arthanari Nagar, Swarnapuri, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770101
+Salem,Saravana Hospital,general_hospital,false,mapped,,Omalur,636455,false,,,https://www.openstreetmap.org/node/7840837195
+Salem,Saron Hospital,general_hospital,false,mapped,,Erumaipatti,637102,false,,,https://www.openstreetmap.org/node/7842281640
+Salem,Sathya Hospital,general_hospital,false,mapped,,,636401,false,,,https://www.openstreetmap.org/node/7842133840
+Salem,Satya Sai Ent Head and Neck Hospital,general_hospital,false,mapped,,"No-32, Narayanan Street Peramanur",636007,false,,,https://www.openstreetmap.org/node/6933727443
+Salem,Selvakumar Hospital,general_hospital,false,mapped,,Mecheri,636451,false,opd_clinic,,https://www.openstreetmap.org/node/7842133821
+Salem,Selvam Hospital,general_hospital,false,mapped,,Thalaivasal,636112,false,,,https://www.openstreetmap.org/node/7840647182
+Salem,Selvi Hospital,general_hospital,false,mapped,,"Salem, 2nd Agraharam",636001,false,,,https://www.openstreetmap.org/node/7262945633
+Salem,Senthil Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1974081508
+Salem,Shankar Nursing Home,general_hospital,false,mapped,,"15,Gandhi Road",636007,false,opd_clinic,,https://www.openstreetmap.org/node/6933999000
+Salem,Shanmuga Hospital and Salem Cancer Institute,general_hospital,false,mapped,,"24, Saradha College Road",636007,false,,,https://www.openstreetmap.org/node/6934685067
+Salem,Sharan Hospital,general_hospital,false,mapped,,Kombaikkadu,636601,false,,,https://www.openstreetmap.org/node/7840837232
+Salem,Sharon Cancer Center and General Hospital,general_hospital,false,mapped,,"Kannankurichi Post, Tanmag Road",636008,false,,,https://www.openstreetmap.org/node/7265222572
+Salem,Shree Varma Ayurveda Hospital,general_hospital,false,mapped,,"Sewapet, Salem",636002,false,,,https://www.openstreetmap.org/node/7840770120
+Salem,Shreetejo Ayurveda Clinic,general_hospital,false,mapped,,"Udayarpalayam, Thammampatti",636113,false,opd_clinic,,https://www.openstreetmap.org/node/7840647199
+Salem,Shreevarma Ayurveda & Siddha Hospital,general_hospital,false,mapped,,"Kallanguthur, Chinna Pudur, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770105
+Salem,Shri Ramana Poly Clinic,general_hospital,false,mapped,,"6,Agraharam St,Omalur.Salam",636455,false,,,https://www.openstreetmap.org/node/6001917598
+Salem,Shri Suraksha Speciality Medical Centre,general_hospital,false,mapped,,"Cherry Road, Salem",636001,false,,,https://www.openstreetmap.org/node/7262945644
+Salem,Siddha Hospital,general_hospital,false,mapped,,Arasiramani,637101,false,,,https://www.openstreetmap.org/node/7842281671
+Salem,Siddharth Maternity Centre,general_hospital,false,mapped,,"25/124-A, Mettur, Indira Nagar",636401,false,,,https://www.openstreetmap.org/node/6934064843
+Salem,Sisu Hospital Inida Ltd,general_hospital,false,mapped,,"Sisu Roundana,Kandampatty (P.O),Near Nh - 47",636005,false,,,https://www.openstreetmap.org/node/6934129082
+Salem,"Siva Hospital, Salem",general_hospital,false,mapped,,"No-448 & 449, Ammapet Tvk Road",636003,false,,,https://www.openstreetmap.org/node/6936709039
+Salem,Smp Medical Center and Hospital,general_hospital,false,mapped,,Navappatti,636452,false,,,https://www.openstreetmap.org/node/7842133871
+Salem,Southern Hospital,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/4517325191
+Salem,Sree Jayam Ortho and Multi Speciality Hospital,general_hospital,false,mapped,,"Nh-7 By Pass, Mallur, Dr. Kiruba Hospital Road",636203,false,,,https://www.openstreetmap.org/node/7262919395
+Salem,Sree Vasantham Hospital,general_hospital,false,mapped,,"52/1, Sankagiri, Main Road, Opposite D.S.P. Office",636006,false,,,https://www.openstreetmap.org/node/6915195849
+Salem,Sree Vasantham Hospital,general_hospital,false,mapped,,"Nainampatti, Attayampatti",637501,false,,,https://www.openstreetmap.org/node/7840837221
+Salem,Sri Advika Hospital,general_hospital,false,mapped,,"Idappadi, Salem",637101,false,,,https://www.openstreetmap.org/node/7842281661
+Salem,Sri Andavhar Nursing Home,general_hospital,false,mapped,,Attur,636102,false,,,https://www.openstreetmap.org/node/7840647147
+Salem,Sri Bala Hospital,general_hospital,false,mapped,,"No-8, Perumal, Gounder Street, Near Natraj Silk House, Valappady",636115,false,,,https://www.openstreetmap.org/node/6936684369
+Salem,Sri Balaji Hospital,general_hospital,false,mapped,,"Attur, Thedavur",636116,false,,,https://www.openstreetmap.org/node/7840647157
+Salem,Sri Dhanvantari Children Hospital,general_hospital,false,mapped,,Salem,636102,false,,,https://www.openstreetmap.org/node/7840647175
+Salem,Sri Gokulam Hospital Pvt Ltd,general_hospital,false,mapped,,"3-60, Meyyanur Road",636004,false,,,https://www.openstreetmap.org/node/6914764665
+Salem,Sri Gokulam Speciality Hospital,general_hospital,false,mapped,,"202, Bangalore Bypass Road",636004,false,,,https://www.openstreetmap.org/node/7210884237
+Salem,Sri Hari Hospital,general_hospital,false,mapped,,"Mettur Main Road, Omalur, Kurinji Nagar",636455,false,,,https://www.openstreetmap.org/node/7265222599
+Salem,Sri Ragavendhra Neuro Care Pvt. Ltd.,general_hospital,false,mapped,,"#4/1, Meyyanoor Road ,Three Roads",636009,false,,,https://www.openstreetmap.org/node/6914910280
+Salem,Sri Sankar Hospital,general_hospital,false,mapped,,Idappadi,637101,false,,,https://www.openstreetmap.org/node/7842281634
+Salem,Sri Sellappa Hospital,general_hospital,false,mapped,,"Salem, Rajappan Nagar",636007,false,,,https://www.openstreetmap.org/node/7262945651
+Salem,Sri Shankar Hospital,general_hospital,false,mapped,,Koneripatti,637107,false,,,https://www.openstreetmap.org/node/7842281638
+Salem,Sri Shanthi Hospital,general_hospital,false,mapped,,"Konganapuram, Salem",637106,false,,,https://www.openstreetmap.org/node/7842281689
+Salem,Sri Sugam Hospital,general_hospital,false,mapped,,"149-E, Main Bazaar Street, Omalur",636455,false,,,https://www.openstreetmap.org/node/6914937697
+Salem,Sri Udaya Hospital,general_hospital,false,mapped,,"Opposite Government Hospital , Valapadi",636115,false,,,https://www.openstreetmap.org/node/6934018891
+Salem,Sri Vaari Hospital,general_hospital,false,mapped,,"Fairlands, Salem",636016,false,,,https://www.openstreetmap.org/node/7840770141
+Salem,Sri Vaari Raja Sidha Hospital,general_hospital,false,mapped,,"Angammal Colony, Salem",636009,false,,,https://www.openstreetmap.org/node/7840770143
+Salem,Sri Vellaiyan Hospital,general_hospital,false,mapped,,Salem,637301,false,,,https://www.openstreetmap.org/node/7842281662
+Salem,Sri Venkatesh Eye Care,general_hospital,false,mapped,,"55 B/1, Gandhi Salai, Rasipuram",637408,false,,,https://www.openstreetmap.org/node/11506083553
+Salem,Srilakshmi Hospital,general_hospital,false,mapped,,Nangavalli,636454,false,,,https://www.openstreetmap.org/node/7842133876
+Salem,St. Joseph Hospital,general_hospital,false,mapped,,Attur,636102,false,,,https://www.openstreetmap.org/node/7840647190
+Salem,St. Joseph's Speciality Hospital,general_hospital,false,mapped,,"NH44, Omalur",636455,false,,,https://www.openstreetmap.org/node/6928727079
+Salem,"St.Marys Hospital, Salem",general_hospital,false,mapped,,Arisipalayam,636009,false,,,https://www.openstreetmap.org/node/4305436890
+Salem,Subam Hospital,general_hospital,false,mapped,,"Mottur, Elampillai",637502,false,,,https://www.openstreetmap.org/node/7840837237
+Salem,Sudha Hospital,general_hospital,false,mapped,,"Fairlands, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770106
+Salem,Sudha Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10188898650
+Salem,Sugumar Hospital,general_hospital,false,mapped,,Omalur,636455,false,,,https://www.openstreetmap.org/node/7840837229
+Salem,Sukumar Hospital,general_hospital,false,mapped,,"Arisipalayam, Salem",636009,false,,,https://www.openstreetmap.org/node/7840770127
+Salem,Sundaram Multi Speciality Hospital,general_hospital,false,mapped,,"North Udayarpalayam, Attur, Sadagopan Stree",636102,false,,,https://www.openstreetmap.org/node/7262919385
+Salem,Sureka Hospital,general_hospital,false,mapped,,"Hasthampatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770121
+Salem,Surya Sugalaya Hospital,general_hospital,false,mapped,,"Gandhi Road, Hasthampatti, Salem",636007,false,,,https://www.openstreetmap.org/node/7840770103
+Salem,Surya Sugalaya hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6961359222
+Salem,Thai Hospital,general_hospital,false,mapped,,Thammampatti,636113,false,,,https://www.openstreetmap.org/node/7840647178
+Salem,Thamilchelvi Hospital,general_hospital,false,mapped,,"I Agraharam, Salem",636001,false,,,https://www.openstreetmap.org/node/7840770068
+Salem,Thangavelu Hospital,general_hospital,false,mapped,,Kunjandiyur,636403,false,,,https://www.openstreetmap.org/node/7842133828
+Salem,Tharamangalam,general_hospital,false,mapped,,"MGR Colony, Tharamangalam",636502,false,,,https://www.openstreetmap.org/node/7840837257
+Salem,Thayammal Hospitals,general_hospital,false,mapped,,"Sandaipet, Kondalampatti, Salem",636010,false,,,https://www.openstreetmap.org/node/6930080460
+Salem,Thiagu Memorial Hospital,general_hospital,false,mapped,,Kolathur,636303,false,,,https://www.openstreetmap.org/node/7842133838
+Salem,Thilagam Hospital,general_hospital,false,mapped,,"Sankagiri, Salem",637301,false,opd_clinic,,https://www.openstreetmap.org/node/7842281643
+Salem,Thiyagaraja Hospital,general_hospital,false,mapped,,Veerakkalpudur,636403,false,,,https://www.openstreetmap.org/node/7842133839
+Salem,"Tholasampatti, Government Hospital",general_hospital,false,mapped,,"Near Panchayat Board Office, Tholasampatty",636503,false,,,https://www.openstreetmap.org/node/7265222592
+Salem,Tms Eye Hospital,general_hospital,false,mapped,,"51, Lrn Colony Sarada College Road",636007,false,,,https://www.openstreetmap.org/node/6935249004
+Salem,Udhayam Hospital,general_hospital,false,mapped,,"Seelanaickenpatti, Salem",636006,false,,,https://www.openstreetmap.org/node/7840837265
+Salem,Uma Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4526751190
+Salem,Universal Cancer Hospital,general_hospital,false,mapped,,"Kondalampatti, Salem",636010,false,,,https://www.openstreetmap.org/node/7840837204
+Salem,Universal Hospital,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/4534034391
+Salem,Valaisayur PHC,general_hospital,false,mapped,,"Valasayur, Arikadu Via",636122,false,,,https://www.openstreetmap.org/node/7265222600
+Salem,Vanitha Hospital,general_hospital,false,mapped,,"3/231, Kondalampatti, Salem, Sankari Main Road",636010,false,,,https://www.openstreetmap.org/node/7262919406
+Salem,Vaniyambadi Unani Hospital,general_hospital,false,mapped,,"Narayana Nagar, Salem",636001,false,,,https://www.openstreetmap.org/node/7840770110
+Salem,"Vasan Eye Care Hospital, Gugai",general_hospital,false,mapped,,"564, Trichy Main Road, Gugai",636006,false,,,https://www.openstreetmap.org/node/6934018854
+Salem,"Vasan Eye Care Hospital, Salem",general_hospital,false,mapped,,"F 22 Raman Road , Avk Nagar Opp New Bustand",636004,false,,,https://www.openstreetmap.org/node/4305484390
+Salem,"Vasantha Hospital, Koneripatti",general_hospital,false,mapped,,Siluvampalayam,637107,false,,,https://www.openstreetmap.org/node/7842281677
+Salem,Vasu Speciality Hospital,general_hospital,false,mapped,,Mecheri,636453,false,,,https://www.openstreetmap.org/node/7842133859
+Salem,Veda Maruthuvamanai Hospital,general_hospital,false,mapped,,"98-100, Jalakandapuram Main Road Tharamangalam",636502,false,,,https://www.openstreetmap.org/node/6934231469
+Salem,Vembadithalam Government General Hospital,general_hospital,false,mapped,,"Kakkapalayam, Vembadithalam, Sankari Main Road",637504,false,,,https://www.openstreetmap.org/node/7262919405
+Salem,Venkatesh Hospital and Urology Centre,general_hospital,false,mapped,,"Narasothipatti, Salem",636004,false,,,https://www.openstreetmap.org/node/7840770069
+Salem,"Vidya Hospital, Salem",general_hospital,false,mapped,,"103 - C, Tamil Sangam Road Shankar Nagar",636007,false,,,https://www.openstreetmap.org/node/6928469157
+Salem,"Vijaya Hospital, Salem",general_hospital,false,mapped,,"63, Rajaji Road",636007,false,,,https://www.openstreetmap.org/node/6914880516
+Salem,Vijaya hospital,general_hospital,false,mapped,,"Ramakrishna Road, Salem, Rajaji Road",636007,false,,,https://www.openstreetmap.org/node/4302953997
+Salem,Village Welfare Hospital,general_hospital,false,mapped,,"Nangavalli, Salem",636454,false,,,https://www.openstreetmap.org/node/7842133825
+Salem,Vinayaga hospital  seeragapadi,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5238962721
+Salem,Vinayaka Child Hospital,general_hospital,false,mapped,,Omalur,636455,false,,,https://www.openstreetmap.org/node/7840837198
+Salem,Vinayaka Mission's Homeopathic Medical College & Hospital,general_hospital,false,mapped,,Chinnasiragapadi,636308,false,,,https://www.openstreetmap.org/node/7840837264
+Salem,Vinayaka Misson Hospital,general_hospital,false,mapped,,"Nh 47 Sankari Main Road,Veerapandi P.O",636308,false,,,https://www.openstreetmap.org/node/6933840828
+Salem,Vinayaka mission Kirubananadah variyar medical college hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4774253423
+Salem,Vinola Hospital,general_hospital,false,mapped,,"Udayarpalayam, Thammampatti",636113,false,,,https://www.openstreetmap.org/node/7840647202
+Salem,"Yercaud, Government Hospital",general_hospital,false,mapped,,"Near Taluk Office, Yercaud",636601,false,,,https://www.openstreetmap.org/node/7262949146
+Salem,dr.thangavel dch hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7161554514
+Salem,surya hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7161554517
+Salem,vims,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/242954798
+Salem,மருத்துவமனை நிலம்,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/4516495091

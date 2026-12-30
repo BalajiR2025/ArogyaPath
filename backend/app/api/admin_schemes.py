@@ -1,6 +1,7 @@
 """Admin endpoints for uploading official scheme documents and rebuilding FAISS index."""
 
 from datetime import datetime, timezone
+import json
 from pathlib import Path
 import re
 
@@ -13,6 +14,7 @@ from app.core.audit import AuditRepository
 from app.core.config import Settings
 from app.core.database import get_db
 from app.core.security import Principal, Role, require_roles
+from app.models.auth import AuditLog
 from app.models.scheme import Scheme, SchemeChunk
 from app.schemes.embeddings import EmbeddingBackend, get_sentence_transformer_backend
 from app.schemes.indexer import (
@@ -163,3 +165,43 @@ async def upload_scheme_document(
         last_verified=verified_dt,
         chunk_count=int(doc_chunks),
     )
+
+
+@router.get("/refused-questions")
+def list_refused_scheme_questions(
+    limit: int = 100,
+    _principal: Principal = Depends(require_roles(Role.ADMIN, Role.CLINICIAN)),
+    db: Session = Depends(get_db),
+) -> list[dict[str, object]]:
+    """List anonymised refused scheme questions so admins can expand the corpus."""
+    rows = (
+        db.execute(
+            select(AuditLog)
+            .where(AuditLog.action == "schemes.question_asked")
+            .order_by(AuditLog.created_at.desc())
+            .limit(max(1, min(limit * 3, 500)))
+        )
+        .scalars()
+        .all()
+    )
+    out: list[dict[str, object]] = []
+    for row in rows:
+        try:
+            payload = json.loads(row.payload_json) if isinstance(row.payload_json, str) else (row.payload_json or {})
+        except Exception:
+            payload = {}
+        if not payload.get("refused"):
+            continue
+        out.append(
+            {
+                "id": str(row.id),
+                "question": payload.get("question_redacted") or "(redacted)",
+                "language": payload.get("language", "en"),
+                "scheme_code": payload.get("scheme_code"),
+                "best_similarity": payload.get("best_similarity", 0.0),
+                "timestamp": row.created_at.isoformat() if row.created_at else "",
+            }
+        )
+        if len(out) >= limit:
+            break
+    return out

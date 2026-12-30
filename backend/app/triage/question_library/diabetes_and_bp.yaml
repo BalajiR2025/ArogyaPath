@@ -1,0 +1,52 @@
+complaint_area: diabetes_and_bp
+questions:
+  - id: ql_dbp_unresponsive
+    text_en: "Is the person unconscious, very hard to wake, or unresponsive?"
+    text_ta: "நோயாளி சுயநினைவின்றி இருக்கிறாரா அல்லது எழுப்ப முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: unresponsive
+    informs_rules: [BRAIN_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_dbp_confusion
+    text_en: "Are they suddenly confused, sweating, shaky, or acting strangely?"
+    text_ta: "திடீரென்று குழப்பம், வியர்வை அல்லது நடுக்கம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: confusion_agitation
+    informs_rules: [BRAIN_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_dbp_chest_pain
+    text_en: "Do they have chest pain or tightness along with blood pressure or sugar symptoms?"
+    text_ta: "ரத்த அழுத்தம் அல்லது சர்க்கரை அறிகுறிகளுடன் நெஞ்சு வலி உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: chest_pain
+    informs_rules: [CHEST_001, CHEST_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_dbp_fainting
+    text_en: "Have they fainted or felt about to pass out?"
+    text_ta: "மயக்கம் ஏற்பட்டதா அல்லது மயங்கி விழும் நிலையில் உள்ளார்களா?"
+    answer_type: yes_no
+    ontology_feature: fainting_syncope
+    informs_rules: [CHEST_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_dbp_dizziness
+    text_en: "Are they feeling severe dizziness or spinning?"
+    text_ta: "கடுமையான தலைசுற்றல் உள்ளதா?"
+    answer_type: choice
+    ontology_feature: severe_dizziness
+    informs_rules: [CHEST_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 40
+    is_red_flag: false
+    review: needed

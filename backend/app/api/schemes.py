@@ -12,11 +12,15 @@ from app.core.config import Settings
 from app.core.database import get_db
 from app.core.security import bearer_scheme, decode_access_token
 from app.llm.base import LLMProvider
+from app.llm.redaction import redact_pii
 from app.schemes.card import generate_scheme_card_pdf
 from app.schemes.eligibility import (
     HouseholdProfile,
+    SchemeAudience,
     SchemeRuleSpec,
+    SchemeSector,
     evaluate_all_schemes,
+    load_private_schemes,
     load_scheme_rules,
 )
 from app.schemes.embeddings import (
@@ -27,7 +31,10 @@ from app.schemes.embeddings import (
 from app.schemes.indexer import ChunkRecord, load_saved_index
 from app.schemes.rag import SchemeAskResponse, answer_scheme_question
 from app.schemas.scheme import (
+    SchemeAskFeedbackRequest,
     SchemeAskRequest,
+    SchemeCatalogItem,
+    SchemeCatalogResponse,
     SchemeChecklistResponse,
     SchemeEligibilityResponse,
 )
@@ -64,6 +71,80 @@ def _find_scheme(request: Request, scheme_id: str) -> SchemeRuleSpec:
         if spec.id == scheme_id:
             return spec
     raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Scheme not found")
+
+
+@router.get("/catalog", response_model=SchemeCatalogResponse)
+def get_schemes_catalog(
+    request: Request,
+    sector: Literal["all", "government", "private"] = Query(default="all"),
+    audience: SchemeAudience | None = Query(default=None),
+) -> SchemeCatalogResponse:
+    """List factual government and private health schemes/programmes with filters."""
+    items: list[SchemeCatalogItem] = []
+
+    if sector in ("all", "government"):
+        for spec in _get_scheme_rules(request):
+            if spec.status == "retired":
+                continue
+            gov_sub = spec.scheme_sub_type or spec.level
+            items.append(
+                SchemeCatalogItem(
+                    id=spec.id,
+                    name=spec.name,
+                    name_ta=spec.name_ta,
+                    scheme_sector="government",
+                    scheme_sub_type=gov_sub,
+                    provider=(
+                        "Government of Tamil Nadu"
+                        if spec.level == "state"
+                        else "Government of India"
+                    ),
+                    who_is_it_for=spec.who_is_it_for,
+                    what_it_covers=(
+                        "Cashless inpatient hospitalisation / financial health protection per official scheme guidelines."
+                    ),
+                    what_it_covers_ta=(
+                        "அரசு வழிகாட்டுதல்களின்படி கட்டணமில்லா உள்நோயாளி சிகிச்சை / நிதி உதவி."
+                    ),
+                    cover_range="As per official government norms",
+                    eligibility="Checked via official criteria wizard",
+                    waiting_periods="None for eligible beneficiaries",
+                    exclusions="As per official government scheme guidelines",
+                    documents_required=spec.documents_required,
+                    brochure_url=spec.source_url if spec.source_url != "TO VERIFY" else None,
+                    source_url=spec.source_url,
+                    last_verified=spec.last_verified,
+                )
+            )
+
+    if sector in ("all", "private"):
+        for priv in load_private_schemes():
+            items.append(
+                SchemeCatalogItem(
+                    id=priv.id,
+                    name=priv.name,
+                    name_ta=priv.name_ta,
+                    scheme_sector="private",
+                    scheme_sub_type=priv.scheme_sub_type,
+                    provider=priv.provider,
+                    who_is_it_for=priv.who_is_it_for,
+                    what_it_covers=priv.what_it_covers,
+                    what_it_covers_ta=priv.what_it_covers_ta,
+                    cover_range=priv.cover_range,
+                    eligibility=priv.eligibility,
+                    waiting_periods=priv.waiting_periods,
+                    exclusions=priv.exclusions,
+                    documents_required=priv.documents_required,
+                    brochure_url=priv.brochure_url,
+                    source_url=priv.source_url,
+                    last_verified=priv.last_verified,
+                )
+            )
+
+    if audience is not None:
+        items = [it for it in items if audience in it.who_is_it_for]
+
+    return SchemeCatalogResponse(items=items)
 
 
 @router.post("/eligibility", response_model=SchemeEligibilityResponse)
@@ -150,23 +231,49 @@ def ask_scheme_question(
             similarity_threshold=settings.schemes_similarity_threshold,
             helpline=settings.schemes_helpline,
             timeout=settings.llm_timeout_seconds,
+            extractive_fallback=True,
         )
 
     actor_id, actor_role = actor_info
+    payload: dict[str, object] = {
+        "language": body.language,
+        "scheme_code": body.scheme_code,
+        "refused": resp.refused,
+        "best_similarity": resp.best_similarity,
+        "used_chunk_ids": resp.used_chunk_ids,
+    }
+    if resp.refused:
+        payload["question_redacted"] = redact_pii(body.question)[:300]
     AuditRepository(db).log(
         actor=actor_id,
         actor_role=actor_role,
         action="schemes.question_asked",
-        payload={
-            "language": body.language,
-            "scheme_code": body.scheme_code,
-            "refused": resp.refused,
-            "best_similarity": resp.best_similarity,
-            "used_chunk_ids": resp.used_chunk_ids,
-        },
+        payload=payload,
         commit=True,
     )
     return resp
+
+
+@router.post("/ask/feedback", status_code=status.HTTP_204_NO_CONTENT)
+def submit_scheme_ask_feedback(
+    body: SchemeAskFeedbackRequest,
+    actor_info: tuple[str, str] = Depends(_resolve_actor),
+    db: Session = Depends(get_db),
+) -> Response:
+    """Record anonymous helpfulness feedback for a scheme Q&A response."""
+    actor_id, actor_role = actor_info
+    AuditRepository(db).log(
+        actor=actor_id,
+        actor_role=actor_role,
+        action="schemes.question_feedback",
+        payload={
+            "question_redacted": redact_pii(body.question)[:300],
+            "helpful": body.helpful,
+            "scheme_code": body.scheme_code,
+        },
+        commit=True,
+    )
+    return Response(status_code=status.HTTP_204_NO_CONTENT)
 
 
 @router.get("/{scheme_id}/checklist", response_model=SchemeChecklistResponse)

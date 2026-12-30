@@ -1,0 +1,62 @@
+complaint_area: chest
+questions:
+  - id: ql_chest_pain
+    text_en: "Do you have chest pain, pressure, tightness, or squeezing?"
+    text_ta: "நெஞ்சு வலி, அழுத்தம் அல்லது மார்பு இறுக்கம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: chest_pain
+    informs_rules: [CHEST_001, CHEST_002, CHEST_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_chest_cold_sweat
+    text_en: "Are you breaking out in a cold sweat along with the chest discomfort?"
+    text_ta: "நெஞ்சு வலியுடன் குளிர் வியர்வை கொட்டுகிறதா?"
+    answer_type: yes_no
+    ontology_feature: cold_sweat
+    informs_rules: [CHEST_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_chest_radiating_pain
+    text_en: "Does the pain spread to your left arm, jaw, neck, or back?"
+    text_ta: "வலி இடது கை, தாடை, கழுத்து அல்லது முதுகிற்கு பரவுகிறதா?"
+    answer_type: yes_no
+    ontology_feature: pain_radiating_arm_jaw
+    informs_rules: [CHEST_001, CHEST_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_chest_fainting
+    text_en: "Did you faint, collapse, or nearly lose consciousness?"
+    text_ta: "மயக்கம் அல்லது சுயநினைவு இழப்பு ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: fainting_syncope
+    informs_rules: [CHEST_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: true
+    review: needed
+  - id: ql_chest_palpitations
+    text_en: "Is your heart racing, pounding, or beating irregularly?"
+    text_ta: "இதயம் வேகமாக அல்லது ஒழுங்கற்ற முறையில் துடிக்கிறதா?"
+    answer_type: choice
+    ontology_feature: palpitations
+    informs_rules: [CHEST_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 40
+    is_red_flag: false
+    review: needed
+  - id: ql_chest_known_heart
+    text_en: "Have you been told earlier that you have a heart condition?"
+    text_ta: "உங்களுக்கு ஏற்கனவே இதய நோய் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: known_heart_disease
+    informs_rules: [CHEST_002, CHEST_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 50
+    is_red_flag: false
+    review: needed

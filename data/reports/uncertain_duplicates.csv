@@ -15,7 +15,7 @@ Kancheepuram,Bethesda Hospital and Child Care Centre,Bethesda Hospital & Child C
 Chennai,Stanley Medical College and Hospital,Stanley Medical College and Hospital,262.4,1.0,Close proximity with partial name/address overlap
 Chennai,E V Kalyani Medical Centre,EV Kalyani Hospital,55.5,0.25,Close proximity with partial name/address overlap
 Chennai,Mother's Speciality Hospital,Mother's Hospital - General & Laparoscopic center,36.4,0.4,Close proximity with partial name/address overlap
-Chennai,Appasamy Hospital,Appasamy Hospital,202.4,1.0,Close proximity with partial name/address overlap
+Tiruvallur,Appasamy Hospital,Appasamy Hospital,202.4,1.0,Close proximity with partial name/address overlap
 Chennai,Chennai Skin Foundation,Chennai Skin Foundation and Yesudian Research Institute,55.8,0.5,Close proximity with partial name/address overlap
 Chennai,Apollo Cosmetic Clinic,Apollo Specialty Hospitals Private Limited,15.8,0.25,Close proximity with partial name/address overlap
 Chennai,Vhs Diabeted Research Centre,VHS PHC,71.3,0.25,Close proximity with partial name/address overlap
@@ -26,15 +26,115 @@ Ranipet,Balaji ENT & Dental Care Hospital,Dr.Ponnambalam ENT and Dental Clinic,9
 Chennai,Jeeva ENT Clinic,Dr. K.Chandra ENT Clinic,67.2,0.25,Close proximity with partial name/address overlap
 Chennai,Leela Eye Clinic,Sri Saradha Eye Clinic,53.7,0.333,Close proximity with partial name/address overlap
 Chennai,Padma Clinic And Nursing Home,Padma Clinic & Nursing Home,133.1,1.0,Close proximity with partial name/address overlap
-Chennai,RG Clinic,RG Clinic Diabetologist,44.0,0.5,Close proximity with partial name/address overlap
-Chennai,Stanley Medical College and Hospital,Stanley Medical College and Hospital,262.4,1.0,Close proximity with partial name/address overlap
+Tiruvallur,RG Clinic,RG Clinic Diabetologist,44.0,0.5,Close proximity with partial name/address overlap
+Tiruvallur,Stanley Medical College and Hospital,Stanley Medical College and Hospital,262.4,1.0,Close proximity with partial name/address overlap
 Tiruvallur,ACS Medical College And Hospital,ACS Medical College And Hospital,240.7,1.0,Close proximity with partial name/address overlap
-Chennai,E V Kalyani Medical Centre,EV Kalyani Hospital,55.5,0.25,Close proximity with partial name/address overlap
-Chennai,Mother's Speciality Hospital,Mother's Hospital - General & Laparoscopic center,36.4,0.4,Close proximity with partial name/address overlap
+Tiruvallur,Mother's Speciality Hospital,Mother's Hospital - General & Laparoscopic center,36.4,0.4,Close proximity with partial name/address overlap
 Kancheepuram,Sulaiman Memorial Dental and Child Care,Sulaiman Memorial,9.0,0.4,Close proximity with partial name/address overlap
-Chennai,SV clinic,SV Lab,7.5,0.5,Close proximity with partial name/address overlap
-Kancheepuram,Sulaiman Memorial Dental and Child Care,Sulaiman Memorial,9.0,0.4,Close proximity with partial name/address overlap
+Chengalpattu,SV clinic,SV Lab,7.5,0.5,Close proximity with partial name/address overlap
 Kancheepuram,Bethesda Hospital and Child Care Centre,Bethesda Hospital & Child Care Centre,249.9,1.0,Close proximity with partial name/address overlap
-Ranipet,paranji Govt Hospital,Paranji PHC,4.7,0.5,Close proximity with partial name/address overlap
 Ranipet,S.M.Clinic,S.V. Childrens Clinic,54.2,0.25,Close proximity with partial name/address overlap
-Ranipet,Dr. Agarwal`S Eye Hospital Ltd,Aruna Eye Hospital,62.7,0.25,Close proximity with partial name/address overlap
+Vellore,Dr. Agarwal`S Eye Hospital Ltd,Aruna Eye Hospital,62.7,0.25,Close proximity with partial name/address overlap
+Vellore,Dr. Agarwal`S Eye Hospital Ltd,Aruna Eye Hospital,62.7,0.25,Close proximity with partial name/address overlap
+Vellore,"Ragavendra Hospital, Thirupathur","Gs Hospital, Thirupathur",84.0,0.333,Close proximity with partial name/address overlap
+Vellore,"Kalyani Gajendran Hospital, Thirupathur","Durai Hospital, Thirupathur",36.5,0.25,Close proximity with partial name/address overlap
+Tiruvannamalai,"Suriya Hospital, Tiruvannamalai",Suriya Hospital,24.8,0.5,Close proximity with partial name/address overlap
+Tiruvannamalai,Shiva Eye Hospital,Vasan Eye Care Hospital,37.6,0.25,Close proximity with partial name/address overlap
+Villupuram,"PHC, Kedar",Goverment Hospital Kedar,34.4,0.333,Close proximity with partial name/address overlap
+Villupuram,sumathi hospital,Sumathi Nursing Home,254.4,1.0,Close proximity with partial name/address overlap
+Villupuram,mudaliarpet phc,"PHC, Mudaliarpet",138.0,1.0,Close proximity with partial name/address overlap
+Villupuram,thavalakuppam phc,"PHC, Thavalakuppam",244.7,1.0,Close proximity with partial name/address overlap
+Villupuram,gorimedu phc,"PHC, Gorimedu",211.3,1.0,Close proximity with partial name/address overlap
+Villupuram,muthialpet phc,"PHC, Muthialpet",219.7,1.0,Close proximity with partial name/address overlap
+Villupuram,karikalampakkam chc,"CHC, Karikalampakkam",244.0,1.0,Close proximity with partial name/address overlap
+Villupuram,kosapalayam phc,"PHC, Kosapalayam",241.5,1.0,Close proximity with partial name/address overlap
+Villupuram,South Zone Ent Research Centre,South Zone Ent Research Centre,132.2,1.0,Close proximity with partial name/address overlap
+Villupuram,Sri Bharani Hospital,Bharani Hospital,233.2,1.0,Close proximity with partial name/address overlap
+Villupuram,Sirumadurai PHC,Sirumadurai Government Hospital,12.5,0.5,Close proximity with partial name/address overlap
+Villupuram,"Government Hospital, Villupuram",Villupuram PHC,18.9,0.5,Close proximity with partial name/address overlap
+Villupuram,Arokya Clinic,Arokya Clinic (Dr Kiruthika),54.4,0.5,Close proximity with partial name/address overlap
+Villupuram,Aarupadai Veedu Medical College and Hospital,Aarupadai Veedu Medical College & Hospital,231.6,1.0,Close proximity with partial name/address overlap
+Cuddalore,"Abiraami Hospital, 24-ALC Campus",Abiraami Hospital,11.9,0.25,Close proximity with partial name/address overlap
+Cuddalore,mudaliarpet phc,"PHC, Mudaliarpet",138.0,1.0,Close proximity with partial name/address overlap
+Cuddalore,thavalakuppam phc,"PHC, Thavalakuppam",244.7,1.0,Close proximity with partial name/address overlap
+Cuddalore,karikalampakkam chc,"CHC, Karikalampakkam",244.0,1.0,Close proximity with partial name/address overlap
+Villupuram,Sirumadurai PHC,Sirumadurai Government Hospital,12.5,0.5,Close proximity with partial name/address overlap
+Cuddalore,Janaki Nusing Home,Janaki Nursing Home,16.9,0.5,Close proximity with partial name/address overlap
+Cuddalore,Aarupadai Veedu Medical College and Hospital,Aarupadai Veedu Medical College & Hospital,231.6,1.0,Close proximity with partial name/address overlap
+Krishnagiri,Athreya Hospital,"Athreya Hospital, Chandpura",6.7,0.5,Close proximity with partial name/address overlap
+Krishnagiri,Metro Hospital,"Metro Hospital, Bengaluru Rural",55.5,0.333,Close proximity with partial name/address overlap
+Vellore,"Ragavendra Hospital, Thirupathur","Gs Hospital, Thirupathur",84.0,0.333,Close proximity with partial name/address overlap
+Krishnagiri,Thangam Nursing Home,Thangam Private Nursing Home,125.7,1.0,Close proximity with partial name/address overlap
+Vellore,"Kalyani Gajendran Hospital, Thirupathur","Durai Hospital, Thirupathur",36.5,0.25,Close proximity with partial name/address overlap
+Krishnagiri,Springleaf Hospital,Springleaf Hospital,260.1,1.0,Close proximity with partial name/address overlap
+Krishnagiri,JJ Hospitals,JJ Hospital,143.2,1.0,Close proximity with partial name/address overlap
+Krishnagiri,Padma Poly Clinic,Padma Pharmacy,38.8,0.333,Close proximity with partial name/address overlap
+Dharmapuri,K.S. Hospital,Balaji children's hospital,74.8,0.25,Close proximity with partial name/address overlap
+Dharmapuri,K.S. Hospital,K. B. Hospital,85.8,0.333,Close proximity with partial name/address overlap
+Dharmapuri,K.S. Hospital,P.M.K. Hospital,97.1,0.25,Close proximity with partial name/address overlap
+Vellore,"Ragavendra Hospital, Thirupathur","Gs Hospital, Thirupathur",84.0,0.333,Close proximity with partial name/address overlap
+Vellore,"Kalyani Gajendran Hospital, Thirupathur","Durai Hospital, Thirupathur",36.5,0.25,Close proximity with partial name/address overlap
+Dharmapuri,"Dr. Agarwals Eye Hospital , Dharmapuri",Dharmapuri Cancer Centre,94.8,0.25,Close proximity with partial name/address overlap
+Dharmapuri,Senthil ortho,Raaj Ortho Care Hospital,14.1,0.25,Close proximity with partial name/address overlap
+Salem,Kamala Clinic,Kamala Hospital,272.2,1.0,Close proximity with partial name/address overlap
+Salem,Vijaya hospital,"Vijaya Hospital, Salem",44.8,0.5,Close proximity with partial name/address overlap
+Salem,Gopi Memorial Hospital,Salem Gopi Hospitals,81.9,0.333,Close proximity with partial name/address overlap
+Namakkal,"Government Hospital Blood Bank, Rasipuram","Government Hospital, Rasipuram",25.2,0.333,Close proximity with partial name/address overlap
+Salem,Surya Sugalaya hospital,Surya Sugalaya Hospital,148.3,1.0,Close proximity with partial name/address overlap
+Salem,Sri Ragavendhra Neuro Care Pvt. Ltd.,Neuro Foundation,0.9,0.25,Close proximity with partial name/address overlap
+Salem,Universal Hospital,Universal Cancer Hospital,55.5,0.5,Close proximity with partial name/address overlap
+Salem,Kamala Clinic,Kamala Hospital,272.2,1.0,Close proximity with partial name/address overlap
+Namakkal,"Government Hospital Blood Bank, Rasipuram","Government Hospital, Rasipuram",25.2,0.333,Close proximity with partial name/address overlap
+Erode,"National Hospital, Erode","Vijaya Hospital, Erode",23.5,0.333,Close proximity with partial name/address overlap
+Erode,Sabari Speciality Hospital,Neuro Speciality Hospital,11.8,0.333,Close proximity with partial name/address overlap
+Coimbatore,S.S.Kulam PHC,"Sampath Hospital ,S.S.Kulam",92.2,0.5,Close proximity with partial name/address overlap
+Tiruppur,"Goverment Hospital, Avinashi","Sri Karunambikai Hospital, Avinashi",76.3,0.333,Close proximity with partial name/address overlap
+Erode,Rathnam Maternity Clinic,Maternity Hospital,60.8,0.5,Close proximity with partial name/address overlap
+Erode,Dr. K. Sathya Moorthy,Dr. K Subashini,84.4,0.25,Close proximity with partial name/address overlap
+Erode,Skin Care Clinic,Dr. Chandran Skin Laser Centre,62.9,0.25,Close proximity with partial name/address overlap
+Erode,Dakshin Trauma Centre,Dakshin Hospital,30.5,0.5,Close proximity with partial name/address overlap
+Erode,"National Hospital, Erode","Vijaya Hospital, Erode",23.5,0.333,Close proximity with partial name/address overlap
+Erode,Sabari Speciality Hospital,Neuro Speciality Hospital,11.8,0.333,Close proximity with partial name/address overlap
+Tiruppur,"Janani Hospital, Dharapuram","Ponnaiah Hospital, Dharapuram",100.0,0.333,Close proximity with partial name/address overlap
+Tiruppur,"Government Hospital, Udumalpet",Udumalpet PHC,21.6,0.5,Close proximity with partial name/address overlap
+Tiruppur,Hospital mulanur,Mulanur Upgraded PHC,31.9,0.333,Close proximity with partial name/address overlap
+Tiruppur,Palladam Government Hospital,"Sanjeevi Hospital, Palladam",29.7,0.5,Close proximity with partial name/address overlap
+Tiruppur,"Goverment Hospital, Avinashi","Sri Karunambikai Hospital, Avinashi",76.3,0.333,Close proximity with partial name/address overlap
+Erode,Rathnam Maternity Clinic,Maternity Hospital,60.8,0.5,Close proximity with partial name/address overlap
+Erode,Dr. K. Sathya Moorthy,Dr. K Subashini,84.4,0.25,Close proximity with partial name/address overlap
+Erode,Skin Care Clinic,Dr. Chandran Skin Laser Centre,62.9,0.25,Close proximity with partial name/address overlap
+Coimbatore,Somu medicals,Akila Medicals,52.0,0.333,Close proximity with partial name/address overlap
+Coimbatore,Garnett Memorial Eye Hospital,Immanuel Eye Hospital,21.8,0.25,Close proximity with partial name/address overlap
+Coimbatore,ECHS,ECHS Polyclinic,32.8,0.5,Close proximity with partial name/address overlap
+Coimbatore,PSG Hospitals,PSG Hospital Blood Bank,55.7,0.333,Close proximity with partial name/address overlap
+Coimbatore,Bethel Hospital,Bethel Hospital Pvt. Ltd. - Coimbatore,98.0,0.5,Close proximity with partial name/address overlap
+Coimbatore,Arya Vaidya Pharmacy,The Arya Vaidya Chikitsalayam and Research Institue,29.2,0.333,Close proximity with partial name/address overlap
+Coimbatore,Saravana Dental Care Hospital,Shree Saravana Nursing Home,15.2,0.25,Close proximity with partial name/address overlap
+Coimbatore,"Shri Hari Hospital, Coimbatore",Vishnu Ent Hospital - Coimbatore,56.8,0.25,Close proximity with partial name/address overlap
+Coimbatore,Kumaran Clinic,"Kumaran Hospital, Coimbatore",70.3,0.5,Close proximity with partial name/address overlap
+Coimbatore,J M Polyclinic,Surya Polyclinic,69.1,0.25,Close proximity with partial name/address overlap
+Coimbatore,Ram Poly Clinic,Prabhu Poly Clinic,62.6,0.333,Close proximity with partial name/address overlap
+Coimbatore,Prabhu Poly Clinic,"Prabhu Hospital, Pc Pollachi",6.8,0.25,Close proximity with partial name/address overlap
+Coimbatore,"Prabhu Hospital, Pc Pollachi","Kowsalya Medical Centre, Pollachi",50.0,0.25,Close proximity with partial name/address overlap
+Coimbatore,Surya Polyclinic,"Surya Hospital, Pollachi",4.4,0.333,Close proximity with partial name/address overlap
+Coimbatore,S.S.Kulam PHC,"Sampath Hospital ,S.S.Kulam",92.2,0.5,Close proximity with partial name/address overlap
+Coimbatore,VGM Hospital,"VGM Hospital, Coimbatore",54.5,0.5,Close proximity with partial name/address overlap
+Tiruppur,Palladam Government Hospital,"Sanjeevi Hospital, Palladam",29.7,0.5,Close proximity with partial name/address overlap
+Coimbatore,"Sangeetha Hospital, Coimbatore","Sangeetha Hospital, Kuniyamuthur",57.6,0.333,Close proximity with partial name/address overlap
+Tiruppur,"Goverment Hospital, Avinashi","Sri Karunambikai Hospital, Avinashi",76.3,0.333,Close proximity with partial name/address overlap
+Nilgiris,Immanuel Eye Hospital,Emmanuel Eye Hospital,67.7,0.333,Close proximity with partial name/address overlap
+Coimbatore,Community Health Centre Koduvayur,CHC KODUVAYUR,69.0,0.333,Close proximity with partial name/address overlap
+Coimbatore,Primary Health centres Peruvemba,FHC PERUVEMBA,22.3,0.25,Close proximity with partial name/address overlap
+Coimbatore,Primary Health centres Peruvemba,"Family Health Center, Peruvemba",5.0,0.25,Close proximity with partial name/address overlap
+Coimbatore,FHC PERUVEMBA,"Family Health Center, Peruvemba",17.6,0.333,Close proximity with partial name/address overlap
+Coimbatore,Snekaram Multi Specality Hospital,Snekaram Hospital,24.3,0.333,Close proximity with partial name/address overlap
+Coimbatore,St. Mary's Hospital,St. Marys Hospital,69.6,0.25,Close proximity with partial name/address overlap
+Coimbatore,Elappully Government Taluk Hospital,Elappully Government Hospital (2),54.7,0.333,Close proximity with partial name/address overlap
+Coimbatore,Primary Health Centre,Primary Health Center Sholayur,0.3,0.5,Close proximity with partial name/address overlap
+Coimbatore,Primary Health Centre,"Primary Health Centre, Nalleppilly",7.4,0.5,Close proximity with partial name/address overlap
+Coimbatore,Primary Health Centre,Primary Health Center Pudunagaram,4.7,0.5,Close proximity with partial name/address overlap
+Nilgiris,Immanuel Eye Hospital,Emmanuel Eye Hospital,67.7,0.333,Close proximity with partial name/address overlap
+Nilgiris,Family Health Centre Cheeral,Primary Health Centre Cheeral,5.3,0.333,Close proximity with partial name/address overlap
+Nilgiris,Government Public Health Centre Amarambalam,"Primary Health Centre, Amarambalam",3.9,0.333,Close proximity with partial name/address overlap
+Nilgiris,SC Pazhery,S C Pazhery,0.2,0.25,Close proximity with partial name/address overlap
+Nilgiris,"Pothukallu Government Homeo Dispensary, Pothukallu","Vijay Clinic, Pothukallu",44.0,0.25,Close proximity with partial name/address overlap

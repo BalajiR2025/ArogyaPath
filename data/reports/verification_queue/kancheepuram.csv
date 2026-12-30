@@ -1,0 +1,191 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Kancheepuram,Bethesda Hospital & Child Care Centre,general_hospital,false,mapped,"(+044) 2229 4565 / 66 / 67, (+04","31, IOB Colony, Bharathi Nagar, Camp Road, Selaiyur, chennai",600073,false,emergency;paediatric,,https://www.openstreetmap.org/node/13870488102
+Kancheepuram,Srinivasan Rajalakshmi Memorial Hospital,general_hospital,false,mapped,"+91 98401 17136, +91 44 4504 601","11/77, 6th street,voltas colony, nanganallur",600061,false,emergency,,https://www.openstreetmap.org/node/4329387869
+Kancheepuram,நந்தினி மருத்துவமனை,general_hospital,false,mapped,+919445627717,"168, Chandrasekaran Avenue, O.M.R, Thoraipakkam , Opposite To P.T.C Bus Stop",600096,false,emergency,,https://www.openstreetmap.org/node/6929266356
+Kancheepuram,B.P. Jain Hospital (Sri Sankara Health Centre),general_hospital,false,mapped,,"Plot No.6, Gokulam Colony, Anna Salai, Pammal, Kanchepuram",600075,false,emergency,,https://www.openstreetmap.org/node/1979247767
+Kancheepuram,Balasubramaniam Vengudi Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1470793341
+Kancheepuram,Be Well Hospital,general_hospital,false,mapped,,"Camp Road, Selayur, Kannan Avenue",600073,true,emergency,,https://www.openstreetmap.org/node/5087493324
+Kancheepuram,Dr. Nathaji Nursing Home,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1238733084
+Kancheepuram,Dr.Kamakshi Memorial Hospital,general_hospital,false,mapped,,"1,Radial Road , Pallikaranai Chennai-100",600100,false,emergency,,https://www.openstreetmap.org/way/371970672
+Kancheepuram,Moovarasampet Primary Health Center (PHC),clinic,false,mapped,,"Kulakkarai Street, Chennai",600091,false,maternity,,https://www.openstreetmap.org/node/7257421572
+Kancheepuram,New Life Hospital,general_hospital,false,mapped,,"Madambakkam Signal, Selayur, Appar Street",600073,false,emergency,,https://www.openstreetmap.org/node/5090926024
+Kancheepuram,SP Hospital,general_hospital,false,mapped,,"No 11, Vellalar 1st Street, Adambakkam",600088,false,emergency,,https://www.openstreetmap.org/node/2120763195
+Kancheepuram,Shri Sathya Sai Medical College & Research Institute,general_hospital,false,mapped,,Tiruporur-Guduvancherry Main Road,603108,false,emergency,,https://www.openstreetmap.org/node/1840033463
+Kancheepuram,சைதாப்பேட்டை அரசு மருத்துவமனை,general_hospital,false,mapped,,Jeenis Road,600015,false,emergency,,https://www.openstreetmap.org/way/214188197
+Kancheepuram,Divya Hospital,general_hospital,false,mapped,+91 44 2247 0405;+91 44 2247 040,Mount - Medavakkam Road,600091,false,,,https://www.openstreetmap.org/node/6916036803
+Kancheepuram,"Dr.Agarwal's Eye Hospital Ltd, Tambaram",general_hospital,false,mapped,094449 64237,"6, Duraisami Reddy Street",600045,false,,,https://www.openstreetmap.org/node/6138546488
+Kancheepuram,Parvathy Hospital,general_hospital,false,mapped,+91-98412-98412,"Grand Southern Trunk Road, Chennai",600044,false,,,https://www.openstreetmap.org/way/44034276
+Kancheepuram,A G Chrompet Health And Maternity Centre,general_hospital,false,mapped,,"A.G Trust, No. 2, Bharathi Street,Radha Nagar,Chrompet,Chennai",600044,false,,,https://www.openstreetmap.org/node/6914767985
+Kancheepuram,AKG Maternity and Fertility Centre,general_hospital,false,mapped,,Ennaikaran,631501,false,opd_clinic,,https://www.openstreetmap.org/node/7820443291
+Kancheepuram,APJ Hospital,general_hospital,false,mapped,,"Vinotha Nagar, Walajabad,, Behind Bus Stand, Kanchipuram",631605,false,,,https://www.openstreetmap.org/node/7257289040
+Kancheepuram,Acu Touch and Varma Clinic,general_hospital,false,mapped,,Maraimalai Nagar,603209,false,opd_clinic,,https://www.openstreetmap.org/node/7820802368
+Kancheepuram,Adhiparasakthi Hospital & Research Institute,general_hospital,false,mapped,,"Adiparasakthi Temple, Melmaruvathur, Gst Road",603319,false,,,https://www.openstreetmap.org/way/1017039643
+Kancheepuram,Adi Bhagavatpada Cardiac and Dialysis Hospital,general_hospital,false,mapped,,"No.14,Ulagalandha Perumal Kovil Sannathi Street,Big",631502,false,,,https://www.openstreetmap.org/node/6916079972
+Kancheepuram,Akshaya Sida Hospital,general_hospital,false,mapped,,Maraimalai Nagar,603209,false,,,https://www.openstreetmap.org/node/7820802408
+Kancheepuram,Anandajyoti Hospitals,general_hospital,false,mapped,,Uthiramerur,603406,false,,,https://www.openstreetmap.org/node/7820652195
+Kancheepuram,Annai Arul Hospital,general_hospital,false,mapped,,"Opp. Vinayar Temple, Mudichur Road, Old Perungalathur",600063,false,,,https://www.openstreetmap.org/way/469672997
+Kancheepuram,Annaii Medical College & Hospital,general_hospital,false,mapped,,"Pennalor, Jayaraman Nagar",602105,false,,,https://www.openstreetmap.org/node/7257421570
+Kancheepuram,Anthonyammal Hospital,general_hospital,false,mapped,,Uthiramerur,603406,false,,,https://www.openstreetmap.org/node/7820652148
+Kancheepuram,Arokia Annai Hospital,general_hospital,false,mapped,,Singaperumal Koil,603209,false,,,https://www.openstreetmap.org/node/7820802350
+Kancheepuram,Arvind Sai Eye Hospital,general_hospital,false,mapped,,"No. 1, Ganesan Street, (Pammal Main Road) Krishna Nagar, Pammal",600075,false,,,https://www.openstreetmap.org/node/6934139598
+Kancheepuram,B.S. Hospital,general_hospital,false,mapped,,"Chitlapakkam 3Rd Main Rd, State Bank Of India Colony, Chitlapakkam",600064,false,,,https://www.openstreetmap.org/node/6929625900
+Kancheepuram,Babu's Maternity Hospital,general_hospital,false,mapped,,"33, Duraiswamy Reddy St, Tambaram West, Tambaram",600045,false,,,https://www.openstreetmap.org/node/6929625889
+Kancheepuram,Balaji Heart Care Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11002658418
+Kancheepuram,Balaji Hospital (Multi Speciality Hospital Chengalpattu),general_hospital,false,mapped,,"No: 14, Dr Varadharajan St, Near Head Post Office, Vedachalam Nagar, Chengalpattu",603001,false,,,https://www.openstreetmap.org/node/6929592178
+Kancheepuram,Beent Hospital,general_hospital,false,mapped,,"No,19, Devadoss Steet, Vedachelam Nagar, Chenglpattu",603001,false,,,https://www.openstreetmap.org/node/6929359063
+Kancheepuram,Bethesda Hospital and Child Care Centre,general_hospital,false,mapped,,"Camp Road, Selayur, Bharathi Nagar",600073,false,,,https://www.openstreetmap.org/node/6929359074
+Kancheepuram,Bethesda Medical Mission Hospital,general_hospital,false,mapped,,"Beemeswaran Koil St, Mullai Nagar, Tambaram,",600045,false,,,https://www.openstreetmap.org/node/7257289126
+Kancheepuram,Bon Secours Hospital,general_hospital,false,mapped,,Sunguvarchatram,602106,false,,,https://www.openstreetmap.org/node/7820652165
+Kancheepuram,Bone Care Hospital,general_hospital,false,mapped,,Ennaikaran,631501,false,,,https://www.openstreetmap.org/node/7820443327
+Kancheepuram,Chellam Hospital,general_hospital,false,mapped,,"Madambakkam Main Road, Chennai",600126,false,,,https://www.openstreetmap.org/node/3664004950
+Kancheepuram,Chengalpattu Medical College Hospital,general_hospital,false,mapped,,"Gst Road, Bus Stop, Chengalpattu Medical College Hospital",603001,false,,,https://www.openstreetmap.org/way/1026902286
+Kancheepuram,Chennai Krishna Hospital,general_hospital,false,mapped,,"297, Gst Road, Near Mit Gate, Chrompet",600044,false,,,https://www.openstreetmap.org/way/44034282
+Kancheepuram,Chettinad Hospital,general_hospital,false,mapped,,"Chettinad Health City, It Highway Omr Road,Rajiv Gandhi Salai, Kelambakam",603103,false,,,https://www.openstreetmap.org/node/6930405963
+Kancheepuram,Chettinadu Hospital & Research Institute,general_hospital,false,mapped,,"Kelambakkam, Rajiv Gandhi Salai",603103,false,,,https://www.openstreetmap.org/node/2125931950
+Kancheepuram,Christhudass Hospital,general_hospital,false,mapped,,"Guduvancherry, Ntr Nagar",603202,false,,,https://www.openstreetmap.org/node/7257289034
+Kancheepuram,Csi Multi Speciality Hospital,general_hospital,false,mapped,,"Hospital Road, Ennaikaran, Kanchipuram",631501,false,,,https://www.openstreetmap.org/node/6929737161
+Kancheepuram,Cu Shah Sankara Netralaya,general_hospital,false,mapped,,"Ii Gst Road, St. Thomas Mount",600016,false,,,https://www.openstreetmap.org/node/6926173267
+Kancheepuram,Deepam Hospital,general_hospital,false,mapped,,"Muthuranga Mudali St, Tambaram West, Tambaram, Chennai",600045,false,,,https://www.openstreetmap.org/node/6915563707
+Kancheepuram,Deepika Eye Care Hospital,general_hospital,false,mapped,,"Chenglepet Road, Opposite To Tvs Axles India, Sriperumbudur, Kancheepuram",602105,false,,,https://www.openstreetmap.org/node/6936684362
+Kancheepuram,Devibala Maternity,general_hospital,false,mapped,,"No.19, 4Th Cross Street, Krishna Nagar, Pammal, Chennai",600075,false,,,https://www.openstreetmap.org/node/6915231638
+Kancheepuram,"Dr Agarwals Eye Hospital Ltd, Chennai",general_hospital,false,mapped,,"No 49, Aruot Road Porur Porur Chennai",600116,false,,,https://www.openstreetmap.org/node/6936386662
+Kancheepuram,"Dr Agarwals Eye Hospital Ltd, Indira Gandhi Road",general_hospital,false,mapped,,"No: 32-B, Indira Gandhi Road",631501,false,,,https://www.openstreetmap.org/node/6934052357
+Kancheepuram,Dr. A. L. Annamalais Ent Care Centre,general_hospital,false,mapped,,"No.13/6,Patel Street,Nehru Nagar, (OppositeVarasidhi Vinayagar Koli), Chromepet Chennai",600044,false,,,https://www.openstreetmap.org/node/6914764645
+Kancheepuram,Dr. K.K. Surgical and Paediatric Centre Pvt Ltd,general_hospital,false,mapped,,"Door No.238/310, Plot No.33, Velachery Main Road, Selaiyur, East Tambaram, Chennai",600073,false,,,https://www.openstreetmap.org/node/6928481484
+Kancheepuram,Dr. Natarajan Speciality Hospital and Kidney Care Centre,general_hospital,false,mapped,,Periya,631502,false,,,https://www.openstreetmap.org/node/7820443352
+Kancheepuram,Dr. Netaji Clinic,general_hospital,false,mapped,,Periya,631501,false,opd_clinic,,https://www.openstreetmap.org/node/7820443299
+Kancheepuram,"Dr.Agarwal's Eye Hospital Ltd, Nanganallur",general_hospital,false,mapped,,Chennai,600061,false,,,https://www.openstreetmap.org/node/6928936149
+Kancheepuram,ESI Hospital,general_hospital,false,mapped,,Padappai,602301,false,,,https://www.openstreetmap.org/node/7820652147
+Kancheepuram,Emmess Women Care Centre,general_hospital,false,mapped,,"33-C, Near Govt. Hospital, Kancheepuram, Hospital Road",631501,false,,,https://www.openstreetmap.org/node/7257289115
+Kancheepuram,Ezhil Siddha Hospital,general_hospital,false,mapped,,"Vedachalam Nagar, Gokulapuram",603001,false,,,https://www.openstreetmap.org/node/7820802423
+Kancheepuram,Filariasis Hospital,general_hospital,false,mapped,,Chengalpattu,603001,false,,,https://www.openstreetmap.org/node/7820802373
+Kancheepuram,Gajanan Hospitals Pvt Ltd,general_hospital,false,mapped,,"No.29, Kakkan Street, West Tambaryam, Kancheepuram",600045,false,,,https://www.openstreetmap.org/node/6926055921
+Kancheepuram,"Goverment Hospital, Avaloor",general_hospital,false,mapped,,"Main Road, Kamarajar Street,Avalur",631605,false,,,https://www.openstreetmap.org/node/7257289021
+Kancheepuram,"Government General Hospital, Cheyyur",general_hospital,false,mapped,,"Pavunjur Private School, Cheyyur Main Road",603302,false,,,https://www.openstreetmap.org/node/7262801896
+Kancheepuram,Government Hospital,general_hospital,false,mapped,,"Kamarajar Nagar, Chengalpattu",603001,false,,,https://www.openstreetmap.org/node/7820802388
+Kancheepuram,"Government Hospital, Kancheepuram",general_hospital,false,mapped,,Railway Road,631501,false,,,https://www.openstreetmap.org/node/7257289118
+Kancheepuram,"Government Hospital, Madhuranthagam",general_hospital,false,mapped,,Hospital Road,603306,false,,,https://www.openstreetmap.org/node/7257518777
+Kancheepuram,"Government Hospital, Mahabalipuram",general_hospital,false,mapped,,"Gh Mahabalipuram, Mahablipuram Ecr Enterance, Mahabalipuram, Old Mahabalipuram Road",603104,false,,,https://www.openstreetmap.org/node/7257518761
+Kancheepuram,"Government Hospital, Tambaram",general_hospital,false,mapped,,"No 17, Near Mit Gate Bus Stop, Chrompet, Gst Road",600045,false,,,https://www.openstreetmap.org/node/7257421573
+Kancheepuram,"Government Hospital, Uthiramerur",general_hospital,false,mapped,,Main Road,603406,false,,,https://www.openstreetmap.org/node/7257518734
+Kancheepuram,Government Primary Health Center,general_hospital,false,mapped,,Main Road,602109,false,,,https://www.openstreetmap.org/way/428432216
+Kancheepuram,Government Primary Health Centre,general_hospital,false,mapped,,"Kambar Road, Maraimalai Nagar",603209,false,,,https://www.openstreetmap.org/way/1358386128
+Kancheepuram,Government hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5300479525
+Kancheepuram,Government siddha hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7266259287
+Kancheepuram,Government urban primary health center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5302848021
+Kancheepuram,"Gowri Nursing Home, Kanchipuram",general_hospital,false,mapped,,"18, 6Th Street Lakshmi Nagar, Nanganallur Chennai",600061,false,,,https://www.openstreetmap.org/node/6926049961
+Kancheepuram,Grace Multipeciality Hospital,general_hospital,false,mapped,,No.56 Medavaakkam Main Raod Keelkattalai,600045,false,,,https://www.openstreetmap.org/node/6926437476
+Kancheepuram,Herbo Care Herbal Hospital,general_hospital,false,mapped,,Chengalpattu,603001,false,,,https://www.openstreetmap.org/node/7820802414
+Kancheepuram,"Herbocare Hospital, Kanchipuram",general_hospital,false,mapped,,"Mamallan Nagar, Min Nagar",631501,false,,,https://www.openstreetmap.org/node/7820443351
+Kancheepuram,"Hindu Mission Health Services, Kanchipuram",general_hospital,false,mapped,,Chennai,603209,false,,,https://www.openstreetmap.org/node/308811614
+Kancheepuram,Hindu Mission Hospital,general_hospital,false,mapped,,"Tambaram Bridge, West Tambaram, Gst Road",600045,false,,,https://www.openstreetmap.org/relation/5419955
+Kancheepuram,Hitech Hospital,general_hospital,false,mapped,,"Barathi Nagar, Ramanujar Nagar, Sriperumbudur",602105,false,,,https://www.openstreetmap.org/node/7820652196
+Kancheepuram,I Care Eye Care Eye Institute,general_hospital,false,mapped,,"29/20, Hanumar Koil Street, Radha Nagar, Chromepet, Chennai",600044,false,,,https://www.openstreetmap.org/node/6926082101
+Kancheepuram,J. J. Hospital,general_hospital,false,mapped,,"55, Dr. Varadharajan Street, Vedhachala Nagar, Chengalpattu, Chengalpet",603001,false,,,https://www.openstreetmap.org/node/6933038496
+Kancheepuram,J.S. Hospital,general_hospital,false,mapped,,"No.12, Mgr Road, National Highway 1, Hig, Maraimalai Nagar",603209,false,,,https://www.openstreetmap.org/node/6933010476
+Kancheepuram,JSP Hospital,general_hospital,false,mapped,,"No 70, Kanchipuram High Road, St.Joseph School, J C K Nagar, Chengalpattu",603002,false,,,https://www.openstreetmap.org/node/6930019969
+Kancheepuram,"Jawahar Hospital, Kanchipuram",general_hospital,false,mapped,,"1, Lutheran Church Cross Street, Kadaperi, Tambaram",600045,false,,,https://www.openstreetmap.org/node/6933514313
+Kancheepuram,Jip Diabetic and Heart Care Centre,general_hospital,false,mapped,,"No-26, Pammal Mn Road ,Muthamizh Ngr,Pammal , Chennai",600074,false,,,https://www.openstreetmap.org/node/6933510862
+Kancheepuram,K P Childrens Hospital And Neuro Centre,general_hospital,false,mapped,,"No 3, Near Jayalakshmi Cinema Hall & St Thomas Mount Railway Station, Medavakkam Main Road, Adambakkam, Chennai - 600088",600088,false,,,https://www.openstreetmap.org/node/6926953024
+Kancheepuram,K.F. Hospital,general_hospital,false,mapped,,"5, Sarwamangala Nagar, Nanganallur",600061,false,,,https://www.openstreetmap.org/node/311429396
+Kancheepuram,K.R. Hospital,general_hospital,false,mapped,,"Opp Bus Stand, Guduvancherry, Gst Road",603202,false,,,https://www.openstreetmap.org/node/7257289045
+Kancheepuram,Kanaga Hospital,general_hospital,false,mapped,,No:3/225 Kundrathur Main Road Kovur,600122,false,,,https://www.openstreetmap.org/node/6927359623
+Kancheepuram,Karpaga Vinayaga Medical College Hospital,general_hospital,false,mapped,,"Near Indian Oil Corpn, Chinna Kollambakkam, Gst Road",603308,false,,,https://www.openstreetmap.org/node/7257518666
+Kancheepuram,Karthigai Centre for Mental Health Care,general_hospital,false,mapped,,,631501,false,,,https://www.openstreetmap.org/node/7820443295
+Kancheepuram,"Kasthuri Hospital, Chennai",general_hospital,false,mapped,,"119, Shanmugam Road, West Tambaram",600045,false,,,https://www.openstreetmap.org/node/6937630622
+Kancheepuram,Kedar Hospital,general_hospital,false,mapped,,"19, Mugalivakkam Main Road, சென்னை - Chennai",600125,false,paediatric,,https://www.openstreetmap.org/node/6914768069
+Kancheepuram,Kottakal arya vaidhya sala aurvedic hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5301542621
+Kancheepuram,Kr Hospital,general_hospital,false,mapped,,"45-A, Tirukalukundram, Mosque Street",603109,false,,,https://www.openstreetmap.org/node/7257518688
+Kancheepuram,Kshetropasna Medical Trust Ayurveda Hospital,general_hospital,false,mapped,,"Brindavan, Maduvankarai, Sriperumbuder, Kanchipuram",602105,false,,,https://www.openstreetmap.org/node/6936709111
+Kancheepuram,Lakshmi Hospital,general_hospital,false,mapped,,"Kancheepuram, Annai Indira Gandhi Salai",631501,false,,,https://www.openstreetmap.org/node/7257289137
+Kancheepuram,Life Care Hospital,general_hospital,false,mapped,,"15, Railway Rd, Min Nagar, Kanchipuram",631501,false,,,https://www.openstreetmap.org/node/7257289074
+Kancheepuram,M.S.M. Skin and Hair Care Clinic,general_hospital,false,mapped,,8/26 Sarathy Kalyana Mandapam,600043,false,,,https://www.openstreetmap.org/node/6934271042
+Kancheepuram,MPS Paediatric Health Care Centre,general_hospital,false,mapped,,"Ramanujar Nagar, Sriperumbudur",602105,false,,,https://www.openstreetmap.org/node/7820652138
+Kancheepuram,Madha Medical College Hospital,general_hospital,false,mapped,,"Kovoor, Kundrathur Main Road",600122,false,,,https://www.openstreetmap.org/relation/7357637
+Kancheepuram,Mahesh Hospital,general_hospital,false,mapped,,Royappa Nagar,602301,false,,,https://www.openstreetmap.org/node/7820874249
+Kancheepuram,Mano Hospital,general_hospital,false,mapped,,"Andhra Bank, West Tambaram, Krishna Nagar Main Road",600045,false,,,https://www.openstreetmap.org/node/6914768062
+Kancheepuram,Manohar General Hospital,general_hospital,false,mapped,,"Near Railway Station, Kancheepuram, Railway Road",631501,false,,,https://www.openstreetmap.org/node/6936318715
+Kancheepuram,Medi care hispital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5302898127
+Kancheepuram,Meenakshi Medl College Hospital,general_hospital,false,mapped,,"Near Rto Office, Enathur. Kancheepuram, Chennnai Bangalore Highway",631552,false,,,https://www.openstreetmap.org/node/6914927087
+Kancheepuram,Melmaruvathur Adhiparasakthi Institute of Mediccal Science and Research,general_hospital,false,mapped,,Melmaruvathur,603319,false,,,https://www.openstreetmap.org/way/1017039645
+Kancheepuram,Mother & Child Care Hospital,general_hospital,false,mapped,,"Government Hospital, Maduranthagam, Car Street",603306,false,,,https://www.openstreetmap.org/node/7257518731
+Kancheepuram,Muthu Ganapathy Hospital,general_hospital,false,mapped,,"4/325, Singaperumal Koil, Nethaji Street",603204,false,,,https://www.openstreetmap.org/node/6934407826
+Kancheepuram,NN Hospital,general_hospital,false,mapped,,"West Tambaram, Gandhi Road",600045,false,,,https://www.openstreetmap.org/node/6932999583
+Kancheepuram,Narbavi hospital,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/5301532722
+Kancheepuram,National Institute Of Siddha Department Of Ayush,general_hospital,false,mapped,,"Ministry Of Health & Family Welfare ,Goverment Of India",600047,false,,,https://www.openstreetmap.org/node/6929229178
+Kancheepuram,Naveen Hospital,general_hospital,false,mapped,,Maraimalai Nagar,603209,false,opd_clinic,,https://www.openstreetmap.org/node/7820802398
+Kancheepuram,Nirmal Eye Hospital,general_hospital,false,mapped,,"108, Ayyasamy Street,West Tambaram",600045,false,,,https://www.openstreetmap.org/way/364483211
+Kancheepuram,Padalam Government Hospital,general_hospital,false,mapped,,Padalam,603308,false,,,https://www.openstreetmap.org/node/7257518724
+Kancheepuram,Pandian Hospital,general_hospital,false,mapped,,"No 76, Bangalore Main Road, Mg Nagar Sriperumbudur",602105,false,,,https://www.openstreetmap.org/node/7257421530
+Kancheepuram,Pandiyan Hospital,general_hospital,false,mapped,,Sunguvarchatram,602106,false,,,https://www.openstreetmap.org/node/7820652136
+Kancheepuram,Pankajam Memorial Hospital,general_hospital,false,mapped,,"C3, Hindu Colony, Nanganallur",600061,false,,,https://www.openstreetmap.org/node/6934340789
+Kancheepuram,Paranur Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11004625313
+Kancheepuram,Point B,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5892971290
+Kancheepuram,Ponmalligai Hospital Pvt Ltd,general_hospital,false,mapped,,"#1, Kakkan Nagar 1st Main Road, Adambakkam",600088,false,,,https://www.openstreetmap.org/node/6936684328
+Kancheepuram,R.K. Hospital,general_hospital,false,mapped,,Kanchipuram,602109,false,,,https://www.openstreetmap.org/node/7820652152
+Kancheepuram,RJR Hospital,general_hospital,false,mapped,,,631502,false,,,https://www.openstreetmap.org/node/7820443321
+Kancheepuram,Rehoboth Healthcare Centre,general_hospital,false,mapped,,Somangalam,602109,false,,,https://www.openstreetmap.org/node/7820652166
+Kancheepuram,Robust Health Care Centre,general_hospital,false,mapped,,Padappai,602301,false,,,https://www.openstreetmap.org/node/7820652164
+Kancheepuram,Roy's Heart Foundation,general_hospital,false,mapped,,"No: 3/49, Valluvar Salai, Ramapuram",600089,false,,,https://www.openstreetmap.org/node/6937398987
+Kancheepuram,SRM Global Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14233280718
+Kancheepuram,Sagundaladevi Hospital,general_hospital,false,mapped,,Sunguvarchatram,602106,false,,,https://www.openstreetmap.org/node/7820652144
+Kancheepuram,Samyuktaa Maternity Hospital,general_hospital,false,mapped,,"Parvathi Nagar Bus Stand, Old Perunkalathur, Parvathi Nagar, Mudichur Road",600063,false,,,https://www.openstreetmap.org/node/7257289020
+Kancheepuram,Sanjeevi Health Care,general_hospital,false,mapped,,"Peramanur, Maraimalai Nagar",603209,false,,,https://www.openstreetmap.org/node/7820802425
+Kancheepuram,"Sankara Eye Hospital, Kanchipuram",general_hospital,false,mapped,,"No.1, 3Road Cross St. Sankar Nagar, Pammal",600075,false,,,https://www.openstreetmap.org/node/983957837
+Kancheepuram,Saravana Hospital,general_hospital,false,mapped,,Kanchipuram,602301,false,,,https://www.openstreetmap.org/node/7820652169
+Kancheepuram,Saveetha Medical College Hospital,general_hospital,false,mapped,,"Thandalam, Poonamalle High Road",602105,false,,,https://www.openstreetmap.org/node/7257421525
+Kancheepuram,Sayee Hospitals,general_hospital,false,mapped,,"#234, Wallajah Main Road ,Opposite Indian Oil Petrol Bunk",601301,false,,,https://www.openstreetmap.org/node/6926113511
+Kancheepuram,Senthil Maternity Centre,general_hospital,false,mapped,,"7-B, Kancheepuram, Aram Valatheeswarar Koil St",631501,false,,,https://www.openstreetmap.org/node/7257289078
+Kancheepuram,Shanmuga Hospital,general_hospital,false,mapped,,Thirumangalam,602106,false,,,https://www.openstreetmap.org/node/7820652149
+Kancheepuram,Shifa Hospital,general_hospital,false,mapped,,Molachur,602106,false,,,https://www.openstreetmap.org/node/7820652156
+Kancheepuram,Shree Eye & Maternity Hospital,general_hospital,false,mapped,,"Canara Bank, Chrompet, Radha Nagar Main Road",600044,false,,,https://www.openstreetmap.org/node/7257421563
+Kancheepuram,Shri Isari Velan Hospital,general_hospital,false,mapped,,"Near Navalur, Thalambur, Chennai, Omr, Rajiv Gandhi Salai",600130,false,,,https://www.openstreetmap.org/node/7257289090
+Kancheepuram,Sibi Hospital,general_hospital,false,mapped,,"Plot No. 5, Medavakkam Main Road, , Madipakkam,Near Madipakkam Koot Oad",600091,false,,,https://www.openstreetmap.org/node/6934163318
+Kancheepuram,Sindu Hospital,general_hospital,false,mapped,,"203, Velachery Main Road, Camp Road Junction, Selaiyur",600073,false,,,https://www.openstreetmap.org/node/6934155951
+Kancheepuram,Sivananda Siddha Hospital,general_hospital,false,mapped,,Ennaikaran,631501,false,,,https://www.openstreetmap.org/node/7820443343
+Kancheepuram,Sree Balaji Medical College And Hospital,general_hospital,true,mapped,,"Works, Road, Chromepet",600044,false,,,https://www.openstreetmap.org/way/180145742
+Kancheepuram,Sree Sakthi Hospital,general_hospital,false,mapped,,"1/120, Singaperumal Koil, Bharathiyar Street",603204,false,,,https://www.openstreetmap.org/node/6936695102
+Kancheepuram,Sri Balaji Hospital,general_hospital,false,mapped,,,603204,false,,,https://www.openstreetmap.org/node/7820802376
+Kancheepuram,Sri D.K.K. Hospital,general_hospital,false,mapped,,"No 5,Nadu Street,Sheikpet",631501,false,,,https://www.openstreetmap.org/node/6914927101
+Kancheepuram,Sri Devi Hospital,general_hospital,false,mapped,,"No. 32, Gandhi Rd, Ramanujar Nagar, Sriperumbudur",602105,false,,,https://www.openstreetmap.org/node/7210925002
+Kancheepuram,Sri Devi Hospital,general_hospital,false,mapped,,Sriperumbudur,602106,false,,,https://www.openstreetmap.org/node/7820652163
+Kancheepuram,Sri G.M. Hospital,general_hospital,false,mapped,,"#.39, Sabari Salai,Madipakkam",600091,false,,,https://www.openstreetmap.org/node/6934031649
+Kancheepuram,Sri Kumaran Hospital,general_hospital,false,mapped,,"3-A-3B, Market, West Tambaram, Kakkan Street",600045,false,,,https://www.openstreetmap.org/node/6928330765
+Kancheepuram,Sri Lakshmi Multi Speciality Hospital Pvt Ltd,general_hospital,false,mapped,,"5/91, Church Road, Perungudi, Near Andrew Yulex Colony, Chengalpattu",600096,false,,,https://www.openstreetmap.org/node/6936271569
+Kancheepuram,Sri Muthukumaran Medical College Hospital & Research Institute,general_hospital,false,mapped,,"Chikkarayapuram, Mangadu, Kundrathur Road",600069,false,,,https://www.openstreetmap.org/node/7257421533
+Kancheepuram,Sri Ne Hospital,general_hospital,false,mapped,,Ennaikaran,631501,false,,,https://www.openstreetmap.org/node/7820443304
+Kancheepuram,Sri Ramachandra Hospital,general_hospital,false,mapped,,"No.1, Ramchandra Nagar",600016,false,,,https://www.openstreetmap.org/node/6914937617
+Kancheepuram,Sri Sankara Hospital,general_hospital,false,mapped,,Periya,631502,false,,,https://www.openstreetmap.org/node/7820443353
+Kancheepuram,Sri Sharada Hospital,general_hospital,false,mapped,,"Ramanujar Nagar, Sriperumbudur",602105,false,,,https://www.openstreetmap.org/node/7820652174
+Kancheepuram,Sri Venkateshwara Hospital,general_hospital,false,mapped,,,603204,false,,,https://www.openstreetmap.org/node/7820802374
+Kancheepuram,Srichakara Multispeciality Hospital,general_hospital,false,mapped,,"Chennai, No 1 Civil Aviation Colony, 100 Feet Road, Nanganallur",600061,false,,,https://www.openstreetmap.org/node/6934061609
+Kancheepuram,Sriperumpudur Government Hospital,general_hospital,false,mapped,,"SH 57, Katchipedu, Sriperumbudur",602105,false,,,https://www.openstreetmap.org/way/84087718
+Kancheepuram,Srm Medical College Hospital And Research Centre,general_hospital,false,mapped,,"Potheri, S.R.M.Nagar",603203,false,,,https://www.openstreetmap.org/node/6934737010
+Kancheepuram,"Srushti Hospital, Ramapuram",general_hospital,false,mapped,,"No.1, Padmavathy Street, Thirumalai, Ramapuram",600089,false,,,https://www.openstreetmap.org/node/6936434314
+Kancheepuram,St. Thomas Hospital,general_hospital,false,mapped,,"No. 5, 105, Defence Colony 1st Ave, Seven Wells, St.Thomas Mount",600016,false,,,https://www.openstreetmap.org/node/367795605
+Kancheepuram,St.Mary'S Hospital,general_hospital,false,mapped,,"Pudupattinam, Rice Mill Street",603102,false,,,https://www.openstreetmap.org/node/7257518764
+Kancheepuram,Sulaiman Memorial,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7994263185
+Kancheepuram,Sulaiman Memorial Dental and Child Care,general_hospital,false,mapped,,,603204,false,,,https://www.openstreetmap.org/node/7820802367
+Kancheepuram,"Sundaram Hospital, Kanchipuram",general_hospital,false,mapped,,"No 21-A Devarajanar Street ,Vedachala Nagar Chengalpattu",603001,false,,,https://www.openstreetmap.org/node/6936339696
+Kancheepuram,Sunflower Siddha Hospital for Skin and Fertility,general_hospital,false,mapped,,,631502,false,,,https://www.openstreetmap.org/node/7820443302
+Kancheepuram,Suradeep Hospital,general_hospital,false,mapped,,"Thirukulam Street, Mamalla Puram",603104,false,,,https://www.openstreetmap.org/node/2334799039
+Kancheepuram,Suriya Ayurveda Hospital,general_hospital,false,mapped,,"TTC Nagar, Urapakkam West, Guduvanchery",603202,false,,,https://www.openstreetmap.org/node/7820874227
+Kancheepuram,T.K.R. Hospital,general_hospital,false,mapped,,"Vijayaraja Kalyana Mandapam, Kovilambakkam, Dhinakaran Street",600117,false,,,https://www.openstreetmap.org/node/7257421619
+Kancheepuram,Tagore Medical College Hospital,general_hospital,false,mapped,,"Melakottayur, Rathnamangalam",600127,false,,,https://www.openstreetmap.org/node/7257289060
+Kancheepuram,Thirimoorthys Heart Care Hospital,general_hospital,false,mapped,,"2/93, 2nd Main Rod, Ragavanagar, Madipakkam",600091,false,,,https://www.openstreetmap.org/node/6935159758
+Kancheepuram,Thirukalukundram Government hospital,general_hospital,false,mapped,,"Government Hospital Thirukazhukundram, Dist. Municif Court, Thirukazhukundram, Kalpakkam Road",603102,false,,,https://www.openstreetmap.org/node/7257518739
+Kancheepuram,Thiruporur Government Hospital,general_hospital,false,mapped,,"Thiruporur, Omr Main Road",603110,false,,,https://www.openstreetmap.org/node/7257518775
+Kancheepuram,"Urban Primary Health Center, Mugalivakkam",general_hospital,false,mapped,,"1/73, Vembadi Vinayakar Koil Rd, Dhanam Nagar, Mugalivakkam",600125,false,,,https://www.openstreetmap.org/node/7257421528
+Kancheepuram,V H M Hospitals Pvt Ltd,general_hospital,false,mapped,,"No-4, Lal Bahadur Sastry Street Sathya Garden, Saligramam",600043,false,,,https://www.openstreetmap.org/node/6931658649
+Kancheepuram,V.K.R Piles Hospital,general_hospital,false,mapped,,"J C K Nagar, Chengalpattu",603001,false,,,https://www.openstreetmap.org/node/7820802419
+Kancheepuram,V.S.R Ortho Hospital,general_hospital,false,mapped,,"45, Kamarajar St",631501,false,,,https://www.openstreetmap.org/node/6936696190
+Kancheepuram,VKJ Hospital,general_hospital,false,mapped,,Periya,631502,false,,,https://www.openstreetmap.org/node/7820443355
+Kancheepuram,Vanavil Medical Centre,general_hospital,false,mapped,,"Maraimalai Nagar, Vallal Ori Street",603209,false,,,https://www.openstreetmap.org/node/7257289035
+Kancheepuram,"Vasan Eye Care Hospital, Pachaiyappan",general_hospital,false,mapped,,"No 1, Vallal Pachaiyappan St",631501,false,,,https://www.openstreetmap.org/node/6933291839
+Kancheepuram,Vasan Eye care,general_hospital,false,mapped,,"No: 683/5, Mahalingam Street ( Near Sbi ) Madipakkam",600091,false,,,https://www.openstreetmap.org/node/2517035814
+Kancheepuram,Venkatramana Hospital,general_hospital,false,mapped,,"Bus Stand, Chengalpattu, Varadha Reddy Street",603001,false,opd_clinic,,https://www.openstreetmap.org/node/7257518706
+Kancheepuram,Viganesh Hospital,general_hospital,false,mapped,,"36, Poothapedu Main Road, Vengadeswar Nagar, Perur",600116,false,,,https://www.openstreetmap.org/node/6936264375
+Kancheepuram,Vijayam Hospital & Fertility Centre,general_hospital,false,mapped,,"No. 70, Medavakkam Main Road, Next To Subiksha Super Market, Keelkattalai, Chennai",600117,false,,,https://www.openstreetmap.org/node/7257421582
+Kancheepuram,Vinayaka Labs & Diagnostics,general_hospital,false,mapped,,"12/4, Anumandhapettai, Cheyyar Bus Stand, Cheyyar",604407,false,,,https://www.openstreetmap.org/node/9497726611
+Kancheepuram,Vn Allergy & Asthma Research Centre,general_hospital,false,mapped,,"West Tambaram, Kattabomman Street",600045,false,,,https://www.openstreetmap.org/node/7257289121
+Kancheepuram,சுபிக்ஷா மருத்துவமனை,general_hospital,false,mapped,,"Krishna Nagar, Pammal, Pilliyar Koil Street",600075,false,,,https://www.openstreetmap.org/node/6936695215

@@ -1,0 +1,42 @@
+complaint_area: urinary
+questions:
+  - id: ql_uri_unable_pass
+    text_en: "Are they completely unable to pass urine despite a full or painful bladder?"
+    text_ta: "வலி இருந்தும் சிறுநீர் கழிக்கவே முடியாமல் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: unable_to_pass_urine
+    informs_rules: [OTHER_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: false
+    review: needed
+  - id: ql_uri_blood
+    text_en: "Is there visible blood in the urine?"
+    text_ta: "சிறுநீரில் இரத்தம் கலந்து வருகிறதா?"
+    answer_type: yes_no
+    ontology_feature: blood_in_urine
+    informs_rules: [OTHER_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: false
+    review: needed
+  - id: ql_uri_fever
+    text_en: "Do they also have a high fever or chills with the urinary trouble?"
+    text_ta: "சிறுநீர் பிரச்சனையுடன் அதிக காய்ச்சல் அல்லது குளிர் நடுக்கம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: high_fever
+    informs_rules: [OTHER_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 35
+    is_red_flag: false
+    review: needed
+  - id: ql_uri_duration
+    text_en: "How many hours has the urinary problem lasted?"
+    text_ta: "சிறுநீர் பிரச்சனை எத்தனை மணி நேரமாக உள்ளது?"
+    answer_type: duration
+    ontology_feature: duration_hours
+    informs_rules: [OTHER_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 50
+    is_red_flag: false
+    review: needed

@@ -1,0 +1,38 @@
+complaint_area: child_under_5
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Danger signs in a young child (unable to drink, vomiting everything, lethargy, non-blanching rash, or fits) require immediate hospital care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): குழந்தைக்கு அபாய அறிகுறிகள் (பால்/நீர் குடிக்க முடியாமை, அனைத்தையும் வாந்தி எடுத்தல், மயக்கம், தடிப்பு அல்லது வலிப்பு) இருப்பதால் உடனடி மருத்துவமனை சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or take the child to the nearest 24x7 paediatric emergency hospital now."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது குழந்தையை அருகிலுள்ள 24x7 அவசர மருத்துவமனைக்கு அழைத்துச் செல்லவும்."
+    warning_signs_en: "Unable to drink/breastfeed, vomiting everything, unusual drowsiness/floppiness, fast breathing, fits, or purple/red rash."
+    warning_signs_ta: "குடிக்க/பால் குடிக்க முடியாமை, அனைத்தையும் வாந்தி எடுத்தல், மிகுந்த சோர்வு, வேகமான மூச்சு, வலிப்பு அல்லது தடிப்பு."
+    when_to_go_to_hospital_en: "Immediately — young children can worsen quickly."
+    when_to_go_to_hospital_ta: "உடனடியாக — குழந்தைகளின் உடல்நிலை விரைவில் மாறக்கூடும்."
+    facility_type_en: "24x7 Paediatric Emergency Hospital"
+    facility_type_ta: "24x7 குழந்தைகள் அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): A young child with persistent crying, fever, or dehydration risk needs a same-day doctor check."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): தொடர் அழுகை, காய்ச்சல் அல்லது நீரிழப்பு அபாயம் உள்ள குழந்தைக்கு இன்று மருத்துவர் பரிசோதனை தேவை."
+    what_to_do_now_en: "Offer frequent small sips of breastmilk, ORS, or clean water if alert, and see a doctor today."
+    what_to_do_now_ta: "குழந்தை விழித்திருந்தால் சிறிது சிறிதாகத் தாய்ப்பால் அல்லது ORS கொடுக்கவும்; இன்றுக்குள் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Refusing all feeds, vomiting everything, sunken eyes, very few wet diapers, fast breathing, or extreme sleepiness."
+    warning_signs_ta: "உணவு/பால் மறுத்தல், தொடர் வாந்தி, குழிந்த கண்கள், சிறுநீர் குறைதல், வேகமான மூச்சு அல்லது மிகுந்த தூக்க மயக்கம்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if any danger sign appears."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "Paediatric Clinic / CHC / General Hospital"
+    facility_type_ta: "குழந்தைகள் நல கிளினிக் / CHC / பொது மருத்துவமனை"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild childhood symptoms without danger signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): அபாய அறிகுறிகள் இல்லாத லேசான அறிகுறிகள்."
+    what_to_do_now_en: "Keep the child comfortable, hydrated, and closely watched; visit a doctor if symptoms persist or worsen."
+    what_to_do_now_ta: "குழந்தையை வசதியாகவும் நீர்ச்சத்துடனும் வைத்திருந்து கவனிக்கவும்; அறிகுறிகள் தொடர்ந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Refusal to feed, repeated vomiting, lethargy, fast breathing, high fever, or rash."
+    warning_signs_ta: "பால்/உணவு மறுத்தல், தொடர் வாந்தி, சோர்வு, வேகமான மூச்சு, அதிக காய்ச்சல் அல்லது தடிப்பு."
+    when_to_go_to_hospital_en: "If the child becomes less active, stops drinking, or develops fever/breathing trouble."
+    when_to_go_to_hospital_ta: "குழந்தை சோர்வானால், குடிக்க மறுத்தால் அல்லது காய்ச்சல்/மூச்சுச் சிரமம் ஏற்பட்டால்."
+    facility_type_en: "Primary Health Centre (PHC) or Paediatric OPD"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது குழந்தைகள் நல OPD"
+    home_care_en: "Continue breastfeeding or frequent small sips of water/ORS, keep light clothing, and monitor urine output."
+    home_care_ta: "தாய்ப்பால் அல்லது சிறிது சிறிதாக நீர்/ORS தொடர்ந்து கொடுக்கவும், இலகுவான உடை அணிவிக்கவும்."

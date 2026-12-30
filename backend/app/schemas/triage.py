@@ -28,16 +28,23 @@ class TriageStartRequest(BaseModel):
 
 
 class ClarifyingAnswerItem(BaseModel):
-    """Single yes/no answer to an open clarifying question."""
+    """Single chip or free-text answer to an open clarifying question."""
 
     question_id: str = Field(min_length=1)
-    answer: bool
+    answer: bool | None = None
+    free_text: str | None = Field(default=None, max_length=1000)
+    duration_hours: float | None = Field(default=None, ge=0)
+
+    @field_validator("free_text", mode="before")
+    @classmethod
+    def _sanitize_free_text(cls, value: object) -> object:
+        return sanitize_user_text(value) if isinstance(value, str) else value
 
 
 class TriageAnswerRequest(BaseModel):
     """Payload submitting one or more clarifying answers for a triage session."""
 
-    answers: list[ClarifyingAnswerItem] = Field(min_length=1, max_length=3)
+    answers: list[ClarifyingAnswerItem] = Field(min_length=1, max_length=8)
 
 
 class RuleHitSummary(BaseModel):
@@ -50,17 +57,37 @@ class RuleHitSummary(BaseModel):
 
 
 class OpenQuestionSummary(BaseModel):
-    """Clarifying yes/no question returned to the caller."""
+    """Clarifying question returned to the caller."""
 
     id: str
     ontology_id: str
     question_en: str
     question_ta: str
     max_potential_level: TriageLevel
+    complaint_area: str = "general"
+    answer_type: Literal["yes_no", "choice", "duration", "free_text"] = "yes_no"
+    informs_rules: list[str] = Field(default_factory=list)
+    is_red_flag: bool = False
+    rephrased_text: str | None = None
+    clarification_retry: bool = False
+
+
+class StructuredAdviceSummary(BaseModel):
+    """Doctor-reviewable structured final advice sections."""
+
+    complaint_area: str = "general"
+    review: Literal["needed", "approved"] = "needed"
+    what_i_understood: str
+    level_and_why: str
+    what_to_do_now: str
+    warning_signs: str
+    when_to_go_to_hospital: str
+    facility_type: str
+    home_care: str | None = None
 
 
 class TriageResultResponse(BaseModel):
-    """API response for POST /triage/start, POST /triage/{id}/answer, and GET /triage/{id}/result."""
+    """API response for POST /triage/start, /answer, /undo, and GET /result."""
 
     session_id: str
     case_id: str
@@ -68,8 +95,36 @@ class TriageResultResponse(BaseModel):
     reasons: list[str]
     rule_hits: list[RuleHitSummary]
     open_questions: list[OpenQuestionSummary]
+    understood_summary: dict[str, str] = Field(default_factory=dict)
+    advice: StructuredAdviceSummary | None = None
+    questions_asked_count: int = 0
+    max_questions: int = 8
+    can_undo: bool = False
+    detected_areas: list[str] = Field(default_factory=list)
     llm_used: bool
     llm_status: str
     draft_rules_used: bool = False
     latency_ms: dict[str, float]
     created_at: datetime
+
+
+class TriageRouteRequest(BaseModel):
+    """First-message routing request."""
+
+    text: str = Field(min_length=1, max_length=2000)
+    language: Literal["en", "ta", "tg"] = "en"
+
+    @field_validator("text", mode="before")
+    @classmethod
+    def _sanitize_route_text(cls, value: object) -> object:
+        return sanitize_user_text(value) if isinstance(value, str) else value
+
+
+class TriageRouteResponse(BaseModel):
+    """Intent classification result for the first message."""
+
+    intent: Literal["symptom", "scheme_question", "hospital_search", "general_health_info", "other"]
+    target_route: str | None = None
+    neutral_reply_en: str | None = None
+    neutral_reply_ta: str | None = None
+    matched_cues: list[str] = Field(default_factory=list)

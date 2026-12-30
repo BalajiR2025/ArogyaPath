@@ -1,0 +1,38 @@
+complaint_area: injury_and_bleeding
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Severe bleeding, major trauma, head injury with loss of consciousness, snake/poison exposure, or deep burns require immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): அதிக இரத்தப்போக்கு, பெரிய விபத்து, தலையில் அடிபட்டு மயக்கம், விஷக்கடி அல்லது ஆழமான தீக்காயத்திற்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately. Apply firm, clean pressure on bleeding wounds if safe. Keep the person still and warm; do not move if neck/spine injury is possible."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும். இரத்தப்போக்கு இருந்தால் சுத்தமான துணியால் உறுதியாக அழுத்தவும். கழுத்து/முதுகுத் தண்டு அடிபட்டிருந்தால் அசைக்க வேண்டாம்."
+    warning_signs_en: "Uncontrolled bleeding, fainting, confusion, vomiting after head injury, breathing trouble, or swelling from bite/burn."
+    warning_signs_ta: "நிற்காத இரத்தப்போக்கு, மயக்கம், குழப்பம், தலையில் அடிபட்ட பின் வாந்தி அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to the nearest trauma emergency hospital now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது அவசர சிகிச்சை மருத்துவமனைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Trauma, Surgery & Blood Bank Hospital"
+    facility_type_ta: "இரத்த வங்கி மற்றும் அறுவை சிகிச்சை வசதி கொண்ட 24x7 விபத்து / அவசர மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): A deep cut, suspected fracture, or moderate burn needs same-day medical cleaning, stitches, or X-ray."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): ஆழமான வெட்டுக்காயம், எலும்பு முறிவு சந்தேகம் அல்லது தீக்காயத்திற்கு இன்று மருத்துவ சிகிச்சை தேவை."
+    what_to_do_now_en: "Keep the wound covered with a clean cloth, immobilise an injured limb, or cool a minor burn with cool running water before visiting the hospital today."
+    what_to_do_now_ta: "காயத்தைச் சுத்தமான துணியால் மூடி வைக்கவும்; தீக்காயத்திற்குக் குளிர்ந்த ஓடும் நீரைப் பயன்படுத்தி இன்று மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Bleeding that will not stop, numbness/coldness below the injury, spreading redness, or severe pain."
+    warning_signs_ta: "நிற்காத இரத்தப்போக்கு, மரத்துப்போதல், அதிகரிக்கும் சிவப்பு அல்லது கடுமையான வலி."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if bleeding or pain worsens."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; இரத்தப்போக்கு அல்லது வலி அதிகரித்தால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "General Hospital / CHC with wound care and X-ray"
+    facility_type_ta: "காயம் தையல் மற்றும் எக்ஸ்-ரே வசதி கொண்ட CHC / பொது மருத்துவமனை"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Minor scrape, bruise, or superficial burn without emergency warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): அபாய அறிகுறிகள் இல்லாத சிறிய சிராய்ப்பு அல்லது லேசான காயம்."
+    what_to_do_now_en: "Clean gently with clean water, keep covered, and see a clinic if redness, pus, or tetanus shot need arises."
+    what_to_do_now_ta: "சுத்தமான நீரால் மெதுவாகக் கழுவி மூடி வைக்கவும்; சிவப்பு அல்லது சீழ் ஏற்பட்டால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Increasing pain, swelling, warmth, pus, fever, or inability to move the limb."
+    warning_signs_ta: "அதிகரிக்கும் வலி, வீக்கம், சூடு, சீழ், காய்ச்சல் அல்லது கை/கால் அசைக்க முடியாமை."
+    when_to_go_to_hospital_en: "If infection signs appear or if a tetanus booster is needed."
+    when_to_go_to_hospital_ta: "தொற்று அறிகுறிகள் தோன்றினால் அல்லது டெட்டனஸ் ஊசி தேவைப்பட்டால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Wash gently with clean water, keep dry and covered with a clean dressing, and watch for infection."
+    home_care_ta: "சுத்தமான நீரில் கழுவி, சுத்தமான துணி/பேண்டேஜ் கொண்டு பாதுகாப்பாக வைக்கவும்."

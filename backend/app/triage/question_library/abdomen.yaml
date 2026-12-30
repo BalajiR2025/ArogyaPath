@@ -1,0 +1,62 @@
+complaint_area: abdomen
+questions:
+  - id: ql_abd_vomiting_blood
+    text_en: "Are they vomiting blood or dark coffee-ground material?"
+    text_ta: "வாந்தியில் இரத்தம் அல்லது கருப்பு நிற திரவம் வருகிறதா?"
+    answer_type: yes_no
+    ontology_feature: vomiting_blood
+    informs_rules: [BLEED_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_abd_black_stool
+    text_en: "Have they passed black, tarry, or bloody stools?"
+    text_ta: "மலம் கருப்பாக அல்லது இரத்தத்துடன் போகிறதா?"
+    answer_type: yes_no
+    ontology_feature: black_tarry_stool
+    informs_rules: [BLEED_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_abd_severe_pain
+    text_en: "Do they have severe, sudden, or worsening abdominal pain?"
+    text_ta: "கடுமையான அல்லது தாங்க முடியாத வயிற்று வலி உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: severe_abdominal_pain
+    informs_rules: [OTHER_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: false
+    review: needed
+  - id: ql_abd_persistent_vomiting
+    text_en: "Are they vomiting repeatedly or unable to keep fluids down?"
+    text_ta: "தொடர்ந்து வாந்தி எடுத்து தண்ணீர் கூட குடிக்க முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: persistent_vomiting
+    informs_rules: [OTHER_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 30
+    is_red_flag: false
+    review: needed
+  - id: ql_abd_watery_diarrhea
+    text_en: "Have they had frequent watery diarrhea?"
+    text_ta: "அடிக்கடி நீர்போல வயிற்றுப்போக்கு ஏற்படுகிறதா?"
+    answer_type: choice
+    ontology_feature: watery_diarrhea
+    informs_rules: [OTHER_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 40
+    is_red_flag: false
+    review: needed
+  - id: ql_abd_jaundice
+    text_en: "Do their eyes or skin look yellow (jaundice)?"
+    text_ta: "கண்கள் அல்லது தோல் மஞ்சள் நிறமாக (மஞ்சள் காமாலை) உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: jaundice_yellow_eyes
+    informs_rules: [OTHER_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

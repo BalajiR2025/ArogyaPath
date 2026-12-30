@@ -53,3 +53,6 @@ data/raw/*.json
 # OS metadata
 .DS_Store
 Thumbs.db
+
+# Generated local demo credentials
+docs/demo-accounts.md

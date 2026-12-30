@@ -91,7 +91,26 @@ export function ResultPage({
       ? t("result.actionAmber")
       : t("result.actionGreen");
 
-  const primaryReason = result.reasons[0] || actionText;
+  const advice = result.advice ?? null;
+  const primaryReason = advice?.level_and_why || result.reasons[0] || actionText;
+  const need = inferNeedFromRuleHits(result);
+  const facilityTypeLabel: Record<FacilityNeed, string> = {
+    cardiac: "24x7 Cardiac / ICU & Emergency Hospital",
+    maternity: "24x7 Maternity / CEmONC Facility",
+    child: "24x7 Paediatric Emergency Hospital",
+    trauma: "Trauma, Surgery & Blood Bank Hospital",
+    toxicology: "24x7 Emergency & Toxicology Hospital",
+    neurology: "Stroke / Neurology Emergency Hospital",
+    respiratory: "24x7 Respiratory & ICU Hospital",
+    surgery: "Surgical & Emergency Hospital",
+    opd: "Primary Health Centre (PHC) / OPD Clinic",
+    general: isRed
+      ? "24x7 Emergency Hospital"
+      : isAmber
+        ? "CHC / General Hospital / Clinic"
+        : "PHC / Local Clinic (if symptoms worsen)",
+  };
+  const understoodEntries = Object.entries(result.understood_summary || {});
 
   return (
     <div className="space-y-6" data-testid="result-page">
@@ -129,7 +148,7 @@ export function ResultPage({
 
           <button
             type="button"
-            onClick={() => speakAloud(`${levelHeading}. ${primaryReason}. ${actionText}`, lang)}
+            onClick={() => speakAloud(`${levelHeading}. ${primaryReason}. ${advice?.what_to_do_now || actionText}`, lang)}
             className="min-h-[48px] px-4 rounded-xl bg-slate-900 hover:bg-slate-800 text-white font-bold text-sm flex items-center gap-2 ap-motion"
           >
             <SpeakerIcon className="w-4 h-4" />
@@ -137,8 +156,76 @@ export function ResultPage({
           </button>
         </div>
 
-        <h1 className="text-xl sm:text-2xl font-extrabold leading-snug">{primaryReason}</h1>
-        <p className="text-base font-medium leading-relaxed">{actionText}</p>
+        <h1 className="text-xl sm:text-2xl font-extrabold leading-snug" data-testid="result-level-and-why">
+          {primaryReason}
+        </h1>
+        {advice?.what_i_understood ? (
+          <div
+            data-testid="result-what-i-understood"
+            className="p-3.5 rounded-xl bg-white/85 border border-current/15 text-sm"
+          >
+            <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+              {lang === "ta" ? "நான் புரிந்துகொண்டது" : "What I understood"}
+            </div>
+            <p className="font-semibold mt-1">{advice.what_i_understood}</p>
+          </div>
+        ) : null}
+        <div className="grid gap-3 sm:grid-cols-2 text-sm pt-2">
+          <div className="p-3.5 rounded-xl bg-white/80 border border-current/15" data-testid="result-what-to-do-now">
+            <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+              {lang === "ta" ? "இப்போது என்ன செய்ய வேண்டும்" : "What to do now"}
+            </div>
+            <p className="font-semibold mt-1">{advice?.what_to_do_now || actionText}</p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-white/80 border border-current/15" data-testid="result-when-to-go">
+            <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+              {lang === "ta" ? "எப்போது மருத்துவமனைக்குச் செல்ல வேண்டும்" : "When to go to a hospital"}
+            </div>
+            <p className="font-semibold mt-1">
+              {advice?.when_to_go_to_hospital ||
+                (isRed
+                  ? "Immediately — call 108 or go to the nearest 24x7 emergency hospital now."
+                  : isAmber
+                    ? "Today (within a few hours) for clinician examination, or 108 immediately if worsening."
+                    : "If fever persists, pain worsens, or any warning sign develops.")}
+            </p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-white/80 border border-current/15" data-testid="result-warning-signs">
+            <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+              {lang === "ta" ? "கவனிக்க வேண்டிய அபாய அறிகுறிகள்" : "Warning signs to watch"}
+            </div>
+            <p className="font-semibold mt-1">
+              {advice?.warning_signs ||
+                "Chest pain, trouble breathing, fainting, fits, heavy bleeding, or sudden confusion."}
+            </p>
+          </div>
+          <div className="p-3.5 rounded-xl bg-white/80 border border-current/15" data-testid="result-facility-type">
+            <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+              {lang === "ta" ? "தேட வேண்டிய மருத்துவமனை வகை" : "Recommended facility types"}
+            </div>
+            <p className="font-semibold mt-1">{advice?.facility_type || facilityTypeLabel[need]}</p>
+          </div>
+          {result.level === "GREEN" && advice?.home_care ? (
+            <div
+              className="p-3.5 rounded-xl bg-white/85 border border-current/15 sm:col-span-2"
+              data-testid="result-home-care"
+            >
+              <div className="font-extrabold uppercase text-xs tracking-wide opacity-80">
+                {lang === "ta" ? "வீட்டுப் பராமரிப்பு ஆலோசனை" : "Home care"}
+              </div>
+              <p className="font-semibold mt-1">{advice.home_care}</p>
+            </div>
+          ) : null}
+        </div>
+        {understoodEntries.length > 0 ? (
+          <div
+            data-testid="result-understood-summary"
+            className="p-3 rounded-xl bg-white/75 border border-current/15 text-xs"
+          >
+            <strong>What was understood: </strong>
+            {understoodEntries.map(([k, v]) => `${k.replace(/_/g, " ")}: ${v}`).join(" · ")}
+          </div>
+        ) : null}
       </section>
 
       <section aria-labelledby="res-facilities-heading" className="space-y-4">

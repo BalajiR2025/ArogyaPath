@@ -2,6 +2,7 @@
 
 from dataclasses import dataclass
 from datetime import datetime, timezone
+import math
 from threading import RLock
 
 from sqlalchemy import select
@@ -29,6 +30,7 @@ class FacilityRecord:
     schemes_accepted: frozenset[str]
     source_url: str | None
     last_verified: datetime
+    is_major: bool = False
     facility_class: str = "clinic"
     confidence_tier: str = "listed"
     address: str | None = None
@@ -86,6 +88,11 @@ def load_facility_records(db: Session) -> list[FacilityRecord]:
                 lat=fac.lat,
                 lon=fac.lon,
                 is_24x7=fac.is_24x7,
+                is_major=(
+                    bool(getattr(fac, "is_major", False))
+                    or fac.facility_class in {"medical_college", "multispeciality_hospital"}
+                    or fac.facility_type == "district"
+                ),
                 accepts_108=fac.accepts_108,
                 capabilities=frozenset(caps_by_facility.get(fac.id, set())),
                 schemes_accepted=frozenset(fac.schemes_supported_json or []),
@@ -105,19 +112,32 @@ def load_facility_records(db: Session) -> list[FacilityRecord]:
     return records
 
 
+GRID_CELL_DEG = 0.25
+
+
+def _grid_cell(lat: float, lon: float) -> tuple[int, int]:
+    return int(math.floor(lat / GRID_CELL_DEG)), int(math.floor(lon / GRID_CELL_DEG))
+
+
 class FacilityIndex:
-    """Thread-safe in-memory index for fast /emergency/nearest and recommendations."""
+    """Thread-safe in-memory spatial grid index for fast /emergency/nearest and recommendations."""
 
     def __init__(self, records: list[FacilityRecord] | None = None) -> None:
         self._lock = RLock()
-        self._records: tuple[FacilityRecord, ...] = tuple(records or [])
-        self._by_id: dict[str, FacilityRecord] = {r.id: r for r in self._records}
+        self._records: tuple[FacilityRecord, ...] = ()
+        self._by_id: dict[str, FacilityRecord] = {}
+        self._grid: dict[tuple[int, int], list[FacilityRecord]] = {}
+        self.replace(records or [])
 
     def replace(self, records: list[FacilityRecord]) -> None:
-        """Atomically swap the in-memory facility snapshot."""
+        """Atomically swap the in-memory facility snapshot and spatial grid."""
+        grid: dict[tuple[int, int], list[FacilityRecord]] = {}
+        for rec in records:
+            grid.setdefault(_grid_cell(rec.lat, rec.lon), []).append(rec)
         with self._lock:
             self._records = tuple(records)
             self._by_id = {r.id: r for r in self._records}
+            self._grid = grid
 
     def refresh_from_db(self, db: Session) -> int:
         """Reload facilities from the database into memory and return count."""
@@ -128,6 +148,25 @@ class FacilityIndex:
     def all_records(self) -> tuple[FacilityRecord, ...]:
         """Return the current immutable tuple of facility records."""
         with self._lock:
+            return self._records
+
+    def nearby_candidates(
+        self, lat: float, lon: float, *, max_radius_km: float = 60.0
+    ) -> tuple[FacilityRecord, ...]:
+        """Return facilities within nearby spatial grid cells (falling back to all if sparse)."""
+        with self._lock:
+            if len(self._records) <= 250:
+                return self._records
+            cx, cy = _grid_cell(lat, lon)
+            steps = max(2, math.ceil(max_radius_km / 24.0))
+            found: list[FacilityRecord] = []
+            for dx in range(-steps, steps + 1):
+                for dy in range(-steps, steps + 1):
+                    bucket = self._grid.get((cx + dx, cy + dy))
+                    if bucket:
+                        found.extend(bucket)
+            if len(found) >= 15:
+                return tuple(found)
             return self._records
 
     def get(self, facility_id: str) -> FacilityRecord | None:

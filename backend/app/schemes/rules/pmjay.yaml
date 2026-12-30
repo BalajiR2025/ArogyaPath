@@ -2,6 +2,11 @@ id: pmjay
 name: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
 name_ta: ஆயுஷ்மான் பாரத் பிரதம மந்திரி மக்கள் ஆரோக்கிய திட்டம் (PM-JAY)
 level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+  - low_income
+  - senior
 criteria:
   mode: all
   conditions:

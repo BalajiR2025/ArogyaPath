@@ -11,8 +11,11 @@ from app.models.triage import TriageSession
 from app.schemas.triage import (
     TriageAnswerRequest,
     TriageResultResponse,
+    TriageRouteRequest,
+    TriageRouteResponse,
     TriageStartRequest,
 )
+from app.triage.intent_router import classify_first_message
 from app.triage.service import TriageService, resolve_allow_draft_rules
 
 router = APIRouter(prefix="/triage", tags=["triage"])
@@ -26,6 +29,7 @@ def _get_triage_service(request: Request) -> TriageService:
         llm_provider=llm_provider,
         timeout_seconds=settings.llm_timeout_seconds,
         allow_draft_rules=resolve_allow_draft_rules(settings),
+        max_questions=settings.triage_max_questions,
     )
 
 
@@ -73,6 +77,19 @@ def start_triage(
     return service.start_session(db, principal=principal, payload=body)
 
 
+@router.post("/route", response_model=TriageRouteResponse)
+def route_first_message(body: TriageRouteRequest) -> TriageRouteResponse:
+    """Classify the user's first message safely (symptom, scheme, hospital, general info, other)."""
+    res = classify_first_message(body.text)
+    return TriageRouteResponse(
+        intent=res.intent,
+        target_route=res.target_route,
+        neutral_reply_en=res.neutral_reply_en,
+        neutral_reply_ta=res.neutral_reply_ta,
+        matched_cues=res.matched_cues,
+    )
+
+
 @router.post("/{session_id}/answer", response_model=TriageResultResponse)
 def answer_triage_questions(
     session_id: str,
@@ -81,10 +98,23 @@ def answer_triage_questions(
     principal: Principal = Depends(require_consent()),
     db: Session = Depends(get_db),
 ) -> TriageResultResponse:
-    """Record yes/no clarifying answers and recompute triage result."""
+    """Record chip or free-text clarifying answers and recompute triage result."""
     session = _get_authorized_session(session_id, principal=principal, db=db)
     service = _get_triage_service(request)
     return service.answer_questions(db, session=session, principal=principal, payload=body)
+
+
+@router.post("/{session_id}/undo", response_model=TriageResultResponse)
+def undo_last_triage_answer(
+    session_id: str,
+    request: Request,
+    principal: Principal = Depends(require_consent()),
+    db: Session = Depends(get_db),
+) -> TriageResultResponse:
+    """Undo the most recent clarifying answer and recompute triage result."""
+    session = _get_authorized_session(session_id, principal=principal, db=db)
+    service = _get_triage_service(request)
+    return service.undo_last_answer(db, session=session, principal=principal)
 
 
 @router.get("/{session_id}/result", response_model=TriageResultResponse)

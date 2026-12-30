@@ -1,0 +1,48 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Kallakurichi,AMC Multi Speciality Hospital,general_hospital,false,mapped,,"Durugam, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526343
+Kallakurichi,Akbar Ali Hospital,general_hospital,false,mapped,,Thirukoilure,605757,false,opd_clinic,,https://www.openstreetmap.org/node/7825526344
+Kallakurichi,Arun Ortho Hospital,general_hospital,false,mapped,,TNHB Phase 1,635001,false,,,https://www.openstreetmap.org/node/6367899485
+Kallakurichi,Aswini Hospital,general_hospital,false,mapped,,"Thiyagadurgam, Viluppuram",606206,false,,,https://www.openstreetmap.org/node/7825526385
+Kallakurichi,Balaji Hospital,general_hospital,false,mapped,,Chinnasalem,606201,false,,,https://www.openstreetmap.org/node/7825526321
+Kallakurichi,Dr. Getwell Hospital,general_hospital,false,mapped,,Thirukoilure,605757,false,,,https://www.openstreetmap.org/node/7825526396
+Kallakurichi,Dr.Raj Kumar Hospital,general_hospital,false,mapped,,"Sankarapuram, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526329
+Kallakurichi,Dr.Rajmohan Hospital,general_hospital,false,mapped,,"Menachipuram, Ulundurpet",606107,false,,,https://www.openstreetmap.org/node/7825526361
+Kallakurichi,Eye Hospital,general_hospital,false,mapped,,Ulundurpet,606107,false,,,https://www.openstreetmap.org/node/7825526330
+Kallakurichi,Ga Heart Hospital,general_hospital,false,mapped,,"Anakodi, Pochampalli",635001,false,,,https://www.openstreetmap.org/node/7825526378
+Kallakurichi,Ganesh Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526394
+Kallakurichi,Ganesh Maternity Hospital,general_hospital,false,mapped,,Thiruvalluvar Nagar,635001,false,,,https://www.openstreetmap.org/node/7825526314
+Kallakurichi,"Government Medical College Hospital, Kallakurichi",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/14320477739
+Kallakurichi,KVS Hospital,general_hospital,false,mapped,,"Anakodi, Pochampalli",635001,false,,,https://www.openstreetmap.org/node/7825526368
+Kallakurichi,Kalyani ENT Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526383
+Kallakurichi,Kaveri Children Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526332
+Kallakurichi,Krishna Hospital,general_hospital,false,mapped,,,606206,false,,,https://www.openstreetmap.org/node/7825526400
+Kallakurichi,Krishna Hospital,general_hospital,false,mapped,,Wahab Nagar,635001,false,,,https://www.openstreetmap.org/node/7825526325
+Kallakurichi,Lotus Hospital,general_hospital,false,mapped,,,606213,false,,,https://www.openstreetmap.org/node/7825526324
+Kallakurichi,Maharishi Siddha Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526372
+Kallakurichi,Meenakshi Hospital,general_hospital,false,mapped,,Prithivimangalam,606107,false,,,https://www.openstreetmap.org/node/7825526366
+Kallakurichi,Muthuvel Hospital,general_hospital,false,mapped,,Sankarapuram,606401,false,,,https://www.openstreetmap.org/node/7825526402
+Kallakurichi,Nalam ENT Hospital,general_hospital,false,mapped,,"Raja Nagar, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526337
+Kallakurichi,Nathan Speciality Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526388
+Kallakurichi,Palanivel Hospital,general_hospital,false,mapped,,,606202,false,,,https://www.openstreetmap.org/node/7825526357
+Kallakurichi,Poorvi Dental Hospital,general_hospital,false,mapped,,Wahab Nagar,635001,false,,,https://www.openstreetmap.org/node/7825526336
+Kallakurichi,Pugazh Hospital,general_hospital,false,mapped,,Viluppuram,606202,false,,,https://www.openstreetmap.org/node/7825526326
+Kallakurichi,Rajamaiyammal Pediatric Hospital,general_hospital,false,mapped,,Chinnasalem,606201,false,,,https://www.openstreetmap.org/node/7825526377
+Kallakurichi,Ramacharan ENT Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526327
+Kallakurichi,Rangachari Eye Hospital,general_hospital,false,mapped,,Thiruvalluvar Nagar,635001,false,opd_clinic,,https://www.openstreetmap.org/node/7825526360
+Kallakurichi,Sabari Eye Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526346
+Kallakurichi,Sai Speciality Hospital,general_hospital,false,mapped,,"Raja Nagar, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526322
+Kallakurichi,Sakthi Hospital,general_hospital,false,mapped,,Kallakurichi,606202,false,,,https://www.openstreetmap.org/node/7825526381
+Kallakurichi,Siddhalaya Hospital,general_hospital,false,mapped,,Thiyagadurgam,606206,false,,,https://www.openstreetmap.org/node/7825526348
+Kallakurichi,Siva Poly Clinic,general_hospital,false,mapped,,Sankarapuram,606401,false,opd_clinic,,https://www.openstreetmap.org/node/7825526345
+Kallakurichi,Soorya Multi Speciality Hospital,general_hospital,false,mapped,,Chinnasalem,606401,false,,,https://www.openstreetmap.org/node/7825526317
+Kallakurichi,Sri Balaji Hospital,general_hospital,false,mapped,,"Anna Nagar, Kallakurichi",606213,false,,,https://www.openstreetmap.org/node/7825526358
+Kallakurichi,Sri Lakshmi Hospital,general_hospital,false,mapped,,"Raja Nagar, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526354
+Kallakurichi,Sri Mahalakshmi Siddha Hospital,general_hospital,false,mapped,,"Kallakurichi, Raja Nagar",606202,false,,,https://www.openstreetmap.org/node/7825526365
+Kallakurichi,Sri Ram Hospital,general_hospital,false,mapped,,Sandapet,605757,false,,,https://www.openstreetmap.org/node/7825526319
+Kallakurichi,Sri Ramakrishna Hospital,general_hospital,false,mapped,,Sankarapuram,606401,false,,,https://www.openstreetmap.org/node/7825526369
+Kallakurichi,Sri Siva Sakthi Siddha Orthopaedic Hospital,general_hospital,false,mapped,,Kallakurichi,606213,false,,,https://www.openstreetmap.org/node/7825526331
+Kallakurichi,Sri Sivasakthi Dental Hospital,general_hospital,false,mapped,,"Raja Nagar, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7825526399
+Kallakurichi,Sristi Children's Hospital,general_hospital,false,mapped,,,635001,false,,,https://www.openstreetmap.org/node/7825526318
+Kallakurichi,TV Hospital,general_hospital,false,mapped,,Sandapet,605757,false,,,https://www.openstreetmap.org/node/7825526371
+Kallakurichi,Uma Maheswari Hospital,general_hospital,false,mapped,,Kallakurichi Tiruvannamalai Road,606401,false,,,https://www.openstreetmap.org/node/7825526367
+Kallakurichi,VV Hospital,general_hospital,false,mapped,,"NGGO Nagar, Thirukoilure",605757,false,,,https://www.openstreetmap.org/node/7825526323

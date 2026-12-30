@@ -1,0 +1,95 @@
+schemes:
+  - id: arogya_sanjeevani
+    name: Arogya Sanjeevani Standard Health Insurance Policy
+    name_ta: ஆரோக்கிய சஞ்சீவனி தரநிலை மருத்துவக் காப்பீட்டுத் திட்டம்
+    scheme_sector: private
+    scheme_sub_type: private_insurer
+    provider: IRDAI-regulated general and standalone health insurers
+    who_is_it_for:
+      - anyone
+      - senior
+      - children
+      - employees
+    what_it_covers: Inpatient hospitalisation (24+ hours), day-care procedures, 30 days pre-hospitalisation, 60 days post-hospitalisation, AYUSH inpatient treatment, road ambulance up to Rs 2,000, and cataract sub-limit. Mandatory 5% co-payment applies.
+    what_it_covers_ta: 24 மணி நேரத்திற்கு மேலான உள்நோயாளி சிகிச்சை, பகல் நேர சிகிச்சைகள், மருத்துவமனைக்கு முன் 30 நாட்கள் மற்றும் பின் 60 நாட்கள் செலவுகள், ஆயுஷ் சிகிச்சை மற்றும் ஆம்புலன்ஸ் செலவு. 5% இணை-செலுத்துதல் (co-payment) உண்டு.
+    cover_range: Rs 50,000 to Rs 10,00,000 (multiples of Rs 50,000)
+    eligibility: Individuals aged 18 to 65 years (with dependent children from 3 months to 25 years) as individual or family floater.
+    waiting_periods: 30-day initial waiting period (accidents covered from day 1); 24-48 months for specified procedures; 36 months for pre-existing diseases (PED).
+    exclusions: Cosmetic surgery, unproven treatments, self-inflicted injury, war/nuclear risks, and outpatient dental/vision unless due to accident.
+    documents_required:
+      - Proposal form and KYC (Aadhaar / PAN)
+      - Age proof and address proof
+      - Medical history declaration (and pre-policy check-up if required by insurer)
+    brochure_url: https://policyholder.gov.in/health-insurance
+    source_url: https://irdai.gov.in/health-insurance
+    last_verified: "2026-12-29"
+
+  - id: star_senior_red_carpet
+    name: Senior Citizens Red Carpet Health Insurance
+    name_ta: மூத்த குடிமக்கள் ரெட் கார்பெட் மருத்துவக் காப்பீடு
+    scheme_sector: private
+    scheme_sub_type: private_insurer
+    provider: Star Health and Allied Insurance Co. Ltd.
+    who_is_it_for:
+      - senior
+    what_it_covers: Inpatient hospitalisation, day-care procedures, modern treatments, outpatient consultations at network hospitals up to policy limits, and pre/post-hospitalisation expenses.
+    what_it_covers_ta: 60 வயதுக்கு மேற்பட்டவர்களுக்கான உள்நோயாளி சிகிச்சை, பகல் நேர சிகிச்சைகள் மற்றும் நெட்வொர்க் மருத்துவமனை வெளிநோயாளி ஆலோசனைகள்.
+    cover_range: Rs 1,00,000 to Rs 25,00,000
+    eligibility: Resident Indian senior citizens aged 60 to 75 years at entry (lifelong renewal).
+    waiting_periods: 30-day initial waiting period; 24 months for specified illnesses; 12 months for declared pre-existing diseases (PED) as per policy terms.
+    exclusions: Non-medical consumables, experimental treatments, intentional self-injury, and standard 30-50% co-payment depending on claim/PED terms.
+    documents_required:
+      - Proposal form and KYC (Aadhaar / PAN)
+      - Age proof (60+ years)
+      - Prior medical records if declared
+    brochure_url: https://www.starhealth.in/health-insurance-plans/senior-citizens-red-carpet-health-insurance-policy
+    source_url: https://www.starhealth.in/health-insurance-plans/senior-citizens-red-carpet-health-insurance-policy
+    last_verified: "2026-12-29"
+
+  - id: cmc_vellore_charity
+    name: CMC Vellore Concessional / Charity Care Programme
+    name_ta: சி.எம்.சி வேலூர் சலுகை / தர்ம மருத்துவ உதவித் திட்டம்
+    scheme_sector: private
+    scheme_sub_type: hospital_programme
+    provider: Christian Medical College (CMC), Vellore
+    who_is_it_for:
+      - low_income
+      - children
+      - maternity
+    what_it_covers: Subsidised or free outpatient and inpatient care, essential diagnostics, and surgery for economically weaker patients assessed by the hospital Social Work department.
+    what_it_covers_ta: பொருளாதாரத்தில் பின்தங்கிய நோயாளிகளுக்கு சமூக நலத் துறை மதிப்பீட்டின் அடிப்படையில் இலவச அல்லது கட்டணச் சலுகை சிகிச்சை மற்றும் அறுவை சிகிச்சைகள்.
+    cover_range: Need-based fee waiver / subsidy (case-by-case assessment)
+    eligibility: Economically disadvantaged patients registered at CMC Vellore who undergo socio-economic assessment by Medical Social Workers.
+    waiting_periods: None (subject to clinical triage and social work assessment).
+    exclusions: Cosmetic/elective luxury upgrades, private ward rooms, and non-essential items.
+    documents_required:
+      - Income certificate / ration card
+      - Aadhaar or government photo ID
+      - Clinical referral / hospital registration slip
+    brochure_url: https://www.cmch-vellore.edu/
+    source_url: https://www.cmch-vellore.edu/
+    last_verified: "2026-12-29"
+
+  - id: sankara_nethralaya_charity
+    name: Sankara Nethralaya Free & Subsidised Eye Care
+    name_ta: சங்கர நேத்ராலயா இலவச மற்றும் சலுகை கண் சிகிச்சைத் திட்டம்
+    scheme_sector: private
+    scheme_sub_type: trust_programme
+    provider: Medical Research Foundation (Sankara Nethralaya), Chennai
+    who_is_it_for:
+      - low_income
+      - senior
+      - children
+    what_it_covers: Free or subsidised cataract, retinal, glaucoma, and paediatric eye consultations, investigations, and surgeries through the community ophthalmology / trust wing.
+    what_it_covers_ta: பொருளாதாரத்தில் பின்தங்கியவர்களுக்கு இலவச அல்லது சலுகை கட்டணத்தில் கண்புரை, விழித்திரை மற்றும் குழந்தை கண் சிகிச்சைகள்.
+    cover_range: Free to subsidised eye care based on economic eligibility
+    eligibility: Low-income patients without private insurance; priority for indigent seniors and children.
+    waiting_periods: None (scheduled by clinical urgency).
+    exclusions: Premium imported intraocular lenses or private suite upgrades.
+    documents_required:
+      - Ration card / income proof
+      - Aadhaar or photo ID
+      - Referral or camp slip if applicable
+    brochure_url: https://www.sankaranethralaya.org/
+    source_url: https://www.sankaranethralaya.org/
+    last_verified: "2026-12-29"

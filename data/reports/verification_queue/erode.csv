@@ -1,0 +1,368 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Erode,Kumaran Medical Center-Multispeciality Hospital,general_hospital,false,mapped,0422 2226222,"499/500, Sathyamangalam Road, Coimbatore",641035,false,cardiology;dialysis;emergency;maternity;paediatric;trauma,,https://www.openstreetmap.org/way/750002368
+Erode,Lotus Hospital,general_hospital,false,mapped,0424 - 2282828,"90, Thayumanava Sundaram Street, Poondurai Main Road Kollampalayam",638002,false,emergency,,https://www.openstreetmap.org/node/1415471983
+Erode,Government Hospital Mettupalayam,general_hospital,false,mapped,,"ooty road, Mettupalayam",641301,false,emergency,,https://www.openstreetmap.org/node/1470789493
+Erode,Government primary health center,general_hospital,false,mapped,,"Karamadai - Kariyampalayam Road, Karamadai",641104,false,emergency,,https://www.openstreetmap.org/node/5296581883
+Erode,Hindustan Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1470835849
+Erode,Irt Hospital,general_hospital,false,mapped,,"Irt Hospital, Kunnathur Road, Perundurai, Perundurai Sanitoriam",638053,false,emergency,,https://www.openstreetmap.org/way/200567760
+Erode,K.R. Hospital,general_hospital,false,mapped,,,,true,emergency,,https://www.openstreetmap.org/node/1470942537
+Erode,KG Eye Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1469101395
+Erode,Shri Sathyanarayana Hospital,general_hospital,false,mapped,,"5/92, Pallipalayam main road, Komarapalayam",638183,false,maternity;paediatric,,https://www.openstreetmap.org/node/8187625863
+Erode,Vanjee Multispecality Dental Centre,general_hospital,false,mapped,,"147, Chinnamuthu main street, Erode",638011,false,emergency;surgery,,https://www.openstreetmap.org/node/12043441715
+Erode,Acchutha Eye Care,general_hospital,false,mapped,0424 403 0804,EVN Road,638009,false,,,https://www.openstreetmap.org/node/4665125498
+Erode,Hari eye hospital,general_hospital,false,mapped,7812849936,,,false,,,https://www.openstreetmap.org/node/13661533274
+Erode,Veena Hospital,general_hospital,false,mapped,0424 2555657,"8/132, Perundurai Road West, Nasiyanur, Erode",638107,false,,,https://www.openstreetmap.org/node/6934287186
+Erode,24 Care Hospital,general_hospital,false,mapped,,"Asokapuram, Erode",638005,false,,,https://www.openstreetmap.org/node/7843071230
+Erode,Aadhar Multi-speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10788272228
+Erode,Abhi Hospital,general_hospital,false,mapped,,"Cauvery Rd, Janakiammal Layout, Karungalpalayam",638003,false,,,https://www.openstreetmap.org/node/6469542086
+Erode,Abhirami Hospital,general_hospital,false,mapped,,Ottapparai,638051,false,,,https://www.openstreetmap.org/node/7842422871
+Erode,Abi SK Hospital,general_hospital,false,mapped,,"No: 153, Sathy Main Road, Karrattadai Palayam, Post, Nallagoundenpalayam",638452,false,,,https://www.openstreetmap.org/node/7262800528
+Erode,Abisek Medical Centre,general_hospital,false,mapped,,"Erode Fort, Erode",638001,false,,,https://www.openstreetmap.org/node/7257346820
+Erode,Abitha Eye Hospital,general_hospital,false,mapped,,"Kaikolar Thottam, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748111
+Erode,Aditi Ent Hospital,general_hospital,false,mapped,,"Periyar Nagar, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748083
+Erode,Agathiyar Siddha Hospital,general_hospital,false,mapped,,"Moolapalayam, Erode",638002,false,,,https://www.openstreetmap.org/node/7842748100
+Erode,Ajay Gastro Hospital,general_hospital,false,mapped,,"Periyar Nagar, Erode",638001,false,opd_clinic,,https://www.openstreetmap.org/node/7842748104
+Erode,Akila Hospital,general_hospital,false,mapped,,"Main Road, Kodumudi, Bye Pass Road",638151,false,,,https://www.openstreetmap.org/node/7257155980
+Erode,Amudha Poly Clinic & Hospital,general_hospital,false,mapped,,"101-Athani Road, Sathyamangalam",638401,false,,,https://www.openstreetmap.org/node/6927339310
+Erode,Anandhan Clinic,general_hospital,false,mapped,,Gobichettipalayam,638452,false,opd_clinic,,https://www.openstreetmap.org/node/7843519065
+Erode,Anbe Sivam Hospital,general_hospital,false,mapped,,Bhavani,638301,false,,,https://www.openstreetmap.org/node/7843071183
+Erode,Annai Ent and Head and Neck Care Center,general_hospital,false,mapped,,"12 D, Palaniappa Street, Perundurai Road, Opp-Federal Bank",638009,false,,,https://www.openstreetmap.org/node/6934267069
+Erode,Annai Hospital,general_hospital,false,mapped,,"Near District Central Co-Operative Bank, Alampalayam, Anthiyur",638501,false,,,https://www.openstreetmap.org/node/7262919393
+Erode,Annusiya Hospital,general_hospital,false,mapped,,"Srinivasapuram, Palanipuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071182
+Erode,Anush Hospital,general_hospital,false,mapped,,"1/2, Barathi Nagar, Sathyamangalam",638402,false,,,https://www.openstreetmap.org/node/6934347088
+Erode,Anusha Hospital,general_hospital,false,mapped,,"Evn Rd, Chidambaram Colony, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949173
+Erode,Arasan Eye Hospital,general_hospital,false,mapped,,"26 Annamalai Lay-Out, Opposite Royal Theatre, New Bus Stand",638011,false,,,https://www.openstreetmap.org/node/6914911777
+Erode,Aravindan Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2465106156
+Erode,Arc Fertility Hospital,general_hospital,false,mapped,,Erode,638011,false,,,https://www.openstreetmap.org/node/7842748089
+Erode,Arcees Hospital,general_hospital,false,mapped,,"Balasubramanya Nagar, Perundurai Road",638011,false,,,https://www.openstreetmap.org/node/7262949151
+Erode,Arul Murgan Hospital,general_hospital,false,mapped,,Ottapparai,638051,false,,,https://www.openstreetmap.org/node/7842422901
+Erode,Arul Siddha Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6927100541
+Erode,Arun Fracture Hospital,general_hospital,false,mapped,,Gandhinagar,638001,false,,,https://www.openstreetmap.org/node/7842748102
+Erode,Arun Gowri Hospital,general_hospital,false,mapped,,"Near Canara Bank, Kamaraj Street, Nehru Street, Teachers Nagar, Anthiyur",638501,false,,,https://www.openstreetmap.org/node/7262919424
+Erode,Arun Hospital,general_hospital,false,mapped,,"Near Lakshmi Vilas Bank Atm,Municipal Colony, Edayankattuvalasu, Veerappanchatram",638009,false,,,https://www.openstreetmap.org/node/7257346817
+Erode,Arun Hospital,general_hospital,false,mapped,,"Gobichettipalayam, Erode",638452,false,,,https://www.openstreetmap.org/node/7843519126
+Erode,Arunachalam Hospital,general_hospital,false,mapped,,"Anna Nagar Road, Puliampatti",638459,false,,,https://www.openstreetmap.org/node/7843845286
+Erode,Ashok Krishna Hospital,general_hospital,false,mapped,,"#60 A, Devapuram Bhavani,Telephone Exchange Road",638301,false,,,https://www.openstreetmap.org/node/6934877841
+Erode,Ashwin Hospital,general_hospital,false,mapped,,"212/545, Skc Road, Surampatty Nall Road",638001,false,,,https://www.openstreetmap.org/node/6936684352
+Erode,Assisi Hospital,general_hospital,false,mapped,,Akkaraikodivery,638454,false,,,https://www.openstreetmap.org/node/7843519086
+Erode,Assisi Hospital,general_hospital,false,mapped,,Talavadi,638461,false,,,https://www.openstreetmap.org/node/7843845282
+Erode,Baby Hospital,general_hospital,false,mapped,,"171, Nethaji Road, Marappaalam",638001,false,,,https://www.openstreetmap.org/node/7262949126
+Erode,Best Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519064
+Erode,Bethesda Hospital,general_hospital,false,mapped,,"Periyar Nagar, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748108
+Erode,Bharani Paventhan Multi Speciality Hospital,general_hospital,false,mapped,,"#74, Sampath Nagar,Opposite District Court",638011,false,,,https://www.openstreetmap.org/node/6914768041
+Erode,Bharath Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748109
+Erode,Care 24 Medical Centre & Hospital,general_hospital,false,mapped,,,638012,false,,,https://www.openstreetmap.org/node/7843071168
+Erode,Care Hospital,general_hospital,false,mapped,,"Ngo Colony, Erode",638009,false,,,https://www.openstreetmap.org/node/7842748106
+Erode,Cattle Hospital,general_hospital,false,mapped,,Chennimalai,638051,false,opd_clinic,,https://www.openstreetmap.org/node/7842422875
+Erode,Cauvery Nature Cure Hospital,general_hospital,false,mapped,,,638107,false,,,https://www.openstreetmap.org/node/7842748125
+Erode,Child Hospital,general_hospital,false,mapped,,"Kongampalayam, Chithode",638102,false,,,https://www.openstreetmap.org/node/7843071167
+Erode,Chinathambi Hospital,general_hospital,false,mapped,,"Kuttai, Punjaipuliampatti",641655,false,,,https://www.openstreetmap.org/node/7843845289
+Erode,Chinnu Hospital,general_hospital,false,mapped,,"Kumarasami St, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949140
+Erode,Chinnusamy Hospital,general_hospital,false,mapped,,Ganapathipalayam,638153,false,,,https://www.openstreetmap.org/node/7842422912
+Erode,Chitra Hospital,general_hospital,false,mapped,,Kodumudi,638151,false,,,https://www.openstreetmap.org/node/7842422923
+Erode,Chitra Medical Centre & Scans,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1558066500
+Erode,Christhu Jothi Hospital,general_hospital,false,mapped,,Erode,638005,false,,,https://www.openstreetmap.org/node/7843071213
+Erode,City Hospital,general_hospital,false,mapped,,"87, Rkv Road, Near Chennai Silks",638003,false,,,https://www.openstreetmap.org/node/6914768116
+Erode,Ck Hospital,general_hospital,false,mapped,,"41, Balasubbarayalu Street",638001,false,,,https://www.openstreetmap.org/node/6929737142
+Erode,Curie Hospital,general_hospital,false,mapped,,"Gandhi Nagar, Narayanavalasu, Erode",638009,false,,,https://www.openstreetmap.org/node/7842748159
+Erode,Dakshin Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/456518582
+Erode,Dakshin Trauma Centre,general_hospital,false,mapped,,"Opp. Seetha Kalyana Mandapam, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/7262800512
+Erode,Devi Hospital,general_hospital,false,mapped,,"Brough Road, Erode",638001,false,,,https://www.openstreetmap.org/node/7257346807
+Erode,Devi Hospital,general_hospital,false,mapped,,"Puliampatti, Erode",638459,false,,,https://www.openstreetmap.org/node/7843845246
+Erode,Dhanvantri Critical Care Center,general_hospital,false,mapped,,"Old No - 60-61 New No. 27-28, Poonkundramar Street Karungal Palayam",638003,false,,,https://www.openstreetmap.org/node/6934062831
+Erode,Dharani Hospital,general_hospital,false,mapped,,"Chozhan Street, Chennimalai",638051,false,,,https://www.openstreetmap.org/node/7842422890
+Erode,Dharun Hospital,general_hospital,false,mapped,,Kavandapadi,638455,false,,,https://www.openstreetmap.org/node/7262800473
+Erode,"District Hospital, Eroda",general_hospital,false,mapped,,"Ward 38, Government Head Quarters Hospital, Mgr Statue Circle, Evn Road, Erode",638001,false,,,https://www.openstreetmap.org/way/31469343
+Erode,Divisional Railway Hospital,general_hospital,false,mapped,,"Railway Colony, Erode",638002,false,,,https://www.openstreetmap.org/node/7842748131
+Erode,Divya Hospital,general_hospital,false,mapped,,"Erode-Chennimalai Road, Erode",638051,false,,,https://www.openstreetmap.org/node/7257348918
+Erode,Dr Kokilasekar Nursing Hospital,general_hospital,false,mapped,,"Paneerselvam Park, Erode, Prakasam St",638001,false,,,https://www.openstreetmap.org/node/7262949127
+Erode,Dr Loganathan Orthopaedic Hospital,general_hospital,false,mapped,,"412, Mettur Main Road, Near Sbi Bhavani",638301,false,,,https://www.openstreetmap.org/node/6936294073
+Erode,Dr Nsk Hospital,general_hospital,false,mapped,,"No 5, Muthukaruppana Street, Gandhi Nagar, Near Government Hospital & Behind Power Station",638009,false,,,https://www.openstreetmap.org/node/6936708006
+Erode,Dr. Agarwal's Eye Hospital Ltd. - Erode,general_hospital,false,mapped,,"No-397/1, Perundurai Main Road,Opposite To Kpk Petrol Pump",638011,false,,,https://www.openstreetmap.org/node/6928030145
+Erode,Dr. Banumathy Hospital,general_hospital,false,mapped,,Kodumudi,638151,false,,,https://www.openstreetmap.org/node/7842422903
+Erode,Dr. Gopal Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,opd_clinic,,https://www.openstreetmap.org/node/7843519071
+Erode,Dr. Jayakanthan Hospital,general_hospital,false,mapped,,"Thoppupalayam, Perundurai",638052,false,,,https://www.openstreetmap.org/node/7842422905
+Erode,Dr. K. Sathya Moorthy,general_hospital,false,mapped,,"Edayankattuvalasu, Erode",638011,false,opd_clinic,,https://www.openstreetmap.org/node/7842748076
+Erode,Dr. Kandhasamy Hospital,general_hospital,false,mapped,,Appakudal,638315,false,,,https://www.openstreetmap.org/node/7843519072
+Erode,Dr. Meghnathan Hospital,general_hospital,false,mapped,,"Anna Street, Sivagiri",638109,false,,,https://www.openstreetmap.org/node/7842422910
+Erode,Dr. N Viswanathan Hospital,general_hospital,false,mapped,,"Palagondanpalayam, Vijayamangalam, Erode",638056,false,,,https://www.openstreetmap.org/node/7842422865
+Erode,Dr. Palanisamy Hospital,general_hospital,false,mapped,,Erode,638051,false,,,https://www.openstreetmap.org/node/7842422867
+Erode,Dr. Pondiperumal Hospital,general_hospital,false,mapped,,"Kaikolar Thottam, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748107
+Erode,Dr. R.M. Habibullah Hospital,general_hospital,false,mapped,,"Periyar Nagar, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748082
+Erode,Dr. Raja Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14307195842
+Erode,Dr. Ramaswamy Hospital,general_hospital,false,mapped,,"Sathy Main Road, Kavindapadi",638455,false,,,https://www.openstreetmap.org/node/6928899365
+Erode,Dr. Snm Siddha Hospital,general_hospital,false,mapped,,Erode,638009,false,,,https://www.openstreetmap.org/node/7842748078
+Erode,Dr.K.M. Nallaswamy Hospital,general_hospital,false,mapped,,"Erode, Power House Road",638001,false,,,https://www.openstreetmap.org/node/6928384696
+Erode,Duraisamy Hospital,general_hospital,false,mapped,,"36, Kalaimagal Kalvi Nilayam Road",638001,false,,,https://www.openstreetmap.org/node/6933870817
+Erode,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1813679504
+Erode,ESI Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519105
+Erode,Emmanuvel Hospital,general_hospital,false,mapped,,"80, Athani Road, Sathya Managalam",638401,false,,,https://www.openstreetmap.org/node/6933800596
+Erode,Erode Cancer Centre,general_hospital,false,mapped,,"Velavan Nagar,Perundurai Road,Thindal",638012,false,,,https://www.openstreetmap.org/node/6933760545
+Erode,Erode Emergency Care Hospital,general_hospital,false,mapped,,Erode,638012,false,,,https://www.openstreetmap.org/node/7843071206
+Erode,Erode Hospital,general_hospital,false,mapped,,"Nalliyampalayam, Erode",638012,false,,,https://www.openstreetmap.org/node/7843071190
+Erode,Erode Kidney's Centre,general_hospital,false,mapped,,"No.13, Muthukaruppan Street, Gandhi Nagar, Ngo Colony, Erode",638009,false,,,https://www.openstreetmap.org/node/6933724675
+Erode,Erode Ortho Centre,general_hospital,false,mapped,,"Old No.803, New No.384, Near Railway Station, Evn Road, Erode",638001,false,,,https://www.openstreetmap.org/node/6933744056
+Erode,Erode Trust Hospital,general_hospital,false,mapped,,"42/14, Chinnamuthu Li Street, Natersar Mill Enclave, Perundurai Road, Erode",638011,false,,,https://www.openstreetmap.org/node/6933724664
+Erode,Eye Hospital,general_hospital,false,mapped,,Erode,638315,false,,,https://www.openstreetmap.org/node/7843519104
+Erode,Ganesh Gounder Vaidhya Salai,general_hospital,false,mapped,,Puliampatti,638459,false,,,https://www.openstreetmap.org/node/7843845262
+Erode,Ganesh Hospital,general_hospital,false,mapped,,Nambiyur,638458,false,,,https://www.openstreetmap.org/node/7257346763
+Erode,Gem Hospital,general_hospital,false,mapped,,"Gandhi Nagar, Erode",638009,false,,,https://www.openstreetmap.org/node/7842748137
+Erode,Gen Siddha Hospital,general_hospital,false,mapped,,Vijayapuri,638056,false,,,https://www.openstreetmap.org/node/7842422874
+Erode,Gnanaganesh Hospital,general_hospital,false,mapped,,Palayapalayam,638011,false,,,https://www.openstreetmap.org/node/7842748127
+Erode,Gobi Medical Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13645086001
+Erode,Gokul Hospital,general_hospital,false,mapped,,"Kongampalayam, Chithode",638102,false,,,https://www.openstreetmap.org/node/7843071192
+Erode,Gokulam ortho hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12285255906
+Erode,Government Hospital,general_hospital,false,mapped,,"Near Subramani Temple, Varanapuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7262800431
+Erode,Government Hospital,general_hospital,false,mapped,,,638005,false,,,https://www.openstreetmap.org/node/7843071188
+Erode,Government Hospital,general_hospital,false,mapped,,"Chinnakandanur, Kodumudi",638151,false,,,https://www.openstreetmap.org/node/7842422936
+Erode,Government Hospital,general_hospital,false,mapped,,"Sengundhapuram, Avinashi",638459,false,,,https://www.openstreetmap.org/node/7257346778
+Erode,Government Hospital,general_hospital,false,mapped,,Avalpoondurai,638115,false,,,https://www.openstreetmap.org/node/7842422900
+Erode,Government Hospital,general_hospital,false,mapped,,Pidariyur,638051,false,,,https://www.openstreetmap.org/node/7842422937
+Erode,Government Hospital,general_hospital,false,mapped,,Karuvalvadi Pudur,638502,false,,,https://www.openstreetmap.org/node/7843519060
+Erode,Government Hospital,general_hospital,false,mapped,,Erode,638453,false,,,https://www.openstreetmap.org/node/7843519109
+Erode,Government Hospital,general_hospital,false,mapped,,Madampalayam,638459,false,,,https://www.openstreetmap.org/node/7843845268
+Erode,Government Hospital,general_hospital,false,mapped,,Nambiyur,638458,false,,,https://www.openstreetmap.org/node/7843845296
+Erode,Government Hospital,general_hospital,false,mapped,,"Near State Bank Of India, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/way/456518583
+Erode,"Government Hospital, Anthiyur",general_hospital,false,mapped,,"Near Anthiyur Town Panchayat Office, Anthiyur",638051,false,,,https://www.openstreetmap.org/node/7262919462
+Erode,"Government Hospital, Bargur",general_hospital,false,mapped,,"Near Women Police Station, Bargur",635104,false,,,https://www.openstreetmap.org/node/7257518736
+Erode,"Government Hospital, D.G.Pudur",general_hospital,false,mapped,,"D.G, Pudur, Periyakodiveri, Kaliyur",638506,false,,,https://www.openstreetmap.org/node/7262919417
+Erode,"Government Hospital, Elumathur",general_hospital,false,mapped,,"Near Bridge, Elumathur, Muthur Mainroad",638104,false,,,https://www.openstreetmap.org/node/7257348884
+Erode,"Government Hospital, Geermalam",general_hospital,false,mapped,,"Sujil Karai Road, Germalam",638503,false,,,https://www.openstreetmap.org/node/7262949155
+Erode,"Government Hospital, Guruvareddyur",general_hospital,false,mapped,,"Near Axis bank Atm, Guruvareddiyur, Kolathur Mainroad",638504,false,,,https://www.openstreetmap.org/node/7262919366
+Erode,"Government Hospital, Jayarampuram",general_hospital,false,mapped,,"Kasthuriba Gramam, Near Kasthuriba School, Kandhasamipalayam Road, Jayaramapuram",638101,false,,,https://www.openstreetmap.org/node/7257155936
+Erode,"Government Hospital, Kavandapadi",general_hospital,false,mapped,,"Near Rs Petrol Bunk, Kavindapadi",638455,false,,,https://www.openstreetmap.org/node/7262800471
+Erode,"Government Hospital, Kodumudi",general_hospital,false,mapped,,"Karur-Erode Road, Emakandanur, Kodumudi",638151,false,,,https://www.openstreetmap.org/node/7257155992
+Erode,"Government Hospital, Mylambadi",general_hospital,false,mapped,,"Ram Nager, Mylambadi",638314,false,,,https://www.openstreetmap.org/node/7262919355
+Erode,"Government Hospital, Perundurai",general_hospital,false,mapped,,"865/3, Near Police Station, Perundurai, R.S.Road, Perundurai",638052,false,,,https://www.openstreetmap.org/node/7257346762
+Erode,"Government Hospital, Sivagiri",general_hospital,false,mapped,,"GPHC Sivagiri, Bharathiyar Atrs College Near, Sivagiri, Chinniyamapalayam Road",638109,false,,,https://www.openstreetmap.org/node/7257155993
+Erode,"Government Hospital, T.N.Palayam",general_hospital,false,mapped,,"T.N.Palayam, Kamaraj Street",638506,false,,,https://www.openstreetmap.org/node/7262919436
+Erode,"Government Hospital, Thingalur",general_hospital,false,mapped,,"Near Government High School, Thingalur, Aduthalaiyanpalayam",638055,false,,,https://www.openstreetmap.org/node/7262949122
+Erode,"Government Hospital, Ukkaram",general_hospital,false,mapped,,Ukkaram,638452,false,,,https://www.openstreetmap.org/node/7262800501
+Erode,"Government Maternity Hospital, Agathiar",general_hospital,false,mapped,,"Near Hdfc Bank , Erode, Agathiyar",638001,false,,,https://www.openstreetmap.org/node/7262949123
+Erode,Govindsamy Charitable Trust Hospital,general_hospital,false,mapped,,Perundurai,638052,false,,,https://www.openstreetmap.org/node/7842422918
+Erode,Govt Hospital Mettur,general_hospital,false,mapped,,"GH Road, METTUR",636401,false,,,https://www.openstreetmap.org/way/1109200919
+Erode,Govt hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1974110126
+Erode,Guhan ENT Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748149
+Erode,Hariharan Hospital,general_hospital,false,mapped,,"45-J, Ram Nagar, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/6926955632
+Erode,Herbert Brough Memorial Hospital,general_hospital,false,mapped,,Chennimalai,638051,false,,,https://www.openstreetmap.org/node/7842422884
+Erode,"Holy Cross Hospital, Erode",general_hospital,false,mapped,,"Kothamangalam (P.O),Bhavanisagar",638451,false,,,https://www.openstreetmap.org/node/6914280112
+Erode,Hussainya Homeopathy Hospital,general_hospital,false,mapped,,Thukkanampakkam,638506,false,,,https://www.openstreetmap.org/node/7843519073
+Erode,IRT Ramalingam Tuberculosis Hospital,general_hospital,false,mapped,,Perundurai,638053,false,,,https://www.openstreetmap.org/node/7842422891
+Erode,Immanuel Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473262765
+Erode,Immiaditya Hospital,general_hospital,false,mapped,,"Varnapuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071207
+Erode,Immick Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748157
+Erode,Indrajith Yoga Nature Cure Hospital,general_hospital,false,mapped,,Erode,638003,false,,,https://www.openstreetmap.org/node/7842748105
+Erode,J.B. Clinic And Hospital,general_hospital,false,mapped,,"#23, Veterinary Hospital Road",638001,false,,,https://www.openstreetmap.org/node/6950339729
+Erode,JJ hospital,general_hospital,false,mapped,,"Thanga Perumal Street, Surampattivalasu, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949163
+Erode,JMGV Hospital,general_hospital,false,mapped,,Talavadi,638461,false,,,https://www.openstreetmap.org/node/7843845283
+Erode,JP Hospital,general_hospital,false,mapped,,"Gobichettipalayam, Erode",638476,false,,,https://www.openstreetmap.org/node/7843519102
+Erode,Jai Maaruthi Hospital,general_hospital,false,mapped,,"146/1, Gandhiji Road, Near Fire Service, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949174
+Erode,Janani Hospital,general_hospital,false,mapped,,"Mudhali Thottam, Periya Semur",638004,false,,,https://www.openstreetmap.org/node/7843071181
+Erode,Jaswanth Arun Hospital,general_hospital,false,mapped,,,638301,false,,,https://www.openstreetmap.org/node/7843071224
+Erode,Jesus Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519110
+Erode,Joseph Hospital,general_hospital,false,mapped,,"Erode - Chennimalai Road, Cheran Nagar, Rangampalayam",638112,false,,,https://www.openstreetmap.org/node/7262949131
+Erode,Jothikumar Hospital,general_hospital,false,mapped,,"Palanipuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071166
+Erode,K.G. Baby Hospital,general_hospital,false,mapped,,"Narayanavalasu, Erode",638009,false,,,https://www.openstreetmap.org/node/7843071209
+Erode,KB Hospital,general_hospital,false,mapped,,Erode,638009,false,,,https://www.openstreetmap.org/node/7842748075
+Erode,KKRS Hospital,general_hospital,false,mapped,,"Ram Nagar, Nanjappa Street, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/7262800489
+Erode,KKS Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519108
+Erode,KMCH Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/725272765
+Erode,KMCH Speciality Hospital,general_hospital,false,mapped,,"16, Palaniyappa Street, Opposite To Government Hospital, Nggo Colony, Erode",638009,false,,,https://www.openstreetmap.org/node/7262949142
+Erode,KRP Hospital,general_hospital,false,mapped,,"Athani, Erode",638502,false,,,https://www.openstreetmap.org/node/7843519046
+Erode,KS Hospital,general_hospital,false,mapped,,Erode,638002,false,,,https://www.openstreetmap.org/node/7842748094
+Erode,Kaliappan Hospital,general_hospital,false,mapped,,"Nichampalayam, Thingalur",638055,false,,,https://www.openstreetmap.org/node/7842422920
+Erode,Kalpaviruksha Ayurvedic Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1470953869
+Erode,Kalyani Kidney Care Centre,general_hospital,false,mapped,,"104,Main Road,Sampath Nagar,OppositeKongu Kalairangam",638011,false,,,https://www.openstreetmap.org/node/6927036842
+Erode,Kamalam Clinic,general_hospital,false,mapped,,Thingalur,638055,false,opd_clinic,,https://www.openstreetmap.org/node/7842422922
+Erode,Kandasamy Hospital,general_hospital,false,mapped,,"Palanipuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071172
+Erode,Kariyamanikam Hospital,general_hospital,false,mapped,,Athani,638502,false,,,https://www.openstreetmap.org/node/7843519054
+Erode,Karthikeyan Hospital,general_hospital,false,mapped,,Thukkanampakkam,638506,false,,,https://www.openstreetmap.org/node/7843519097
+Erode,Kathir Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1522268832
+Erode,Kavin Hospital,general_hospital,false,mapped,,"Kaveri Street, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071178
+Erode,Kavin Hospital,general_hospital,false,mapped,,"Perundurai Rd, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949147
+Erode,Kaviraj Ayurveda Hospital,general_hospital,false,mapped,,"Periyar Street, Marapalam",638001,false,,,https://www.openstreetmap.org/node/7842748069
+Erode,Kaviraj Siddha Hospital,general_hospital,false,mapped,,Erode,638003,false,,,https://www.openstreetmap.org/node/7842748099
+Erode,Kavitha Children's Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519090
+Erode,Kavitha Hospital,general_hospital,false,mapped,,Thenmugam Vellode,638112,false,,,https://www.openstreetmap.org/node/7842422879
+Erode,Keerthana Hospital,general_hospital,false,mapped,,"Bharathiyar Street, Modakurichi",638104,false,,,https://www.openstreetmap.org/node/7257346813
+Erode,Keran Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748129
+Erode,Kharthik Hospital,general_hospital,false,mapped,,,638301,false,,,https://www.openstreetmap.org/node/7843071164
+Erode,Kongu Hospital,general_hospital,false,mapped,,Perundurai,638052,false,,,https://www.openstreetmap.org/node/7842422904
+Erode,"Kovai Medical Centre And Hospital, Perundurai",general_hospital,false,mapped,,301 Bhavani Main Road Perundurai,638052,false,,,https://www.openstreetmap.org/node/2085737398
+Erode,Krishna Medical Centre,general_hospital,false,mapped,,"Kandhampalayam, Perundurai, Erode Road",638011,false,,,https://www.openstreetmap.org/node/7262949124
+Erode,Kumaran Hospital,general_hospital,false,mapped,,"Modachur Road, Gobi",638452,false,,,https://www.openstreetmap.org/node/7262800457
+Erode,Kumaran Hospital,general_hospital,false,mapped,,Gobichettipalayam,638476,false,,,https://www.openstreetmap.org/node/7843519081
+Erode,Kumarasamy Hospital,general_hospital,false,mapped,,"H-137, Periyar Nagar, , Periyar Nagar",638001,false,,,https://www.openstreetmap.org/node/5238962725
+Erode,Kumudha Hospital,general_hospital,false,mapped,,"Karungalpalayam, Erode, Rvk Road",638003,false,,,https://www.openstreetmap.org/node/7257346787
+Erode,L.V.S. Eye Hospital,general_hospital,false,mapped,,"13-A, Palaniappa Street, Opposite Govt Hospital, Near Shri Preethe Hospital",638009,false,,,https://www.openstreetmap.org/node/6932820863
+Erode,LVS Eye Hospital,general_hospital,false,mapped,,"Palaniyappa Street, Erode",638009,false,,,https://www.openstreetmap.org/node/7843071218
+Erode,Lakshmi Hospital,general_hospital,false,mapped,,"Evn Road, Erode",638109,false,,,https://www.openstreetmap.org/node/7262949130
+Erode,Lkm Hospital,general_hospital,false,mapped,,"No 243, Thiruvenkada Nagar, Erode",638001,false,,,https://www.openstreetmap.org/node/7262949161
+Erode,Lrk Hospital,general_hospital,false,mapped,,"Kamaraj Nagar, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071162
+Erode,MNP Nursing Home,general_hospital,false,mapped,,Perundurai,638052,false,opd_clinic,,https://www.openstreetmap.org/node/7842422899
+Erode,MRS Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519074
+Erode,Madhura Hospital,general_hospital,false,mapped,,Sivagiri,638109,false,,,https://www.openstreetmap.org/node/7842422934
+Erode,Mag Hospital,general_hospital,false,mapped,,"Vengamedu, Perundurai",638052,false,,,https://www.openstreetmap.org/node/7842422870
+Erode,Magalya Varmam & Acupuncture Hospital,general_hospital,false,mapped,,,638102,false,,,https://www.openstreetmap.org/node/7843071175
+Erode,Maha Hospital,general_hospital,false,mapped,,Kalingarayanpalayam,638316,false,,,https://www.openstreetmap.org/node/7843071161
+Erode,Maragathavalli Hospital,general_hospital,false,mapped,,"Surampatty Nall Road, Erode, Evn Road",638009,false,,,https://www.openstreetmap.org/node/7262949159
+Erode,Marutham Hospital,general_hospital,false,mapped,,Erode,638052,false,,,https://www.openstreetmap.org/node/7842422866
+Erode,Maruthi Medical Centre(Mmch Hospital),general_hospital,false,mapped,,"Perundurai Road, Erode",638011,false,,,https://www.openstreetmap.org/node/2085737135
+Erode,Maternity Hospital,general_hospital,false,mapped,,Palayapalayam,638011,false,,,https://www.openstreetmap.org/node/7842748115
+Erode,Meenakshi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/133851136
+Erode,Mercury Hospital,general_hospital,false,mapped,,"Periyar Nagar, Erode",638003,false,,,https://www.openstreetmap.org/node/7842748085
+Erode,Milan Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748143
+Erode,Muthu Hospital,general_hospital,false,mapped,,Erode,638458,false,,,https://www.openstreetmap.org/node/7843845298
+Erode,NM Hospital,general_hospital,false,mapped,,Appakudal,638315,false,,,https://www.openstreetmap.org/node/7843519057
+Erode,NMS Cardio Care Clinic,general_hospital,false,mapped,,Gobichettipalayam,638452,false,opd_clinic,,https://www.openstreetmap.org/node/7843519085
+Erode,NSPP Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519112
+Erode,Naarayani Hospital,general_hospital,false,mapped,,"165, Easwaran Pillai Street, Near Fire Service Station, Kaalai Madu Statue",638001,false,,,https://www.openstreetmap.org/node/6934325854
+Erode,Nalam General & Diabetes Care Hospital,general_hospital,false,mapped,,"Ganapathypudur, Athani",638502,false,,,https://www.openstreetmap.org/node/7843519091
+Erode,Nalamthaa Siddha Hospital,general_hospital,false,mapped,,"Veerapapalayam, Palayapalayam",638002,false,,,https://www.openstreetmap.org/node/7843071179
+Erode,Nalli Hospital,general_hospital,false,mapped,,Veerappanchatram,638001,false,,,https://www.openstreetmap.org/node/7842748084
+Erode,Nandha Ayurveda Medical College and Hospital,general_hospital,false,mapped,,Erode,638052,false,,,https://www.openstreetmap.org/node/7842422902
+Erode,Nataraj Nursing Home,general_hospital,false,mapped,,Modakurichi,638104,false,,,https://www.openstreetmap.org/node/7842422913
+Erode,"National Hospital, Erode",general_hospital,false,mapped,,"Saveetha Hospital Complex,#333, Brough Road",638001,false,,,https://www.openstreetmap.org/node/6916018234
+Erode,Natraj Doctor Hospital,general_hospital,false,mapped,,"SNP Nagar, Kodumudi",638151,false,,,https://www.openstreetmap.org/way/215555679
+Erode,Naveena Hospital,general_hospital,false,mapped,,"LVB Colony, Kongampalayam, Chithode",638102,false,,,https://www.openstreetmap.org/node/7262800499
+Erode,Neha Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519101
+Erode,Neuro Speciality Hospital,general_hospital,false,mapped,,"N0:281,Sabari Hospital Complex, E.V.N. Road, Surampatti Nall Road",638009,false,,,https://www.openstreetmap.org/node/6934340648
+Erode,"Nishant Hospital, Erode",general_hospital,false,mapped,,"350,E.V.N Road,Near Pazhamudhir Nailayam,Opp Power House",638009,false,,,https://www.openstreetmap.org/node/6928872829
+Erode,OSM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14110945405
+Erode,Om Shakthi Hospital,general_hospital,false,mapped,,"Chettipalayam, Erode",638002,false,,,https://www.openstreetmap.org/node/7842748073
+Erode,Onco Foundation Cancer Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748086
+Erode,Ortho Life Hospital,general_hospital,false,mapped,,Erode,638009,false,opd_clinic,,https://www.openstreetmap.org/node/7842748113
+Erode,P K Hospital,general_hospital,false,mapped,,"2, Erode Sathy Road, Krishnapuram",638455,false,,,https://www.openstreetmap.org/node/6932768950
+Erode,P.G.Hospital,general_hospital,false,mapped,,"452/286, Punjai Puliampatti, Near Aathi Parasakthi Temple",638459,false,,,https://www.openstreetmap.org/node/6926118196
+Erode,PG Hospital,general_hospital,false,mapped,,Puliampatti,638459,false,,,https://www.openstreetmap.org/node/7843845306
+Erode,PGR Hospital,general_hospital,false,mapped,,"Sbi Bank Opp, Bhavani, Sbi Bank Street",638301,false,,,https://www.openstreetmap.org/node/7262800498
+Erode,PP Hospital,general_hospital,false,mapped,,"Byepass Road, Kodumudi",638150,false,,,https://www.openstreetmap.org/node/6914927102
+Erode,PST Mahaa Hospital,general_hospital,false,mapped,,,638102,false,,,https://www.openstreetmap.org/node/7843071205
+Erode,Pragash Hospital,general_hospital,false,mapped,,Perundurai,638052,false,opd_clinic,,https://www.openstreetmap.org/node/7842422881
+Erode,Pranav Clinic,general_hospital,false,mapped,,,,false,paediatric,,https://www.openstreetmap.org/node/6917388569
+Erode,Prema Hospital 24 Hours,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557517988
+Erode,Priya Hospital,general_hospital,false,mapped,,"Perundurai, Chennimalai Road",638052,false,,,https://www.openstreetmap.org/node/7257346777
+Erode,Priya Hospital,general_hospital,false,mapped,,Sivagiri,638109,false,,,https://www.openstreetmap.org/node/7842422855
+Erode,R.L Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748124
+Erode,R.P Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2105394908
+Erode,RB Kids Clinic,general_hospital,false,mapped,,Erode,638011,false,opd_clinic,,https://www.openstreetmap.org/node/7842748098
+Erode,RKR Neuro Hospital,general_hospital,false,mapped,,Palayapalayam,638011,false,,,https://www.openstreetmap.org/node/7843071222
+Erode,Ragav Hospital,general_hospital,false,mapped,,Appakudal,638315,false,,,https://www.openstreetmap.org/node/7843519117
+Erode,Raja Rajeshwari Siddha Hospital,general_hospital,false,mapped,,"Kadapalayam, Perundurai",638052,false,,,https://www.openstreetmap.org/node/7842422926
+Erode,Rajasekaran Hospital,general_hospital,false,mapped,,"Cutchery Street, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/7843519079
+Erode,Rama Prasad Multispeciality Hospital,general_hospital,false,mapped,,,638052,false,,,https://www.openstreetmap.org/node/7842422933
+Erode,Ramachandran Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519070
+Erode,Ramu Nursing Home,general_hospital,false,mapped,,"Nadupalayam, Chithode",638102,false,,,https://www.openstreetmap.org/node/7843071176
+Erode,Ramya Hospital,general_hospital,false,mapped,,"Varanapuram, Bhavani",638301,false,opd_clinic,,https://www.openstreetmap.org/node/7843071170
+Erode,Rani Hospital,general_hospital,false,mapped,,"Anthiyur, Burgur Road",638501,false,,,https://www.openstreetmap.org/node/6932141762
+Erode,Ranjan Medical Centre Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557513720
+Erode,Ranm Malathy Vijayakumar Hospital,general_hospital,false,mapped,,"66, Sampath Nagar, Main Road",638011,false,,,https://www.openstreetmap.org/node/6932126479
+Erode,Roja Hospital,general_hospital,false,mapped,,Thirunagar Colony,638003,false,,,https://www.openstreetmap.org/node/7842748103
+Erode,Royal Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557522767
+Erode,S K Hospital,general_hospital,false,mapped,,"Gobi, Ram Nagar",638452,false,,,https://www.openstreetmap.org/node/7262800536
+Erode,S K M Siddha and Ayurvedha Hospital,general_hospital,false,mapped,,"36, A - Gandhi Street, Near Union Office, Modakurichi",638104,false,,,https://www.openstreetmap.org/node/6915397863
+Erode,S R Hospital,general_hospital,false,mapped,,"56/3, Sathy Road, Sulai Erode, Poosari Thottam",638004,false,,,https://www.openstreetmap.org/node/7257346808
+Erode,S.N.A. Siddha Hospital,general_hospital,false,mapped,,,638301,false,,,https://www.openstreetmap.org/node/7843071171
+Erode,SG MET Hospital,general_hospital,false,mapped,,"Erode, Nachiyappa 2 nd Street",638001,false,,,https://www.openstreetmap.org/node/7257346770
+Erode,SIMS Children Hospital,general_hospital,false,mapped,,"Edayankattuvalasu, Erode",638011,false,,,https://www.openstreetmap.org/node/7210880783
+Erode,SKMH Hospital,general_hospital,false,mapped,,"Kalingarayanpalayam, Bhavani",638316,false,opd_clinic,,https://www.openstreetmap.org/node/7843071200
+Erode,SR Hospital,general_hospital,false,mapped,,Perundurai,638052,false,,,https://www.openstreetmap.org/node/7842422880
+Erode,SREC Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/247177822
+Erode,SS Hospital,general_hospital,false,mapped,,"Kalukadimedu, Surampattivalasu, Marapalam",638001,false,,,https://www.openstreetmap.org/node/7842748114
+Erode,Sabari Eye Hospital,general_hospital,false,mapped,,Kodumudi,638151,false,,,https://www.openstreetmap.org/node/7842422858
+Erode,Sabari Speciality Hospital,general_hospital,false,mapped,,"402A, Surampatty Nall Road, Erode, Evn Road",638009,false,,,https://www.openstreetmap.org/node/6933992479
+Erode,Sakthi Dental Hospital,general_hospital,false,mapped,,Perundurai,638052,false,,,https://www.openstreetmap.org/node/7842422859
+Erode,Sakthi Hospital,general_hospital,false,mapped,,"Kongapalayam, Erode",638102,false,,,https://www.openstreetmap.org/node/7843071217
+Erode,Sakthi Hospital,general_hospital,false,mapped,,"Pms Colony, Rangasamudram Sathy, Pilliaiyar Koil Street",638402,false,,,https://www.openstreetmap.org/node/7262919375
+Erode,Sakthipriya Hospital,general_hospital,false,mapped,,"Balasubramania Nagar, Erode",638009,false,,,https://www.openstreetmap.org/node/7842748095
+Erode,Salem Camp GH,general_hospital,true,mapped,,"Salem Camp, Mettur",636456,false,,,https://www.openstreetmap.org/node/10750043500
+Erode,Samuel Hospital,general_hospital,false,mapped,,Erode,638452,false,,,https://www.openstreetmap.org/node/7843519080
+Erode,Sanitorium Hospital,general_hospital,false,mapped,,,638053,false,,,https://www.openstreetmap.org/node/7842422892
+Erode,Sankareswari Eye Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519124
+Erode,Santhi Hospital,general_hospital,false,mapped,,"Ram Nagar Road, Perundurai",638052,false,,,https://www.openstreetmap.org/node/7842422930
+Erode,Saravana Hospital,general_hospital,false,mapped,,"Saravana NH, Karur Byepass Road, Kodumudi, Bye Pass Road",638150,false,,,https://www.openstreetmap.org/node/7257156009
+Erode,Sarvathaa Siddha Hospital,general_hospital,false,mapped,,Sivagiri,638109,false,opd_clinic,,https://www.openstreetmap.org/node/7842422864
+Erode,Sathya Hospital,general_hospital,false,mapped,,"Kambar Street, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/7262800532
+Erode,Sathyamangalam Government Hospital,general_hospital,false,mapped,,Malayadipudur,638401,false,,,https://www.openstreetmap.org/way/823591855
+Erode,Sathyavathi Ramalingam Clinic,general_hospital,false,mapped,,Erode,638001,false,opd_clinic,,https://www.openstreetmap.org/node/7842748119
+Erode,Seetha Lakshmi Hospital,general_hospital,false,mapped,,"#98, Mill Road,Modachur",638476,false,,,https://www.openstreetmap.org/way/456519317
+Erode,Sengodan Hospital,general_hospital,false,mapped,,"Kongampalayam, Chithode",638102,false,,,https://www.openstreetmap.org/node/7843071208
+Erode,Sengotayan Hospital,general_hospital,false,mapped,,Gopichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519063
+Erode,Senthil Hospital,general_hospital,false,mapped,,"Senthil NH, Kavundapadi, Kavundapadi Main Street",638301,false,,,https://www.openstreetmap.org/node/7262800502
+Erode,Senthil Multispeciality Hospital,general_hospital,false,mapped,,"547, Perundurai Road",638011,false,,,https://www.openstreetmap.org/node/2085737476
+Erode,Senthil Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1974081508
+Erode,Senthil Prakash Hospital,general_hospital,false,mapped,,"Ramamoorthy Nagar, Erode",638003,false,,,https://www.openstreetmap.org/node/7842748088
+Erode,Senthilvel Doctor Hospital,general_hospital,false,mapped,,Sivagiri,638109,false,,,https://www.openstreetmap.org/node/7842422863
+Erode,Shabeer Hospital,general_hospital,false,mapped,,"No.28 & 30, State Bank Road, Behind Central Theatre",638001,false,,,https://www.openstreetmap.org/node/6933998985
+Erode,Shanmuga Hospital,general_hospital,false,mapped,,Erode,638051,false,,,https://www.openstreetmap.org/node/7842422914
+Erode,Shifa Free Hospital,general_hospital,false,mapped,,B P Agraharam,638005,false,,,https://www.openstreetmap.org/node/7843071193
+Erode,Sholai Medical Centre,general_hospital,false,mapped,,"Near Colletrate, Erode, Perundurai Road",638011,false,,,https://www.openstreetmap.org/node/7210884260
+Erode,Shree Akatheeswarar Anbu Hospital,general_hospital,false,mapped,,"498-1, Srt Theatre Opposite Road Nehru Nagar, Nallur, Punjai Puliampatti Punjai Puliampatti",638459,false,,,https://www.openstreetmap.org/node/6934465696
+Erode,Shri Mani Hospital,general_hospital,false,mapped,,"Varanapuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071195
+Erode,Shri Preethe Hospital,general_hospital,false,mapped,,"15, Palaniappa Street 1st Road, Opp: Gh",638009,false,,,https://www.openstreetmap.org/node/6934365867
+Erode,Shri Vijaiah Trauma Care Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748116
+Erode,Shubiksha Hospital,general_hospital,false,mapped,,"Kalukadimedu, Konavaikkal, Surampattivalasu, Marapalam",638001,false,,,https://www.openstreetmap.org/node/7842748139
+Erode,Shyamala Hospital,general_hospital,false,mapped,,"No.1, Old Post Office Road, Vandipalayam",638401,false,,,https://www.openstreetmap.org/node/6934188961
+Erode,Siddha Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519061
+Erode,Siddhvedam Siddha Hospital,general_hospital,false,mapped,,"Teachers Colony, Erode",638011,false,,,https://www.openstreetmap.org/node/7842748128
+Erode,Sindhu Hospital,general_hospital,false,mapped,,"9/302, Bhavani Main Road, Anthiyur",638501,false,,,https://www.openstreetmap.org/node/7262919379
+Erode,Siranjeeve Hospitals,general_hospital,false,mapped,,"No. 59-E, Modachur Road,Ginning Factory Street",638476,false,,,https://www.openstreetmap.org/node/6934125605
+Erode,Sivakumar Hospital,general_hospital,false,mapped,,Perundurai,638052,false,,,https://www.openstreetmap.org/node/7842422878
+Erode,Sivasakthi Hospital,general_hospital,false,mapped,,"Gobichettipalayam, Erode",638452,false,,,https://www.openstreetmap.org/node/7843519083
+Erode,Sree Sakthi Medicals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14307195556
+Erode,Sree Shanthi Hospital,general_hospital,false,mapped,,"268/4, Erode Road",638052,false,,,https://www.openstreetmap.org/node/6936695097
+Erode,Sreedhareeam Eye Hospital,general_hospital,false,mapped,,Pavalathampalayam,638001,false,,,https://www.openstreetmap.org/node/7842748092
+Erode,Sri Arungani Hospital,general_hospital,false,mapped,,"Thavuttupalayam, Anthiyur, Velayutham Street",638501,false,,,https://www.openstreetmap.org/node/6936267232
+Erode,Sri Athi Sathya Hospital,general_hospital,false,mapped,,"Dr. Gopinath, Perundurai Road",638011,false,,,https://www.openstreetmap.org/node/6934286139
+Erode,Sri Balaji Womens Centre,general_hospital,false,mapped,,"606/A, Mettur Main Road, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7262800447
+Erode,Sri Chakra Hospital,general_hospital,false,mapped,,"280- Sathy Main Road, Gobichettipalayam",638452,false,,,https://www.openstreetmap.org/node/6914768047
+Erode,Sri Hari Sakthivel Hospital,general_hospital,false,mapped,,"61/82, Vinayakar Kovil Street , Karungalpalayam",638003,false,,,https://www.openstreetmap.org/node/6932898124
+Erode,Sri Harini Hospital,general_hospital,false,mapped,,"#10/1, Perundurai Road,Behind Reliance Web World",638011,false,,,https://www.openstreetmap.org/node/6936985498
+Erode,Sri Indra Hospital,general_hospital,false,mapped,,"Jaganathapuram Colony, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748096
+Erode,"Sri Jai Shakthi Dentistry, Speciality Children Dental Hospital",general_hospital,false,mapped,,Veerappanchatram,638001,false,,,https://www.openstreetmap.org/node/7842748155
+Erode,Sri Jothi Hospitals,general_hospital,false,mapped,,"Nehruji Street, Nadar Medu",638001,false,,,https://www.openstreetmap.org/node/6928806237
+Erode,Sri Kaalangi Siddhar Mooligai Vaithiya Nilayam,general_hospital,false,mapped,,"Lakshmi Nagar, K K Nagar, Kalingarayanpalayam",638316,false,,,https://www.openstreetmap.org/node/7843071211
+Erode,Sri Kumaran Hospital,general_hospital,false,mapped,,"Anna Nagar, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748112
+Erode,Sri Raghavendra Eye Hospital,general_hospital,false,mapped,,"72, Mosuvanna Street, Opp To Tneb Central Office",638001,false,,,https://www.openstreetmap.org/node/6914937585
+Erode,Sri Saravana Hospital,general_hospital,false,mapped,,"Opposite To Government Boys Hr. Sec. School,Varnapuram",638301,false,,,https://www.openstreetmap.org/node/6914937676
+Erode,Sri Sudha Physiotherapy Clinic,general_hospital,false,mapped,,Gobichettipalayam,638452,false,opd_clinic,,https://www.openstreetmap.org/node/7843519049
+Erode,Sri Varahi Herbal Research Centre and Hospital,general_hospital,false,mapped,,"Karatoor, Gobichettipalayam",638476,false,,,https://www.openstreetmap.org/node/7843519062
+Erode,Sri Vijaya Hitech Hospital,general_hospital,false,mapped,,"Chidambaram Colony, Erode",638001,false,,,https://www.openstreetmap.org/node/7842748080
+Erode,Srimathi Murugeshan Hospital,general_hospital,false,mapped,,"Brough Road, Erode, Kalaimahal Kalvi Nillyam Road",638009,false,,,https://www.openstreetmap.org/node/6936884696
+Erode,Srinivasa Speciality Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748117
+Erode,Sriram Child and Maternity Hospital,general_hospital,false,mapped,,"Sriram Hospital, Appakudal Nal Road, Sakthinagar Post, Bhavani (Tk), Erode",638315,false,,,https://www.openstreetmap.org/node/6936709010
+Erode,Subi Hospital,general_hospital,false,mapped,,Moongilpatti,638502,false,,,https://www.openstreetmap.org/node/7843519096
+Erode,Suham Hospital and Diabetic Centre,general_hospital,false,mapped,,"311/1, Mettur Main Road, Rana Nagar, Bhavani",638301,false,,,https://www.openstreetmap.org/node/6936310664
+Erode,Sumangali Hospital,general_hospital,false,mapped,,"Palanipuram, Bhavani",638301,false,,,https://www.openstreetmap.org/node/7843071198
+Erode,Surya Hospital,general_hospital,false,mapped,,"82/A, Pudhukadu Road, Anthiyur, Pettaiperumal Koil Street",638501,false,,,https://www.openstreetmap.org/node/7262919371
+Erode,Sutha Hospital,general_hospital,false,mapped,,"Kamaraj Nagar, Kalingarayanpalayam, Erode",638184,false,,,https://www.openstreetmap.org/node/7843071174
+Erode,TAT Ent Hospital,general_hospital,false,mapped,,,638011,false,,,https://www.openstreetmap.org/node/7842748145
+Erode,TPN Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367891897
+Erode,TPN Hospital,general_hospital,false,mapped,,"Brough Road, Erode",638001,false,,,https://www.openstreetmap.org/node/6915787935
+Erode,Thangam Health Care Hospital,general_hospital,false,mapped,,Puliampatti,638459,false,,,https://www.openstreetmap.org/node/7843845292
+Erode,Thanish Siddha Hospital,general_hospital,false,mapped,,Kalingarayanpalayam,638316,false,,,https://www.openstreetmap.org/node/7843071189
+Erode,The Eye Foundation,general_hospital,false,mapped,,"Railway Station Road, Mettupalayam",641301,false,,,https://www.openstreetmap.org/node/2320548617
+Erode,Thirumurugan Hospital,general_hospital,false,mapped,,"SNP Nagar, Erode",638151,false,,,https://www.openstreetmap.org/node/7842422882
+Erode,U M Hospital,general_hospital,false,mapped,,Gobichettipalayam,638452,false,,,https://www.openstreetmap.org/node/7843519050
+Erode,Udhayam Hospital,general_hospital,false,mapped,,"33A/1, Athani Road, Sathyamangalam",638401,false,,,https://www.openstreetmap.org/node/6936696217
+Erode,Uma Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4526751190
+Erode,Universal Hospital,general_hospital,false,mapped,,"447, Brough Road",638001,false,,,https://www.openstreetmap.org/node/6929256873
+Erode,V K Hospital,general_hospital,false,mapped,,"33, Krishnampalayam Road, Karungalpalayam",638003,false,,,https://www.openstreetmap.org/node/6936696207
+Erode,Valli Hospital,general_hospital,false,mapped,,"20, Evn Road, Surampatty Four Roads",638009,false,,,https://www.openstreetmap.org/node/6914927147
+Erode,Vanalikaa Homoeo Centre,general_hospital,false,mapped,,"Erode Fort, Erode",638001,false,opd_clinic,,https://www.openstreetmap.org/node/7842748071
+Erode,"Vasan Eye Care Hospital, Erode",general_hospital,false,mapped,,"New No:285, Old No 352, E V Nanjappa Road",638009,false,,,https://www.openstreetmap.org/node/6934018849
+Erode,Vasanth Hospital,general_hospital,false,mapped,,"Ram Nagar, Gobi",638452,false,,,https://www.openstreetmap.org/node/7262800469
+Erode,Veerappanchataram Government Hospital,general_hospital,false,mapped,,"Near Water Tank, V.Chatram(Po), Ganthiji Road",638004,false,,,https://www.openstreetmap.org/node/7257346768
+Erode,Velavan Hospital,general_hospital,false,mapped,,Erode,638001,false,,,https://www.openstreetmap.org/node/7842748120
+Erode,Vignesh Hospital,general_hospital,false,mapped,,Bhavani,638301,false,opd_clinic,,https://www.openstreetmap.org/node/7843071186
+Erode,Vijay Hospital,general_hospital,false,mapped,,"Near Mariamman Koil, Kavundapadi, Sathy Main Road",638455,false,,,https://www.openstreetmap.org/node/7262800455
+Erode,Vijaya Hospital,general_hospital,false,mapped,,"3 D/1, Athani Road, Sathy, Rajiv Nagar",638401,false,,,https://www.openstreetmap.org/node/6914880511
+Erode,"Vijaya Hospital, Erode",general_hospital,false,mapped,,"947, Evn Road",638009,false,,,https://www.openstreetmap.org/node/6934018822
+Erode,Vijayamangalm Government Hospital,general_hospital,false,mapped,,"Opp Telephone Exchange, Vijayamangalam, Uthukuli Mani Road",638057,false,,,https://www.openstreetmap.org/node/7257346811
+Erode,"Vikram Hospital, Erode",general_hospital,false,mapped,,"12/29, State Bank Road",638001,false,,,https://www.openstreetmap.org/node/6914922970
+Erode,Vimal jothi,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4825348621
+Erode,Vishnu Nursing Home,general_hospital,false,mapped,,Puliampatti,638459,false,,,https://www.openstreetmap.org/node/7843845281
+Erode,Vmk Hospital,general_hospital,false,mapped,,"Appakudal Road, Bhavani, Sakthi Nagar",638301,false,,,https://www.openstreetmap.org/node/7262800446
+Erode,Vsm Hospital Atho And Maternity Centre,general_hospital,false,mapped,,"Perundurai Road, Erode, Sathyamoorthi Hospital Road",638011,false,,,https://www.openstreetmap.org/node/6367914185
+Erode,bhagirathi hospital,general_hospital,false,mapped,,Thudialur to Kanuvai Road,,false,,,https://www.openstreetmap.org/node/6392075888
+Erode,burma doctor hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7007490376

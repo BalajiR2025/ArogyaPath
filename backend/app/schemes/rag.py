@@ -14,8 +14,10 @@ from pydantic import BaseModel, ConfigDict, Field
 from app.llm.base import DEFAULT_TIMEOUT_SECONDS, LLMError, LLMProvider
 from app.llm.prompts import render_prompt
 from app.llm.redaction import redact_pii
+from app.schemes.eligibility import load_private_schemes, load_scheme_rules
 from app.schemes.embeddings import EmbeddingBackend
 from app.schemes.indexer import ChunkRecord
+from app.schemes.query_rewrite import rewrite_scheme_query
 
 TOKEN_RE = re.compile(r"[\w\u0B80-\u0BFF]+", flags=re.UNICODE)
 
@@ -40,21 +42,46 @@ class LLMRagOutput(BaseModel):
     used_chunk_ids: list[str] = Field(default_factory=list)
 
 
+class SchemeSuggestion(BaseModel):
+    """Closest scheme metadata returned when no indexed passage matches."""
+
+    id: str
+    name: str
+    scheme_sector: str = "government"
+    source_url: str
+
+
 class SchemeAskResponse(BaseModel):
     """API/service response for POST /schemes/ask."""
 
     answer: str
     language: Literal["en", "ta"]
     refused: bool
+    extractive: bool = False
     helpline: str
     best_similarity: float
     citations: list[SchemeCitation] = Field(default_factory=list)
     used_chunk_ids: list[str] = Field(default_factory=list)
+    closest_schemes: list[SchemeSuggestion] = Field(default_factory=list)
+    suggested_questions: list[str] = Field(default_factory=list)
+
+
+BM25_STOPWORDS = frozenset(
+    {
+        "a", "an", "and", "are", "as", "at", "be", "by", "can", "do", "does",
+        "for", "from", "get", "how", "i", "if", "in", "is", "it", "my", "of",
+        "on", "or", "the", "to", "what", "when", "where", "which", "who", "will",
+    }
+)
 
 
 def tokenize(text: str) -> list[str]:
-    """Tokenize English and Tamil text cleanly for BM25."""
-    return [tok.lower() for tok in TOKEN_RE.findall(text)]
+    """Tokenize English and Tamil text cleanly for BM25, dropping trivial stopwords."""
+    return [
+        tok.lower()
+        for tok in TOKEN_RE.findall(text)
+        if tok.lower() not in BM25_STOPWORDS and len(tok) > 1
+    ]
 
 
 class BM25Scorer:
@@ -107,12 +134,14 @@ def retrieve_hybrid_chunks(
     top_k: int = 4,
     scheme_code: str | None = None,
     semantic_weight: float = 0.65,
+    llm_provider: LLMProvider | None = None,
 ) -> tuple[list[tuple[ChunkRecord, float, float]], float]:
-    """Retrieve top chunks using FAISS cosine similarity + BM25 hybrid fusion."""
+    """Retrieve top chunks using rewritten query + FAISS cosine similarity + BM25 hybrid fusion."""
     if not records or faiss_index.ntotal == 0:
         return [], 0.0
 
-    q_vec = embedding_backend.encode([query])
+    rewritten = rewrite_scheme_query(query, llm_provider=llm_provider)
+    q_vec = embedding_backend.encode([rewritten])
     search_k = min(len(records), max(top_k * 3, 10))
     distances, indices = faiss_index.search(np.ascontiguousarray(q_vec, dtype=np.float32), search_k)
 
@@ -121,7 +150,7 @@ def retrieve_hybrid_chunks(
         if 0 <= int(idx) < len(records):
             semantic_scores[int(idx)] = max(0.0, float(score))
 
-    bm25_raw = BM25Scorer([r.content for r in records]).score_all(query)
+    bm25_raw = BM25Scorer([r.content for r in records]).score_all(rewritten)
     max_bm25 = max(bm25_raw) if bm25_raw else 0.0
 
     scored: list[tuple[ChunkRecord, float, float]] = []
@@ -130,7 +159,7 @@ def retrieve_hybrid_chunks(
         if target_code and rec.scheme_code.lower() != target_code:
             continue
         sem = semantic_scores.get(idx, 0.0)
-        bm25_norm = (bm25_raw[idx] / max_bm25) if max_bm25 > 0 else 0.0
+        bm25_norm = min(1.0, bm25_raw[idx] / max(max_bm25, 6.0)) if max_bm25 > 0 else 0.0
         hybrid = semantic_weight * sem + (1.0 - semantic_weight) * bm25_norm
         scored.append((rec, sem, hybrid))
 
@@ -140,11 +169,78 @@ def retrieve_hybrid_chunks(
     return top_items, round(best_similarity, 4)
 
 
+def _closest_schemes_and_examples(
+    top_chunks: list[tuple[ChunkRecord, float, float]],
+    language: Literal["en", "ta"],
+) -> tuple[list[SchemeSuggestion], list[str]]:
+    catalog: dict[str, SchemeSuggestion] = {}
+    for rule in load_scheme_rules():
+        if rule.status != "retired":
+            catalog[rule.id.lower()] = SchemeSuggestion(
+                id=rule.id,
+                name=rule.name_ta or rule.name if language == "ta" else rule.name,
+                scheme_sector="government",
+                source_url=rule.source_url,
+            )
+    for priv in load_private_schemes():
+        catalog[priv.id.lower()] = SchemeSuggestion(
+            id=priv.id,
+            name=priv.name_ta or priv.name if language == "ta" else priv.name,
+            scheme_sector="private",
+            source_url=priv.source_url,
+        )
+
+    suggestions: list[SchemeSuggestion] = []
+    seen: set[str] = set()
+    for rec, _, _ in top_chunks:
+        code = rec.scheme_code.lower()
+        if code in seen:
+            continue
+        seen.add(code)
+        if code in catalog:
+            suggestions.append(catalog[code])
+        else:
+            suggestions.append(
+                SchemeSuggestion(
+                    id=rec.scheme_code,
+                    name=rec.doc_title,
+                    scheme_sector="government",
+                    source_url=rec.source_url,
+                )
+            )
+        if len(suggestions) >= 3:
+            break
+
+    if len(suggestions) < 3:
+        for code, item in catalog.items():
+            if code not in seen:
+                suggestions.append(item)
+                seen.add(code)
+            if len(suggestions) >= 3:
+                break
+
+    examples = (
+        [
+            "CMCHIS திட்டத்தில் என்ன சிகிச்சைகள் கிடைக்கும்?",
+            "மகப்பேறு நிதியுதவி (MRMBS) பெற தகுதி என்ன?",
+            "ஆரோக்கிய சஞ்சீவனி காப்பீட்டின் கவரேஜ் எவ்வளவு?",
+        ]
+        if language == "ta"
+        else [
+            "What does CMCHIS cover?",
+            "Am I eligible for maternity benefit?",
+            "What is the cover range and waiting period of Arogya Sanjeevani?",
+        ]
+    )
+    return suggestions, examples
+
+
 def _refusal_response(
     *,
     language: Literal["en", "ta"],
     helpline: str,
     best_similarity: float,
+    top_chunks: list[tuple[ChunkRecord, float, float]] | None = None,
 ) -> SchemeAskResponse:
     if language == "ta":
         msg = (
@@ -156,14 +252,64 @@ def _refusal_response(
             "I could not find this information in the official scheme documents. "
             f"Please contact the scheme helpline: {helpline}"
         )
+    closest, examples = _closest_schemes_and_examples(top_chunks or [], language)
     return SchemeAskResponse(
         answer=msg,
         language=language,
         refused=True,
+        extractive=False,
         helpline=helpline,
         best_similarity=best_similarity,
         citations=[],
         used_chunk_ids=[],
+        closest_schemes=closest,
+        suggested_questions=examples,
+    )
+
+
+def _extractive_response(
+    top_chunks: list[tuple[ChunkRecord, float, float]],
+    *,
+    language: Literal["en", "ta"],
+    helpline: str,
+    best_similarity: float,
+) -> SchemeAskResponse:
+    selected = top_chunks[:2]
+    snippets: list[str] = []
+    citations: list[SchemeCitation] = []
+    used_ids: list[str] = []
+
+    for rec, _, _ in selected:
+        cleaned = " ".join(rec.content.strip().splitlines())
+        if len(cleaned) > 360:
+            cleaned = cleaned[:357].rstrip() + "..."
+        snippets.append(f"[{rec.doc_title}, p.{rec.page}] {cleaned}")
+        citations.append(
+            SchemeCitation(
+                chunk_id=rec.chunk_id,
+                doc_title=rec.doc_title,
+                page=rec.page,
+                source_url=rec.source_url,
+                last_verified=rec.last_verified,
+            )
+        )
+        used_ids.append(rec.chunk_id)
+
+    prefix = (
+        "அதிகாரப்பூர்வ ஆவணங்களிலிருந்து நேரடித் தகவல்:"
+        if language == "ta"
+        else "From official scheme documents:"
+    )
+    answer = f"{prefix}\n" + "\n\n".join(snippets)
+    return SchemeAskResponse(
+        answer=answer,
+        language=language,
+        refused=False,
+        extractive=True,
+        helpline=helpline,
+        best_similarity=best_similarity,
+        citations=citations,
+        used_chunk_ids=used_ids,
     )
 
 
@@ -180,6 +326,7 @@ def answer_scheme_question(
     helpline: str = "104 (Tamil Nadu Health Helpline) / 1800-425-3993 (CMCHIS)",
     top_k: int = 4,
     timeout: float = DEFAULT_TIMEOUT_SECONDS,
+    extractive_fallback: bool = False,
 ) -> SchemeAskResponse:
     """Answer a Tamil or English scheme question strictly from retrieved official chunks."""
     safe_question = redact_pii(question)
@@ -190,13 +337,33 @@ def answer_scheme_question(
         embedding_backend=embedding_backend,
         top_k=top_k,
         scheme_code=scheme_code,
+        llm_provider=llm_provider,
     )
 
-    if not top_chunks or best_similarity < similarity_threshold or llm_provider is None:
+    best_hybrid = max((item[2] for item in top_chunks), default=0.0)
+    effective_score = best_hybrid
+
+    if not top_chunks or effective_score < similarity_threshold:
         return _refusal_response(
             language=language,
             helpline=helpline,
             best_similarity=best_similarity,
+            top_chunks=top_chunks,
+        )
+
+    if llm_provider is None:
+        if extractive_fallback:
+            return _extractive_response(
+                top_chunks,
+                language=language,
+                helpline=helpline,
+                best_similarity=best_similarity,
+            )
+        return _refusal_response(
+            language=language,
+            helpline=helpline,
+            best_similarity=best_similarity,
+            top_chunks=top_chunks,
         )
 
     chunk_map = {rec.chunk_id: rec for rec, _, _ in top_chunks}
@@ -214,18 +381,34 @@ def answer_scheme_question(
     try:
         llm_out = llm_provider.generate_json(prompt, LLMRagOutput, timeout=timeout)
     except LLMError:
+        if extractive_fallback:
+            return _extractive_response(
+                top_chunks,
+                language=language,
+                helpline=helpline,
+                best_similarity=best_similarity,
+            )
         return _refusal_response(
             language=language,
             helpline=helpline,
             best_similarity=best_similarity,
+            top_chunks=top_chunks,
         )
 
     valid_used_ids = [cid for cid in llm_out.used_chunk_ids if cid in chunk_map]
     if not llm_out.supported or not valid_used_ids or not llm_out.answer.strip():
+        if extractive_fallback and not llm_out.supported and llm_out.answer.strip():
+            return _extractive_response(
+                top_chunks,
+                language=language,
+                helpline=helpline,
+                best_similarity=best_similarity,
+            )
         return _refusal_response(
             language=language,
             helpline=helpline,
             best_similarity=best_similarity,
+            top_chunks=top_chunks,
         )
 
     citations = [

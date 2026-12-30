@@ -15,6 +15,7 @@ from app.llm.escalate import run_escalate_only_check
 from app.llm.extraction import extract_symptoms
 from app.llm.gemini import GeminiProvider
 from app.llm.ollama import OllamaProvider
+from app.llm.router import LLMRouterProvider, load_providers_config
 from app.triage.engine import evaluate_rules
 from app.triage.keywords import apply_keyword_matches, match_keywords
 from app.triage.loader import load_rules
@@ -53,16 +54,17 @@ class ZeroShotTriageOutput(BaseModel):
 
 
 def build_eval_provider(
-    provider_name: Literal["gemini", "ollama"],
+    provider_name: str,
     *,
     cache_dir: Path,
     seed: int,
     offline_sim: bool = False,
+    pin_model: str = "",
 ) -> CachedLLMProvider:
-    """Instantiate Gemini or Ollama provider wrapped with disk-backed prompt-hash caching."""
+    """Instantiate a pinned provider (no failover) wrapped with disk-backed prompt-hash caching."""
     settings = get_settings()
     if offline_sim:
-        sim = SimulatedEvalLLMProvider(model=f"sim-{provider_name}-v1")
+        sim = SimulatedEvalLLMProvider(model=pin_model or f"sim-{provider_name}-v1")
         sim.provider_name = provider_name
         return CachedLLMProvider(
             sim,
@@ -72,26 +74,39 @@ def build_eval_provider(
             seed=seed,
         )
 
-    if provider_name == "gemini":
+    if provider_name == "gemini" and not pin_model:
         inner: LLMProvider = GeminiProvider(
             api_key=settings.gemini_api_key,
             model=settings.gemini_model,
             max_retries=settings.llm_max_retries,
         )
         model_name = settings.gemini_model
-    else:
+    elif provider_name == "ollama":
         inner = OllamaProvider(
             base_url=settings.ollama_url,
-            model=settings.ollama_model,
+            model=pin_model or settings.ollama_model,
             max_retries=settings.llm_max_retries,
         )
-        model_name = settings.ollama_model
+        model_name = pin_model or settings.ollama_model
+    else:
+        configs = load_providers_config(settings.llm_providers_config or None)
+        matched = next((c for c in configs if c.name.lower() == provider_name.lower()), None)
+        if matched is None:
+            raise ValueError(f"Unknown pinned provider '{provider_name}' in providers.yaml")
+        model_name = pin_model or matched.model
+        inner = LLMRouterProvider(
+            configs=configs,
+            settings=settings,
+            pinned_provider=matched.name,
+            pinned_model=model_name,
+            max_retries=settings.llm_max_retries,
+        )
 
     return CachedLLMProvider(
         inner,
         cache_dir=cache_dir,
         model_name=model_name,
-        model_version="live",
+        model_version="live_pinned",
         seed=seed,
     )
 
@@ -142,6 +157,7 @@ def evaluate_single_vignette(
             "labeller_1": row.labeller_1.value,
             "labeller_2": row.labeller_2.value,
             "pred_level": pred_level.value,
+            "questions_asked": [],
             "llm_failed": llm_failed,
             "latency_ms": elapsed_ms,
         }
@@ -178,6 +194,7 @@ def evaluate_single_vignette(
             "labeller_1": row.labeller_1.value,
             "labeller_2": row.labeller_2.value,
             "pred_level": TriageLevel.RED.value,
+            "questions_asked": [],
             "llm_failed": False,
             "latency_ms": elapsed_ms,
         }
@@ -293,6 +310,7 @@ def evaluate_single_vignette(
         "labeller_1": row.labeller_1.value,
         "labeller_2": row.labeller_2.value,
         "pred_level": final_level.value,
+        "questions_asked": [q.id for q in open_questions],
         "llm_failed": llm_failed,
         "latency_ms": elapsed_ms,
     }
@@ -303,7 +321,8 @@ def run_triage_evaluation(
     system: SystemId,
     ablation: AblationId = "none",
     split: Literal["dev", "test"] = "dev",
-    provider: Literal["gemini", "ollama"] = "gemini",
+    provider: str = "gemini",
+    pin_model: str = "",
     seed: int = 42,
     confirm_final: bool = False,
     vignettes_path: Path = DEFAULT_VIGNETTES_PATH,
@@ -336,6 +355,7 @@ def run_triage_evaluation(
             cache_dir=cache_dir,
             seed=seed,
             offline_sim=offline_sim,
+            pin_model=pin_model,
         )
 
     predictions = [
@@ -402,7 +422,8 @@ def main() -> None:
     parser.add_argument("--system", required=True, choices=["S0", "S1", "S2", "S3"])
     parser.add_argument("--ablation", default="none", choices=["none", "A1", "A2", "A3", "A4"])
     parser.add_argument("--split", default="dev", choices=["dev", "test"])
-    parser.add_argument("--provider", default="gemini", choices=["gemini", "ollama"])
+    parser.add_argument("--provider", default="gemini")
+    parser.add_argument("--pin-model", default="")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--confirm-final", action="store_true")
     parser.add_argument("--vignettes", type=Path, default=DEFAULT_VIGNETTES_PATH)
@@ -416,6 +437,7 @@ def main() -> None:
         ablation=args.ablation,
         split=args.split,
         provider=args.provider,
+        pin_model=args.pin_model,
         seed=args.seed,
         confirm_final=args.confirm_final,
         vignettes_path=args.vignettes,

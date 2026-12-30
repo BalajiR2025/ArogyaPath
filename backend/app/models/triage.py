@@ -124,3 +124,60 @@ class RuleHit(Base):
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=utc_now, nullable=False
     )
+
+
+class ClinicianFeedback(Base):
+    """Clinician review feedback recorded against an anonymised triage session."""
+
+    __tablename__ = "clinician_feedback"
+    __table_args__ = (
+        UniqueConstraint("triage_session_id", "clinician_user_id", name="uq_feedback_session_clinician"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
+    triage_session_id: Mapped[str] = mapped_column(
+        String(36),
+        ForeignKey("triage_sessions.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    clinician_user_id: Mapped[str] = mapped_column(
+        String(36),
+        ForeignKey("users.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    judgment: Mapped[str] = mapped_column(String(32), nullable=False)
+    comment: Mapped[str | None] = mapped_column(Text, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, nullable=False
+    )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, onupdate=utc_now, nullable=False
+    )
+
+
+class VignetteLabel(Base):
+    """Blind clinician label for an evaluation test vignette."""
+
+    __tablename__ = "vignette_labels"
+    __table_args__ = (
+        UniqueConstraint("vignette_id", "clinician_user_id", name="uq_vignette_label_clinician"),
+    )
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
+    vignette_id: Mapped[str] = mapped_column(String(64), nullable=False, index=True)
+    clinician_user_id: Mapped[str] = mapped_column(
+        String(36),
+        ForeignKey("users.id", ondelete="CASCADE"),
+        nullable=False,
+        index=True,
+    )
+    chosen_level: Mapped[str] = mapped_column(String(16), nullable=False)
+    comment: Mapped[str | None] = mapped_column(Text, nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, nullable=False
+    )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, onupdate=utc_now, nullable=False
+    )

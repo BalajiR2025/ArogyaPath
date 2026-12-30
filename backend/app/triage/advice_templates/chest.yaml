@@ -1,0 +1,38 @@
+complaint_area: chest
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Chest symptoms with warning signs can indicate a serious heart or circulation emergency that needs immediate hospital care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): நெஞ்சு தொடர்பான அபாய அறிகுறிகள் உடனடி மருத்துவமனை சிகிச்சை தேவைப்படும் அவசர நிலையாக இருக்கலாம்."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital. Do not drive yourself. Sit or rest calmly while waiting for help."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது அருகிலுள்ள 24x7 அவசர சிகிச்சை மருத்துவமனைக்குச் செல்லவும். நீங்களே வாகனம் ஓட்ட வேண்டாம். உதவி வரும் வரை அமைதியாக ஓய்வெடுக்கவும்."
+    warning_signs_en: "Worsening chest pressure, pain spreading to arm/jaw/back, cold sweat, fainting, or trouble breathing."
+    warning_signs_ta: "அதிகரிக்கும் நெஞ்சு அழுத்தம், கை/தாடை/முதுகுக்குப் பரவும் வலி, குளிர் வியர்வை, மயக்கம் அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to the emergency department right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது அவசர சிகிச்சைப் பிரிவுக்குச் செல்லவும்."
+    facility_type_en: "24x7 Cardiac / Emergency Hospital with ECG and ICU"
+    facility_type_ta: "ECG மற்றும் ICU வசதி கொண்ட 24x7 இதய / அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Chest discomfort needs a same-day doctor check and ECG to rule out serious causes safely."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): நெஞ்சு அசௌகரியத்திற்கு இன்றுக்குள் மருத்துவர் பரிசோதனையும் ECG-யும் தேவை."
+    what_to_do_now_en: "Avoid physical exertion and arrange a clinic or hospital visit today. Call 108 immediately if any warning sign appears."
+    what_to_do_now_ta: "உடல் உழைப்பைத் தவிர்த்து இன்றுக்குள் மருத்துவமனை அல்லது கிளினிக்கிற்குச் செல்லவும். அபாய அறிகுறி வந்தால் உடனே 108-க்கு அழைக்கவும்."
+    warning_signs_en: "New or spreading chest pain, cold sweat, dizziness, fainting, or shortness of breath."
+    warning_signs_ta: "புதிய அல்லது பரவும் நெஞ்சு வலி, குளிர் வியர்வை, தலைசுற்றல், மயக்கம் அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "Today within a few hours for doctor evaluation, or immediately via 108 if symptoms worsen."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் மருத்துவர் பரிசோதனைக்குச் செல்லவும்; அறிகுறிகள் அதிகரித்தால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "General Hospital / CHC / Cardiac-capable Emergency Clinic"
+    facility_type_ta: "பொது மருத்துவமனை / CHC / ECG வசதி கொண்ட கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): No emergency or urgent chest warning signs were reported."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): அவசர நெஞ்சு அபாய அறிகுறிகள் எதுவும் கண்டறியப்படவில்லை."
+    what_to_do_now_en: "Rest, monitor your symptoms, and book a routine doctor visit if discomfort persists."
+    what_to_do_now_ta: "ஓய்வெடுத்து அறிகுறிகளைக் கவனிக்கவும்; அசௌகரியம் தொடர்ந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Any chest pain or tightness, spreading pain, cold sweat, dizziness, or breathlessness."
+    warning_signs_ta: "நெஞ்சு வலி, இறுக்கம், குளிர் வியர்வை, தலைசுற்றல் அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "If discomfort returns, worsens, or any warning sign appears."
+    when_to_go_to_hospital_ta: "அசௌகரியம் மீண்டும் வந்தால், அதிகரித்தால் அல்லது அபாய அறிகுறிகள் தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local OPD clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Rest comfortably, avoid heavy meals or exertion, and stay hydrated."
+    home_care_ta: "வசதியாக ஓய்வெடுக்கவும், அதிக உணவு அல்லது கடின உழைப்பைத் தவிர்க்கவும், போதுமான நீர் அருந்தவும்."

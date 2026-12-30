@@ -9,7 +9,7 @@ import uuid
 from fastapi import Depends, FastAPI, Request, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import JSONResponse
-from sqlalchemy import func, select, text
+from sqlalchemy import func, inspect, select, text
 from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.orm import Session
 
@@ -18,8 +18,10 @@ from app.api import (
     admin_facilities,
     admin_rules,
     admin_schemes,
+    admin_staff,
     asha,
     auth,
+    clinician,
     consents,
     facilities,
     pathway,
@@ -61,6 +63,14 @@ def create_app(
         try:
             with app_instance.state.session_factory() as session:
                 try:
+                    insp = inspect(app_instance.state.engine)
+                    if insp.has_table("facilities"):
+                        cols = {c["name"] for c in insp.get_columns("facilities")}
+                        if "is_major" not in cols:
+                            session.execute(
+                                text("ALTER TABLE facilities ADD COLUMN is_major BOOLEAN NOT NULL DEFAULT 0")
+                            )
+                            session.commit()
                     app_instance.state.facility_index.refresh_from_db(session)
                     if resolved_settings.retention_purge_enabled:
                         purge_expired_triage_pii(
@@ -94,7 +104,9 @@ def create_app(
     app.state.facility_index = FacilityIndex()
     app.state.rate_limiter = SlidingWindowRateLimiter()
     app.state.llm_provider = (
-        create_llm_provider(resolved_settings) if llm_provider is _UNSET else llm_provider
+        create_llm_provider(resolved_settings, session_factory=session_factory)
+        if llm_provider is _UNSET
+        else llm_provider
     )
 
     app.add_middleware(
@@ -216,9 +228,11 @@ def create_app(
     app.include_router(auth.router)
     app.include_router(consents.router)
     app.include_router(admin.router)
+    app.include_router(admin_staff.router)
     app.include_router(admin_rules.router)
     app.include_router(admin_facilities.router)
     app.include_router(admin_schemes.router)
+    app.include_router(clinician.router)
     app.include_router(triage.router)
     app.include_router(facilities.router)
     app.include_router(schemes.router)

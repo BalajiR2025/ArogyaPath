@@ -1,0 +1,62 @@
+complaint_area: fever_and_infection
+questions:
+  - id: ql_fever_non_blanching_rash
+    text_en: "Is there a dark red or purple rash that does not fade when pressed with a glass?"
+    text_ta: "அழுத்தினாலும் மறையாத சிவப்பு அல்லது ஊதா நிற தடிப்புகள் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: non_blanching_rash
+    informs_rules: [PED_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_fever_neck_stiff
+    text_en: "With the fever, do they have a stiff neck or severe confusion?"
+    text_ta: "காய்ச்சலுடன் கழுத்து இறுக்கம் அல்லது குழப்பம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: neck_stiffness
+    informs_rules: [BRAIN_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_fever_high_fever
+    text_en: "Do they have a high fever right now?"
+    text_ta: "தற்போது அதிக காய்ச்சல் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: high_fever
+    informs_rules: [OTHER_004, PED_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: false
+    review: needed
+  - id: ql_fever_duration
+    text_en: "How long have the fever or symptoms lasted?"
+    text_ta: "காய்ச்சல் அல்லது அறிகுறிகள் எத்தனை மணி நேரம்/நாட்களாக உள்ளன?"
+    answer_type: duration
+    ontology_feature: duration_hours
+    informs_rules: [OTHER_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 35
+    is_red_flag: false
+    review: needed
+  - id: ql_fever_mild_cold
+    text_en: "Are the symptoms mainly mild cough, runny nose, or cold?"
+    text_ta: "லேசான சளி அல்லது இருமல் மட்டுமே உள்ளதா?"
+    answer_type: choice
+    ontology_feature: mild_cough_cold
+    informs_rules: [OTHER_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 50
+    is_red_flag: false
+    review: needed
+  - id: ql_fever_body_ache
+    text_en: "Do they have mild body ache or fatigue?"
+    text_ta: "லேசான உடல் வலி அல்லது சோர்வு உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: mild_body_ache
+    informs_rules: [OTHER_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 60
+    is_red_flag: false
+    review: needed

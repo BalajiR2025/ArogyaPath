@@ -1,0 +1,65 @@
+providers:
+  - name: gemini
+    kind: gemini
+    priority: 1
+    model: gemini-2.0-flash
+    base_url: https://generativelanguage.googleapis.com/v1beta
+    api_key_env: GEMINI_API_KEY
+    rpm: 10
+    rpd: 250
+    timeout_seconds: 6.0
+    json_mode: true
+    enabled: true
+    external_synthetic_only: true
+
+  - name: groq
+    kind: openai_compat
+    priority: 2
+    model: llama-3.3-70b-versatile
+    base_url: https://api.groq.com/openai/v1
+    api_key_env: GROQ_API_KEY
+    rpm: 20
+    rpd: 500
+    timeout_seconds: 6.0
+    json_mode: true
+    enabled: true
+    external_synthetic_only: false
+
+  - name: cerebras
+    kind: openai_compat
+    priority: 3
+    model: llama-3.3-70b
+    base_url: https://api.cerebras.ai/v1
+    api_key_env: CEREBRAS_API_KEY
+    rpm: 15
+    rpd: 500
+    timeout_seconds: 6.0
+    json_mode: true
+    enabled: true
+    external_synthetic_only: true
+
+  - name: openrouter
+    kind: openai_compat
+    priority: 4
+    model: meta-llama/llama-3.3-70b-instruct:free
+    base_url: https://openrouter.ai/api/v1
+    api_key_env: OPENROUTER_API_KEY
+    rpm: 15
+    rpd: 45
+    timeout_seconds: 8.0
+    json_mode: false
+    enabled: true
+    external_synthetic_only: true
+
+  - name: mistral
+    kind: openai_compat
+    priority: 5
+    model: mistral-small-latest
+    base_url: https://api.mistral.ai/v1
+    api_key_env: MISTRAL_API_KEY
+    rpm: 15
+    rpd: 500
+    timeout_seconds: 6.0
+    json_mode: true
+    enabled: false
+    external_synthetic_only: false

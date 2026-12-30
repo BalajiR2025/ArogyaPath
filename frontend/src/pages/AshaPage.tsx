@@ -3,6 +3,7 @@ import { useTranslation } from "react-i18next";
 import {
   addHouseholdMember,
   createHousehold,
+  getAshaDashboard,
   listHouseholds,
   loginAshaUser,
 } from "../services/api";
@@ -14,7 +15,12 @@ import {
   getPendingQueue,
   newClientUuid,
 } from "../services/offlineQueue";
-import type { HouseholdResponse, MemberResponse } from "../types/api";
+import type {
+  AshaCaseSummary,
+  AshaReminderItem,
+  HouseholdResponse,
+  MemberResponse,
+} from "../types/api";
 
 interface AshaPageProps {
   isOffline: boolean;
@@ -34,6 +40,14 @@ export function AshaPage({ isOffline, onTriageMember, onOpenTimeline }: AshaPage
   const [loginError, setLoginError] = useState<string | null>(null);
 
   const [households, setHouseholds] = useState<HouseholdResponse[]>([]);
+  const [remindersDue, setRemindersDue] = useState<AshaReminderItem[]>([]);
+  const [caseSummary, setCaseSummary] = useState<AshaCaseSummary>({
+    total_cases: 0,
+    red_cases: 0,
+    amber_cases: 0,
+    green_cases: 0,
+    open_cases: 0,
+  });
   const [pendingCount, setPendingCount] = useState(0);
   const [hhCode, setHhCode] = useState("");
   const [district, setDistrict] = useState("Tiruchirappalli");
@@ -49,11 +63,19 @@ export function AshaPage({ isOffline, onTriageMember, onOpenTimeline }: AshaPage
     setPendingCount(queue.totalCount);
 
     let serverList: HouseholdResponse[] = [];
-    if (navigator.onLine && getAshaAuth()?.token) {
+    const currentTok = getAshaAuth()?.token;
+    if (navigator.onLine && currentTok) {
       try {
-        serverList = await listHouseholds();
+        const dash = await getAshaDashboard(currentTok);
+        serverList = dash.households;
+        setRemindersDue(dash.reminders_due_today);
+        setCaseSummary(dash.case_summary);
       } catch {
-        serverList = [];
+        try {
+          serverList = await listHouseholds();
+        } catch {
+          serverList = [];
+        }
       }
     }
 
@@ -247,7 +269,7 @@ export function AshaPage({ isOffline, onTriageMember, onOpenTimeline }: AshaPage
           <button
             type="submit"
             data-testid="asha-login-btn"
-            className="w-full min-h-[56px] px-5 rounded-xl bg-emerald-800 hover:bg-emerald-900 text-white font-extrabold text-lg"
+            className="w-full min-h-[56px] px-5 rounded-xl bg-[#0B5D6B] hover:bg-[#084752] text-white font-extrabold text-lg ap-motion"
           >
             {t("asha.loginBtn")}
           </button>
@@ -287,6 +309,56 @@ export function AshaPage({ isOffline, onTriageMember, onOpenTimeline }: AshaPage
       <p data-testid="asha-pending-count" className="text-sm font-bold text-slate-700">
         {t("asha.syncStatus", { count: pendingCount })}
       </p>
+
+      <section
+        aria-label="Case summary"
+        data-testid="asha-case-summary"
+        className="grid grid-cols-2 sm:grid-cols-5 gap-3"
+      >
+        {[
+          ["Total Cases", caseSummary.total_cases, "bg-white text-slate-900 border-slate-300"],
+          ["RED", caseSummary.red_cases, "bg-red-50 text-red-900 border-red-300"],
+          ["AMBER", caseSummary.amber_cases, "bg-amber-50 text-amber-950 border-amber-300"],
+          ["GREEN", caseSummary.green_cases, "bg-emerald-50 text-emerald-900 border-emerald-300"],
+          ["Open", caseSummary.open_cases, "bg-[#E6F3F5] text-[#084752] border-[#99CDD6]"],
+        ].map(([label, value, cls]) => (
+          <div key={String(label)} className={`p-3 rounded-2xl border ${cls}`}>
+            <div className="text-xs font-bold uppercase tracking-wide">{label}</div>
+            <div className="text-2xl font-extrabold mt-0.5">{value}</div>
+          </div>
+        ))}
+      </section>
+
+      <section
+        aria-label="Reminders due today"
+        data-testid="asha-reminders-section"
+        className="bg-white rounded-2xl border-2 border-slate-300 p-4 space-y-2"
+      >
+        <h2 className="text-lg font-extrabold text-slate-900">
+          Reminders due today ({remindersDue.length})
+        </h2>
+        {remindersDue.length === 0 ? (
+          <p className="text-sm text-slate-600">No follow-up reminders due today.</p>
+        ) : (
+          <ul className="space-y-2">
+            {remindersDue.map((rem) => (
+              <li
+                key={rem.id}
+                className="p-3 rounded-xl bg-amber-50 border border-amber-300 flex flex-wrap items-center justify-between gap-2"
+              >
+                <div className="text-sm font-semibold text-amber-950">{rem.message}</div>
+                <button
+                  type="button"
+                  onClick={() => onOpenTimeline(rem.case_id)}
+                  className="min-h-[40px] px-3 rounded-lg bg-slate-900 text-white text-xs font-bold"
+                >
+                  Open Case
+                </button>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
 
       <form
         onSubmit={handleAddHousehold}

@@ -1,0 +1,62 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Tirupathur,AA Ramhan Hospital,general_hospital,false,mapped,,"Vaniymbadi, Ambur",635751,false,,,https://www.openstreetmap.org/node/7840140581
+Tirupathur,Agarval Eye Hospital,general_hospital,false,mapped,,"Kannadasan Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140573
+Tirupathur,Al Aqsa Unani Hospital,general_hospital,false,mapped,,Ambur,635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140519
+Tirupathur,Alnoor Hospital,general_hospital,false,mapped,,,635601,false,,,https://www.openstreetmap.org/node/7839263860
+Tirupathur,Annaitherasa Hospital,general_hospital,false,mapped,,"Oosikalmedu, Pudupettai",635851,false,,,https://www.openstreetmap.org/node/7839263889
+Tirupathur,Balaji Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263850
+Tirupathur,Bethel Eye and General Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140522
+Tirupathur,Bethesda Mission Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140588
+Tirupathur,Chandhiralingam Hospital,general_hospital,false,mapped,,Madapalli,635653,false,,,https://www.openstreetmap.org/node/7839263843
+Tirupathur,Danu's Home,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140545
+Tirupathur,David Hospital,general_hospital,false,mapped,,"Nadar Colony, Teachers Colony, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140518
+Tirupathur,Dinesh Hospital,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140526
+Tirupathur,Dr. Akbar Kausar's Herbal Hospital,general_hospital,false,mapped,,Vaniyambadi,635752,false,,,https://www.openstreetmap.org/node/7840140531
+Tirupathur,Dr. Arockiyam Hospital,general_hospital,false,mapped,,Vettapattu,635851,false,,,https://www.openstreetmap.org/node/7839263852
+Tirupathur,Dr. Boopathi Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263824
+Tirupathur,Dr. D Ejaz Ahmed Clinic,general_hospital,false,mapped,,"Shakirabad, Vaniyambadi",635751,false,opd_clinic,,https://www.openstreetmap.org/node/7840140520
+Tirupathur,Dr. Govindaswamy Puttur Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263861
+Tirupathur,Dr. Ifthi's Unani Herbal Hospital,general_hospital,false,mapped,,"Noorullahpet, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140574
+Tirupathur,Dr. Mudassir's AL Ameen Clinic,general_hospital,false,mapped,,"Shakirabad, Vaniyambadi",635751,false,opd_clinic,,https://www.openstreetmap.org/node/7840140505
+Tirupathur,Dr. Parvathi Hospital,general_hospital,false,mapped,,"Muslimpur, Basheerabad, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140549
+Tirupathur,Dr. Sundar Hospital,general_hospital,false,mapped,,,560068,false,,,https://www.openstreetmap.org/node/7839263887
+Tirupathur,Dr. Yasir Unani Herbal Hospital,general_hospital,false,mapped,,"Khaderpet, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140530
+Tirupathur,GBR Fertility Centre and Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263863
+Tirupathur,Gem Hospital,general_hospital,false,mapped,,"Indira Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140541
+Tirupathur,Girija Hospital,general_hospital,false,mapped,,Vellakuttai,635752,false,,,https://www.openstreetmap.org/node/7839263864
+Tirupathur,Government Hospital,general_hospital,false,mapped,,"Yelagiri, Tamil Nadu",635853,false,,,https://www.openstreetmap.org/node/7839263831
+Tirupathur,Government Hospital,general_hospital,false,mapped,,Natrampalli,635852,false,,,https://www.openstreetmap.org/node/7839263839
+Tirupathur,Government Hospital,general_hospital,false,mapped,,Vellakuttai,635752,false,,,https://www.openstreetmap.org/node/7840140562
+Tirupathur,Government Hospital,general_hospital,false,mapped,,"Periya, Vangatasamuthiram",635811,false,,,https://www.openstreetmap.org/node/7840140582
+Tirupathur,"Government Hospital, Ponnamgur",general_hospital,false,mapped,,Ponnamgur,517425,false,,,https://www.openstreetmap.org/node/8771465641
+Tirupathur,Herbo Care,general_hospital,false,mapped,,Vaniyambadi,635601,false,,,https://www.openstreetmap.org/node/7839263845
+Tirupathur,Jolarpet Goverment Hospital,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8757963632
+Tirupathur,Jothi Hospital,general_hospital,false,mapped,,"Vallalar Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263884
+Tirupathur,K.K.S.Clinic,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140510
+Tirupathur,KC Hospital,general_hospital,false,mapped,,Thekkupattu,635801,false,,,https://www.openstreetmap.org/node/7839263857
+Tirupathur,KM Hospital,general_hospital,false,mapped,,"Anandha Nagar, Vellore",635802,false,,,https://www.openstreetmap.org/node/7840140529
+Tirupathur,KM NU Hospitals,general_hospital,false,mapped,,"Solur, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140509
+Tirupathur,Kafeel Multispeciality Hospital,general_hospital,false,mapped,,Vaniyambadi,635751,false,,,https://www.openstreetmap.org/node/7840140569
+Tirupathur,Kumaran Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263830
+Tirupathur,Lakshmipati ENT Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263835
+Tirupathur,NMSI Christukula Ashram Hospital,general_hospital,false,mapped,,Achamangalam,635602,false,,,https://www.openstreetmap.org/node/7839263881
+Tirupathur,Newtown Government Hospital,general_hospital,false,mapped,,Vaniyambadi,635752,false,,,https://www.openstreetmap.org/node/7840140535
+Tirupathur,Nikkin Hospital,general_hospital,false,mapped,,Kudiyanakuppam,635851,false,,,https://www.openstreetmap.org/node/7839263869
+Tirupathur,Palani Hospital,general_hospital,false,mapped,,"Thillai Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263827
+Tirupathur,Pulippani Siddha Hospital,general_hospital,false,mapped,,"Vaniymbadi, Ambur",635751,false,,,https://www.openstreetmap.org/node/7840140568
+Tirupathur,RR.Ortho Clinic,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263811
+Tirupathur,Raffah Hospital,general_hospital,false,mapped,,"Basheerabad, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140559
+Tirupathur,Ranjitham Baby Care Hospitals,general_hospital,false,mapped,,"Durai Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263871
+Tirupathur,Reva Hospital,general_hospital,false,mapped,,Thekkupattu,635801,false,,,https://www.openstreetmap.org/node/7839263822
+Tirupathur,Riya Hospital,general_hospital,false,mapped,,"Marapattu, Vasiyam nadu",,false,,,https://www.openstreetmap.org/node/7840140534
+Tirupathur,"SR Hospital, Vaniymbadi",general_hospital,false,mapped,,"Vaniymbadi, Ambur",635751,false,,,https://www.openstreetmap.org/node/7840140575
+Tirupathur,Sai Senthil Hospital,general_hospital,false,mapped,,Vaniyambadi,635751,false,,,https://www.openstreetmap.org/node/7840140527
+Tirupathur,Sana Hospital and Health Care,general_hospital,false,mapped,,"Basheerabad, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7840140533
+Tirupathur,Sapthaghiri Hospital,general_hospital,false,mapped,,"Kamarajar Nagar, Vellore",635601,false,,,https://www.openstreetmap.org/node/7839263823
+Tirupathur,Siva Nursing Home,general_hospital,false,mapped,,"Edaiyampatti, Jolarpet",635851,false,,,https://www.openstreetmap.org/node/7839263834
+Tirupathur,Sri Vinayaga Hospital,general_hospital,false,mapped,,Achamangalam,635601,false,,,https://www.openstreetmap.org/node/7839263848
+Tirupathur,Sruthi Speciality Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140551
+Tirupathur,T.G.P. Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140547
+Tirupathur,VMG Hospital,general_hospital,false,mapped,,"Ashok Nagar, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263826
+Tirupathur,Vimala Eye Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263867
+Tirupathur,Vittal Hospital,general_hospital,false,mapped,,"Naganadi, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140583

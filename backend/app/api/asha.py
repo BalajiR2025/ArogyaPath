@@ -10,7 +10,7 @@ from app.core.audit import AuditRepository
 from app.core.database import get_db
 from app.core.security import Principal, Role, require_roles
 from app.models.household import Household, Member
-from app.models.pathway import PathwayStep
+from app.models.pathway import PathwayStep, Reminder
 from app.models.triage import Case, TriageSession
 from app.pathway.state_machine import encode_step_metadata
 from app.schemas.pathway import (
@@ -159,6 +159,77 @@ def list_own_households(
         .order_by(Household.created_at.desc())
     ).scalars().all()
     return [_build_household_response(db, hh) for hh in rows]
+
+
+@router.get("/asha/dashboard")
+def get_asha_dashboard(
+    principal: Principal = Depends(require_roles(Role.ASHA, Role.ADMIN)),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    """Return ASHA worker's own households, reminders due today, and case summary counts."""
+    households = db.execute(
+        select(Household)
+        .where(Household.asha_user_id == principal.subject_id)
+        .order_by(Household.created_at.desc())
+    ).scalars().all()
+    hh_responses = [_build_household_response(db, hh) for hh in households]
+
+    hh_ids = [hh.id for hh in households]
+    member_ids: list[str] = []
+    if hh_ids:
+        member_ids = list(
+            db.execute(select(Member.id).where(Member.household_id.in_(hh_ids))).scalars().all()
+        )
+
+    cases_stmt = select(Case).where(Case.created_by_user_id == principal.subject_id)
+    own_cases = list(db.execute(cases_stmt).scalars().all())
+    if member_ids:
+        member_cases = db.execute(select(Case).where(Case.member_id.in_(member_ids))).scalars().all()
+        seen_case_ids = {c.id for c in own_cases}
+        for mc in member_cases:
+            if mc.id not in seen_case_ids:
+                own_cases.append(mc)
+                seen_case_ids.add(mc.id)
+
+    summary = {
+        "total_cases": len(own_cases),
+        "red_cases": sum(1 for c in own_cases if (c.current_triage_level or "").upper() == "RED"),
+        "amber_cases": sum(1 for c in own_cases if (c.current_triage_level or "").upper() == "AMBER"),
+        "green_cases": sum(1 for c in own_cases if (c.current_triage_level or "").upper() == "GREEN"),
+        "open_cases": sum(1 for c in own_cases if c.status != "closed"),
+    }
+
+    reminders_due_today: list[dict[str, object]] = []
+    if own_cases:
+        now = datetime.now(timezone.utc)
+        end_of_today = now.replace(hour=23, minute=59, second=59, microsecond=999999)
+        case_ids = [c.id for c in own_cases]
+        due_rows = db.execute(
+            select(Reminder)
+            .where(
+                Reminder.case_id.in_(case_ids),
+                Reminder.due_at <= end_of_today,
+                Reminder.status != "cancelled",
+            )
+            .order_by(Reminder.due_at.asc())
+        ).scalars().all()
+        for rem in due_rows:
+            reminders_due_today.append(
+                {
+                    "id": rem.id,
+                    "case_id": rem.case_id,
+                    "due_at": rem.due_at.isoformat(),
+                    "channel": rem.channel,
+                    "message": rem.message,
+                    "status": rem.status,
+                }
+            )
+
+    return {
+        "households": [h.model_dump() for h in hh_responses],
+        "reminders_due_today": reminders_due_today,
+        "case_summary": summary,
+    }
 
 
 @router.post("/sync/batch", response_model=SyncBatchResponse)

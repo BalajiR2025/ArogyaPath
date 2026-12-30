@@ -1,0 +1,95 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Tiruvannamalai,Goverment Hospital Kedar,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2039957464
+Tiruvannamalai,Government Hospital,general_hospital,false,mapped,,"Tindivanam Road, Gingee",604202,false,emergency,,https://www.openstreetmap.org/node/2660625911
+Tiruvannamalai,Suriya Hospital,general_hospital,false,mapped,,"Thiruvannamalai Road, Gingee",604202,false,emergency;opd_clinic,,https://www.openstreetmap.org/node/2510264839
+Tiruvannamalai,ARC Fertility Hospitals,general_hospital,false,mapped,,"Thendral Nagar, Vengikkal, Annamalai",606604,false,,,https://www.openstreetmap.org/node/7825741105
+Tiruvannamalai,Agarval Eye Hospital,general_hospital,false,mapped,,"Kannadasan Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140573
+Tiruvannamalai,Al Aqsa Unani Hospital,general_hospital,false,mapped,,Ambur,635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140519
+Tiruvannamalai,Anthony Sheeran Hospital,general_hospital,false,mapped,,Anna Salai,606601,false,,,https://www.openstreetmap.org/node/6936708042
+Tiruvannamalai,Archana Hospital,general_hospital,false,mapped,,Kallakurichi,606202,false,,,https://www.openstreetmap.org/node/7825741130
+Tiruvannamalai,Baba Eye Hospital,general_hospital,false,mapped,,"Thamarai Nagar, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741087
+Tiruvannamalai,Bethel Eye and General Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140522
+Tiruvannamalai,Bethesda Mission Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140588
+Tiruvannamalai,Child Care Centre,general_hospital,false,mapped,,"Kosapalayam, Arani",632301,false,,,https://www.openstreetmap.org/node/7257518716
+Tiruvannamalai,Danu's Home,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140545
+Tiruvannamalai,Dhan Laxmi Hospital,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,opd_clinic,,https://www.openstreetmap.org/node/7825741109
+Tiruvannamalai,Dinesh Hospital,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140526
+Tiruvannamalai,Dr. Gunasekaran Clinic,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,opd_clinic,,https://www.openstreetmap.org/node/7825741102
+Tiruvannamalai,Dr. Sundar Hospital,general_hospital,false,mapped,,,560068,false,,,https://www.openstreetmap.org/node/7839263887
+Tiruvannamalai,Durai Hospital,general_hospital,false,mapped,,Tiruvannamalai,606601,false,,,https://www.openstreetmap.org/node/7825741077
+Tiruvannamalai,G G Hospital,general_hospital,false,mapped,,"Vengikkal, Tiruvannamalai",606604,false,,,https://www.openstreetmap.org/node/7825741118
+Tiruvannamalai,GMS Dental Hospital,general_hospital,false,mapped,,Pavazhakundur,606601,false,opd_clinic,,https://www.openstreetmap.org/node/7825741084
+Tiruvannamalai,GP Hospital,general_hospital,false,mapped,,"104/40, Ramalinganar St, Tiruvennanallur",606601,false,,,https://www.openstreetmap.org/node/7213492554
+Tiruvannamalai,Gayathri Hospital,general_hospital,false,mapped,,Arani,632301,false,,,https://www.openstreetmap.org/node/7825741116
+Tiruvannamalai,Gem Hospital,general_hospital,false,mapped,,"Indira Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140541
+Tiruvannamalai,"Goverment Hospital, Nallur",general_hospital,false,mapped,,"Beside Nallur Goverment School,Nallur Main Rd, Nallur",602109,false,,,https://www.openstreetmap.org/node/7262801771
+Tiruvannamalai,Government Hospital,general_hospital,false,mapped,,Vellakuttai,635752,false,,,https://www.openstreetmap.org/node/7840140562
+Tiruvannamalai,Government Hospital,general_hospital,false,mapped,,"Periya, Vangatasamuthiram",635811,false,,,https://www.openstreetmap.org/node/7840140582
+Tiruvannamalai,Government Hospital Kadaladi,general_hospital,false,mapped,,"Kalaignar Nagar, Mellpallipattu",606703,false,,,https://www.openstreetmap.org/node/7262801825
+Tiruvannamalai,Government Hospital Kalasapakkam,general_hospital,false,mapped,,"Near Eswarn Koil, Kalasapakkam, Eswarn Koil Street",606751,false,,,https://www.openstreetmap.org/node/7262801839
+Tiruvannamalai,Government Hospital Karapattu,general_hospital,false,mapped,,"Karappattu, Tiruvannamalai, Sh-133, Polur Road",606702,false,,,https://www.openstreetmap.org/node/7262801862
+Tiruvannamalai,"Government Hospital, Aanai bogi",general_hospital,false,mapped,,"Near Shanthi Dhal Mill Krishnapuram, Aanai Bogi",604505,false,,,https://www.openstreetmap.org/node/7257518762
+Tiruvannamalai,"Government Hospital, Adiannamalai",general_hospital,false,mapped,,"Near Adiannamalai, Girivalam Rd",606604,false,,,https://www.openstreetmap.org/node/7262801884
+Tiruvannamalai,"Government Hospital, Akkur",general_hospital,false,mapped,,"Near Bus Shop, Akkur Village, Kanchipuram To Madipakkam Road",631701,false,,,https://www.openstreetmap.org/node/7257518759
+Tiruvannamalai,"Government Hospital, Anandal",general_hospital,false,mapped,,Annandal,606804,false,,,https://www.openstreetmap.org/node/7262595350
+Tiruvannamalai,"Government Hospital, Arani",general_hospital,false,mapped,,"Near Indian Bank, Arani",632301,false,,,https://www.openstreetmap.org/node/7257518691
+Tiruvannamalai,"Government Hospital, Chengam",general_hospital,false,mapped,,"Opp To Agriculture Office, Thukapettai Chengam, Bangalore National Highway",606701,false,,,https://www.openstreetmap.org/node/7262801777
+Tiruvannamalai,"Government Hospital, Chetpet",general_hospital,false,mapped,,"Near Polur Bus Stop, Chetpet, Main Polur Road",606801,false,,,https://www.openstreetmap.org/node/7262801834
+Tiruvannamalai,"Government Hospital, Cheyyar",general_hospital,false,mapped,,"Near Bus Stand, Anumanthan Pettai, Arcot Road",604407,false,,,https://www.openstreetmap.org/node/7257518669
+Tiruvannamalai,"Government Hospital, Malayampattu",general_hospital,false,mapped,,Malayampattu,606903,false,,,https://www.openstreetmap.org/node/7257518693
+Tiruvannamalai,"Government Hospital, Nedumpirai",general_hospital,false,mapped,,"Opp Shri Pachaiyamman Temple, Nedumparai",604407,false,,,https://www.openstreetmap.org/node/7257518667
+Tiruvannamalai,"Government Hospital, Nimmiyambattu",general_hospital,false,mapped,,"Vaniyambadi Road, Nimmiyambattu",635752,false,,,https://www.openstreetmap.org/node/7257518754
+Tiruvannamalai,"Government Hospital, Thandrampattu",general_hospital,false,mapped,,"Thandrampattu Sdh, Life Line Centre, Thandarampattu, Sathanur Main Road",606707,false,,,https://www.openstreetmap.org/node/7262801874
+Tiruvannamalai,"Government Hospital, Thanipadi",general_hospital,false,mapped,,"Thanipadi Government Hospital, Next Government Boys Higher Secondary School, Thanipadi, Salem Main Road",606708,false,,,https://www.openstreetmap.org/node/7262595397
+Tiruvannamalai,"Government Hospital, Thellar",general_hospital,false,mapped,,"Thellar, Desur Road",604406,false,,,https://www.openstreetmap.org/node/7262801830
+Tiruvannamalai,"Government Hospital, Wandavash",general_hospital,false,mapped,,"Wandavash Sdh, Near Marketing Committee, Sennavaram, Melmaruvathur Road",604408,false,,,https://www.openstreetmap.org/node/7257518738
+Tiruvannamalai,Government Tiruvannamalai Medical College and Hospital,general_hospital,false,mapped,,"Near Bsnl Office, Thiruvannamalai, Muthu Vinayagar Kovil Street",606601,false,,,https://www.openstreetmap.org/node/7262801814
+Tiruvannamalai,"Government hospital, Arattavadi",general_hospital,false,mapped,,"Near Shri Kaliyamma Temple, Arattavadi",606709,false,,,https://www.openstreetmap.org/node/7262801835
+Tiruvannamalai,Grace And Compassion Hospital,general_hospital,false,mapped,,57 Annasala,606601,false,,,https://www.openstreetmap.org/node/6926049951
+Tiruvannamalai,Hameed Hospital,general_hospital,false,mapped,,"46 B/10,New No: 257, Near Gh Tiruvannamalai, Thirumanjana Gopura Street",606603,false,,,https://www.openstreetmap.org/node/6926437433
+Tiruvannamalai,Jeevana Hospital,general_hospital,false,mapped,,Tiruvannamalai,606601,false,,,https://www.openstreetmap.org/node/7825741119
+Tiruvannamalai,K.K.S.Clinic,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140510
+Tiruvannamalai,KM Hospital,general_hospital,false,mapped,,"Anandha Nagar, Vellore",635802,false,,,https://www.openstreetmap.org/node/7840140529
+Tiruvannamalai,KM NU Hospitals,general_hospital,false,mapped,,"Solur, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140509
+Tiruvannamalai,KVS Hospital,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741137
+Tiruvannamalai,Neomed Heart Preventive Care Hospital,general_hospital,false,mapped,,"Vengikkal, Tiruvannamalai, Tamil Nadu",600004,false,,,https://www.openstreetmap.org/node/7825741101
+Tiruvannamalai,Neomed Hospital,general_hospital,false,mapped,,"Indira Nagar, Vengikkal",606604,false,,,https://www.openstreetmap.org/node/7825741110
+Tiruvannamalai,Nethra Hospital,general_hospital,false,mapped,,"Tiruvennanallur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741112
+Tiruvannamalai,Nethra Hospitals,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741113
+Tiruvannamalai,P.R.G Hospital,general_hospital,false,mapped,,"Thiruvannamalai Road, Gingee",604202,false,,,https://www.openstreetmap.org/node/2660640354
+Tiruvannamalai,Padagam Government Hospital,general_hospital,false,mapped,,"Padagam PHC, Perumal Kovil, Padagam, Manthaveli Street",606904,false,,,https://www.openstreetmap.org/node/7262801844
+Tiruvannamalai,Polur Government Hospital,general_hospital,false,mapped,,"Next Government Boys Higher Secondary School, Polur, School Street",606803,false,,,https://www.openstreetmap.org/node/7257518735
+Tiruvannamalai,"Prashanthi Hospital, Tiruvannamalai",general_hospital,false,mapped,,"74/ B7, Veerappan Street",606803,false,,,https://www.openstreetmap.org/node/6936352046
+Tiruvannamalai,R.K. Hospital,general_hospital,false,mapped,,"Opp Old Bus Stand, Chengam Bus Stand, Old Police Line Street",606703,false,,,https://www.openstreetmap.org/node/7262801772
+Tiruvannamalai,"R.K.Hospital, Tiruvannamalai",general_hospital,false,mapped,,"#135, Old Policeline St,Opposite Old Bus Stand",606701,false,,,https://www.openstreetmap.org/node/6914896193
+Tiruvannamalai,Ramana Maharishi Rangammal Hospital,general_hospital,false,mapped,,"Nil, Chengam Road To Bangalore Highway, Athiyandhal, Shiva Nagar, Athiyandhal Village",606603,false,,,https://www.openstreetmap.org/node/6932225397
+Tiruvannamalai,Riya Hospital,general_hospital,false,mapped,,"Marapattu, Vasiyam nadu",,false,,,https://www.openstreetmap.org/node/7840140534
+Tiruvannamalai,SS Hospital,general_hospital,false,mapped,,"Periyar Statue, Near Uzhavar Sandhai, Mathalangulam Street",606601,false,,,https://www.openstreetmap.org/node/7262801833
+Tiruvannamalai,Sai Bali Clinic,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,opd_clinic,,https://www.openstreetmap.org/node/7825741089
+Tiruvannamalai,Sathanur Dam Government Hospital,general_hospital,false,mapped,,"Sathanurdam PHC, EB Quarters, Sathanur Dam, EB Quarters Street",606706,false,,,https://www.openstreetmap.org/node/7262801870
+Tiruvannamalai,Shantala Hospital,general_hospital,false,mapped,,"117, Polur Road, Chengam",606701,false,,,https://www.openstreetmap.org/node/6934673436
+Tiruvannamalai,Shiva Eye Hospital,general_hospital,false,mapped,,Tiruvannamalai,606601,false,,,https://www.openstreetmap.org/node/7825741075
+Tiruvannamalai,Shree Raghavendra Dental Care Hospital,general_hospital,false,mapped,,,606601,false,,,https://www.openstreetmap.org/node/7825741129
+Tiruvannamalai,Sree Guruji Sundhararam Swamigal Sitha Hospital,general_hospital,false,mapped,,"Tiruvennanallur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741103
+Tiruvannamalai,Sri Ramana Hospital,general_hospital,false,mapped,,"Opp Saiva Madam,Tiruvennanallur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7262801840
+Tiruvannamalai,Sri Ramanamaharishi Eye Hospital,general_hospital,false,mapped,,"# 51-C, Somavaralula St,Somavarakulam",606603,false,,,https://www.openstreetmap.org/node/6914937651
+Tiruvannamalai,Sri Vasavi Hospital,general_hospital,false,mapped,,"158,Kamatchi Amman Koil Street,Near Kamatchi Amman Temple",606601,false,,,https://www.openstreetmap.org/node/6929923096
+Tiruvannamalai,Sri Vinayaka Homeopathy Hospital,general_hospital,false,mapped,,"Kosapalayam, Arani",632301,false,,,https://www.openstreetmap.org/node/7825741123
+Tiruvannamalai,Sruthi Speciality Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140551
+Tiruvannamalai,St Thomas Hospital and Leprosy Center,general_hospital,false,mapped,,"Nil, Chetpet To Polur Road, Chetpet, Idyankulathur",606801,false,,,https://www.openstreetmap.org/way/1016784831
+Tiruvannamalai,Sugasthala Hospital,general_hospital,false,mapped,,"Gandhi Nagar, Tiruvennanallur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741097
+Tiruvannamalai,Suraj Hospital,general_hospital,false,mapped,,"Arani Road, Chetpet, Dharmaraja Kovil Street",606801,false,,,https://www.openstreetmap.org/node/7257289123
+Tiruvannamalai,Suriya Hospital,general_hospital,false,mapped,,"Gandhi Statue, Khajvadai, Sathyamoorthi Road",632301,false,,,https://www.openstreetmap.org/node/7257518745
+Tiruvannamalai,"Suriya Hospital, Tiruvannamalai",general_hospital,false,mapped,,"253, Sathyamurthy Road Arani Arani",632301,false,,,https://www.openstreetmap.org/node/6934005721
+Tiruvannamalai,T.G.P. Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140547
+Tiruvannamalai,Tamilnadu Neuro & Mind Care,general_hospital,false,mapped,,"Pavazhakundur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741085
+Tiruvannamalai,"Thurinjapuram,Government Hospital",general_hospital,false,mapped,,"Thurinjapuram PHC, Via Central Bank Of India, Thurinjapuram, X Raod",606805,false,,,https://www.openstreetmap.org/node/7262801886
+Tiruvannamalai,Tiruvannamalai Medical Colleges Hospital,general_hospital,false,mapped,,"Tiruvannamalai Government Medical College Hospital, By Bass Road, Vengikkal, Outer Ring Road",606604,false,,,https://www.openstreetmap.org/node/7262801760
+Tiruvannamalai,Vasan Eye Care Hospital,general_hospital,false,mapped,,"Tiruvennanallur, Tiruvannamalai",606601,false,,,https://www.openstreetmap.org/node/7825741091
+Tiruvannamalai,Vasantha Hospital Wellness Research Centre,general_hospital,false,mapped,,"55A, Near Indian Bank, Tiruvannamalai, Chetty Street",606601,false,,,https://www.openstreetmap.org/node/7262801888
+Tiruvannamalai,Vembakkam Government Hospital,general_hospital,false,mapped,,"Vembakkam Sdh, Near Government Boys Hsc School, Venbakkam, Vempakkam To Azhividaithangi Road",631702,false,,,https://www.openstreetmap.org/node/7257289065
+Tiruvannamalai,Vignesh Hospital,general_hospital,false,mapped,,"101, Thirukovilur - Vettavalam Main Rd, Ganesapuram",606601,false,,,https://www.openstreetmap.org/node/7213492563
+Tiruvannamalai,Vinayaka Labs & Diagnostics,general_hospital,false,mapped,,"12/4, Anumandhapettai, Cheyyar Bus Stand, Cheyyar",604407,false,,,https://www.openstreetmap.org/node/9497726611
+Tiruvannamalai,Vittal Hospital,general_hospital,false,mapped,,"Naganadi, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140583
+Tiruvannamalai,Vivekananda Eye Hospital,general_hospital,false,mapped,,"# 34-F/10, Vanatharaya Paalaya St, Veltavakarn Road",606601,false,,,https://www.openstreetmap.org/node/6926361733
+Tiruvannamalai,sugam hospital,general_hospital,false,mapped,,"Bengaluru main road, Tiruvannamalai",606709,false,,,https://www.openstreetmap.org/node/13127691649

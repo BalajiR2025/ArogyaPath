@@ -1,0 +1,38 @@
+complaint_area: abdomen
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Signs of internal bleeding or severe abdominal emergency require immediate hospital treatment."
+    level_and_why_ta: "அவசரம் (சிவப்பு): வயிற்றுப் பகுதியில் இரத்தப்போக்கு அல்லது கடுமையான அவசர அறிகுறிகளுக்கு உடனடி மருத்துவமனை சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 or go to a 24x7 emergency hospital immediately. Do not eat or drink anything until a doctor evaluates you."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது 24x7 அவசர மருத்துவமனைக்குச் செல்லவும். மருத்துவர் பார்க்கும் வரை எதுவும் சாப்பிடவோ குடிக்கவோ வேண்டாம்."
+    warning_signs_en: "Vomiting blood, black/tarry stools, rigid/severe belly pain, fainting, or inability to keep any fluids down."
+    warning_signs_ta: "வாந்தியில் இரத்தம், கருப்பு மலம், தாங்க முடியாத வயிற்று வலி, மயக்கம் அல்லது தண்ணீர் கூட குடிக்க முடியாமை."
+    when_to_go_to_hospital_en: "Immediately — go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Surgical & Emergency Hospital with IV fluids and blood bank"
+    facility_type_ta: "IV திரவம் மற்றும் இரத்த வங்கி வசதி கொண்ட 24x7 அறுவை சிகிச்சை / அவசர மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Persistent vomiting, severe pain, diarrhea, or jaundice requires same-day medical assessment."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): தொடர் வாந்தி, கடுமையான வலி, வயிற்றுப்போக்கு அல்லது மஞ்சள் காமாலை அறிகுறிகளுக்கு இன்று மருத்துவப் பரிசோதனை தேவை."
+    what_to_do_now_en: "Visit a clinic or hospital today. If able to sip fluids, take small sips of ORS/water unless pain is severe."
+    what_to_do_now_ta: "இன்றுக்குள் மருத்துவமனை அல்லது கிளினிக்கிற்குச் செல்லவும். வலி அதிகமில்லை என்றால் சிறிது சிறிதாக ORS/நீர் அருந்தவும்."
+    warning_signs_en: "Vomiting blood, black stools, worsening right-sided/severe pain, dizziness, or no urination."
+    warning_signs_ta: "வாந்தியில் இரத்தம், கருப்பு மலம், அதிகரிக்கும் வலி, தலைசுற்றல் அல்லது சிறுநீர் கழிக்க முடியாமை."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately if pain becomes severe or bleeding starts."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; வலி கடுமையானால் அல்லது இரத்தப்போக்கு ஏற்பட்டால் உடனே செல்லவும்."
+    facility_type_en: "General Hospital / CHC / Surgical-capable Clinic"
+    facility_type_ta: "பொது மருத்துவமனை / CHC / கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild stomach upset without dehydration or emergency warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): நீரிழப்பு அல்லது அபாய அறிகுறிகள் இல்லாத லேசான வயிற்று அசௌகரியம்."
+    what_to_do_now_en: "Stay hydrated and monitor symptoms; visit a local clinic if symptoms continue beyond 1–2 days."
+    what_to_do_now_ta: "போதுமான நீர் அருந்தி அறிகுறிகளைக் கவனிக்கவும்; 1–2 நாட்களுக்கு மேல் நீடித்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Severe or worsening belly pain, repeated vomiting, blood in vomit or stool, high fever, or yellowing eyes."
+    warning_signs_ta: "கடுமையான வயிற்று வலி, தொடர் வாந்தி, வாந்தி/மலத்தில் இரத்தம், அதிக காய்ச்சல் அல்லது கண்கள் மஞ்சளாதல்."
+    when_to_go_to_hospital_en: "If pain worsens, vomiting persists, or dehydration signs appear."
+    when_to_go_to_hospital_ta: "வலி அதிகரித்தால், வாந்தி நிக்காவிட்டால் அல்லது நீரிழப்பு அறிகுறிகள் தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local OPD clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Sip ORS or clean water regularly, eat light bland foods, and avoid oily or spicy meals."
+    home_care_ta: "ORS அல்லது சுத்தமான நீரைச் சிறிது சிறிதாகக் குடிக்கவும், எளிதில் செரிமானமாகும் உணவை உண்ணவும்."

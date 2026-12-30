@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" fill="none">
+  <rect x="6" y="6" width="52" height="52" rx="14" stroke="#0B5D6B" stroke-width="4.5"/>
+  <path d="M12 42 C18 42, 20 34, 24 34 L28 20 L34 45 L39 27 L43 34 C46 34, 48 26, 52 24"
+        stroke="#0B5D6B" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="52" cy="24" r="4" fill="#10B981"/>
+  <text x="74" y="34" fill="#0F172A" font-family="'Plus Jakarta Sans', Inter, system-ui, sans-serif" font-size="24" font-weight="800" letter-spacing="-0.5">ArogyaPath</text>
+  <text x="74" y="53" fill="#0B5D6B" font-family="'Noto Sans Tamil', system-ui, sans-serif" font-size="13" font-weight="600">அறோக்யபாதை</text>
+</svg>

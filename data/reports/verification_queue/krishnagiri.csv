@@ -1,0 +1,206 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Krishnagiri,Cloudnine Hospital,general_hospital,false,mapped,9972999729,"766, Narayana Nagar, 1st Block, Doddakallasandra Village, Kanakapura Road, Bengaluru",560062,false,emergency;maternity;paediatric;respiratory,,https://www.openstreetmap.org/node/9884952776
+Krishnagiri,Ramakrishna Hospital,general_hospital,false,mapped,+918040800300,,,false,emergency,,https://www.openstreetmap.org/node/459464857
+Krishnagiri,Springleaf Hospital,general_hospital,false,mapped,080673 45000,"60/3, Konappana Agrahara, Electronic City, Opp. Infosys Convention Centre, Hosur Main Road, Bangalore",560100,false,emergency,,https://www.openstreetmap.org/node/4447985903
+Krishnagiri,Srujana Hospital,general_hospital,false,mapped,+91 80 49152339,"Neeladri Road, Bangalore",560100,false,emergency,,https://www.openstreetmap.org/node/2623054534
+Krishnagiri,Aditi Maternity and Genral Nursing Home,clinic,false,mapped,,"No 78,Arekere Mico Layout,Bannerghatta Road Bangaloe",560076,false,emergency,,https://www.openstreetmap.org/node/2892739440
+Krishnagiri,Apollo Hospital,general_hospital,false,mapped,,"Bannerghatta Road, Bangalore",560076,false,emergency,,https://www.openstreetmap.org/way/44091445
+Krishnagiri,Dr. Praveen's Orthopaedics Center,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/2964142634
+Krishnagiri,"Fortis Hospitals, Bannerghatta Road",general_hospital,false,mapped,,"154/9, Bannerghatta Road, OppositeIIM-B",560076,false,emergency,,https://www.openstreetmap.org/way/44091443
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,"District Head Quarter Hospital, Krishnagiri, Near Krishnagiri Municipality, Krishnagiri, Gandhi Road",635001,false,emergency,,https://www.openstreetmap.org/node/1822761425
+Krishnagiri,Govt Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/478202554
+Krishnagiri,Live100,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2449294308
+Krishnagiri,Metro Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1318987638
+Krishnagiri,Narayana Hrudayalaya Dental Clinic,clinic,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2297421659
+Krishnagiri,PESU HOSPITAL,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/1267842328
+Krishnagiri,"PHC, Kakkadasam",general_hospital,false,mapped,,Kakkadasam,635107,true,emergency;maternity,,https://www.openstreetmap.org/node/7257518674
+Krishnagiri,Rainbow Clinic and Diagnostic Laboratory,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2012122119
+Krishnagiri,Ramakrishna Hospital,general_hospital,false,mapped,,"Hewlett Packard Avenue, Bangalore",,false,emergency,,https://www.openstreetmap.org/node/7179096799
+Krishnagiri,Sudama Health Clinic,clinic,false,mapped,,"2, Lakshmisagara Road",560099,false,maternity;paediatric,,https://www.openstreetmap.org/node/12364809501
+Krishnagiri,Sudama Health Clinic,clinic,false,mapped,,,,false,maternity;paediatric,,https://www.openstreetmap.org/node/14175115860
+Krishnagiri,Sudama Health Clinic,clinic,false,mapped,,,,false,maternity;paediatric,,https://www.openstreetmap.org/node/14175115861
+Krishnagiri,Vijaya Medical Centre,clinic,false,mapped,,,,false,maternity,,https://www.openstreetmap.org/node/11958462030
+Krishnagiri,Amma Hospital,general_hospital,false,mapped,99524 40457,Basthi Road,635109,true,,,https://www.openstreetmap.org/node/7184228803
+Krishnagiri,Anekal Government Hospital,general_hospital,false,mapped,8027859291,"Weaver Colony, Anekal",562106,false,,,https://www.openstreetmap.org/way/318660679
+Krishnagiri,Brahmi Ayurvedic Center,general_hospital,false,mapped,+9190086 54547,"311-B, 12th Main Road, Behind Ingu Tengu Restaurant, Off Bannerghatta Road, Shantiniketan Layout, Karnataka, Bengaluru",560076,false,,,https://www.openstreetmap.org/node/4446840727
+Krishnagiri,"Government Hospital, DN doddi",general_hospital,false,mapped,8151291298,"Oppsoite government school, d.N.Doddi village masthi post",563139,false,,,https://www.openstreetmap.org/node/7202724035
+Krishnagiri,Kaggalipura Government Hospital,general_hospital,false,mapped,8277515873,"MAIN ROAD, KANAKAPURA MAIN ROAD",,false,,,https://www.openstreetmap.org/way/1540946659
+Krishnagiri,Konanakunte Government Hospital,general_hospital,false,mapped,8026323311,"PARK, NEAR PARK",560062,false,,,https://www.openstreetmap.org/node/3100475907
+Krishnagiri,Oxford Hospital,general_hospital,false,mapped,080 2245 2500,"Mnr Arcade, Saraki Gate, Kanakapura Road, Saraki Gate,, bangalore",560078,false,,,https://www.openstreetmap.org/node/4447308983
+Krishnagiri,P.E.S. Institute Of Medical Sciences and Research's Hospital,general_hospital,false,mapped,8688880638,"Palmaner Road, Kuppam",517425,true,,,https://www.openstreetmap.org/node/6770891704
+Krishnagiri,Spring Leaf Health Care Pvt Ltd,general_hospital,false,mapped,080673 45000,"60/3, Konappana Agrahara, Electronic City, Opp. Infosys Convention Centre, Hosur Main Road, Bangalore",560100,false,,,https://www.openstreetmap.org/node/4446889930
+Krishnagiri,St. John's Health Centre,general_hospital,false,mapped,+91 080 26274301,"136, Kanakapura Road, Kaggalipura",560082,false,,,https://www.openstreetmap.org/way/1314992053
+Krishnagiri,A A Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6892888126
+Krishnagiri,Aastha Hospital,general_hospital,false,mapped,,Attibele,562107,false,,,https://www.openstreetmap.org/node/7572669061
+Krishnagiri,Abiramm Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12144434658
+Krishnagiri,"Aditi Hospital, Anekal",general_hospital,false,mapped,,"Gandhi Sqare, , Newpet,Anekal",562106,true,,,https://www.openstreetmap.org/node/6944525407
+Krishnagiri,Aikya Healthcare,general_hospital,false,mapped,,"28, Kanakapura Road, Bangalore",560062,false,,,https://www.openstreetmap.org/node/3037310855
+Krishnagiri,Alnoor Hospital,general_hospital,false,mapped,,,635601,false,,,https://www.openstreetmap.org/node/7839263860
+Krishnagiri,Anand Clinic,general_hospital,false,mapped,,bannerughatta road,,false,opd_clinic,,https://www.openstreetmap.org/node/3120578217
+Krishnagiri,Ananda Ashramam Private Hospital,general_hospital,false,mapped,,"Near Anantha Asharam Sda Church, Mathigiri Road, Mathigir",635109,false,,,https://www.openstreetmap.org/node/6934271010
+Krishnagiri,Annaitherasa Hospital,general_hospital,false,mapped,,"Oosikalmedu, Pudupettai",635851,false,,,https://www.openstreetmap.org/node/7839263889
+Krishnagiri,Anugrahaa Hospital,general_hospital,false,mapped,,"55/3A Govindana Settypalya Road Konappana Agrahara, Electronicity, Infosis South Taluk",560100,false,,,https://www.openstreetmap.org/node/6944574932
+Krishnagiri,Apollo Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1474106961
+Krishnagiri,Apollo Cradle & Children's Hospital,general_hospital,false,mapped,,,,false,paediatric,,https://www.openstreetmap.org/node/13926749740
+Krishnagiri,"Area Hospital ,Kuppam",general_hospital,false,mapped,,Kuppam,517425,false,,,https://www.openstreetmap.org/node/8770757336
+Krishnagiri,Athreya Hospital,general_hospital,false,mapped,,"Government Of Karnataka Dept. Of Labauv Gonikoppal Road, Opposite Ksrtc Bus Stant",571218,false,,,https://www.openstreetmap.org/node/6944392358
+Krishnagiri,"Athreya Hospital, Chandpura",general_hospital,false,mapped,,"6/2 B, Opposite Suryanagara, Phase 1, Chandpura, Anekal Main Road",560081,false,,,https://www.openstreetmap.org/node/6944525394
+Krishnagiri,BMS Multi-speciality Hospital,general_hospital,false,mapped,,"Door No.302, Near National Petrol Bunk, Sipcot, Hosur",635126,false,,,https://www.openstreetmap.org/node/7257289088
+Krishnagiri,BRD Memorial Hospital,general_hospital,false,mapped,,"RS Pet, Kuppam",517425,false,,,https://www.openstreetmap.org/node/7808878963
+Krishnagiri,Balaji Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263850
+Krishnagiri,Baleguli HSC,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12452672027
+Krishnagiri,Banashankari Hospital,general_hospital,false,mapped,,"Weavers Colony Main Road, Bannerghatta Road",560083,false,,,https://www.openstreetmap.org/node/6944507682
+Krishnagiri,Best E City Hospital,general_hospital,false,mapped,,"Vemana Road, Electronic City",560100,false,,,https://www.openstreetmap.org/node/7572669044
+Krishnagiri,Best Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12536338712
+Krishnagiri,Bhumika Hospital,general_hospital,false,mapped,,"Hebbagodi, Bengaluru",560099,false,,,https://www.openstreetmap.org/node/7572669047
+Krishnagiri,C.H.R Hospital,general_hospital,false,mapped,,Shanthipuram,517423,false,,,https://www.openstreetmap.org/node/7808878919
+Krishnagiri,Cadambam's Psychiatric Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1366035450
+Krishnagiri,Dhee Hospital,general_hospital,false,mapped,,Kanakapura Road,,false,,,https://www.openstreetmap.org/node/11869384815
+Krishnagiri,"Dr Agarwals Eye Hospital Ltd, Hosur",general_hospital,false,mapped,,"No 72/3, Rs Towers Bangalore Main Road Hosur",635109,false,,,https://www.openstreetmap.org/node/6932414107
+Krishnagiri,"Dr. Agarwals Eye Hospital Ltd., Krishnagiri",general_hospital,false,mapped,,"36/A, 4Th Cross Co-Operative Colony",635001,false,,,https://www.openstreetmap.org/node/6928130929
+Krishnagiri,Dr. Arockiyam Hospital,general_hospital,false,mapped,,Vettapattu,635851,false,,,https://www.openstreetmap.org/node/7839263852
+Krishnagiri,Dr. Boopathi Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263824
+Krishnagiri,Dr. Govindaswamy Puttur Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263861
+Krishnagiri,Dr. Naveen S Tahasildar,general_hospital,false,mapped,,"29/P2, The Health City, Hosur Rd, Bommasandra Industrial Area, Bommasandra Industrial Area, Bengaluru, Karnataka",560099,false,surgery,,https://www.openstreetmap.org/node/8509793252
+Krishnagiri,ESI Krishnagiri,general_hospital,false,mapped,,Mookondapalli,635126,false,,,https://www.openstreetmap.org/node/7257289028
+Krishnagiri,Elite Hospital,general_hospital,false,mapped,,"R.G Arcade, Attibele, Bengaluru",562107,false,,,https://www.openstreetmap.org/node/7572669051
+Krishnagiri,Emaus Eye Hospital,general_hospital,false,mapped,,Kuppam,517425,false,,,https://www.openstreetmap.org/node/7808878922
+Krishnagiri,Fosa Humanitarian Hospital,general_hospital,false,mapped,,"Bannerghatta 20 Milestone, Near Bannerghatta Police Stn",560083,false,,,https://www.openstreetmap.org/node/6938762135
+Krishnagiri,GBR Fertility Centre and Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263863
+Krishnagiri,"Ganesh Nursing Home, Bengaluru Urban",general_hospital,false,mapped,,"No.4, Achaiah Chetty Layout, Mekri Circle",560080,false,,,https://www.openstreetmap.org/node/6939522367
+Krishnagiri,Ganga Speciality Hospital,general_hospital,false,mapped,,,,true,,,https://www.openstreetmap.org/node/5998273501
+Krishnagiri,Girija Hospital,general_hospital,false,mapped,,Vellakuttai,635752,false,,,https://www.openstreetmap.org/node/7839263864
+Krishnagiri,Global Speciality Hospital,general_hospital,false,mapped,,"Bommasandra Road, Bangaluru",560099,false,,,https://www.openstreetmap.org/node/7572669029
+Krishnagiri,Goldage Hospital,general_hospital,false,mapped,,"Duo Heights Layout, Devarachiknahalli, Bengaluru",560068,false,,,https://www.openstreetmap.org/node/7572669035
+Krishnagiri,"Goverment Hospital,Bendarahalli",general_hospital,false,mapped,,"Near Pattalamman Kovil, Bendrahalli",635201,false,,,https://www.openstreetmap.org/node/7262801848
+Krishnagiri,"Government General Hospital,Kuppam",general_hospital,false,mapped,,,517425,false,,,https://www.openstreetmap.org/node/7113926842
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/389493285
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1803671351
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3120578551
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3607116665
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,Shanthipuram,517423,false,,,https://www.openstreetmap.org/node/7808878916
+Krishnagiri,Government Hospital,general_hospital,false,mapped,,Natrampalli,635852,false,,,https://www.openstreetmap.org/node/7839263839
+Krishnagiri,"Government Hospital, Anandur",general_hospital,false,mapped,,"Near Iyappan Temple, Anandur",635304,false,,,https://www.openstreetmap.org/node/7262801879
+Krishnagiri,"Government Hospital, Athimugam",general_hospital,false,mapped,,"Near Panchayath Office, Athimugam, Hosur To Berigai Road",635105,false,,,https://www.openstreetmap.org/node/7257289106
+Krishnagiri,"Government Hospital, Balathotanapalli",general_hospital,false,mapped,,"Near Ramanjaneya Temple, Palayamkotta",635107,false,,,https://www.openstreetmap.org/node/7257518781
+Krishnagiri,"Government Hospital, Ballur",general_hospital,false,mapped,,"Ballur, Hosur",562107,false,,,https://www.openstreetmap.org/node/7202723975
+Krishnagiri,"Government Hospital, Barur",general_hospital,false,mapped,,"Near Barur Lake, Barur",635201,false,,,https://www.openstreetmap.org/node/7262801807
+Krishnagiri,"Government Hospital, Bellampalli",general_hospital,false,mapped,,"Near Lord Shiva Temple, Bellampalli",635122,false,,,https://www.openstreetmap.org/node/7257518760
+Krishnagiri,"Government Hospital, Hosur",general_hospital,false,mapped,,"Government Hospital,Hosur, Hosur, Denkanikottai Road",635109,false,,,https://www.openstreetmap.org/node/7257289131
+Krishnagiri,"Government Hospital, Karpuru",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/512498024
+Krishnagiri,"Government Hospital, Kodamandapatti",general_hospital,false,mapped,,"Near Government Library, Kodamandapatti",635206,false,,,https://www.openstreetmap.org/node/7262801876
+Krishnagiri,"Government Hospital, Mathur",general_hospital,false,mapped,,"Government Hospital Mathur, Mathur, Thirupathur Road",635304,false,,,https://www.openstreetmap.org/node/7262801892
+Krishnagiri,"Government Hospital, Pochampalli",general_hospital,false,mapped,,"Government Hospital,Pochampalli, Pochampalli, Dharmapuri Road",635206,false,,,https://www.openstreetmap.org/node/7262801881
+Krishnagiri,"Government Hospital, Ponnamgur",general_hospital,false,mapped,,Ponnamgur,517425,false,,,https://www.openstreetmap.org/node/8771465641
+Krishnagiri,"Government Hospital, Rallabuduguru",general_hospital,false,mapped,,,517423,false,,,https://www.openstreetmap.org/node/7113926661
+Krishnagiri,"Government Hospital, Thenkanikottai",general_hospital,false,mapped,,"Government Hospital,Thenkanikottai, Denkanikottai, Therpettai Road",635107,false,,,https://www.openstreetmap.org/node/7257518668
+Krishnagiri,"Government Hospital, Uthangarai",general_hospital,false,mapped,,"Government Hospital, Uthangarai, Near Roundana, Uthangarai",635207,false,,,https://www.openstreetmap.org/node/7262801872
+Krishnagiri,"Government Primary Healthcare Center, Begur",general_hospital,false,mapped,,"Begur Main Road, Classic Paradise Layout, Bommanhalli, Bengaluru",560068,false,,,https://www.openstreetmap.org/node/1818494842
+Krishnagiri,Gunam Super Speciality Hospital,general_hospital,false,mapped,,"No.120/2-B2, Opp.To Gh.Hosur, Urban, Denkanikotta,Road,Opp.To Gh.Hosur",635109,false,,,https://www.openstreetmap.org/node/2696699678
+Krishnagiri,"Healing Hands Clinic - Sarjapura, Bengaluru",general_hospital,false,mapped,,"215/10C, Trinity Complex, Sarjapura Main Road, Bengaluru",562125,true,,,https://www.openstreetmap.org/node/13821072256
+Krishnagiri,Herbo Care,general_hospital,false,mapped,,Vaniyambadi,635601,false,,,https://www.openstreetmap.org/node/7839263845
+Krishnagiri,Hospitec Multispeciality Hospital,general_hospital,false,mapped,,"AECS Layout, Kudlu",560068,false,,,https://www.openstreetmap.org/node/7572669027
+Krishnagiri,"Indira Hospital, Bengaluru Urban",general_hospital,false,mapped,,"Next To Corporation Bank Atm, Jigani",562106,false,,,https://www.openstreetmap.org/node/6938693547
+Krishnagiri,JJ Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11342710964
+Krishnagiri,JJ Hospitals,general_hospital,false,mapped,,"Kammasandra, Electronic City, Bengaluru",560100,false,,,https://www.openstreetmap.org/node/7572669037
+Krishnagiri,Janani Hospital,general_hospital,false,mapped,,"No. 1/ 24-A, Bangalore Main Road, National Highway 44, Mookandapalli",635126,false,,,https://www.openstreetmap.org/node/7257289081
+Krishnagiri,Jayashree Multi Specilaity Hospital,general_hospital,false,mapped,,"#25,26,27, B Block, Viswapriyanagara, Near Chowdeshwari Temple, Begur",560068,false,,,https://www.openstreetmap.org/node/5959076193
+Krishnagiri,Jeeva Hospital,general_hospital,false,mapped,,"269 G, Bangalore Main Road",635001,false,,,https://www.openstreetmap.org/node/6930461727
+Krishnagiri,Jolarpet Goverment Hospital,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8757963632
+Krishnagiri,Jothi Hospital,general_hospital,false,mapped,,"Vallalar Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263884
+Krishnagiri,KC Hospital,general_hospital,false,mapped,,Thekkupattu,635801,false,,,https://www.openstreetmap.org/node/7839263857
+Krishnagiri,KGM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367892611
+Krishnagiri,Kauvery hospital,general_hospital,false,mapped,,Hewlett Packard Avenue,,false,,,https://www.openstreetmap.org/node/13955109101
+Krishnagiri,Kavya Hospital,general_hospital,false,mapped,,"No 4/158, Hongasandra Begur Main Road Bdgur Main Road",560068,false,,,https://www.openstreetmap.org/node/6939562670
+Krishnagiri,Krishna Medical Centre,general_hospital,false,mapped,,"Near -St Joseph Primary School,Dharga Phase -I, Hosur, Urban, Near -St Joseph Primary School,Dharga Phase -I",635109,false,,,https://www.openstreetmap.org/node/7257289109
+Krishnagiri,Kumaran Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263830
+Krishnagiri,"Lakshmi Hospital, Krishnagiri",general_hospital,false,mapped,,"27, Tank Street Hosur Hosur",635109,false,,,https://www.openstreetmap.org/node/6936359951
+Krishnagiri,Lakshmipati ENT Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263835
+Krishnagiri,Lifecare Hospital,general_hospital,false,mapped,,Krishnagiri,,false,,,https://www.openstreetmap.org/node/14063442558
+Krishnagiri,Lions Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12270691057
+Krishnagiri,Mazumdar Shaw Medical Center,general_hospital,false,mapped,,"258/A, Bommasandra Industrial Area, Anekal Taluk",560099,false,,,https://www.openstreetmap.org/way/608640669
+Krishnagiri,Meera Multi-speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14133768895
+Krishnagiri,"Metro Hospital, Bengaluru Rural",general_hospital,false,mapped,,No. 21/3 Vasanthpur Main Road Konanakunte Cross,560062,false,,,https://www.openstreetmap.org/node/6950185729
+Krishnagiri,Myo Medex - Ace Speciality Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4440769883
+Krishnagiri,"Mythri Hospital, Krishnagiri",general_hospital,false,mapped,,"I St Cross, Indian Bank Road",635107,false,,,https://www.openstreetmap.org/node/6937397973
+Krishnagiri,N.R. Hospital,general_hospital,false,mapped,,"Hosur- Highway, Near Check Post, Atttibele",562107,false,,,https://www.openstreetmap.org/node/6944525387
+Krishnagiri,NMSI Christukula Ashram Hospital,general_hospital,false,mapped,,Achamangalam,635602,false,,,https://www.openstreetmap.org/node/7839263881
+Krishnagiri,Nachikuppam Government Hospital,general_hospital,false,mapped,,"Vetnari Hospital, Nachikuppam",635121,false,,,https://www.openstreetmap.org/node/7257518670
+Krishnagiri,Narayana Hrudayalaya,general_hospital,false,mapped,,258/A Bommasandra Industrial Area Taluk Bommasandra,560099,false,,,https://www.openstreetmap.org/way/188320000
+Krishnagiri,Narayana Nethralaya,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4440987271
+Krishnagiri,Naryana Hrudalya,general_hospital,false,mapped,,"Suryanagar, Bengaluru",562107,false,,,https://www.openstreetmap.org/node/7572669050
+Krishnagiri,Nathans Speciality hospital,general_hospital,false,mapped,,"4th Cross Rd, Co-operative Colony, Thiruvalluvar Nagar, Krishnagir",635001,false,opd_clinic,,https://www.openstreetmap.org/node/7213550686
+Krishnagiri,Nayantara Opticals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1894298053
+Krishnagiri,Neo Hospital,general_hospital,false,mapped,,Bengaluru,560100,false,,,https://www.openstreetmap.org/node/9776823581
+Krishnagiri,Nikkin Hospital,general_hospital,false,mapped,,Kudiyanakuppam,635851,false,,,https://www.openstreetmap.org/node/7839263869
+Krishnagiri,"Om Sakthi Hospital, Krishnagiri",general_hospital,false,mapped,,"#64 -Ii, Cross,Co-Operative Colony",635001,false,,,https://www.openstreetmap.org/node/6934340700
+Krishnagiri,Oxford Medical College Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1119204858
+Krishnagiri,Padma Pharmacy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/171245087
+Krishnagiri,Palani Hospital,general_hospital,false,mapped,,"Thillai Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263827
+Krishnagiri,Punarjani Ayurvedic Multispeciality Hospital,general_hospital,false,mapped,,"14/2,Chikkanayakanahalli Village, Off Sarjapur Road",560035,false,,,https://www.openstreetmap.org/way/655045245
+Krishnagiri,RR.Ortho Clinic,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263811
+Krishnagiri,Rajashree Granthim hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3607404261
+Krishnagiri,Rajashri Grandhim Hospitals,general_hospital,false,mapped,,"Vijaya Bank Layout, Bilekahalli, Bengaluru",560076,false,,,https://www.openstreetmap.org/node/7572669032
+Krishnagiri,"Rajnandani Hospital, Bangalore",general_hospital,false,mapped,,"#3, 6 th Cross, Old Bank Colony, Konanakunte",560062,false,,,https://www.openstreetmap.org/node/2122595759
+Krishnagiri,Raksha Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12270754757
+Krishnagiri,Rani Rathnam's R.R. Hospital,general_hospital,false,mapped,,"Palace Road, Kuppam",517425,false,,,https://www.openstreetmap.org/node/6770879715
+Krishnagiri,Ranjitham Baby Care Hospitals,general_hospital,false,mapped,,"Durai Nagar, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263871
+Krishnagiri,Ratna Hospital,general_hospital,false,mapped,,Kuppam,517425,false,,,https://www.openstreetmap.org/node/7808878942
+Krishnagiri,Ravi Childrens Hospital,general_hospital,false,mapped,,"RS Pet, Kuppam",517425,false,,,https://www.openstreetmap.org/node/7808878903
+Krishnagiri,Raviraj Hospital,general_hospital,false,mapped,,"Radha Krishna Road, Kuppam",517425,false,,,https://www.openstreetmap.org/node/7808878935
+Krishnagiri,Reva Hospital,general_hospital,false,mapped,,Thekkupattu,635801,false,,,https://www.openstreetmap.org/node/7839263822
+Krishnagiri,S.B.S Hospital,general_hospital,false,mapped,,"No.13/ 80., Tank Street, Urban, Tank Street, Hosur. 635109.",635109,false,,,https://www.openstreetmap.org/node/7257518720
+Krishnagiri,Sacred Oak,general_hospital,false,mapped,,"ELECTRONI CITY MAIN ROAD, Bengaluru",560100,false,,,https://www.openstreetmap.org/way/264294673
+Krishnagiri,Sai Sparsh Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11782289126
+Krishnagiri,Samastha Hospitals Pvt Ltd,general_hospital,false,mapped,,"No.4, Sagar Complex,Gopalakrishna Layout,Vasanthapura Main Road,Subramanyapura Post,Uttarahalli Hobli",560061,false,,,https://www.openstreetmap.org/node/6947375064
+Krishnagiri,Sanjeevani Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3120578218
+Krishnagiri,Santhi Hospital & Santhi Jananam Fertility Centre Hosur,general_hospital,false,mapped,,Opp. Lal-Sipcot.Hosur,635109,false,,,https://www.openstreetmap.org/node/6926159614
+Krishnagiri,Sapthaghiri Hospital,general_hospital,false,mapped,,"Kamarajar Nagar, Vellore",635601,false,,,https://www.openstreetmap.org/node/7839263823
+Krishnagiri,Sarjapura Urban Primary Health Centre,general_hospital,false,mapped,,"OPP.POLICE STATION, ANEKAL TALUK, SARJAPURA & DOMMASANDRA MAIN ROAD",562125,false,,,https://www.openstreetmap.org/way/692111911
+Krishnagiri,Shoolagiri Government Hospital,general_hospital,false,mapped,,"Opposite To Shoolagiri Police Station, Shoolagiri, Down Street",635117,false,,,https://www.openstreetmap.org/node/7257518791
+Krishnagiri,Siva Nursing Home,general_hospital,false,mapped,,"Edaiyampatti, Jolarpet",635851,false,,,https://www.openstreetmap.org/node/7839263834
+Krishnagiri,Smile Smart Dental & Implant Centre,general_hospital,false,mapped,,"13-14/1, Haralur Road, Electronic city post",560100,false,,,https://www.openstreetmap.org/node/11700164026
+Krishnagiri,Spandana,general_hospital,false,mapped,,,,false,cardiology,,https://www.openstreetmap.org/way/1071057533
+Krishnagiri,Springleaf Hospital,general_hospital,false,mapped,,"Hosur Main Road, Bengaluru",560100,false,,,https://www.openstreetmap.org/node/7572669024
+Krishnagiri,Sre-Vidya Hospital,general_hospital,false,mapped,,"No.67 , 2nd Cross,Co-Operative Colony Opposite To Old Post Office Road,Tamil Nadu,Krishnagiri",635001,false,,,https://www.openstreetmap.org/node/6936695087
+Krishnagiri,Sri Lakshmi Multi Speciality Hospital,general_hospital,false,mapped,,"Bowring Hospital Rd, Dommasandra, Bengaluru, Karnataka",,false,,,https://www.openstreetmap.org/node/8188036050
+Krishnagiri,Sri Laxmi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3633415798
+Krishnagiri,Sri Priya Nursing Home,general_hospital,false,mapped,,"A P Vajraveluchetty Street, Kuppam",517425,true,,,https://www.openstreetmap.org/node/6770865139
+Krishnagiri,Sri Raghava Childrens And General Hospital,general_hospital,false,mapped,,"Opposite Syndicate Bank, Sarjapura Main Road, Attibele, Anekal (Taluk)",562107,false,,,https://www.openstreetmap.org/node/6938824058
+Krishnagiri,Sri Sai Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12270754747
+Krishnagiri,Sri Sai Hospitals,general_hospital,false,mapped,,"Yadavanahalli, Bengaluru",562107,false,,,https://www.openstreetmap.org/node/7572669025
+Krishnagiri,Sri Sai Ram Hospital,general_hospital,false,mapped,,Kanakapura Road,560062,false,opd_clinic,,https://www.openstreetmap.org/node/4456339090
+Krishnagiri,Sri Sapthagiri Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1472037865
+Krishnagiri,Sri Saraswathi Hospital- Ortho Hospital,general_hospital,false,mapped,,"New Pet, Krishnagiri",635001,false,,,https://www.openstreetmap.org/node/7257518757
+Krishnagiri,Sri Sathiya Sai Hospital,general_hospital,false,mapped,,"No.183, Old State Bank Building, Urban, Bangalore Road",635001,false,,,https://www.openstreetmap.org/node/7257518769
+Krishnagiri,Sri Sri Ayurveda hospital,general_hospital,false,mapped,,"Ved Vignan Maha Vidya Peeth, 21st Km, Kanakpura Road, Udayapura P.O",560082,false,,,https://www.openstreetmap.org/way/668074515
+Krishnagiri,Sri Swaranaamrutha Hospital,general_hospital,false,mapped,,"Venkateshappa Layout, Chandapura, Bengaluru",562107,false,opd_clinic,,https://www.openstreetmap.org/node/7572669019
+Krishnagiri,Sri Venkat Sai Private Hospital,general_hospital,false,mapped,,"Thally Road, Hosur, Urban",635109,false,,,https://www.openstreetmap.org/node/7257518725
+Krishnagiri,Sri Venkateshwara Hospital,general_hospital,false,mapped,,Kuppam,517425,false,,,https://www.openstreetmap.org/node/7808878940
+Krishnagiri,Sri Vinayaga Hospital,general_hospital,false,mapped,,Achamangalam,635601,false,,,https://www.openstreetmap.org/node/7839263848
+Krishnagiri,"Srushti Hospital, Bengaluru Rural",general_hospital,false,mapped,,"124, Kanakapura Main Road, Jayanagara 7Th Block, Bangalore",560082,false,,,https://www.openstreetmap.org/node/6944507676
+Krishnagiri,St. Mary's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10688126391
+Krishnagiri,St.Louis Hospital,general_hospital,false,mapped,,"No. 330., Oppsite To Matha Curch - Krishnagiri, Urban, Bangalore Road- Krishnagiri",635001,false,,,https://www.openstreetmap.org/node/1822734259
+Krishnagiri,Supra South City Hospital,general_hospital,false,mapped,,"No.2, Chandra Complex,J.P.Nagar, 7Th Phase,Puttenahalli,OppositeRbi Cly",560078,false,,,https://www.openstreetmap.org/node/6938692472
+Krishnagiri,Surya Multispeciality Hospitals Ind Pvt Ltd,general_hospital,false,mapped,,"No.12/1, Tank Street, Hosur. 635109., Urban",635109,false,,,https://www.openstreetmap.org/node/6928806172
+Krishnagiri,Swamy Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/266740082
+Krishnagiri,T.R.Hospital,general_hospital,false,mapped,,"Kothanur Dinne Main Road,Sapthagiri Layout,OppositeFabricana Factory,J.P.Ngar,8Th Phase",560078,false,,,https://www.openstreetmap.org/node/2002686385
+Krishnagiri,TCR Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367892606
+Krishnagiri,Town Hospital,general_hospital,false,mapped,,"Near Srirama Temple, Bagalur Road, Sarjapurr",562125,false,,,https://www.openstreetmap.org/way/742367763
+Krishnagiri,Uma Kumar Hospital,general_hospital,false,mapped,,"Towards Durga ,Bangalore Road, Hosur.Near Bus Stand, Near Bus Stand, Urban",635109,false,,,https://www.openstreetmap.org/node/6936696212
+Krishnagiri,VMG Hospital,general_hospital,false,mapped,,"Ashok Nagar, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7839263826
+Krishnagiri,Vasan Eye Care Hospital,general_hospital,false,mapped,,"Sri Murthy Complex, No.43, Garvey Bhav Palya Hongasandra Village Begur, Hosur Main Road Bommanahalli, Hobli",560068,false,,,https://www.openstreetmap.org/node/6947247040
+Krishnagiri,"Vasan Eye Care Hospital, Bannergatta Road",general_hospital,false,mapped,,"Dsp Tower, No 40, 1st Floor Above Icici Bank Ltd",560076,false,,,https://www.openstreetmap.org/node/6938787285
+Krishnagiri,Vasan Eye Care Hospital-Hosur,general_hospital,false,mapped,,"80Feet, Vaishnavi Nagar,Commercial Street, near Dharga Lake, Hosur",635109,false,,,https://www.openstreetmap.org/way/225571357
+Krishnagiri,Vatsalya Chidren's Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2720476857
+Krishnagiri,Velnath Maternity Home,general_hospital,false,mapped,,"#76-S, Old Bangalore Road",635109,false,,,https://www.openstreetmap.org/node/6932152153
+Krishnagiri,"Vijay Hospital, Krishnagiri",general_hospital,false,mapped,,76 R Old Bangalore Road Hosur,635109,false,,,https://www.openstreetmap.org/node/6936492063
+Krishnagiri,Vijayashree Hospitals,general_hospital,false,mapped,,"#3, Gottigere, Bannerghatta Main Road,Near Gottigere Bus Stand",560083,false,,,https://www.openstreetmap.org/node/6944283814
+Krishnagiri,Vimala Eye Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263867
+Krishnagiri,Vimalaya Hospital,general_hospital,false,mapped,,Hosur Road,560100,false,,,https://www.openstreetmap.org/way/1419688646
+Krishnagiri,Vinayaka Health Care and Maternity Home,general_hospital,false,mapped,,"13/29,Prathik Complexhongaasandra, Begur Road",560068,false,,,https://www.openstreetmap.org/node/6948751340
+Krishnagiri,Vinayaka Specialty Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1727637379
+Krishnagiri,Wipro First Aid Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3671907239
+Krishnagiri,Y K Hospital,general_hospital,false,mapped,,"C A Plot 65, Ring Road, Jigani Industrial Area",562106,false,,,https://www.openstreetmap.org/node/6938689694
+Krishnagiri,Zymus Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11299121541
+Krishnagiri,apollo medical shop,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6385321492

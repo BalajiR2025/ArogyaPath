@@ -1,0 +1,72 @@
+complaint_area: breathing
+questions:
+  - id: ql_breath_not_breathing
+    text_en: "Has the person stopped breathing or are they only gasping?"
+    text_ta: "நோயாளி மூச்சு விடுவதை நிறுத்திவிட்டாரா அல்லது திணறுகிறாரா?"
+    answer_type: yes_no
+    ontology_feature: not_breathing
+    informs_rules: [BREATH_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_choking
+    text_en: "Are they choking or is something blocking their airway?"
+    text_ta: "தொண்டையில் ஏதேனும் சிக்கி மூச்சு அடைக்கிறதா?"
+    answer_type: yes_no
+    ontology_feature: choking_airway_obstruction
+    informs_rules: [BREATH_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_blue_lips
+    text_en: "Are their lips, tongue, or fingertips turning blue or grey?"
+    text_ta: "உதடுகள் அல்லது நாக்கு நீல நிறமாக மாறுகிறதா?"
+    answer_type: yes_no
+    ontology_feature: cyanosis_blue_lips
+    informs_rules: [BREATH_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_unable_speak
+    text_en: "Are they too breathless to speak a full sentence?"
+    text_ta: "மூச்சுத்திணறலால் முழு வாக்கியம் பேச முடியவில்லையா?"
+    answer_type: yes_no
+    ontology_feature: unable_to_speak_sentences
+    informs_rules: [BREATH_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_coughing_blood
+    text_en: "Are they coughing up blood?"
+    text_ta: "இருமும்போது இரத்தம் வருகிறதா?"
+    answer_type: yes_no
+    ontology_feature: coughing_blood
+    informs_rules: [BREATH_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_shortness
+    text_en: "Are they having difficulty breathing or shortness of breath?"
+    text_ta: "மூச்சுத்திணறல் அல்லது மூச்சு விட சிரமம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: shortness_of_breath
+    informs_rules: [BREATH_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 30
+    is_red_flag: true
+    review: needed
+  - id: ql_breath_wheezing
+    text_en: "Is there a whistling or wheezing sound while breathing?"
+    text_ta: "மூச்சு விடும்போது விசில் போன்ற சத்தம் (இழுப்பு) கேட்கிறதா?"
+    answer_type: choice
+    ontology_feature: wheezing
+    informs_rules: [BREATH_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

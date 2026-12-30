@@ -1,0 +1,43 @@
+{
+  "fetched_at": "2026-12-29T09:18:41+00:00",
+  "fetched": [
+    {
+      "filename": "esic_medical_benefit.txt",
+      "url": "https://www.esic.gov.in/medical-benefits",
+      "chars": 3685,
+      "robots": "robots.txt checked"
+    }
+  ],
+  "blocked_or_failed": [
+    {
+      "filename": "cmchis_official_overview.txt",
+      "url": "https://www.cmchistn.com/",
+      "reason": "Extracted text too short (54 chars; likely JS-rendered or blocked)"
+    },
+    {
+      "filename": "cmchis_official_salient_features.txt",
+      "url": "https://www.cmchistn.com/eligibility.php",
+      "reason": "Extracted text too short (54 chars; likely JS-rendered or blocked)"
+    },
+    {
+      "filename": "pmjay_nha_official.txt",
+      "url": "https://nha.gov.in/PM-JAY",
+      "reason": "Disallowed by robots.txt (robots.txt checked)"
+    },
+    {
+      "filename": "pmjay_portal_about.txt",
+      "url": "https://pmjay.gov.in/about/pmjay",
+      "reason": "timed out"
+    },
+    {
+      "filename": "mrmbs_tn_official.txt",
+      "url": "https://www.tn.gov.in/scheme/data_view/19684",
+      "reason": "HTTP 404"
+    },
+    {
+      "filename": "irdai_arogya_sanjeevani_guide.txt",
+      "url": "https://policyholder.gov.in/health-insurance",
+      "reason": "Disallowed by robots.txt (robots.txt checked)"
+    }
+  ]
+}

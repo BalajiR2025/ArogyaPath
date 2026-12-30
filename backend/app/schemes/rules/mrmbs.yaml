@@ -2,6 +2,11 @@ id: mrmbs
 name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)
 name_ta: டாக்டர் முத்துலட்சுமி ரெட்டி மகப்பேறு நிதியுதவி திட்டம்
 level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+  - maternity
+  - low_income
 criteria:
   mode: all
   conditions:

@@ -311,10 +311,18 @@ async function mockBackendRoutes(context: BrowserContext) {
     })
   );
 
+  await context.route("**/auth/config", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({ password_login_enabled: true, google_client_id: null }),
+    })
+  );
+
   await context.route("**/auth/login", (route) => {
     const reqBody = (route.request().postDataJSON() || {}) as { username?: string };
     const uname = reqBody.username || "asha1";
-    const role = uname === "clinician1" ? "clinician" : uname === "admin1" ? "admin" : "asha";
+    const role = uname === "clinician1" ? "clinician" : uname === "admin1" || uname === "admin" ? "admin" : "asha";
     return route.fulfill({
       status: 200,
       contentType: "application/json",
@@ -324,10 +332,127 @@ async function mockBackendRoutes(context: BrowserContext) {
         user_id: `${role}_user_1`,
         username: uname,
         role,
+        verified_by_admin: role === "clinician",
         expires_in: 28800,
       }),
     });
   });
+
+  await context.route("**/asha/dashboard", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        households: [],
+        reminders_due_today: [],
+        case_summary: { total_cases: 0, red_cases: 0, amber_cases: 0, green_cases: 0, open_cases: 0 },
+      }),
+    })
+  );
+
+  let staffList: Array<Record<string, unknown>> = [
+    {
+      id: "st_1",
+      email: "clinician1@arogyapath.local",
+      role: "clinician",
+      full_name: "Dr. Meenakshi Sundaram",
+      council: "TNMC",
+      registration_number: "TNMC-DEMO-001",
+      is_verified: true,
+      is_active: true,
+      added_by: "admin",
+      verified_by: "admin",
+      verified_at: "2026-12-29T00:00:00Z",
+      linked_user_id: "clinician_user_1",
+      created_at: "2026-12-29T00:00:00Z",
+      updated_at: "2026-12-29T00:00:00Z",
+    },
+  ];
+  await context.route("**/admin/staff", (route) => {
+    if (route.request().method() === "POST") {
+      const b = (route.request().postDataJSON() || {}) as Record<string, unknown>;
+      const row = {
+        id: `st_${staffList.length + 1}`,
+        email: String(b.email || ""),
+        role: String(b.role || "asha"),
+        full_name: b.full_name || null,
+        council: b.council || null,
+        registration_number: b.registration_number || null,
+        is_verified: Boolean(b.is_verified),
+        is_active: true,
+        added_by: "admin",
+        verified_by: b.is_verified ? "admin" : null,
+        verified_at: b.is_verified ? "2026-12-29T00:00:00Z" : null,
+        linked_user_id: null,
+        created_at: "2026-12-29T00:00:00Z",
+        updated_at: "2026-12-29T00:00:00Z",
+      };
+      staffList = [...staffList, row];
+      return route.fulfill({ status: 201, contentType: "application/json", body: JSON.stringify(row) });
+    }
+    return route.fulfill({ status: 200, contentType: "application/json", body: JSON.stringify(staffList) });
+  });
+
+  await context.route("**/clinician/cases", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify([
+        {
+          session_id: "sess_anon_1",
+          session_ref: "ANON-SESSANON",
+          language: "en",
+          raw_input: "chest pain with sweating",
+          extracted_symptoms: { chest_pain: "present" },
+          rules_fired: [{ rule_code: "CHEST_001", rule_version: 1, severity: "RED" }],
+          final_level: "RED",
+          created_at: "2026-12-29T00:00:00Z",
+          my_feedback: null,
+        },
+      ]),
+    })
+  );
+
+  let vigLabelled = 0;
+  await context.route("**/clinician/vignettes/*/label", (route) => {
+    vigLabelled = 1;
+    const b = (route.request().postDataJSON() || {}) as { chosen_level?: string; comment?: string };
+    return route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        vignette_id: "VIG_TEST_001",
+        chosen_level: b.chosen_level || "RED",
+        comment: b.comment || null,
+        labelled_count: vigLabelled,
+        total_count: 1,
+        updated_at: "2026-12-29T00:00:00Z",
+      }),
+    });
+  });
+
+  await context.route("**/clinician/vignettes", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        total_count: 1,
+        labelled_count: vigLabelled,
+        items: [
+          {
+            id: "VIG_TEST_001",
+            language: "en",
+            text: "Severe crushing chest pain radiating to arm",
+            age_group: "adult",
+            sex: "m",
+            pregnant: false,
+            my_label: vigLabelled ? "RED" : null,
+            my_comment: null,
+          },
+        ],
+      }),
+    })
+  );
 
   await context.route("**/households", (route) =>
     route.fulfill({
@@ -638,7 +763,7 @@ test("cold start Call 108 visible in 1 tap, SOS >= 30% viewport, and Tamil/Engli
   context,
 }) => {
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
 
   // Default language is Tamil
   await expect(page.locator("html")).toHaveAttribute("lang", "ta");
@@ -672,7 +797,7 @@ test("offline mode renders SOS screen with cached facilities and stale banner", 
   context,
 }) => {
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
 
   // Wait for service worker to register and control page
   await page.evaluate(async () => {
@@ -685,7 +810,8 @@ test("offline mode renders SOS screen with cached facilities and stale banner", 
   await page.getByTestId("home-sos-btn").click();
   await expect(page.getByText("SYNTHETIC District Hospital Alpha")).toBeVisible();
 
-  // Go offline, reload, and tap SOS
+  // Return to /app, go offline, reload, and tap SOS
+  await page.getByTestId("brand-home-btn").click();
   await context.setOffline(true);
   await page.reload();
   await page.getByTestId("home-sos-btn").click();
@@ -704,7 +830,7 @@ test("voice fallback to typing when SpeechRecognition unavailable + full consent
     delete (window as unknown as Record<string, unknown>).webkitSpeechRecognition;
   });
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
 
   // Switch to English to check English strings cleanly
   await page.getByTestId("lang-toggle").click();
@@ -759,11 +885,12 @@ test("ASHA offline-to-online flow queues household, member, and rules-only triag
   context,
 }) => {
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
   await page.getByTestId("lang-toggle").click();
 
-  // Open ASHA Mode and log in while online
-  await page.getByTestId("asha-mode-btn").click();
+  // Open ASHA Mode via Sign In and log in while online
+  await page.getByTestId("header-signin-btn").click();
+  await page.getByTestId("signin-asha-btn").click();
   await expect(page.getByTestId("asha-login-page")).toBeVisible();
   await page.locator("#asha-user").fill("asha1");
   await page.locator("#asha-pass").fill("test-pass");
@@ -881,7 +1008,7 @@ test("Find Hospitals directory filters, OSM attribution, Sign In, and My Cases e
   context,
 }) => {
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
   await page.getByTestId("lang-toggle").click();
 
   // Open Find Hospitals from Home service card
@@ -957,7 +1084,7 @@ test("Fresh browser sessions submit Tamil, Tanglish, and English symptoms and re
     );
 
     const page = await context.newPage();
-    await page.goto("/");
+    await page.goto("/app");
     if (item.useEnglish) {
       await page.getByTestId("lang-toggle").click();
     }
@@ -979,7 +1106,7 @@ test("Triage UI distinguishes 401, 403, 422, 500 HTTP errors and network failure
   context,
 }) => {
   await mockBackendRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
   await page.getByTestId("lang-toggle").click();
   await page.getByTestId("home-triage-btn").click();
   await page.getByTestId("consent-accept-btn").click();
@@ -1065,4 +1192,412 @@ test("Triage UI distinguishes 401, 403, 422, 500 HTTP errors and network failure
     await expect(page.getByTestId("triage-error-call-108")).toHaveAttribute("href", "tel:108");
     await page.getByTestId("lang-toggle").click();
   }
+});
+
+test("Role-scoped nav, Admin Staff tab, Doctor blind vignette labelling, and unauthorized card", async ({
+  page,
+  context,
+}) => {
+  await mockBackendRoutes(context);
+  await page.goto("/app");
+
+  // Unauthenticated visitors never see staff dashboard links
+  await expect(page.getByTestId("admin-dashboard-link")).toHaveCount(0);
+  await expect(page.getByTestId("clinician-dashboard-link")).toHaveCount(0);
+  await expect(page.getByTestId("asha-mode-btn")).toHaveCount(0);
+
+  // Admin signs in via /signin -> sees Admin Dashboard and Staff tab
+  await page.getByTestId("header-signin-btn").click();
+  await page.getByLabel("Staff username or email").fill("admin");
+  await page.getByLabel("Staff password").fill("admin-pass");
+  await page.getByTestId("signin-password-btn").click();
+  await expect(page.getByTestId("admin-portal")).toBeVisible();
+  await expect(page.getByTestId("admin-dashboard-link")).toBeVisible();
+
+  await page.getByRole("button", { name: "Staff" }).click();
+  await expect(page.getByTestId("admin-staff-panel")).toBeVisible();
+  await page.getByLabel("Staff email").fill("newasha@arogyapath.local");
+  await page.getByLabel("Staff role").selectOption("asha");
+  await page.getByTestId("add-staff-btn").click();
+  await expect(page.getByText("newasha@arogyapath.local")).toBeVisible();
+
+  // Sign out and sign in as clinician -> lands on /clinician with blind vignette queue
+  await page.getByRole("button", { name: "Sign Out" }).click();
+  await page.goto("/signin");
+  await page.getByLabel("Staff username or email").fill("clinician1");
+  await page.getByLabel("Staff password").fill("clinician-pass");
+  await page.getByTestId("signin-password-btn").click();
+  await expect(page.getByTestId("clinician-dashboard")).toBeVisible();
+  await expect(page.getByTestId("clinician-dashboard-link")).toBeVisible();
+
+  await page.getByTestId("clinician-tab-vignettes").click();
+  await expect(page.getByTestId("vignette-progress")).toContainText("0 / 1 labelled");
+  await expect(page.getByTestId("clinician-vignettes-panel")).not.toContainText("gold_level");
+  await page.getByTestId("label-red-btn").click();
+  await expect(page.getByTestId("vignette-progress")).toContainText("1 / 1 labelled");
+
+  // Unauthorized access for ASHA opening /clinician
+  await page.evaluate(() => {
+    window.localStorage.setItem(
+      "arogyapath_admin_auth",
+      JSON.stringify({ token: "asha-token-1", username: "asha1", role: "asha" })
+    );
+  });
+  await page.goto("/clinician");
+  await expect(page.getByTestId("unauthorized-banner")).toContainText(
+    "Ask your administrator to add your email"
+  );
+});
+
+test("Conversational 10-turn triage flow with Why-asked, free-text, and Undo", async ({
+  page,
+  context,
+}) => {
+  await mockBackendRoutes(context);
+
+  await context.route("**/triage/route", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        intent: "symptom",
+        target_route: null,
+        neutral_reply_en: null,
+        neutral_reply_ta: null,
+        matched_cues: ["fever"],
+      }),
+    })
+  );
+
+  let turn = 0;
+  const questionPool = [
+    { id: "q1", ontology_id: "non_blanching_rash", question_en: "Any non-blanching rash?", question_ta: "தடிப்பு?", max_potential_level: "RED", complaint_area: "fever_and_infection", answer_type: "yes_no", informs_rules: ["PED_004"], is_red_flag: true },
+    { id: "q2", ontology_id: "neck_stiffness", question_en: "Any stiff neck?", question_ta: "கழுத்து இறுக்கம்?", max_potential_level: "RED", complaint_area: "fever_and_infection", answer_type: "yes_no", informs_rules: ["BRAIN_005"], is_red_flag: true },
+    { id: "q3", ontology_id: "high_fever", question_en: "High fever now?", question_ta: "அதிக காய்ச்சல்?", max_potential_level: "AMBER", complaint_area: "fever_and_infection", answer_type: "yes_no", informs_rules: ["OTHER_004"], is_red_flag: false },
+    { id: "q4", ontology_id: "duration_hours", question_en: "How long has it lasted?", question_ta: "எத்தனை மணி நேரம்?", max_potential_level: "AMBER", complaint_area: "fever_and_infection", answer_type: "duration", informs_rules: ["OTHER_004"], is_red_flag: false },
+    { id: "q5", ontology_id: "mild_cough_cold", question_en: "Mild cough or cold?", question_ta: "லேசான சளி?", max_potential_level: "GREEN", complaint_area: "fever_and_infection", answer_type: "choice", informs_rules: ["OTHER_006"], is_red_flag: false },
+    { id: "q6", ontology_id: "mild_body_ache", question_en: "Mild body ache?", question_ta: "உடல் வலி?", max_potential_level: "GREEN", complaint_area: "fever_and_infection", answer_type: "yes_no", informs_rules: ["OTHER_006"], is_red_flag: false },
+  ];
+
+  await context.unroute("**/triage/start");
+  await context.route("**/triage/start", (route) => {
+    turn = 0;
+    return route.fulfill({
+      status: 201,
+      contentType: "application/json",
+      body: JSON.stringify({
+        session_id: "conv_sess_10",
+        case_id: "case_conv_10",
+        level: "AMBER",
+        reasons: ["[OTHER_004 v1] Fever check"],
+        rule_hits: [],
+        open_questions: [questionPool[0]],
+        understood_summary: {},
+        questions_asked_count: 0,
+        max_questions: 8,
+        can_undo: false,
+        detected_areas: ["fever_and_infection"],
+        llm_used: false,
+        llm_status: "disabled",
+        latency_ms: { total_ms: 5.1 },
+        created_at: "2026-12-29T00:00:00Z",
+      }),
+    });
+  });
+
+  await context.unroute("**/triage/*/answer");
+  await context.route("**/triage/*/answer", (route) => {
+    turn += 1;
+    const remaining = turn < questionPool.length ? [questionPool[turn]] : [];
+    return route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        session_id: "conv_sess_10",
+        case_id: "case_conv_10",
+        level: remaining.length === 0 ? "GREEN" : "AMBER",
+        reasons: ["No red or amber warning signs detected."],
+        rule_hits: [],
+        open_questions: remaining,
+        understood_summary: { non_blanching_rash: "absent", high_fever: "present" },
+        questions_asked_count: turn,
+        max_questions: 8,
+        can_undo: true,
+        detected_areas: ["fever_and_infection"],
+        llm_used: false,
+        llm_status: "disabled",
+        latency_ms: { total_ms: 4.0 },
+        created_at: "2026-12-29T00:00:00Z",
+      }),
+    });
+  });
+
+  await context.route("**/triage/*/undo", (route) => {
+    turn = Math.max(0, turn - 1);
+    return route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        session_id: "conv_sess_10",
+        case_id: "case_conv_10",
+        level: "AMBER",
+        reasons: ["Fever check"],
+        rule_hits: [],
+        open_questions: [questionPool[turn]],
+        understood_summary: {},
+        questions_asked_count: turn,
+        max_questions: 8,
+        can_undo: turn > 0,
+        detected_areas: ["fever_and_infection"],
+        llm_used: false,
+        llm_status: "disabled",
+        latency_ms: { total_ms: 3.0 },
+        created_at: "2026-12-29T00:00:00Z",
+      }),
+    });
+  });
+
+  await page.goto("/app");
+  await page.getByTestId("lang-toggle").click();
+  // Turn 1-3: consent -> age -> pregnant -> initial symptom
+  await page.getByTestId("home-triage-btn").click();
+  await page.getByTestId("consent-accept-btn").click();
+  await page.getByRole("button", { name: /18 to 59/i }).click();
+  await page.getByRole("button", { name: "No", exact: true }).click();
+  await page.locator("#symptom-input").fill("mild fever since yesterday");
+  await page.getByTestId("submit-symptoms-btn").click();
+
+  await expect(page.getByTestId("step-clarify")).toBeVisible();
+  await page.getByTestId("why-asked-btn").click();
+  await expect(page.getByTestId("why-asked-panel")).toContainText("PED_004");
+
+  // Turn 4: answer Q1 then undo it
+  await page.getByTestId("clarify-no-btn").click();
+  await expect(page.getByTestId("undo-answer-btn")).toBeVisible();
+  await page.getByTestId("undo-answer-btn").click();
+
+  // Turns 5-10: complete all 6 adaptive questions (including free-text answer) to reach Result
+  await page.getByTestId("clarify-free-text-input").fill("illai");
+  await page.getByTestId("clarify-free-text-send").click();
+  for (let i = 0; i < 5; i += 1) {
+    await page.getByTestId("clarify-no-btn").click();
+  }
+
+  await expect(page.getByTestId("result-page")).toBeVisible();
+  await expect(page.getByText("What to do now")).toBeVisible();
+  await expect(page.getByText("Recommended facility types")).toBeVisible();
+});
+
+test("Schemes page supports Government/Private filter, score-free comparison, and Ask box chips", async ({
+  page,
+}) => {
+  await page.route("**/auth/anonymous", (route) =>
+    route.fulfill({
+      status: 201,
+      contentType: "application/json",
+      body: JSON.stringify({ access_token: "anon-tok", token_type: "bearer", user_id: "u1" }),
+    })
+  );
+  await page.route("**/consents", (route) =>
+    route.fulfill({
+      status: 201,
+      contentType: "application/json",
+      body: JSON.stringify({ id: "c1", purpose: "triage_navigation", granted: true }),
+    })
+  );
+  await page.route("**/schemes/catalog**", (route) => {
+    const url = new URL(route.request().url());
+    const sector = url.searchParams.get("sector") || "all";
+    const items = [
+      {
+        id: "cmchis",
+        name: "CMCHIS",
+        name_ta: "CMCHIS",
+        scheme_sector: "government",
+        scheme_sub_type: "state",
+        provider: "Government of Tamil Nadu",
+        who_is_it_for: ["low_income", "maternity"],
+        what_it_covers: "Cashless inpatient treatment up to Rs 5 lakh.",
+        what_it_covers_ta: null,
+        cover_range: "Rs 5,00,000",
+        eligibility: "TN ration card",
+        waiting_periods: "None",
+        exclusions: "Per guidelines",
+        documents_required: ["Ration card", "Aadhaar"],
+        brochure_url: "https://www.cmchistn.com/",
+        source_url: "https://www.cmchistn.com/",
+        last_verified: "2026-12-29",
+      },
+      {
+        id: "arogya_sanjeevani",
+        name: "Arogya Sanjeevani Standard Health Insurance Policy",
+        name_ta: "ஆரோக்கிய சஞ்சீவனி",
+        scheme_sector: "private",
+        scheme_sub_type: "private_insurer",
+        provider: "IRDAI-regulated insurers",
+        who_is_it_for: ["anyone", "senior"],
+        what_it_covers: "Standardised inpatient cover with 5% co-payment.",
+        what_it_covers_ta: null,
+        cover_range: "Rs 50,000 to Rs 10,00,000",
+        eligibility: "18 to 65 years",
+        waiting_periods: "30 days initial, 36 months PED",
+        exclusions: "Cosmetic surgery",
+        documents_required: ["KYC", "Age proof"],
+        brochure_url: "https://policyholder.gov.in/health-insurance",
+        source_url: "https://irdai.gov.in/health-insurance",
+        last_verified: "2026-12-29",
+      },
+    ].filter((it) => sector === "all" || it.scheme_sector === sector);
+    return route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        items,
+        info_notice_en: "Factual scheme information only. This is not financial or insurance advice.",
+        info_notice_ta: "தகவல் மட்டுமே.",
+      }),
+    });
+  });
+
+  await page.route("**/schemes/ask", (route) =>
+    route.fulfill({
+      status: 200,
+      contentType: "application/json",
+      body: JSON.stringify({
+        answer: "From official scheme documents:\nCMCHIS covers up to Rs 5,00,000 per family per year.",
+        language: "en",
+        refused: false,
+        extractive: true,
+        helpline: "104",
+        best_similarity: 0.72,
+        citations: [
+          {
+            chunk_id: "c1",
+            doc_title: "CMCHIS Official Summary",
+            page: 1,
+            source_url: "https://www.cmchistn.com/",
+            last_verified: "2026-12-29T00:00:00+00:00",
+          },
+        ],
+        used_chunk_ids: ["c1"],
+      }),
+    })
+  );
+
+  await page.route("**/schemes/ask/feedback", (route) =>
+    route.fulfill({ status: 204, body: "" })
+  );
+
+  await page.goto("/app");
+  await page.getByTestId("lang-toggle").click();
+  await page.getByTestId("home-schemes-btn").click();
+  await page.getByTestId("consent-accept-btn").click();
+  await expect(page.getByTestId("schemes-page")).toBeVisible();
+
+  await page.getByTestId("sector-filter-private").click();
+  await expect(page.getByTestId("catalog-card-arogya_sanjeevani")).toBeVisible();
+  await expect(page.getByTestId("schemes-info-notice")).toContainText(/not financial/i);
+
+  await page.getByTestId("toggle-compare-btn").click();
+  const table = page.getByTestId("schemes-comparison-table");
+  await expect(table).toBeVisible();
+  await expect(table.locator("thead")).not.toContainText(/score|rank/i);
+
+  await page.getByTestId("scheme-suggestion-chips").locator("button").first().click();
+  const result = page.getByTestId("scheme-ask-result");
+  await expect(result).toBeVisible();
+  await expect(result).toContainText(/5,00,000/);
+  await page.getByTestId("scheme-helpful-yes").click();
+  await expectNoAxeViolations(page, "Schemes Catalog & Ask");
+});
+
+test("New Pulse Path brand assets exist, old logo files are removed, and header renders new logo", async ({
+  page,
+}) => {
+  const brandFiles = [
+    "logo-icon.svg",
+    "logo-horizontal.svg",
+    "logo-mono.svg",
+    "logo-reversed.svg",
+    "favicon.ico",
+    "icon-192.png",
+    "icon-512.png",
+    "icon-512-maskable.png",
+    "og-image.png",
+  ];
+  for (const f of brandFiles) {
+    const p = path.resolve(process.cwd(), "public", "brand", f);
+    expect(fs.existsSync(p), `Missing brand asset: ${f}`).toBe(true);
+  }
+  expect(fs.existsSync(path.resolve(process.cwd(), "public", "favicon.svg"))).toBe(false);
+  expect(fs.existsSync(path.resolve(process.cwd(), "public", "pwa-icon.svg"))).toBe(false);
+
+  const indexHtml = fs.readFileSync(path.resolve(process.cwd(), "index.html"), "utf-8");
+  const viteCfg = fs.readFileSync(path.resolve(process.cwd(), "vite.config.ts"), "utf-8");
+  expect(indexHtml).not.toContain("/favicon.svg");
+  expect(viteCfg).not.toContain("pwa-icon.svg");
+  expect(viteCfg).toContain("brand/icon-192.png");
+  expect(viteCfg).toContain("brand/icon-512-maskable.png");
+
+  await page.goto("/app");
+  await expect(page.getByTestId("brand-home-btn").getByTestId("brand-mark-svg")).toBeVisible();
+  await page.getByTestId("header-signin-btn").click();
+  await expect(page.getByTestId("signin-page").getByTestId("brand-mark-svg")).toBeVisible();
+});
+
+test("Landing page (/) loads first, 1-tap SOS works, all 5 cards navigate, old URLs redirect, offline SOS works, and axe passes", async ({
+  context,
+  page,
+}) => {
+  await mockBackendRoutes(context);
+  await page.goto("/");
+  await expect(page.getByTestId("landing-page")).toBeVisible();
+  await expect(page.getByTestId("landing-emergency-bar")).toBeVisible();
+  await expectNoAxeViolations(page, "Landing Page (/)");
+
+  // 1-tap Get emergency help now -> Call 108
+  await page.getByTestId("landing-emergency-btn").click();
+  await expect(page).toHaveURL(/\/app\/emergency$/);
+  await expect(page.getByTestId("call-108-btn")).toBeVisible();
+
+  // Start -> /app
+  await page.goto("/");
+  await page.getByTestId("landing-start-btn").click();
+  await expect(page).toHaveURL(/\/app$/);
+  await expect(page.getByTestId("home-page")).toBeVisible();
+
+  // 5 choice cards reach matching pages
+  await page.goto("/");
+  await page.getByTestId("landing-card-hospitals").click();
+  await expect(page).toHaveURL(/\/app\/hospitals$/);
+  await expect(page.getByTestId("find-hospitals-page")).toBeVisible();
+
+  await page.goto("/");
+  await page.getByTestId("landing-card-triage").click();
+  await expect(page).toHaveURL(/\/app\/triage$/);
+
+  await page.goto("/");
+  await page.getByTestId("landing-card-schemes").click();
+  await expect(page).toHaveURL(/\/app\/schemes$/);
+
+  await page.goto("/");
+  await page.getByTestId("landing-card-staff").click();
+  await expect(page).toHaveURL(/\/app\/signin$/);
+  await expect(page.getByTestId("signin-page")).toBeVisible();
+
+  // Old URLs redirect to /app/*
+  await page.goto("/hospitals");
+  await expect(page).toHaveURL(/\/app\/hospitals$/);
+  await expect(page.getByTestId("find-hospitals-page")).toBeVisible();
+
+  await page.goto("/emergency");
+  await expect(page).toHaveURL(/\/app\/emergency$/);
+  await expect(page.getByTestId("call-108-btn")).toBeVisible();
+
+  // Offline emergency from landing works
+  await page.goto("/");
+  await context.setOffline(true);
+  await page.getByTestId("landing-emergency-btn").click();
+  await expect(page.getByTestId("emergency-page")).toBeVisible();
+  await expect(page.getByTestId("call-108-btn")).toBeVisible();
 });

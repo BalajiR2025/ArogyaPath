@@ -1,0 +1,131 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Tiruppur,Government Hospital,general_hospital,false,mapped,,"Tiruppur - Dharapuram Road, Tiruppur",641604,false,emergency,,https://www.openstreetmap.org/way/1513914984
+Tiruppur,Government Hospital,general_hospital,false,mapped,,"614, Tiruppur road, Kangeyam",638701,false,emergency,,https://www.openstreetmap.org/way/663431516
+Tiruppur,Lotus Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1415471983
+Tiruppur,Hari eye hospital,general_hospital,false,mapped,7812849936,,,false,,,https://www.openstreetmap.org/node/13661533274
+Tiruppur,Raja Children's Hospital,general_hospital,false,mapped,+914257222549,"Erode (Bullfight Circle) - Arachalur - Kangeyam Road, Kangeyam",638701,false,paediatric,,https://www.openstreetmap.org/way/690506416
+Tiruppur,"AG Hospital, Tiruppur",general_hospital,false,mapped,,"33/58, Near Sangeetha Theatre, Kpn Colony, 3Re Street, Kpn Colony",641602,false,,,https://www.openstreetmap.org/node/6937104970
+Tiruppur,AMC Super Speciality Hospital,general_hospital,false,mapped,,,641604,false,,,https://www.openstreetmap.org/node/7845853032
+Tiruppur,ARC Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6488469842
+Tiruppur,ARVI Hospital,general_hospital,false,mapped,,"Lathaki Theatre Backside, Udumalipet Mid Town, Venkita Krishna Road",642126,false,,,https://www.openstreetmap.org/node/7252225814
+Tiruppur,Aadhar Multi-speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10788272228
+Tiruppur,Air Force Hospital Sulur,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557250183
+Tiruppur,Akshitha Hospital- Perumanallur,general_hospital,false,mapped,,"Near Pallavan Gramiya Bank, Perumanallur",641666,false,,,https://www.openstreetmap.org/node/7257348903
+Tiruppur,Anitha Hospital,general_hospital,false,mapped,,"Venkatakrishna Rd, Gandhi Nagar, Udumalpet",642126,false,,,https://www.openstreetmap.org/node/7252225678
+Tiruppur,Aravind Eye Care Hospital,general_hospital,false,mapped,,Vijayamangalam,638751,false,,,https://www.openstreetmap.org/node/7844058284
+Tiruppur,Arul Siddha Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6927100541
+Tiruppur,Arvind hospital - Kangayam,general_hospital,false,mapped,,"Bharathiyar Nagar, Kangayam, Chinnayee Pudhur Road",638701,false,,,https://www.openstreetmap.org/node/7257183984
+Tiruppur,Balaji Hospital,general_hospital,false,mapped,,"27/1To3, Near Palladam Bus Stand",641664,false,,,https://www.openstreetmap.org/node/7257183980
+Tiruppur,Chitra Medical Centre & Scans,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1558066500
+Tiruppur,DJ Child Clinic (Dr. Thyagarajan),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14161840554
+Tiruppur,"Divya Hospital, Tiruppur",general_hospital,false,mapped,,"18, Thenampalayam Rd, Tml Colony, Thennampalayam, Tiruppur",641604,false,,,https://www.openstreetmap.org/node/7257155957
+Tiruppur,Dr. Karunanithy Hospital,general_hospital,false,mapped,,Tiruppur,641603,false,,,https://www.openstreetmap.org/node/7845853054
+Tiruppur,Dr. Kitchappan,general_hospital,false,mapped,,"Kumar Nagar, Tiruppur",641602,false,opd_clinic,,https://www.openstreetmap.org/node/7845853045
+Tiruppur,Dr. Paarthi's Heart Centre,general_hospital,false,mapped,,Aranmanai Pudur,641604,false,opd_clinic,,https://www.openstreetmap.org/node/7845853018
+Tiruppur,"Dsk Hospital, Tiruppur",general_hospital,false,mapped,,"19, Kathir Nagar, Kangeyam Road, Tiruppur",641604,false,,,https://www.openstreetmap.org/node/6933884303
+Tiruppur,ESI Hospital,general_hospital,false,mapped,,,641687,false,,,https://www.openstreetmap.org/node/7845853039
+Tiruppur,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1813679504
+Tiruppur,Galaxy Hospital,general_hospital,false,mapped,,Pudhukkadu,641604,false,,,https://www.openstreetmap.org/node/7845853064
+Tiruppur,"Gokul Polyclinic & Ct Scan Centre, Udumalpet",general_hospital,false,mapped,,"Muneer Centre, Palani Rd, Udumalpet",642126,false,,,https://www.openstreetmap.org/node/7252225783
+Tiruppur,Goverment Hospital Kannaivadi,general_hospital,false,mapped,,"Kannivadi, Manalur Road",638106,false,,,https://www.openstreetmap.org/node/7257166759
+Tiruppur,"Goverment Hospital, Avinashi",general_hospital,false,mapped,,"Avinashi - Sevur - Puliampatty - Sathy Road, Avinashi",641654,false,,,https://www.openstreetmap.org/node/7257348875
+Tiruppur,"Goverment Hospital, Nachipalayam",general_hospital,false,mapped,,"Tiruppur - Kangayam Road, South Nallur",641606,false,,,https://www.openstreetmap.org/node/7257155961
+Tiruppur,Government Hospital,general_hospital,false,mapped,,Thenmugam Kangayapalayam,638751,false,,,https://www.openstreetmap.org/node/7844058301
+Tiruppur,Government Hospital Karadivavi,general_hospital,false,mapped,,Karadivavi,641658,false,,,https://www.openstreetmap.org/node/7257184028
+Tiruppur,Government Hospital Uttukuli,general_hospital,false,mapped,,"Thenmugam Kangayapalayam, Uthukuli",641607,false,,,https://www.openstreetmap.org/node/7257348948
+Tiruppur,"Government Hospital, Ammarapoondi",general_hospital,false,mapped,,"Near Vijay Hotel, Amarapoondi",624613,false,,,https://www.openstreetmap.org/node/7252324481
+Tiruppur,"Government Hospital, Chinadarapuram",general_hospital,false,mapped,,"Thennilai - Chinna Dharapuram Road, Chinnadharapuram",639202,false,,,https://www.openstreetmap.org/node/7257166800
+Tiruppur,"Government Hospital, Dharapuram",general_hospital,false,mapped,,"Peria Kaliamman Koil, Dharapuram",638656,false,,,https://www.openstreetmap.org/node/6461529786
+Tiruppur,"Government Hospital, Jallipatti",general_hospital,false,mapped,,"Perumal Malai Road, Jallipatti",642112,false,,,https://www.openstreetmap.org/node/7252324511
+Tiruppur,"Government Hospital, Koduvai",general_hospital,false,mapped,,"Dharapuram Main Road, Koduvai",638660,false,,,https://www.openstreetmap.org/node/7257166826
+Tiruppur,"Government Hospital, Narikkalpatti",general_hospital,false,mapped,,"Near Mariyammn Temple, Narikkalpatti",624618,false,,,https://www.openstreetmap.org/node/7252324534
+Tiruppur,"Government Hospital, Thayampalayam",general_hospital,false,mapped,,"Thayampalayam Higher Secondary School, Uthiur Road",638703,false,,,https://www.openstreetmap.org/node/7257166822
+Tiruppur,"Government Hospital, Udumalpet",general_hospital,false,mapped,,"Udumalet, Voc Street",642126,false,,,https://www.openstreetmap.org/node/6428136886
+Tiruppur,Hospital mulanur,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6461529789
+Tiruppur,Ideal Homeo care,general_hospital,false,mapped,,,641604,false,,,https://www.openstreetmap.org/node/7845853035
+Tiruppur,J K Hospital,general_hospital,false,mapped,,Kangeyam,638701,false,,,https://www.openstreetmap.org/way/663481367
+Tiruppur,JP Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254473
+Tiruppur,Jacob Hospital,general_hospital,false,mapped,,Pandiyan Nagar,641603,false,,,https://www.openstreetmap.org/node/7844058269
+Tiruppur,"Janani Hospital, Dharapuram",general_hospital,false,mapped,,"Kottapuli Palayam Road, Chennaiappa Nagar, Dharapuram South",638656,false,,,https://www.openstreetmap.org/node/7252225758
+Tiruppur,"KG Hospital, Vellakoil",general_hospital,false,mapped,,"Near Bus Stand, Muthur Road, Vellakovil",638111,false,,,https://www.openstreetmap.org/node/7257166786
+Tiruppur,KMCH Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/725272765
+Tiruppur,KMCH Sulur Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557251358
+Tiruppur,Kadhasamy Hospital,general_hospital,false,mapped,,"Raja Nagar, Poyampalayam",641603,false,,,https://www.openstreetmap.org/node/7844058261
+Tiruppur,"Krithika Hospital , Tiruppur",general_hospital,false,mapped,,"Mangalam Rd, Karuvampalayam, Tiruppur",641687,false,,,https://www.openstreetmap.org/node/6929685629
+Tiruppur,"Krithika Hospital , Tiruppur",general_hospital,false,mapped,,"Mangalam Rd, Karuvampalayam, Tiruppur",641687,false,,,https://www.openstreetmap.org/node/6934246107
+Tiruppur,LG Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557252573
+Tiruppur,"Lakshmi Hospital, Udumalai",general_hospital,false,mapped,,"Near Govt.Hospital, Udumalaipet (Po), Udumalipet Mid Town, V.O.C. Street",642126,false,,,https://www.openstreetmap.org/node/7252225704
+Tiruppur,"Lavanya Hospital, Udumalai",general_hospital,false,mapped,,"Sardar Street, No 2, Ramasamy St, Udumalpet",642126,false,,,https://www.openstreetmap.org/node/6933833939
+Tiruppur,"Life Guard, Tiruppur",general_hospital,false,mapped,,"Tiruppur - Palladam Rd, Sheriff Colony Extension, Tiruppur",641604,false,,,https://www.openstreetmap.org/node/7257155912
+Tiruppur,Lotus Eye Hospital,general_hospital,false,mapped,,,641602,false,,,https://www.openstreetmap.org/node/7845853050
+Tiruppur,"Malar Hospital, Muthur",general_hospital,false,mapped,,"Near A.R.Petrol Bunk, Muthur, Vellakovil Road",638105,false,,,https://www.openstreetmap.org/node/6927279575
+Tiruppur,Malarpriya Medical Centre - Tiruppur,general_hospital,false,mapped,,"Tiruppur, Pandian Nagar Bus Stop Near, Pandian Nagar, Peruma Nallur Road",641603,false,,,https://www.openstreetmap.org/node/7257348936
+Tiruppur,Manam Health Care Hospital,general_hospital,false,mapped,,"KNP Puram, Odakkadu",641687,false,,,https://www.openstreetmap.org/node/7845853044
+Tiruppur,"Manimegalai Hospital, Avinashi",general_hospital,false,mapped,,"5/117, Opposite New Bus Stand, Avinasi Town, B.S.Sundaram Street",641654,false,,,https://www.openstreetmap.org/node/7257348890
+Tiruppur,"Mayura Hospital, Perumanallur",general_hospital,false,mapped,,"3/46, Nariamman Moil Street , Perlimanallur, Tiruppur Taluk",641666,false,,,https://www.openstreetmap.org/node/6936970119
+Tiruppur,Meenakshi Hospital - Tiruppur,general_hospital,false,mapped,,"Opposite Reliance Petrol Bunk, K.Chettipalayam, Pothigai Nagar",641608,false,,,https://www.openstreetmap.org/node/7257156058
+Tiruppur,Mettupalayam Government Hospital,general_hospital,false,mapped,,"Mettupalayam UPHC,Perumanallur Road,Tiruppur, Mettupalayam Bus Stop, Kuppandampalayam Library, Perumanallur Road",641602,false,,,https://www.openstreetmap.org/node/7257155934
+Tiruppur,"Moorthy Hospital, Udumalai",general_hospital,false,mapped,,"Near Kamatchi Amman Kovil, Udumalpet, Nehru Street",642126,false,,,https://www.openstreetmap.org/node/7252225785
+Tiruppur,"NSK Hospital, Tiruppur",general_hospital,false,mapped,,"Old Bus Stand, Tiruppur, Town Extension, 1St Street",638656,false,,,https://www.openstreetmap.org/node/7257155943
+Tiruppur,Nallini Hospital,general_hospital,false,mapped,,Valipalayam,641602,false,,,https://www.openstreetmap.org/node/7845853048
+Tiruppur,"Niranjana Hospital Anupparpalayam,Tiruppur",general_hospital,false,mapped,,"435/2, Andra Bank Backside, Periyar Colony, 1St Street, Saminathapuram",641652,false,,,https://www.openstreetmap.org/node/7257155999
+Tiruppur,"Nivetha, Dharapuram",general_hospital,false,mapped,,"130/ 114, Periyar Silai Backside, Dharapuram, Udumalai Road",638656,false,,,https://www.openstreetmap.org/node/7252225740
+Tiruppur,OSM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14110945405
+Tiruppur,Ortho Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254474
+Tiruppur,PN Hospital - Tiruppur,general_hospital,false,mapped,,"Pn Hospital, Opposite Kamatchi Amman Kovil, Tiruppur, Rve Lay Out",641604,false,,,https://www.openstreetmap.org/node/7257155923
+Tiruppur,Palladam Government Hospital,general_hospital,false,mapped,,"Palladam, Trichy Road",641664,false,,,https://www.openstreetmap.org/node/7257183923
+Tiruppur,Pappankulam Government Hospital,general_hospital,false,mapped,,"Near High School, Pappankulam, Kolumam Road",642204,false,,,https://www.openstreetmap.org/node/7252324508
+Tiruppur,"Ponnaiah Hospital, Dharapuram",general_hospital,false,mapped,,"72/1, Kongu Nagar Extension, Dharapuram, Kottapulipalayam Road",638656,false,,,https://www.openstreetmap.org/node/7252225823
+Tiruppur,Ponni Hospital - Palladam,general_hospital,false,mapped,,"42-1, Near Icici Bank, Palladam, Chettipalayam Road",641664,false,,,https://www.openstreetmap.org/node/7257184007
+Tiruppur,Poornima Hospital,general_hospital,false,mapped,,,641602,false,,,https://www.openstreetmap.org/node/7845853037
+Tiruppur,Prakash Hospital,general_hospital,false,mapped,,"Chinnadarapuram, Aravakurichy, Selve Nagar",639202,false,,,https://www.openstreetmap.org/node/7257166777
+Tiruppur,Prema Hospital 24 Hours,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557517988
+Tiruppur,Pukra Super Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557249442
+Tiruppur,R.P Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2105394908
+Tiruppur,RJR Herbal Hospitals,general_hospital,false,mapped,,Kamatchi,641604,false,,,https://www.openstreetmap.org/node/7845853024
+Tiruppur,Ram Doctor Hospital,general_hospital,false,mapped,,"Karatupalayam, Uthukuli",638751,false,,,https://www.openstreetmap.org/node/7844058300
+Tiruppur,"Ramana Hospital, Dharapuram",general_hospital,false,mapped,,"Dharapuram, Church Road",638656,false,,,https://www.openstreetmap.org/node/7252225835
+Tiruppur,"Rams Hospital, Tiruppur",general_hospital,false,mapped,,"Near Church Opposite Bharath Petrol Bunk, Tiruppur, Murunga Palayam Main Road",641603,false,,,https://www.openstreetmap.org/node/7257155994
+Tiruppur,Ranjan Medical Centre Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557513720
+Tiruppur,Revathi Charity Trust Hospital,general_hospital,false,mapped,,Mummoorthi Nagar,641602,false,,,https://www.openstreetmap.org/node/7844058276
+Tiruppur,Revathi Hospital,general_hospital,false,mapped,,Mudalipalayam,641606,false,,,https://www.openstreetmap.org/node/7845853028
+Tiruppur,"Revathy Hospital, Tiruppur",general_hospital,false,mapped,,"Near Government High School, Kumar Nagar, Valayankadu Road",641603,false,,,https://www.openstreetmap.org/node/7257155963
+Tiruppur,Royal Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557522767
+Tiruppur,S V Hospital,general_hospital,false,mapped,,Kunnathur,638103,false,,,https://www.openstreetmap.org/node/7844058287
+Tiruppur,"SIBI Hospital, Vellakoil",general_hospital,false,mapped,,"Sibi Hospital, Kongu Nagar Extension, Vellakoil, Muthur Raod",638111,false,,,https://www.openstreetmap.org/node/7257183934
+Tiruppur,"SK Medical Centre, Udumalpet",general_hospital,false,mapped,,"Near Kalpana Theatre, Udumalaipet Mid Town, Saravana Street",642126,false,,,https://www.openstreetmap.org/node/7252225745
+Tiruppur,"Saayi Prema, Tiruppur",general_hospital,false,mapped,,"3B, Nesavalar Colony Bus Stop To Sivan Theatre Road, Near New Bus Stand Tiruppur, Postal Colony",641601,false,,,https://www.openstreetmap.org/node/6914927111
+Tiruppur,Sakthi Sugam Hospital - Tiruppur,general_hospital,false,mapped,,"1A, Uthukuli Main Road, Palayakkadu, Palayakkadu, 2Nd North Street",641601,false,,,https://www.openstreetmap.org/node/7257155967
+Tiruppur,"Sangavi Hospital, Mannarai, Tiruppur",general_hospital,false,mapped,,"Near Revathy Theatre, Mannarai, 1st Street, Sathia Colony",641607,false,,,https://www.openstreetmap.org/node/7257156054
+Tiruppur,"Sanjeevi Hospital, Palladam",general_hospital,false,mapped,,"3/94D, Anna Nagar, Palladam, Tirichy Road",641664,false,,,https://www.openstreetmap.org/node/7257183948
+Tiruppur,"Sankara Hospital , Tiruppur",general_hospital,false,mapped,,"Near Diamond Theatre, Karuvam palayam, Mangalam road",641604,false,,,https://www.openstreetmap.org/node/7257155998
+Tiruppur,"Saravana Hospital, Udumalai",general_hospital,false,mapped,,"9/B, Nethaji Ground, Near Kaliamman Kovil, Kalpana Road",642126,false,,,https://www.openstreetmap.org/node/6447219785
+Tiruppur,Sasikumar Hospital,general_hospital,false,mapped,,Rayapuram,641687,false,,,https://www.openstreetmap.org/node/7845853020
+Tiruppur,Sekar Dental Hospital,general_hospital,false,mapped,,Tiruppur,641602,false,,,https://www.openstreetmap.org/node/7845853073
+Tiruppur,"Setty Hospital, Udumalapet",general_hospital,false,mapped,,"182/ 31, Behind Kalpana Theatre, Udumalipet Mid Town, Saravana Pillai Street",642126,false,,,https://www.openstreetmap.org/node/6934576732
+Tiruppur,Shetty Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6447219585
+Tiruppur,Skin Hospital,general_hospital,false,mapped,,"Odakkadu, Tiruppur",641687,false,,,https://www.openstreetmap.org/node/7845853069
+Tiruppur,Smile Works Dental Hospital,general_hospital,false,mapped,,Aranmanai Pudur,641604,false,,,https://www.openstreetmap.org/node/7845853068
+Tiruppur,Sree Aswika Hospital - Tiruppur,general_hospital,false,mapped,,"Velan Hotel Opposite, K.P.Pudhur, Kp Pudhur Main Road",641404,false,,,https://www.openstreetmap.org/node/7257155953
+Tiruppur,Sree Saran Medical Centre,general_hospital,false,mapped,,"Near Water Tank, P.N.Road, Tiruppur, Poyampalayam Pirivu",641602,false,,,https://www.openstreetmap.org/node/7257155989
+Tiruppur,Sri Aravindhar Hospital,general_hospital,false,mapped,,Uthukuli,638751,false,,,https://www.openstreetmap.org/node/7844058277
+Tiruppur,"Sri Avinashiappar Nursing Home, Avinashi",general_hospital,false,mapped,,"6/64 B1, Old Bus Stand Back Side, Avinasi Temple, Mangalam Road",641654,false,,,https://www.openstreetmap.org/node/7257348879
+Tiruppur,Sri Balaji Surya Hospital,general_hospital,false,mapped,,"Opposite Thangamayil Jewellery, Dharapuram, Nachi Muthu Pudhur",638656,false,,,https://www.openstreetmap.org/node/6934076843
+Tiruppur,"Sri Ganapathy Hospital, Tiruppur",general_hospital,false,mapped,,"140-142, Front Of Kottai Mariamman Temple, Usha Theatre Bus Stop, Kangeyam Cross Road",641604,false,,,https://www.openstreetmap.org/node/7257156028
+Tiruppur,"Sri Karunambikai Hospital, Avinashi",general_hospital,false,mapped,,"No: 57/2, Avinashi - Sevur - Puliampatty - Sathy Rd, Ganeshapuram, Soolai",641654,false,,,https://www.openstreetmap.org/node/7257348922
+Tiruppur,Sri Krishna Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254475
+Tiruppur,Sri Renu Hospital,general_hospital,false,mapped,,"Senkampalli, Tiruppur",638812,false,,,https://www.openstreetmap.org/node/7844058293
+Tiruppur,Sundram Hospital - Tiruppur,general_hospital,false,mapped,,"Near Tnstc Depot, Tiruppur, Kangeyam Cross Road",641404,false,,,https://www.openstreetmap.org/node/7257155970
+Tiruppur,Sweta Multi Speciality Hospital,general_hospital,false,mapped,,Bavani Nagar,641604,false,,,https://www.openstreetmap.org/node/7845853049
+Tiruppur,TPN Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367891897
+Tiruppur,Thavamani Hospital,general_hospital,false,mapped,,Kunnathur,638103,false,,,https://www.openstreetmap.org/node/7844058264
+Tiruppur,"Tiruppur, Government Hospital",general_hospital,false,mapped,,"Perichipalayam, Tiruppur, Dharapuram Main Road",641608,false,,,https://www.openstreetmap.org/node/7257156019
+Tiruppur,Tirupur Medical Foundation (P) Limited,general_hospital,false,mapped,,"Near Railway Station, Tiruppur, Uthukuli Road",641601,false,,,https://www.openstreetmap.org/node/6934053372
+Tiruppur,Tirupur TSK Government Hospital,general_hospital,false,mapped,,"Tsk UPHC,Avinashi Road,Tiruppur, Angle Hotel, Bunglow Stop",641018,false,,,https://www.openstreetmap.org/node/7257155996
+Tiruppur,U.K.Hospital - Udumalai,general_hospital,false,mapped,,"North Parallel Road To Palani Pollachi Highway, Udumalaipet, Aiswarya Nagar 2Nd Street",642154,false,,,https://www.openstreetmap.org/node/7252225715
+Tiruppur,Vellakoil Government Hospital,general_hospital,false,mapped,,"Near Dharapuram Main Road, Vellakoil",638111,false,,,https://www.openstreetmap.org/node/7257166763
+Tiruppur,Velliraveli Government Hospital,general_hospital,false,mapped,,Vellaravalli,638103,false,,,https://www.openstreetmap.org/node/7844058279
+Tiruppur,Vignesh Nurshing Home - Udumalai,general_hospital,false,mapped,,"Near Annarasal Hotel, Udumalaipet, Nehru Street",642126,false,,,https://www.openstreetmap.org/node/7252225770
+Tiruppur,Vimal Hospital - Tiruppur,general_hospital,false,mapped,,"Vimal Hospital, Tiruppur, Palladam Road",641605,false,,,https://www.openstreetmap.org/node/7257155908
+Tiruppur,"Vishnu Medical Centre, Tiruppur",general_hospital,false,mapped,,"12/61-64, Near Esi Dispensary, Kongu Main Road, Renganathapuram 2Nd Street",641607,false,,,https://www.openstreetmap.org/node/7257155932
+Tiruppur,Viswanathan Hospital,general_hospital,false,mapped,,Kunnathur,638103,false,,,https://www.openstreetmap.org/node/7844058282

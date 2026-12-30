@@ -1,0 +1,159 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Villupuram,Be well Hospital Puducherry,general_hospital,false,mapped,+91 413 2257490,"15, ECR (Chennai Road), Lawspet, Puducherry",605008,false,emergency,,https://www.openstreetmap.org/way/554515933
+Villupuram,"Government Primary Health Centre, Lawspet",general_hospital,false,mapped,2254247,Lawspet Main Road,605008,false,emergency,,https://www.openstreetmap.org/node/3596879689
+Villupuram,Hôpital Saint-Joseph,general_hospital,false,mapped,"0413-2339513; 0413-2331041 ""Medi","16, Romain Rolland Street, Puducherry",605001,false,emergency,,https://www.openstreetmap.org/node/3406731009
+Villupuram,Indira Gandhi Medical College and Research Institute,general_hospital,true,mapped,0413-2277291,"Vazhuthavur Road, Puducherry",605009,false,emergency,,https://www.openstreetmap.org/node/1397071045
+Villupuram,Rajiv Gandhi Government Women And Children Hospital,general_hospital,false,mapped,2205480,"100 Feet Road, Pondicherry",605005,false,emergency;maternity;paediatric,,https://www.openstreetmap.org/way/332629251
+Villupuram,A. G. Padmavati's Hospital,general_hospital,false,mapped,,"Villupuram - Puducherry Saalai, Puducherry",605110,false,emergency,,https://www.openstreetmap.org/way/298320318
+Villupuram,General Hospital,general_hospital,false,mapped,,Puducherry,605001,false,emergency,,https://www.openstreetmap.org/way/298331991
+Villupuram,Goverment Hospital Kedar,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2039957464
+Villupuram,"Goverment medical college & hospital, Villupuram",general_hospital,false,mapped,,"Mundiyampakkam, Villupuram",,false,emergency,,https://www.openstreetmap.org/node/2444656038
+Villupuram,Government Hospital,general_hospital,false,mapped,,"Tindivanam Road, Gingee",604202,false,emergency,,https://www.openstreetmap.org/node/2660625911
+Villupuram,Jawaharlal Institute of Post Graduate Medical Education and Research,general_hospital,false,mapped,,Dhanvantari Nagar,605006,false,emergency,,https://www.openstreetmap.org/relation/16127659
+Villupuram,Koti Orthopaedic And Trauma Care Speciality Hospital,general_hospital,false,mapped,,"3,14,15 Chairman Chidambaram Street",605602,false,emergency,,https://www.openstreetmap.org/node/2515199509
+Villupuram,Mahatma Gandhi Medical College and Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/5250702702
+Villupuram,Melmaruvathur Adhiparasakthi Institute of Medical Sciences and Research,general_hospital,false,mapped,,Melmaruvathur,603319,false,emergency,,https://www.openstreetmap.org/way/1017039653
+Villupuram,Suriya Hospital,general_hospital,false,mapped,,"Thiruvannamalai Road, Gingee",604202,false,emergency;opd_clinic,,https://www.openstreetmap.org/node/2510264839
+Villupuram,T B Kasthuri,clinic,false,mapped,,"Sithankudi 4th Cross, Puducherry",605013,false,maternity,,https://www.openstreetmap.org/node/5665907772
+Villupuram,33,general_hospital,false,mapped,+914132236655,"51, Perumal Naidu Street, Puducherry",605003,false,opd_clinic,,https://www.openstreetmap.org/node/5327838410
+Villupuram,East Coast Hospital,general_hospital,false,mapped,04132228890,"Bussy Street, Pondicherry",,false,,,https://www.openstreetmap.org/node/5647992744
+Villupuram,Government Hospital Villianur,general_hospital,false,mapped,2618851,Odiyampet Road,605110,false,,,https://www.openstreetmap.org/node/7111517878
+Villupuram,LifeLine Hospital,general_hospital,false,mapped,+91 413 2255755,"178/14, ECR (Chennai Road), Lawspet, Puducherry",605008,false,,,https://www.openstreetmap.org/way/554515931
+Villupuram,Maragatham Hospital,general_hospital,false,mapped,+91 4146 225 456; +91 4146 225 4,"Near To Gandthi Statue, Villupuram, Nehruji Road,Villupuram",605602,false,,,https://www.openstreetmap.org/node/3979120937
+Villupuram,"PHC, Mettupalayam",general_hospital,false,mapped,2271213,Vazhudhavur Main Road,605009,false,,,https://www.openstreetmap.org/node/3517284156
+Villupuram,PIMS city centre,general_hospital,false,mapped,+914132251142,12 & 14,,false,,,https://www.openstreetmap.org/node/5361839701
+Villupuram,"Primary health care, Thirubhuvanai",general_hospital,false,mapped,2641138,Hospital Street,605107,false,,,https://www.openstreetmap.org/way/261920647
+Villupuram,AUM Hospital,general_hospital,false,mapped,,"Solai Nagar Main Road, Muthialpet",605003,false,,,https://www.openstreetmap.org/node/7629062777
+Villupuram,Aarupadai Veedu Medical College & Hospital,general_hospital,false,mapped,,"Pondy - Cuddalore Main Road, Kirumampakkam",607403,false,,,https://www.openstreetmap.org/way/645719826
+Villupuram,Aarupadai Veedu Medical College and Hospital,general_hospital,false,mapped,,"Kirumampakkam, Puducherry",607403,false,,,https://www.openstreetmap.org/node/6908094347
+Villupuram,Ananada Hospital,general_hospital,false,mapped,,"# 37, Trichy Main Road",605602,false,,,https://www.openstreetmap.org/node/3979120939
+Villupuram,Aravind Eye Hospital,general_hospital,false,mapped,,Gingee,604202,false,,,https://www.openstreetmap.org/node/7825220348
+Villupuram,Aravind Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/592770878
+Villupuram,Aravinda Institute of Paramedical Sciences,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2515197162
+Villupuram,Asha's Speech and Hearing Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1192837985
+Villupuram,Ashwini Maternity Hospital,general_hospital,false,mapped,,"Vazhudavoor Road, VVP Nagar, Pondicherry",605009,false,,,https://www.openstreetmap.org/way/594619624
+Villupuram,Aswini Hospital,general_hospital,false,mapped,,"Nh45A, Thiru Vi Ka Street, Viluppuram",605602,false,,,https://www.openstreetmap.org/node/3983676958
+Villupuram,Auroville Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1690133289
+Villupuram,Baby Hospital,general_hospital,false,mapped,,Thiru Vi Ka Street,605602,false,,,https://www.openstreetmap.org/node/7825220347
+Villupuram,Balaji Hospital,general_hospital,false,mapped,,"Opp.To Govt.Girls Hr.Sec.School, Tirukoilur, Ngo Nagar,Thirukoilure",605757,false,,,https://www.openstreetmap.org/node/7262595332
+Villupuram,Balamurugan Hospital,general_hospital,false,mapped,,"#162/8, Thiyaga Durugam Road",606202,false,,,https://www.openstreetmap.org/node/6929592150
+Villupuram,Bharani Hospital,general_hospital,false,mapped,,"Near Sub-Post Office, Thiru Vi Ka Street, Viluppuram",605602,false,,,https://www.openstreetmap.org/node/7262595345
+Villupuram,CERTH India,general_hospital,false,mapped,,Gingee road,,false,,,https://www.openstreetmap.org/node/7232510174
+Villupuram,Certh India Hospital,general_hospital,false,mapped,,"181, Gingee Salai, Dubrayapet",605001,false,,,https://www.openstreetmap.org/node/6908065228
+Villupuram,Chinnasalem Government Hospital,general_hospital,false,mapped,,"Welfer Boys Hostal, Chinnasalem, Thottapadi Road",606201,false,,,https://www.openstreetmap.org/node/7251493486
+Villupuram,Community Health Centre,general_hospital,false,mapped,,"Madukarai Road, Karikalampakkam",,false,opd_clinic,,https://www.openstreetmap.org/node/7160176976
+Villupuram,Dakshin Women Care Hospital and Fertility Center,general_hospital,false,mapped,,"Lawspet Main Road, Pakkamudayanpet, Saram",605008,false,,,https://www.openstreetmap.org/node/7629062775
+Villupuram,Danish Mission Hospital,general_hospital,false,mapped,,"Danish Mission Hospital, 91A, Tirukoilur, Asanur Main Road, Sandapet",605766,false,,,https://www.openstreetmap.org/node/7262595441
+Villupuram,Deepham Hospital,general_hospital,false,mapped,,"Roshanai, Tindivanam",604001,false,,,https://www.openstreetmap.org/node/7825220389
+Villupuram,Devaki Hospital,general_hospital,false,mapped,,"Chairman Chidam, K K Nagar",605602,false,,,https://www.openstreetmap.org/node/7825220365
+Villupuram,Dr Agarwal's Eye Hospital,general_hospital,false,mapped,,"19, Trichy Trunk Road",605602,false,,,https://www.openstreetmap.org/node/6914927164
+Villupuram,Dr. Jothy Mother Care Hospital,general_hospital,false,mapped,,Selva Nagar,605602,false,,,https://www.openstreetmap.org/node/7825220362
+Villupuram,Dr. Kalaimani Hospital,general_hospital,false,mapped,,"Thalavanur, Gingee",604202,false,opd_clinic,,https://www.openstreetmap.org/node/7825220317
+Villupuram,Dr. Murugesan Hospital,general_hospital,false,mapped,,"Sundara Vinayakar Koil Street,Near Mahalakshmi Theater",606202,false,,,https://www.openstreetmap.org/node/6928752794
+Villupuram,Dr. Ramadoss Hospital,general_hospital,false,mapped,,"#229,J.N. Street",604001,false,,,https://www.openstreetmap.org/node/6928756291
+Villupuram,Dr. S Karthik Bhandary Hospital,general_hospital,false,mapped,,,605602,false,,,https://www.openstreetmap.org/node/7825220338
+Villupuram,Dr. Thambirajah Hospital,general_hospital,false,mapped,,Tindivanam,604001,false,opd_clinic,,https://www.openstreetmap.org/node/7825220374
+Villupuram,E.S. Hospital,general_hospital,false,mapped,,"No: 32-B, Trichy Trunk Road;32 B, Near Raghamad Complex, Villupuram, Trichy Main Road ,Villupuram",605602,false,,,https://www.openstreetmap.org/node/6926112606
+Villupuram,ECHS Polyclinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5361839695
+Villupuram,ESI Hospital,general_hospital,false,mapped,,"Mettupalayam Road, Indira Nagar, Gorimedu, Priyadarshini Nagar",605006,false,,,https://www.openstreetmap.org/node/7629062778
+Villupuram,East Coast Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2981578233
+Villupuram,Eye Care Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1192845057
+Villupuram,Eyyanur Hospital,general_hospital,false,mapped,,"Eyyanur, Near Sivan Kovil, Opposite Anganvadi",606203,false,opd_clinic,,https://www.openstreetmap.org/node/4089580795
+Villupuram,Fathima Hospital,general_hospital,false,mapped,,"Sankarapuram, Pootai Road,Sankarapuram",606401,false,,,https://www.openstreetmap.org/node/7262595372
+Villupuram,Gingee Government Hospital,general_hospital,false,mapped,,Gingee,604202,false,,,https://www.openstreetmap.org/node/7262801855
+Villupuram,Government Hospital,general_hospital,false,mapped,,Ananthapuram,605201,false,,,https://www.openstreetmap.org/node/7825220375
+Villupuram,Government Hospital Uppuvellore,general_hospital,false,mapped,,"Pondy Tindivanam Main Road, Uppuvelur, Uppuvellore Main St.",604154,false,,,https://www.openstreetmap.org/node/7262595457
+Villupuram,Government Hospital for Chest Diseases,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/11327748896
+Villupuram,"Government Hospital, Anniyur",general_hospital,false,mapped,,"Near Sub Registar Office, Anniyur",605701,false,,,https://www.openstreetmap.org/node/7262595355
+Villupuram,"Government Hospital, Arasampattu",general_hospital,false,mapped,,"Palapattu Rd, Arasampattu",606401,false,,,https://www.openstreetmap.org/node/7262595370
+Villupuram,"Government Hospital, Eduthavainatham",general_hospital,false,mapped,,"Near Bus Stop, Eduthavainatham, West Street",606209,false,,,https://www.openstreetmap.org/node/7262595416
+Villupuram,"Government Hospital, Kallakurichi",general_hospital,false,mapped,,"District Hospital Kallakurichi, Near Govt School, Kallakurichi, Kachirapalayam Main Road",606202,false,,,https://www.openstreetmap.org/node/7265222593
+Villupuram,"Government Hospital, Keezh Mambattu",general_hospital,false,mapped,,"Keezh Mambattu - Kalladikuppam Rd, Keezh Mampattu",605651,false,,,https://www.openstreetmap.org/node/7262801815
+Villupuram,"Government Hospital, Marakkanam",general_hospital,false,mapped,,"Santhai Thoppu, Murugan Temple, Karipalayam, Sannathi St",604303,false,,,https://www.openstreetmap.org/node/7262801895
+Villupuram,"Government Hospital, Old Karuvatchi",general_hospital,false,mapped,,"Udayanatham Main Road, Indira Nagar, Karuvakshi",605201,false,,,https://www.openstreetmap.org/node/7262595406
+Villupuram,"Government Hospital, Rishivandiyam",general_hospital,false,mapped,,"Up Government Primary Health Centre Rishivandhiyam, Rishivandiyam, Eraiyur Road",606205,false,,,https://www.openstreetmap.org/node/7262595366
+Villupuram,"Government Hospital, Siruvanthadu",general_hospital,false,mapped,,"Siruvanthadu,CHC, Siruvanthadu, Panchamadevi St, Siruvanthadu.",605105,false,,,https://www.openstreetmap.org/node/7262595426
+Villupuram,"Government Hospital, Ulundurpet",general_hospital,false,mapped,,"Near Bus Stand, Ulundurpet, Gedilam Main Road",606107,false,,,https://www.openstreetmap.org/node/7262945635
+Villupuram,"Government Hospital, Valathy",general_hospital,false,mapped,,"Post Office, Kannalam, Post Office Street",604208,false,,,https://www.openstreetmap.org/node/7262801847
+Villupuram,"Government Hospital, Vanur",general_hospital,false,mapped,,"Sub-Divisional/Taluka Hospital, Vanur Ranganathapuram Main Road, Vanur, Pondy Mailam Road",605109,false,,,https://www.openstreetmap.org/node/7262595395
+Villupuram,"Government Hospital, Vikravandi",general_hospital,false,mapped,,"Rch Building, Near Erikarai, Vikravandi, Kuthampoondi Road",605652,false,,,https://www.openstreetmap.org/way/824054776
+Villupuram,"Government Hospital, Villupuram",general_hospital,false,mapped,,"Villupuram Government Hospital, Villupuram Signal, Villupuram, Chennai Main Road",605602,false,,,https://www.openstreetmap.org/node/2441739262
+Villupuram,Govt Sub Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5641888510
+Villupuram,"Govt. Hospital, Melur",general_hospital,false,mapped,,"Near Bus Stop, Melur, Siruvathur Main Road",606201,false,,,https://www.openstreetmap.org/node/7262919384
+Villupuram,Hari Hospital,general_hospital,false,mapped,,"Near Govt.Hospital Signal,Villupuram, Villupuram, Trichy Main Road ,Villupuram",605602,false,,,https://www.openstreetmap.org/node/2441744044
+Villupuram,Indumission Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3979120938
+Villupuram,JIPMER Hospital,general_hospital,true,mapped,,"Dhanvantari Nagar, Puducherry, 605006",605006,false,,,https://www.openstreetmap.org/node/6908065227
+Villupuram,JIPMER Rural Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/757755841
+Villupuram,Jayasankara Hindu Mission Hospital,general_hospital,false,mapped,,"Poonthottam High School, Villupuram, Poonthottam Pattai",605602,false,,,https://www.openstreetmap.org/node/6928805899
+Villupuram,L.K. Nursing Home,general_hospital,false,mapped,,"2nd main road, Mahaveer Nagar",,false,,,https://www.openstreetmap.org/node/8356485656
+Villupuram,"Laxmi Hospital, Villupuram",general_hospital,false,mapped,,"Opposite To Canara Bank,Villupuram, Villupuram, Trichy Main Road ,Villupuram",605602,false,,,https://www.openstreetmap.org/node/6933833934
+Villupuram,Link Hospital,general_hospital,false,mapped,,,605602,false,,,https://www.openstreetmap.org/node/7825220357
+Villupuram,Madhava Hospital,general_hospital,false,mapped,,"Bonkarae street / cement road, Pondicherry",605005,false,,,https://www.openstreetmap.org/way/568646595
+Villupuram,Mahalakshmi Hospital,general_hospital,false,mapped,,"Jubli Road,Ulundurpet, Ulundurpet",607107,false,,,https://www.openstreetmap.org/node/7262945622
+Villupuram,Mahatma Gandhi Dental College,general_hospital,false,mapped,,"Link Rd Jipmer Campus, Puducherry",605006,false,,,https://www.openstreetmap.org/relation/8280940
+Villupuram,Malar Hospital,general_hospital,false,mapped,,Kamala Nagar,605602,false,,,https://www.openstreetmap.org/node/7825220320
+Villupuram,Manalurpettai Government Hospital,general_hospital,false,mapped,,"Near Bus Stand, Primary Health Centre Manalurpettai",605754,false,,,https://www.openstreetmap.org/node/7262595424
+Villupuram,Maternity Hospital,general_hospital,false,mapped,,Tindivanam,604001,false,,,https://www.openstreetmap.org/node/7825220351
+Villupuram,Melolakkur Hospital,general_hospital,false,mapped,,Thondur,604203,false,,,https://www.openstreetmap.org/node/7825220331
+Villupuram,N.P.Petral Government Hospital,general_hospital,false,mapped,,"Nallanpillai Petral Hsc, End Of The Village, Puthagaramn, Kulakkarai St",604152,false,,,https://www.openstreetmap.org/node/7262801846
+Villupuram,Om Murugan Siddha Hospital,general_hospital,false,mapped,,,605602,false,,,https://www.openstreetmap.org/node/7825220315
+Villupuram,Orthodontic and Dental Hospital,general_hospital,false,mapped,,Tindivanam,604001,false,,,https://www.openstreetmap.org/node/7825220334
+Villupuram,P.R.G Hospital,general_hospital,false,mapped,,"Thiruvannamalai Road, Gingee",604202,false,,,https://www.openstreetmap.org/node/2660640354
+Villupuram,Padmavathi Hospital,general_hospital,false,mapped,,"Simonpet, Puducherry",605003,false,,,https://www.openstreetmap.org/node/7210832075
+Villupuram,Pattammal Hospital,general_hospital,false,mapped,,"Five Cross Road, Tirukoilur, North Street,Tirukoilur",605757,false,,,https://www.openstreetmap.org/node/7262595437
+Villupuram,Pondicherry Institute of Medical Sciences,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/464766467
+Villupuram,Prabavathi Clinic,general_hospital,false,mapped,,"Rajaji Street, Tindivanam",604001,false,opd_clinic,,https://www.openstreetmap.org/node/7825220318
+Villupuram,Puducherry City Hospitals Pvt Ltd.,general_hospital,false,mapped,,"12, Goubert Street Kamaraj Nagar",605011,false,,,https://www.openstreetmap.org/node/6908100811
+Villupuram,Pugazh Hospital,general_hospital,false,mapped,,"19-A, Behind Lic Office, Kallakurichi, 19-A, Durgam Road, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7265222579
+Villupuram,RJR Hospital,general_hospital,false,mapped,,"K K Nagar, Puntottam",605602,false,,,https://www.openstreetmap.org/node/7825220326
+Villupuram,RK Eye Hospital,general_hospital,false,mapped,,Moovendar Nagar,605602,false,,,https://www.openstreetmap.org/node/7825220361
+Villupuram,Relax Body Spa,general_hospital,false,mapped,,"12, Coron Street, Puducherry",605013,false,,,https://www.openstreetmap.org/node/7927783881
+Villupuram,Royal Hospital,general_hospital,false,mapped,,K K Nagar,605602,false,,,https://www.openstreetmap.org/node/7825220392
+Villupuram,Royar Hospital,general_hospital,false,mapped,,Tindivanam,604001,false,,,https://www.openstreetmap.org/node/7825220358
+Villupuram,S.S. Remedy Hospital,general_hospital,false,mapped,,"#491, Kamaraj Salai, Adjacent To Hotel Annamalai International",605013,false,,,https://www.openstreetmap.org/node/5235150646
+Villupuram,Sai kiruba hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5301940217
+Villupuram,Sakthi Child Hospital,general_hospital,false,mapped,,"Murungapakkam, Tindivanam",604001,false,,,https://www.openstreetmap.org/node/7825220335
+Villupuram,Sankarapuram Government Hospital,general_hospital,false,mapped,,"GH Sankarapuram, Near Police Station, Sankarapuram, Pudupet road",606401,false,,,https://www.openstreetmap.org/node/7262595423
+Villupuram,Selvaraj Hospital,general_hospital,false,mapped,,"K K Nagar, Puntottam",605602,false,,,https://www.openstreetmap.org/node/7825220359
+Villupuram,Senthil Women & Child Hospital,general_hospital,false,mapped,,"No. 10 & 12,, Thillai Maistry Street', MG Road Area, Puducherry",605001,false,,,https://www.openstreetmap.org/node/7210876877
+Villupuram,Shivam Multispeciality Hospital,general_hospital,false,mapped,,,605602,false,,,https://www.openstreetmap.org/node/7825220360
+Villupuram,Sirumadurai Government Hospital,general_hospital,false,mapped,,Sirumadurai,607203,false,,,https://www.openstreetmap.org/node/7262595414
+Villupuram,Sivanandhammal Siddha Hospital,general_hospital,false,mapped,,Sudhakar Nagar,605602,false,,,https://www.openstreetmap.org/node/7825220327
+Villupuram,South Zone Ent Research Centre,general_hospital,false,mapped,,"Moovendar Nagar, Villupuram",605602,false,,,https://www.openstreetmap.org/node/7183840091
+Villupuram,South Zone Ent Research Centre,general_hospital,false,mapped,,"Moovendar Nagar, Viluppuram",605602,false,,,https://www.openstreetmap.org/node/7210874273
+Villupuram,Sree Venkateshwara Hospital,general_hospital,false,mapped,,Avalurpettai,604201,false,,,https://www.openstreetmap.org/node/7825220390
+Villupuram,Sri Arunachalam Hospital,general_hospital,false,mapped,,"No.205,Chinna Subraya Pillai Street,OppositeKamban Kalaiarangam",605001,false,,,https://www.openstreetmap.org/node/6908083755
+Villupuram,Sri Bharani Hospital,general_hospital,false,mapped,,"#5, Chariraman Subbarayar Street,62, Nehruji Road,West Shanmugapuram, Opposite West Police Station, Near Icici Bank",605602,false,,,https://www.openstreetmap.org/node/6934056512
+Villupuram,Sri Lakshminarayana Institute of Medical Sciences,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7076759799
+Villupuram,Sri Manakula Vinayagar Hospital,general_hospital,true,mapped,,Madhagadipet,605107,false,,,https://www.openstreetmap.org/node/1841354844
+Villupuram,Sri Ramachandra Dental Hospital,general_hospital,false,mapped,,Tindivanam,604001,false,,,https://www.openstreetmap.org/node/7825220325
+Villupuram,Sri Sanjeevi Hospital,general_hospital,false,mapped,,"Durugam Road,Near Lic Building",606202,false,,,https://www.openstreetmap.org/node/6914937671
+Villupuram,"Sri Venkateshwaraa Medical College Hospital and Research Centre, Puducherry",general_hospital,true,mapped,,"13-A, Pondy-Villupuram Main Road,Ariyur",605102,false,,,https://www.openstreetmap.org/node/6908083730
+Villupuram,Ss Heart And Skin Care Hospital,general_hospital,false,mapped,,"Sundara Vinayagar Koil Street, Keezhthakka, Kallakurichi",606202,false,,,https://www.openstreetmap.org/node/7265222596
+Villupuram,"St. Josephs Hospital, Puducherry",general_hospital,false,mapped,,"16, Roman Rolland Street",605001,false,,,https://www.openstreetmap.org/node/6907567985
+Villupuram,St.Josep Hospital,general_hospital,false,mapped,,"Near Police Quarter, Tindivanam, Jayapuram,Tindivanam",604001,false,,,https://www.openstreetmap.org/node/7262801819
+Villupuram,Subrayan Hospital,general_hospital,false,mapped,,Gingee,604202,false,,,https://www.openstreetmap.org/node/7825220369
+Villupuram,Sumathy Hospital,general_hospital,false,mapped,,"Near To Indian Bank, Villupuram, Nehruji Road,Villupuram",605602,false,,,https://www.openstreetmap.org/node/7262595353
+Villupuram,Sundara Pandian Bone and Joint Hospital,general_hospital,false,mapped,,"Sudhakar Nagar, K K Nagar",605602,false,,,https://www.openstreetmap.org/node/7825220323
+Villupuram,TSR Hospital,general_hospital,false,mapped,,"#127, Thiru-Vi-Ka Road,Near Gandhi Statue",605602,false,,,https://www.openstreetmap.org/node/5234261933
+Villupuram,Thirukoilur Government Hospital,general_hospital,false,mapped,,"Thirukoilur, Errattai Pillaiyar Kovil St, Tirukoilur, Urban Health Centre",605757,false,,,https://www.openstreetmap.org/node/7262595432
+Villupuram,Tindivanam Government Hospital,general_hospital,false,mapped,,"Government Hospital Tindivanam, Urban Bank, Tindivanam, Government Hospitalanthi Street",604001,false,,,https://www.openstreetmap.org/node/7262801775
+Villupuram,Uma Hospital,general_hospital,false,mapped,,"1B, Kulakkarai Street,Tindivanam, Tindivanam",604001,false,,,https://www.openstreetmap.org/node/7262801891
+Villupuram,V.K.N. Hospital,general_hospital,false,mapped,,"Near Police Station, Bharathidasan Nagar, Mudaliarpet",605004,false,,,https://www.openstreetmap.org/node/7629062774
+Villupuram,Varun Fertility and Maternity Hospital,general_hospital,false,mapped,,"Murungapakkam, Tindivanam",604001,false,opd_clinic,,https://www.openstreetmap.org/node/7825220355
+Villupuram,Villupuram Herbocare Hospital,general_hospital,false,mapped,,"K K Nagar, Puntottam",605602,false,,,https://www.openstreetmap.org/node/7825220337
+Villupuram,Vinodhini Hospital,general_hospital,false,mapped,,Thiruvennainallur,607203,false,,,https://www.openstreetmap.org/node/7825220322
+Villupuram,arul selvan,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085836
+Villupuram,arumugan eye care,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085837
+Villupuram,ashvini hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085841
+Villupuram,hariprasath hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5234972810
+Villupuram,hindhumachine,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085835
+Villupuram,i-MED Super Speciality Hospital,general_hospital,false,mapped,,"Wahab Nagar, Tindivanam",604001,false,,,https://www.openstreetmap.org/node/7825220340
+Villupuram,iyyapan hospitel,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2648209950
+Villupuram,meenakchi chandra sekar,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5167757500
+Villupuram,narayana hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5234571710
+Villupuram,rajaram hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5234891449
+Villupuram,suganthi skin specialist,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5234972811
+Villupuram,sumathi hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085842
+Villupuram,thamothiran,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5235085831
+Villupuram,கால்நடை சிறு மருந்தகம் புதிய கட்டிடம்,general_hospital,false,mapped,,வாணிதாசன் வீதி,,false,,,https://www.openstreetmap.org/node/8446094019

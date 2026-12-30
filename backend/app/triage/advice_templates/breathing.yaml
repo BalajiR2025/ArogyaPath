@@ -1,0 +1,38 @@
+complaint_area: breathing
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Severe breathing difficulty or airway warning signs require immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): கடுமையான மூச்சுத் திணறல் அல்லது சுவாசப் பாதை அபாய அறிகுறிகளுக்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital. Sit upright to make breathing easier while waiting."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது அருகிலுள்ள 24x7 அவசர மருத்துவமனைக்குச் செல்லவும். உதவி வரும் வரை நேராக உட்கார்ந்திருக்கவும்."
+    warning_signs_en: "Gasping, blue lips or fingertips, inability to speak full sentences, choking, or coughing up blood."
+    warning_signs_ta: "மூச்சு விட முடியாமை, உதடு/விரல் நுனி நீல நிறமாதல், முழு வாக்கியம் பேச முடியாமை அல்லது இருமலில் இரத்தம்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency & Respiratory / ICU Hospital"
+    facility_type_ta: "24x7 அவசர மற்றும் சுவாச / ICU மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Ongoing breathing trouble or wheezing should be checked by a doctor today."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): தொடரும் மூச்சுச் சிரமம் அல்லது மூச்சு இரைச்சலுக்கு இன்று மருத்துவப் பரிசோதனை தேவை."
+    what_to_do_now_en: "Sit upright, avoid smoke or dust, and visit a doctor or hospital today."
+    what_to_do_now_ta: "நேராக உட்கார்ந்திருக்கவும், புகை/தூசியைத் தவிர்க்கவும், இன்றுக்குள் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Difficulty speaking, bluish lips, worsening wheezing, chest pain, or extreme tiredness."
+    warning_signs_ta: "பேச முடியாமை, உதடு நீல நிறமாதல், அதிகரிக்கும் மூச்சுத் திணறல், நெஞ்சு வலி அல்லது மிகுந்த சோர்வு."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if breathing worsens."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; மூச்சுத் திணறல் அதிகரித்தால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "CHC / General Hospital with oxygen and nebulisation"
+    facility_type_ta: "ஆக்சிஜன் மற்றும் நெபுலைசர் வசதி கொண்ட CHC / பொது மருத்துவமனை"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild cough or upper respiratory symptoms without breathing danger signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): சுவாச அபாய அறிகுறிகள் இல்லாத லேசான இருமல் அல்லது சளி."
+    what_to_do_now_en: "Monitor symptoms and consult an outpatient clinic if cough persists or fever develops."
+    what_to_do_now_ta: "அறிகுறிகளைக் கவனிக்கவும்; இருமல் தொடர்ந்தால் அல்லது காய்ச்சல் வந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Shortness of breath, wheezing, chest pain, high fever, or coughing blood."
+    warning_signs_ta: "மூச்சுத் திணறல், மூச்சு இரைச்சல், நெஞ்சு வலி, அதிக காய்ச்சல் அல்லது இருமலில் இரத்தம்."
+    when_to_go_to_hospital_en: "If breathing becomes difficult, fever rises, or cough lasts more than a few days."
+    when_to_go_to_hospital_ta: "மூச்சு விடுவதில் சிரமம் ஏற்பட்டால், காய்ச்சல் அதிகரித்தால் அல்லது இருமல் சில நாட்களுக்கு மேல் நீடித்தால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Drink warm fluids, rest well, and avoid cold drinks or smoky areas."
+    home_care_ta: "வெதுவெதுப்பான நீர் குடிக்கவும், நன்கு ஓய்வெடுக்கவும், புகை மற்றும் தூசியைத் தவிர்க்கவும்."

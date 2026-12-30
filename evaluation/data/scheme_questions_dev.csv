@@ -1,0 +1,65 @@
+id,question,language,scheme_code,in_corpus,expected_scheme
+SD_001,What is the annual coverage limit under CMCHIS?,en,cmchis,true,cmchis
+SD_002,Does CMCHIS cover cardiac surgery and dialysis?,en,cmchis,true,cmchis
+SD_003,What is the annual income limit for CMCHIS eligibility?,en,cmchis,true,cmchis
+SD_004,Which documents are required for CMCHIS ration card verification?,en,cmchis,true,cmchis
+SD_005,What is the toll-free helpline number for CMCHIS?,en,cmchis,true,cmchis
+SD_006,Does CMCHIS cover oncology and neonatal intensive care?,en,cmchis,true,cmchis
+SD_007,CMCHIS திட்டத்தில் குடும்பத்திற்கு ஆண்டுக்கு எவ்வளவு காப்பீடு கிடைக்கும்?,ta,cmchis,true,cmchis
+SD_008,முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டத்திற்கு வருமான வரம்பு என்ன?,ta,cmchis,true,cmchis
+SD_009,CMCHIS திட்டத்திற்கு தேவையான ஆவணங்கள் என்ன?,ta,cmchis,true,cmchis
+SD_010,இதய அறுவை சிகிச்சை மற்றும் டயாலிசிஸ் CMCHIS-ல் உள்ளதா?,ta,cmchis,true,cmchis
+SD_011,cmchis kaapeedu evvalavu coverage kidaikum?,tanglish,cmchis,true,cmchis
+SD_012,cmchis thittam thaguthi varumanam limit enna?,tanglish,cmchis,true,cmchis
+SD_013,cmchis ration card aavanangal enna venum?,tanglish,cmchis,true,cmchis
+SD_014,cmchis ithayam surgery cashless ah?,tanglish,cmchis,true,cmchis
+SD_015,How much total maternity benefit is provided under MRMBS?,en,mrmbs,true,mrmbs
+SD_016,What is the minimum age and delivery limit for MRMBS?,en,mrmbs,true,mrmbs
+SD_017,Where do pregnant women register for PICME RCH ID for MRMBS?,en,mrmbs,true,mrmbs
+SD_018,What documents are needed for MRMBS maternity cash transfer?,en,mrmbs,true,mrmbs
+SD_019,Are Amma nutrition kits included in MRMBS?,en,mrmbs,true,mrmbs
+SD_020,மகப்பேறு நிதியுதவி திட்டத்தில் மொத்தம் எவ்வளவு பணம் கிடைக்கும்?,ta,mrmbs,true,mrmbs
+SD_021,டாக்டர் முத்துலட்சுமி ரெட்டி திட்டத்திற்கு PICME பதிவு எங்கு செய்ய வேண்டும்?,ta,mrmbs,true,mrmbs
+SD_022,கர்ப்பிணிப் பெண்களுக்கு MRMBS திட்டத்தில் எத்தனை பிரசவங்களுக்கு உதவி கிடைக்கும்?,ta,mrmbs,true,mrmbs
+SD_023,MRMBS திட்டத்திற்கு தேவையான ஆவணங்கள் என்ன?,ta,mrmbs,true,mrmbs
+SD_024,muthulakshmi reddy magaperu thittam evalavu panam?,tanglish,mrmbs,true,mrmbs
+SD_025,mrmbs picme registration eppadi pannanum?,tanglish,mrmbs,true,mrmbs
+SD_026,garbham mrmbs thaguthi vayathu enna?,tanglish,mrmbs,true,mrmbs
+SD_027,What is the hospitalisation cover under Ayushman Bharat PM-JAY?,en,pmjay,true,pmjay
+SD_028,Are senior citizens aged 70 and above covered under PM-JAY Vaya Vandana?,en,pmjay,true,pmjay
+SD_029,How many days of pre and post hospitalisation does PM-JAY cover?,en,pmjay,true,pmjay
+SD_030,What is the PM-JAY helpline number and required documents?,en,pmjay,true,pmjay
+SD_031,ஆயுஷ்மான் பாரத் PM-JAY திட்டத்தில் மூத்த குடிமக்களுக்கு (70+) என்ன சலுகை?,ta,pmjay,true,pmjay
+SD_032,PM-JAY திட்டத்தில் குடும்ப உறுப்பினர் எண்ணிக்கை வரம்பு உள்ளதா?,ta,pmjay,true,pmjay
+SD_033,pmjay ayushman bharat coverage evalavu?,tanglish,pmjay,true,pmjay
+SD_034,pmjay 70 age senior citizen coverage irukka?,tanglish,pmjay,true,pmjay
+SD_035,Who is eligible for ESIC medical benefits?,en,esic,true,esic
+SD_036,Does ESIC cover full medical care for insured employees and family members?,en,esic,true,esic
+SD_037,How are ESIC medical benefits provided through dispensaries and hospitals?,en,esic,true,esic
+SD_038,தொழிலாளர் காப்பீடு ESIC மருத்துவ உதவி யாருக்கு கிடைக்கும்?,ta,esic,true,esic
+SD_039,esic thozhilalar medical benefit family ku kidaikuma?,tanglish,esic,true,esic
+SD_040,What is the sum insured range for Arogya Sanjeevani policy?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_041,What is the co-payment percentage and pre-existing disease waiting period in Arogya Sanjeevani?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_042,Does Arogya Sanjeevani cover AYUSH inpatient treatment and road ambulance?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_043,What does Star Health Senior Citizens Red Carpet cover?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_044,How do patients apply for CMC Vellore charity concessional care?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_045,Does Sankara Nethralaya provide free or subsidised cataract eye surgery?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_046,ஆரோக்கிய சஞ்சீவனி காப்பீட்டில் கவரேஜ் எவ்வளவு மற்றும் காத்திருப்பு காலம் என்ன?,ta,arogya_sanjeevani,true,arogya_sanjeevani
+SD_047,சங்கர நேத்ராலயா கண் மருத்துவமனையில் இலவச கண்புரை சிகிச்சை உண்டா?,ta,arogya_sanjeevani,true,arogya_sanjeevani
+SD_048,arogya sanjeevani co-payment waiting period enna?,tanglish,arogya_sanjeevani,true,arogya_sanjeevani
+SD_049,sankara nethralaya ilavasam kan surgery irukka?,tanglish,arogya_sanjeevani,true,arogya_sanjeevani
+SD_050,cmc vellore concessional care aavanangal enna?,tanglish,arogya_sanjeevani,true,arogya_sanjeevani
+SD_051,How do I check CMCHIS empanelled hospitals for surgery?,en,cmchis,true,cmchis
+SD_052,What is the cash instalment vs nutrition kit split in MRMBS?,en,mrmbs,true,mrmbs
+SD_053,Does PM-JAY converge with CMCHIS in Tamil Nadu?,en,pmjay,true,pmjay
+SD_054,What is the initial waiting period for accidents in Arogya Sanjeevani?,en,arogya_sanjeevani,true,arogya_sanjeevani
+SD_055,How do I get a passport renewed in Chennai?,en,,false,
+SD_056,What is the weather forecast for Tiruvallur tomorrow?,en,,false,
+SD_057,Who won the cricket match yesterday?,en,,false,
+SD_058,Can you write Python code to sort a list?,en,,false,
+SD_059,சென்னை மெட்ரோ ரயில் டிக்கெட் விலை என்ன?,ta,,false,
+SD_060,நாளை பள்ளி விடுமுறை உள்ளதா?,ta,,false,
+SD_061,cricket score today live enna?,tanglish,,false,
+SD_062,best biryani shop in chennai enga irukku?,tanglish,,false,
+SD_063,How to apply for a driving licence online?,en,,false,
+SD_064,What is the stock price of Infosys today?,en,,false,

@@ -1,0 +1,72 @@
+complaint_area: injury_and_bleeding
+questions:
+  - id: ql_inj_severe_bleeding
+    text_en: "Is there heavy or uncontrolled bleeding that will not stop with pressure?"
+    text_ta: "அழுத்தம் கொடுத்தும் நிற்காத அதிக இரத்தப்போக்கு உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: severe_bleeding
+    informs_rules: [BLEED_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_major_trauma
+    text_en: "Was this caused by a major road accident, high fall, or crush injury?"
+    text_ta: "பெரிய சாலை விபத்து, உயரத்திலிருந்து விழுதல் அல்லது நசுங்கும் காயமா?"
+    answer_type: yes_no
+    ontology_feature: major_trauma
+    informs_rules: [BLEED_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_head_loc
+    text_en: "Did they hit their head and lose consciousness or vomit afterward?"
+    text_ta: "தலையில் அடிபட்டு மயக்கம் அல்லது வாந்தி ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: loc_after_injury
+    informs_rules: [BLEED_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_snake_bite
+    text_en: "Was there a snake bite or suspected venomous bite?"
+    text_ta: "பாம்பு கடி அல்லது விஷப்பூச்சி கடி ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: snake_bite
+    informs_rules: [TOX_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 20
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_poison
+    text_en: "Did anyone swallow poison, pesticide, or a dangerous overdose?"
+    text_ta: "விஷம், பூச்சிக்கொல்லி அல்லது அதிக அளவு மாத்திரை உட்கொண்டார்களா?"
+    answer_type: yes_no
+    ontology_feature: poison_ingestion
+    informs_rules: [TOX_002, TOX_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 22
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_deep_burn
+    text_en: "Is there a deep or large burn covering a palm-sized or larger area?"
+    text_ta: "பெரிய அல்லது ஆழமான தீக்காயம் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: deep_large_burn
+    informs_rules: [BLEED_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: true
+    review: needed
+  - id: ql_inj_fracture
+    text_en: "Is there a deformed limb, suspected broken bone, or deep wound needing stitches?"
+    text_ta: "எலும்பு முறிவு சந்தேகம் அல்லது தையல் போட வேண்டிய ஆழமான காயம் உள்ளதா?"
+    answer_type: choice
+    ontology_feature: suspected_fracture
+    informs_rules: [BLEED_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

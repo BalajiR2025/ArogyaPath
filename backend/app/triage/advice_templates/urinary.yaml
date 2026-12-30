@@ -1,0 +1,38 @@
+complaint_area: urinary
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Complete inability to pass urine with severe pain, or urinary symptoms with high fever and confusion/back pain, needs urgent hospital care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): சிறுநீர் கழிக்க முடியாமல் கடுமையான வலி, அல்லது அதிக காய்ச்சல் மற்றும் குழப்பம் இருந்தால் உடனடி மருத்துவமனை சிகிச்சை தேவை."
+    what_to_do_now_en: "Go to the nearest 24x7 emergency hospital or call 108 immediately."
+    what_to_do_now_ta: "உடனடியாக அருகிலுள்ள 24x7 அவசர மருத்துவமனைக்குச் செல்லவும் அல்லது 108-க்கு அழைக்கவும்."
+    warning_signs_en: "Unable to pass urine, severe flank/back pain, high fever with chills, vomiting, or confusion."
+    warning_signs_ta: "சிறுநீர் கழிக்க முடியாமை, கடுமையான முதுகு/இடுப்பு வலி, குளிருடன் அதிக காய்ச்சல், வாந்தி அல்லது குழப்பம்."
+    when_to_go_to_hospital_en: "Immediately — go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency Hospital"
+    facility_type_ta: "24x7 அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Burning urination with fever, blood in urine, or back pain needs a same-day doctor visit and urine test."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): காய்ச்சலுடன் சிறுநீர் எரிச்சல், சிறுநீரில் இரத்தம் அல்லது முதுகு வலிக்கு இன்று மருத்துவர் பரிசோதனை தேவை."
+    what_to_do_now_en: "Drink clean water if able to pass urine and visit a clinic or hospital today."
+    what_to_do_now_ta: "சிறுநீர் கழிக்க முடிந்தால் சுத்தமான நீர் அருந்தி, இன்றுக்குள் மருத்துவமனை அல்லது கிளினிக்கிற்குச் செல்லவும்."
+    warning_signs_en: "Inability to pass urine, high fever, severe back pain, repeated vomiting, or dizziness."
+    warning_signs_ta: "சிறுநீர் கழிக்க முடியாமை, அதிக காய்ச்சல், கடுமையான முதுகு வலி, தொடர் வாந்தி அல்லது தலைசுற்றல்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately if urine stops completely."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; சிறுநீர் முற்றிலும் நின்றால் உடனே செல்லவும்."
+    facility_type_en: "Primary Health Centre (PHC) / CHC / General Hospital"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) / CHC / பொது மருத்துவமனை"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild urinary discomfort without fever or obstruction signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): காய்ச்சல் அல்லது அடைப்பு அறிகுறிகள் இல்லாத லேசான சிறுநீர் அசௌகரியம்."
+    what_to_do_now_en: "Stay hydrated and schedule a routine clinic check if discomfort continues."
+    what_to_do_now_ta: "போதுமான நீர் அருந்தி, அசௌகரியம் தொடர்ந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Fever, chills, blood in urine, back/side pain, or inability to pass urine."
+    warning_signs_ta: "காய்ச்சல், குளிர், சிறுநீரில் இரத்தம், முதுகு வலி அல்லது சிறுநீர் கழிக்க முடியாமை."
+    when_to_go_to_hospital_en: "If burning worsens, lasts over 1–2 days, or fever appears."
+    when_to_go_to_hospital_ta: "எரிச்சல் அதிகரித்தால், 1–2 நாட்களுக்கு மேல் நீடித்தால் அல்லது காய்ச்சல் வந்தால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Drink plenty of clean water and do not hold urine for long periods."
+    home_care_ta: "போதுமான சுத்தமான நீர் குடிக்கவும், சிறுநீரை நீண்ட நேரம் அடக்கி வைக்க வேண்டாம்."

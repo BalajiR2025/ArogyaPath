@@ -1,0 +1,551 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Chennai,Diha Clinic,general_hospital,false,mapped,044 46878787,"No 6, Nanganallur 6th Main Road, Chennai",600061,false,emergency;maternity;paediatric;trauma,,https://www.openstreetmap.org/way/364356223
+Chennai,Gleneagles Global Heath City,general_hospital,false,mapped,044 4477 7000,"439, Cheran Nagar, Perumbakkam",600100,false,emergency,,https://www.openstreetmap.org/way/765605778
+Chennai,Kauvery Hospital,general_hospital,false,mapped,+914440006000,"#199, Luz Church Road, Chennai",600004,false,emergency,,https://www.openstreetmap.org/node/3118864398
+Chennai,M. N. Orthopaedic Hospital,general_hospital,false,mapped,+914426442279,"No. 14, Bank Street Off New Avadi Road, Kilpauk",600010,false,emergency,,https://www.openstreetmap.org/node/6934271075
+Chennai,Madras Medical Mission Hospital - Institute of Cardio Vascular Diseases,general_hospital,false,mapped,044 2656 5991,"4-A, Mogappair East",600037,false,emergency,,https://www.openstreetmap.org/node/3702797921
+Chennai,Public Health Centre (In Patient Block),general_hospital,false,mapped,044 2489 3172/7008/3101,"174/114, Lake View Road, West Mambalam",600033,false,emergency,,https://www.openstreetmap.org/way/332525434
+Chennai,SRM Hospital,general_hospital,false,mapped,044 2474 4727,"68, Thambiah Road, Duraiswamy Subway, West Mambalam, Chennai, Tamil Nadu 600033, West Mambalam",600033,true,emergency,,https://www.openstreetmap.org/way/350538223
+Chennai,Women And Children Foundation Hospital,general_hospital,false,mapped,"04425508210, 8939957777, 8939917","1279 B, Poompuhar Nagar 1st Main Road",600099,true,maternity,,https://www.openstreetmap.org/node/10261422409
+Chennai,24 Hours Hospital,general_hospital,false,mapped,,"Karaneeswar Koil Street, Saidapet",600015,false,emergency,,https://www.openstreetmap.org/node/2676678607
+Chennai,A.N.N Hospital,general_hospital,false,mapped,,"81-85, Near Indian Bank & Andhra Meals Hotel, Valasaravakkam",600087,false,emergency;paediatric,,https://www.openstreetmap.org/node/2794348661
+Chennai,Amma Hospital,general_hospital,false,mapped,,"1, 7th street, Choolaimedu high road, Chennai",600094,false,emergency,,https://www.openstreetmap.org/node/1472969165
+Chennai,Apollo Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/132073184
+Chennai,Apollo Speciality Hospital - Block A,general_hospital,false,mapped,,"320, Padma Complex, Anna Salai (Mount Road), Chennai",600035,false,emergency,,https://www.openstreetmap.org/way/315499682
+Chennai,B.S.S. Hospital,general_hospital,false,mapped,,"200, Ramakrishnan Mutt Road, Mandaveli",600028,false,emergency,,https://www.openstreetmap.org/node/6929625895
+Chennai,Billroth Hospital,general_hospital,false,mapped,,"52, 2Nd Main Road, R.A. Puram, Trustpakkam, Raja Annamalai Puram",600028,false,emergency,,https://www.openstreetmap.org/way/218149507
+Chennai,Chennai Corporation 24 Hours Maternity Hospital,general_hospital,false,mapped,,"Jeenis Road, Chennai",600015,false,emergency,,https://www.openstreetmap.org/way/262012749
+Chennai,Dr. Agarwal's Eye Hospital - Ambattur,general_hospital,false,mapped,,"Chennai - Tiruttani - Renigunta Road, Chennai",600053,false,emergency,,https://www.openstreetmap.org/way/1533501161
+Chennai,Dr. Premkumar's Orthopedic Clinic,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/7254940229
+Chennai,Essvee Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/354290251
+Chennai,Ezhil Hospital,general_hospital,false,mapped,,"Govindan Road, Saidapet",600015,false,emergency;trauma,,https://www.openstreetmap.org/node/5631872277
+Chennai,Government RSRM Lying-In Hospital,general_hospital,false,mapped,,Cemetry Road,600013,false,maternity,,https://www.openstreetmap.org/way/178747899
+Chennai,Iswarya Fertility Center,clinic,false,mapped,,"Chennai - Tiruttani - Renigunta Road, Chennai",600053,false,maternity,,https://www.openstreetmap.org/way/354467887
+Chennai,J.V. Hospitals Llp,general_hospital,false,mapped,,Tailor Estate 1st Street,,false,emergency,,https://www.openstreetmap.org/way/354839873
+Chennai,Jaws Dental Foundation,general_hospital,false,mapped,,"158, 30th Street, Anna Nagar East",600102,false,emergency,,https://www.openstreetmap.org/node/2559180846
+Chennai,MN Eye Hospital,general_hospital,false,mapped,,"781, Thiruvottriyur High Road, Chennai",600021,false,emergency,,https://www.openstreetmap.org/way/361224706
+Chennai,Madras Heart Centre and Super Speciality Hospitals Pvt Ltd,general_hospital,false,mapped,,"Plot No: C138, C139, C140, Nanganallur 1st Main Road, Chennai",600061,false,cardiology;dialysis;emergency;maternity;neurology;surgery;trauma,,https://www.openstreetmap.org/way/354547008
+Chennai,Mahalakshmi Multi-Speciality Hospital,general_hospital,false,mapped,,Chennai - Tiruttani - Renigunta Road,,false,emergency,,https://www.openstreetmap.org/way/354452683
+Chennai,Prashanth Hospitals,general_hospital,false,mapped,,"Chetpet, No.77, Harrington Road",600031,false,emergency,,https://www.openstreetmap.org/way/133862451
+Chennai,RMS Ropheka Multi Speciality Hospitals,general_hospital,false,mapped,,"16, Vichoor - Echanguli Road, Chennai",600103,true,dialysis;emergency;maternity;neurology;paediatric;surgery;trauma,,https://www.openstreetmap.org/node/13456132677
+Chennai,Right Hospitals,general_hospital,false,mapped,,"1, Prof. Subramaniam Street (Behind Ega Theatre) , Kllpauk",600010,false,emergency,,https://www.openstreetmap.org/node/1474055555
+Chennai,Santhi Hospital,general_hospital,false,mapped,,"East Coast Road SH49, சென்னை - Chennai",600115,false,emergency,,https://www.openstreetmap.org/node/6932203729
+Chennai,Shivasundar Hospital,general_hospital,false,mapped,,"28, Shastri Nagar 1st Cross Street, Chennai",600020,false,emergency,,https://www.openstreetmap.org/way/374048313
+Chennai,Shree Ortho Clinic,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/10742379758
+Chennai,Spn Orthopaedic Clinic,general_hospital,false,mapped,,"Vadapalani, Chennai",600026,false,opd_clinic;trauma,,https://www.openstreetmap.org/node/7823776194
+Chennai,Sri Ramachandra Institute of Higher Education and Research,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/28493363
+Chennai,Sukrthi Nursing Home,general_hospital,false,mapped,,"21, Mullai Street, Chennai",600091,false,emergency,,https://www.openstreetmap.org/node/2669702938
+Chennai,Tamil Nadu Government Multi Super Speciality Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/217960574
+Chennai,Vinitha Multi Speciality Hospital,general_hospital,false,mapped,,"No 70, Josier Street, Tirumurthy Nagar, Nungambakkam, Chennai",600034,false,emergency,,https://www.openstreetmap.org/way/1264854948
+Chennai,Xcellent Care Hospital,general_hospital,false,mapped,,"7th Cross Street, Rajalaksmi nagar",,false,emergency,,https://www.openstreetmap.org/way/355074781
+Chennai,4 Squares Dentistry,general_hospital,false,mapped,044 4859 2044,"141-168, New Kunagkurichi, Gowriwakkam, Sembakkam, Chennai",600117,false,,,https://www.openstreetmap.org/node/9444720904
+Chennai,Amalya Eye Hospital,general_hospital,false,mapped,+9194449 14914,"72, Medavakkam Tank Road, Near Jamai Mosque",600010,false,,,https://www.openstreetmap.org/node/6936411410
+Chennai,Apollo Cancer Centres,general_hospital,false,mapped,04424347288;04424331741;04424336,"Nandanam, 320,, Anna Salai, Teynampet,, Chennai",600035,true,,,https://www.openstreetmap.org/node/6886285320
+Chennai,Ayanavaram 24 hours hospital,general_hospital,false,mapped,+9198843 09028,"304 B, Konnur High Road",600023,true,,,https://www.openstreetmap.org/node/14059898301
+Chennai,BM Hospital,general_hospital,false,mapped,044-22670277,5th Main Road,,false,,,https://www.openstreetmap.org/node/310910945
+Chennai,Bharath Hospital,general_hospital,false,mapped,+91 44 2224 6481;+91 44 2224 678,"72, Nanganallur 1st Main Road",600061,true,,,https://www.openstreetmap.org/node/6929372896
+Chennai,Biocosmo Healthcare,general_hospital,false,mapped,7200080075,"27, Mahalingapuram Main Road",600034,false,,,https://www.openstreetmap.org/node/5367950021
+Chennai,Centre For Blood Disorders,general_hospital,false,mapped,+91 44 2834 0668;+91 44 2834 516,"73, Habibullah Road, Chennai",600017,false,,,https://www.openstreetmap.org/node/6936709086
+Chennai,Chennai Clinical Centres,general_hospital,false,mapped,+919841910001,"6, 16th Cross Street, Chennai",600020,false,,,https://www.openstreetmap.org/way/328706398
+Chennai,Frame of Mind - SCARF Psychiatric Hospital,general_hospital,false,mapped,+919150587361;04426151073; 04426,"R/7a, N Main Rd, Kailash Colony, Sector A, Anna Nagar West Extension, Chennai, Tamil Nadu 600101",,false,,,https://www.openstreetmap.org/node/10271805421
+Chennai,Frontier Lifeline Hospital,general_hospital,false,mapped,044 4201 7575,"R 30 C, Ambattur Industrial Estate Road, Chennai",600101,false,,,https://www.openstreetmap.org/way/354278944
+Chennai,GURU EYE HOSPITAL,general_hospital,false,mapped,+914425980998,"6, SOMU STREET 6th LANE",600013,false,,,https://www.openstreetmap.org/node/4813324323
+Chennai,Helios Advanced Skin Hair & Laser Clinic Pvt Ltd,general_hospital,false,mapped,099400 58215,"Alayam Space 4, Ananda Street",600018,false,,,https://www.openstreetmap.org/node/14105458201
+Chennai,Jananam Fertility Centre,general_hospital,false,mapped,+91 44 4359 0330,"22/10, 11, Kazura Garden, 1st Street, Chennai",600115,false,,,https://www.openstreetmap.org/node/11679595256
+Chennai,K.K.R. ENT Hospital and Research Institute(P) Ltd,general_hospital,false,mapped,+91 44 2641 1444,"274, Poonamalee High Road",600010,false,,,https://www.openstreetmap.org/node/6937351599
+Chennai,K.M. Speciality Hospital,general_hospital,false,mapped,044 4353 0015,"453 And 454, R.K. Shanmugam Salai , K.K. Nagar",600001,true,,,https://www.openstreetmap.org/node/6926055923
+Chennai,KS Bone and Joint Clinic - Ortho,general_hospital,false,mapped,98842 83582,"B 50, Gangai Amman Koil St, Jawahar Nagar, West Jafferkhanpet, Chennai, Tamil Nadu 600083",,false,,,https://www.openstreetmap.org/node/8108591031
+Chennai,King Institute of Preventive Medicine and Research,general_hospital,false,mapped,044-22501520,Chennai,600032,false,,,https://www.openstreetmap.org/node/5525433061
+Chennai,Kottakkal Arya Vaidhyasala,general_hospital,false,mapped,04464553525,,,false,,,https://www.openstreetmap.org/node/5302938624
+Chennai,MIOT International,general_hospital,false,mapped,044 4200 2288,"4/112, Mount Poonamalle High Rd, Sathya Nagar, Manapakkam, Chennai, Tamil Nadu 600089",600089,true,,,https://www.openstreetmap.org/node/364650995
+Chennai,New Life Family Hospitals,general_hospital,false,mapped,044 26566823,"4, Church road",,false,,,https://www.openstreetmap.org/node/5492577281
+Chennai,Prashanth Hospitals,general_hospital,false,mapped,+91 44 2243 9494;+91 44 4680 554,"36, Velachery Main Road, Chennai",600042,false,,,https://www.openstreetmap.org/node/8639896900
+Chennai,Prashanth Superspeciality Hospital Kolathur,general_hospital,false,mapped,+914469177777,,,false,,,https://www.openstreetmap.org/way/1155182281
+Chennai,"Qure Ortho Clinic, Physiotherapy, X Ray & Pharmacy",general_hospital,false,mapped,095000 06644,"68, 18th St, Balaji Nagar Extn-II, Vanuvampet, Madipakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/5792664046
+Chennai,Rajan Eye Care Hospital,general_hospital,false,mapped,2834 0500/0300,"5, Vidyodaya 2nd Cross Street, Chennai",600017,false,,,https://www.openstreetmap.org/node/1152858038
+Chennai,Rajiv Gandhi Government General Hospital,general_hospital,true,mapped,04425305711;04425305000,"General Hospital Road, Central Railway Station, Park Town",600003,true,,,https://www.openstreetmap.org/way/27618339
+Chennai,SRM Institutes For Medical Science,general_hospital,false,mapped,+91 44 2000 2001,"No. 1, Jawaharlal Nehru Road (100 Feet Road)",600026,true,,,https://www.openstreetmap.org/node/4488082604
+Chennai,Sanjeevani Ayurvedic Hospital,general_hospital,false,mapped,9500071332,"1/341, Gangai Amman Kovil Street",,false,,,https://www.openstreetmap.org/node/8197934476
+Chennai,Shens Multi-Speciality Hospital,general_hospital,false,mapped,044 2471 5000,"40, 11th Ave, Mettuppalayam, Ashok Nagar, Chennai, Tamil Nadu 600083",,true,,,https://www.openstreetmap.org/node/8111861614
+Chennai,The Arya Vysya Meternity Home and Child Welfare Centre,general_hospital,false,mapped,04425381525,Govindappa Naicken Street,600001,false,,,https://www.openstreetmap.org/way/1180926082
+Chennai,Vasantha Memorial Cancer Centre,general_hospital,false,mapped,+91 9791048379,"No. 33, 35th Street, Opp JFA Showroom, Ashok Nagar, Chennai",600083,false,,,https://www.openstreetmap.org/node/10294576078
+Chennai,Vijaya Group of Hospital,general_hospital,false,mapped,044 6664 6600,"New No:434, Old No:180, NSK Salai Rd, Vadapalani, Chennai, Tamil Nadu 600026",600017,true,,,https://www.openstreetmap.org/node/5500158687
+Chennai,"A.K. Hospital, Chennai",general_hospital,false,mapped,,"P.H. Road,Jn Of P.H. Road And, Nelson Manickam Road, Aminjikarai",600029,false,,,https://www.openstreetmap.org/node/6926055920
+Chennai,A.R.A Hospital For Women,general_hospital,false,mapped,,"Muthiah Street, Dr. Natesan Road, Ice House, Mirsahibpet, Royapettah",600005,false,,,https://www.openstreetmap.org/node/7252333372
+Chennai,"A.V. Hospital, Chennai",general_hospital,false,mapped,,"# 172, Solaiappan Stree, Near Maharani Theatre",600021,false,,,https://www.openstreetmap.org/node/6934301423
+Chennai,ARK Hospital,general_hospital,false,mapped,,Gandhi Road,,false,,,https://www.openstreetmap.org/node/5570522545
+Chennai,Aakash Fertility Centre & Hospital,general_hospital,false,mapped,,"No:10, 100 Feet Road, Opp. Hotel Ambika Empire, Vadapalani",600026,false,,,https://www.openstreetmap.org/node/1127285905
+Chennai,Aashiana Hospital,general_hospital,false,mapped,,"1201, 6th Avenue",600040,false,,,https://www.openstreetmap.org/node/6926280322
+Chennai,Abhijay Hospital,general_hospital,false,mapped,,"No.22/2, E.S.I.Hospital Road",600011,false,,,https://www.openstreetmap.org/node/6934098007
+Chennai,Accu Hospital,general_hospital,false,mapped,,"Mylapore, Chennai",600004,false,,,https://www.openstreetmap.org/node/7823415033
+Chennai,"Aditya Hospital, Chennai",general_hospital,false,mapped,,"7, Barnaby Road",600010,false,dialysis;surgery,,https://www.openstreetmap.org/node/6936356289
+Chennai,Agarwal Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/156250603
+Chennai,Agarwal Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1955943159
+Chennai,Agm Hospital,general_hospital,false,mapped,,Chennai,600084,false,,,https://www.openstreetmap.org/node/7824965206
+Chennai,Ammayi Eye Hospital,general_hospital,false,mapped,,"New No 80, 7Th Avenue Ashok Nagar",600083,false,,,https://www.openstreetmap.org/node/6926055922
+Chennai,Amrit Hospital,general_hospital,false,mapped,,"New No.310, Mint Street, Sowcarpet",600079,false,,,https://www.openstreetmap.org/node/258978416
+Chennai,Amrit Hospital,general_hospital,false,mapped,,"Purasaiwakkam, Chennai",600084,false,,,https://www.openstreetmap.org/node/7824965244
+Chennai,An-Noor Eye Hospital,general_hospital,false,mapped,,"Periyamet, Chennai",600003,false,,,https://www.openstreetmap.org/node/7824965232
+Chennai,Anna Nagar Government Hospital,general_hospital,false,mapped,,"3rd Avenue Anna Nagar, Kilpauk",600102,false,,,https://www.openstreetmap.org/way/48753841
+Chennai,Annai multispeciality hospital,general_hospital,false,mapped,,"121/60, Kaliamman Koil Street, Ganapathy Raj Nagar, Virugambakkam",600092,false,,,https://www.openstreetmap.org/node/7252333402
+Chennai,Annamalai Hospital,general_hospital,false,mapped,,"Govindan Road, Chennai",600033,false,,,https://www.openstreetmap.org/node/5631872266
+Chennai,Anuradha Maternity Centre,general_hospital,false,mapped,,"31,Dhandapani Street,T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6934347093
+Chennai,Apollo Childrens Hospital,general_hospital,false,mapped,,"No.15, Thousand Lights, Shafee Mohammed Road",600006,false,,,https://www.openstreetmap.org/node/6934347087
+Chennai,Apollo Clinic & Pharmacy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/459635161
+Chennai,Apollo Clinic & Pharmacy,general_hospital,false,mapped,,"12, C P Ramasamy Road, Alwarpet",600018,false,,,https://www.openstreetmap.org/way/188445646
+Chennai,Apollo First Medical Foundation,general_hospital,false,mapped,,"154, Poonta Nala High. Road,Kilpauk, Near , K.Mc. Hospital",600010,false,,,https://www.openstreetmap.org/node/6933370913
+Chennai,Apollo Free Emergency Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1948616260
+Chennai,Apollo Hospital,general_hospital,false,mapped,,"Periyamet, Chennai",600003,false,,,https://www.openstreetmap.org/node/7824965252
+Chennai,Apollo Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/211260239
+Chennai,"Apollo Hospitals, Tondiarpet",general_hospital,false,mapped,,"No.645, TH Road, Tondiarpet",600081,false,,,https://www.openstreetmap.org/node/289486820
+Chennai,Apollo Specialty Hospitals Private Limited,general_hospital,false,mapped,,"No.41/42, 53/54, Sathyadev Avenue, Mrc Nagar",600028,false,,,https://www.openstreetmap.org/node/6936391765
+Chennai,Appasamy Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941471945
+Chennai,Appasamy Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941611681
+Chennai,Appasamy Krishna Hospital and Medical Research Centre,general_hospital,false,mapped,,"Plot No. 191, 100 Feet By-Pass Road, Velacherry",600042,false,,,https://www.openstreetmap.org/node/6937055902
+Chennai,Appolo Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941621037
+Chennai,Appolo Speciality Hospital Vanagram,general_hospital,false,mapped,,"Plot No 64, Vanagaram-Ambattur Rd, Ayanambakkam",600095,false,,,https://www.openstreetmap.org/node/2966142809
+Chennai,Arokiya hospital,general_hospital,false,mapped,,"32, Pillayar Koil St, Kk Nagar West, Nesapakkam",600078,false,,,https://www.openstreetmap.org/node/7257421586
+Chennai,Arul Childs Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600082,false,,,https://www.openstreetmap.org/node/7825009799
+Chennai,Arun Hospital,general_hospital,false,mapped,,"Near Kvb Bank, Medavakkam Main Rd, Rose Nagar, Kovilambakkam",600117,false,,,https://www.openstreetmap.org/node/7257421555
+Chennai,Arun Hospital,general_hospital,false,mapped,,"Bharathi Nagar, Taramani, Chennai",600113,false,,,https://www.openstreetmap.org/node/7823776253
+Chennai,Arun Vijaya Hospitals,general_hospital,false,mapped,,"KK Nagar West, K. K. Nagar",600078,false,,,https://www.openstreetmap.org/node/7823776197
+Chennai,Ashwini Hospital,general_hospital,false,mapped,,"Kamaraj Nagar, Thiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/7823415091
+Chennai,Aswene Soundarya Hospital,general_hospital,false,mapped,,"24, Kasturi Rangan Road,Near Hotel Citola Sheraton, Teynampet",600018,false,,,https://www.openstreetmap.org/way/156250608
+Chennai,Athipathi Hospital and Research Centre,general_hospital,false,mapped,,"No.-4, 100 Feet Road, Tansi Nagar, Velachery",600042,false,,,https://www.openstreetmap.org/node/6928094720
+Chennai,Athipathy Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/364721502
+Chennai,Avm Medical Ent Research Foundation Pvt Ltd,general_hospital,false,mapped,,"3, P S Sivasami Salai Mylapore",600004,false,,,https://www.openstreetmap.org/node/6936339822
+Chennai,"Ayesha Hospital, Kilpauk",general_hospital,false,mapped,,"91-A Millers Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6926411928
+Chennai,Ayur Kshetra ( A Unit Of Institute Of Ayurvedic Research Pvt Ltd),general_hospital,false,mapped,,"No 5, Panchaliamman Koil Street, Arumbakkam",600106,false,,,https://www.openstreetmap.org/node/6927267098
+Chennai,Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/131961841
+Chennai,B.R.S. Hospital Pvt. Ltd.,general_hospital,false,mapped,,"No: 28, Cathedral Gardens Road, Next Hotel Palm Grove, Nungambakkam",600034,false,,,https://www.openstreetmap.org/node/6929625901
+Chennai,Balaji Hospital (P) Ltd,general_hospital,false,mapped,,Anna Salai (Mount Road),600032,false,,,https://www.openstreetmap.org/way/354540004
+Chennai,Balakrishna Eye Hospital,general_hospital,false,mapped,,"11, Sastri 1st Cross Street, Kaveri Nagar Saidapet",600015,false,,,https://www.openstreetmap.org/node/6929592168
+Chennai,Be Well Hospital,general_hospital,false,mapped,,"5A, (Opp) Anjuman Hr.Sec. School, T. Nagar, Vijayaraghava Road",600017,false,,,https://www.openstreetmap.org/node/7252333349
+Chennai,Be Well Hospital,general_hospital,false,mapped,,"Kilpauk, Chennai",600010,false,,,https://www.openstreetmap.org/node/7824965227
+Chennai,Be Well Hospitals,general_hospital,false,mapped,,"No. 106, Jawaharlal Nehru Salai, Thirumangalam, Anna Nagar West, Near VR Mall , Koyambedu Junction, Chennai",600040,false,,,https://www.openstreetmap.org/way/355658593
+Chennai,Bedhesda hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259141323
+Chennai,Bethany Health Care Centre,general_hospital,false,mapped,,"72, Spur Tank Road,Chetpet",600031,false,,,https://www.openstreetmap.org/node/6929359073
+Chennai,Bhadra Homeo,general_hospital,false,mapped,,"PERUNGUDI, CHENNAI",600096,false,,,https://www.openstreetmap.org/node/1446415367
+Chennai,Bhagwan Mahaveer Eye Hospital,general_hospital,false,mapped,,"No.142, M.S. Koil Street, Royapuram",600013,false,,,https://www.openstreetmap.org/node/6929359084
+Chennai,Bharani Hospital,general_hospital,false,mapped,,"No 22, Arcot Road, Saligramam",600093,false,,,https://www.openstreetmap.org/node/7181748147
+Chennai,Bharani Nursing Home,general_hospital,false,mapped,,"No.62,Foxen Street Perambur",600011,false,opd_clinic,,https://www.openstreetmap.org/node/6929372894
+Chennai,Bharathiraja Hospitals,general_hospital,false,mapped,,Ponniammanmedu,600099,false,,,https://www.openstreetmap.org/node/7825009797
+Chennai,Bharathirajaa Hospital and Research centre,general_hospital,false,mapped,,"Gopathi Narayanaswami Chetty Rd, Satyamurthy Nagar, T. Nagar",600017,false,,,https://www.openstreetmap.org/node/6929359057
+Chennai,Billroth Hospitals,general_hospital,false,mapped,,"43, Lakshmi Talkies Road, Shenoy Nagar",600030,false,,,https://www.openstreetmap.org/node/6914768046
+Chennai,Bluemed Healthcare,general_hospital,false,mapped,,Kolathur,600099,false,,,https://www.openstreetmap.org/node/7825009787
+Chennai,Bora Hospital,general_hospital,false,mapped,,"Subramania Mudali Street, Saidapet",600015,false,,,https://www.openstreetmap.org/way/337929079
+Chennai,C.M. Hospital,general_hospital,false,mapped,,"Shanthi Nagar, Annamalai Colony, Chennai",600093,false,,,https://www.openstreetmap.org/node/7823776209
+Chennai,C.S.I. Rainy Multi Speciality Hospital,general_hospital,false,mapped,,"NO 45, GA Road, Old Washermanpet",600021,false,,,https://www.openstreetmap.org/way/217864765
+Chennai,CMC Hospital,general_hospital,false,mapped,,"#51-52, Thiruvalluvar Salai,Nesapakkam",600078,false,,,https://www.openstreetmap.org/way/451681464
+Chennai,CSI Kalyani Hospital,general_hospital,false,mapped,,Dr Radhakrishnan Salai,600004,false,,,https://www.openstreetmap.org/way/211274279
+Chennai,Cancer Hospital,general_hospital,false,mapped,,"No.18, East Canal Bank Road, Gandhi Nagar",600020,false,,,https://www.openstreetmap.org/way/211900029
+Chennai,Cancer Institute,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/312000326
+Chennai,Cantonment General Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32896904
+Chennai,Centre For Gastro Esophageal Disorders,general_hospital,false,mapped,,Chennai,600084,false,,,https://www.openstreetmap.org/node/7824965225
+Chennai,Chamdhi Netralayam Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9717766098
+Chennai,Chamiers Day Care Center,general_hospital,false,mapped,,"23, Pasumpon Muthuramalinga Thevar Rd, Rathna Nagar, Nandanam",600035,false,,,https://www.openstreetmap.org/node/7210948177
+Chennai,Chellam Super Speciality Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5090924224
+Chennai,Chennai Cancer Care,general_hospital,false,mapped,,"# 55,New Avadi Road,Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6914880538
+Chennai,Chennai Corporation Hospital,general_hospital,false,mapped,,"Near old washermanpet post office, Royapuram, Solaiappar Street",600021,false,,,https://www.openstreetmap.org/node/7252333389
+Chennai,Chennai Corporation Hospital,general_hospital,false,mapped,,"Purasaiwalkaam, Kariyappa Street",600007,false,,,https://www.openstreetmap.org/node/7252333407
+Chennai,Chennai Eye Care Hospital,general_hospital,false,mapped,,No 6 12Th Cross Steet Dhandeeswaram Nagar Velachery,600042,false,,,https://www.openstreetmap.org/node/6914880539
+Chennai,Chennai Fertility Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/354814307
+Chennai,Chennai Heart Centre,general_hospital,false,mapped,,"64, Medavakkam Tank Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6914880540
+Chennai,Chennai Heritage Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/355067576
+Chennai,Chennai Kaliappa Hospital,general_hospital,false,mapped,,"#52, Raja Annamalai Puram",600028,false,,,https://www.openstreetmap.org/node/6914880546
+Chennai,Chennai Medical Centre Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4486583996
+Chennai,Chennai Meenakshi Multispeciality Hospital Ltd,general_hospital,false,mapped,,"148, Luz Church Road Mylapore",600004,false,,,https://www.openstreetmap.org/node/6930163175
+Chennai,Chennai National Hospital,general_hospital,false,mapped,,"No.12 Jaffer Serang St. Ii Line Beach,",600018,false,,,https://www.openstreetmap.org/way/363930311
+Chennai,Chennai National Hospital Speciality Clinics,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1104433136
+Chennai,Chennai Skin Foundation,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2587530810
+Chennai,Chennai Skin Foundation and Yesudian Research Institute,general_hospital,false,mapped,,"No:12/2, Bagirathi Ammal Street, C P Ramasamy Road, R.A.Puram",600028,false,,,https://www.openstreetmap.org/node/6930188138
+Chennai,Chennai Urology & Robotics Institute,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1373636356
+Chennai,Chettinad Super Speciality Hospital,general_hospital,false,mapped,,"Rajiv Gandhi Salai, Old Mahabalipuram Road",603103,false,,,https://www.openstreetmap.org/node/6928779096
+Chennai,Chitra's Ent Laser Hospital,general_hospital,false,mapped,,"No.30C, Cathedral Garden Road, Nungambakkam",600034,false,,,https://www.openstreetmap.org/node/6929737121
+Chennai,Christudas Orthopaedic Speciality Hospital,general_hospital,false,mapped,,"No.9, Duraiswamy Nagar, IAF Road, Near Madras Christian College",600059,false,,,https://www.openstreetmap.org/node/6926055599
+Chennai,City Tower Hospitals,general_hospital,false,mapped,,"Old No AA-10, New No AA - 85, 2ND-Avenue, Near Roundtana Bus Stop",600040,false,,,https://www.openstreetmap.org/node/262452334
+Chennai,Cloudnine Hospital - Chennai,general_hospital,false,mapped,,"Near Hyatt Resigency Hotel, T. Nagar, Vijayaraghava Road",600017,false,,,https://www.openstreetmap.org/node/7252333321
+Chennai,"Commissioner of Police office, Greater chennai Police",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12146055740
+Chennai,Communicable Diseases Hospital,general_hospital,false,mapped,,"Tiruvottiyur Road, Tondiarpet, Chennai",600081,false,,,https://www.openstreetmap.org/way/34097016
+Chennai,Corporation Baby Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/217846762
+Chennai,Corporation Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/303590777
+Chennai,Corporation Hospital,general_hospital,false,mapped,,"Radhakrishnan Nagar, Thiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/7823415020
+Chennai,Cura Health Plus,general_hospital,false,mapped,,"Virugambakkam, Chennai",600092,false,opd_clinic,,https://www.openstreetmap.org/node/7823776234
+Chennai,Deepam Medfirst Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13994416401
+Chennai,Deepam Muthu Hospital,general_hospital,false,mapped,,"#105, Pulianthope High Road,Pulianthope",600012,false,,,https://www.openstreetmap.org/node/6915218991
+Chennai,Demo Hospital,general_hospital,false,mapped,,"Kilpauk, Chennai",600010,false,opd_clinic,,https://www.openstreetmap.org/node/7824965258
+Chennai,Dhanvantari Eye Care,general_hospital,false,mapped,,"W-27, Old No.18, North Main Road,Anna Nagar West Extn",600101,false,,,https://www.openstreetmap.org/node/6929250392
+Chennai,Diabetes Research Centre and M.V.Hospital For Diabetes,general_hospital,false,mapped,,"No.4, West Mada Church Street",600013,false,,,https://www.openstreetmap.org/node/6933130958
+Chennai,Doctor Rexs Hospitals,general_hospital,false,mapped,,"(Old No.19), New No.37, Millers Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6915134068
+Chennai,Dr Agarwal Eye Hospital Ltd,general_hospital,false,mapped,,"B-63, Siva Elango Salai (70 Feet Road), Periyar Nagar",600082,false,,,https://www.openstreetmap.org/node/6936275517
+Chennai,"Dr Agarwals Eye Hospital, Triplicane",general_hospital,false,mapped,,"No: 290, Triplicane High Road, Triplicane",600014,false,,,https://www.openstreetmap.org/node/7181721033
+Chennai,Dr Bala's Skin clinic,general_hospital,false,mapped,,"14, Vanalar Street, chennai",600088,false,,,https://www.openstreetmap.org/node/12378706312
+Chennai,Dr Gurusekaran Hospital Pvt Ltd,general_hospital,false,mapped,,"N0-01, Crescent Park Street, T Nagar",600017,false,,,https://www.openstreetmap.org/node/6926437454
+Chennai,Dr Kabir's Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296731781
+Chennai,Dr Rabindran's Health Care Center,general_hospital,false,mapped,,"212 Mth Road, Ambattur",600010,false,,,https://www.openstreetmap.org/node/6929599461
+Chennai,Dr Sridhars'Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296732187
+Chennai,Dr Venugopals' Sundaram Clini,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296731456
+Chennai,Dr. A C Aruldas Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600011,false,,,https://www.openstreetmap.org/node/7825009792
+Chennai,Dr. A. Ramachandran's Diabetes Hospital,general_hospital,false,mapped,,"28, Marshalls Road Egmore",600008,false,,,https://www.openstreetmap.org/node/6936415699
+Chennai,Dr. Agarwal's Eye Hospital,general_hospital,false,mapped,,"No. 11, M C. Nichols Road, 4Th Lane, Opposite To Chetpet Police Station Chetpet",600031,false,,,https://www.openstreetmap.org/node/6935272552
+Chennai,Dr. H. Yogish Hospital,general_hospital,false,mapped,,"Shenoy Nagar, Aminjikarai, Chennai",600029,false,,,https://www.openstreetmap.org/node/7824965240
+Chennai,Dr. Janardhanan Multispeciality Dental Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2253361647
+Chennai,Dr. K Ravi Eye Care,general_hospital,false,mapped,,No. 03 2nd Link Street. Cit Colony,600004,false,,,https://www.openstreetmap.org/node/6928384708
+Chennai,Dr. Kleela Hospital,general_hospital,false,mapped,,"Chinnaiyan Colony, Perambur, Chennai",600039,false,,,https://www.openstreetmap.org/node/7825009786
+Chennai,Dr. Maibbar Hospital,general_hospital,false,mapped,,"Tirumurthy Nagar, Nungambakkam, Chennai",600034,false,,,https://www.openstreetmap.org/node/7823776231
+Chennai,Dr. Mohans Mv Diabetes Specialities Centre - Chennai,general_hospital,false,mapped,,"6B, Conran Smith Road, Gopalapuram",600086,false,,,https://www.openstreetmap.org/node/6928752799
+Chennai,Dr. Rai Memorial Medical Centre,general_hospital,false,mapped,,"No. 562, Century Plaza, Anna Salai, Teynampet, Opp.Hyatt Regency, Chennai;Century Plaza Anna Salai Teynampet",600018,false,,,https://www.openstreetmap.org/node/7252333378
+Chennai,Dr. S. Kalaiselvi and Dr. Raghunathan,general_hospital,false,mapped,,"Adikesavarpuram, Chintadripet, Chennai",600002,false,opd_clinic,,https://www.openstreetmap.org/node/7824965215
+Chennai,Dr. Sambandam Eye Hospital,general_hospital,false,mapped,,"Sanyasipuram, Kilpauk, Chennai",600010,false,opd_clinic,,https://www.openstreetmap.org/node/7824965209
+Chennai,Dr. Seshiah Diabetes Research Institute and Dr. Balaji Diabetes Care Centre,general_hospital,false,mapped,,"#729, P.H. Road, ,Near Pachaiappa's College,Aminjikarai",600029,false,,,https://www.openstreetmap.org/node/6928899364
+Chennai,Dr. U. Mohan Rau Memorial Hospital - Chennai,general_hospital,false,mapped,,"962, Poonamallee High Road, Near Egmore Over Bridge",600084,false,,,https://www.openstreetmap.org/node/6914768088
+Chennai,Dr. Udhaya Rajas Dental Centre,general_hospital,false,mapped,,"56,(Old No.105), G.N. Chetty Road, First Floor, T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6928936160
+Chennai,Dr. Vasanthi Clinic,general_hospital,false,mapped,,"Narayana Krishnaraja Puram, Triplicane",600005,false,opd_clinic,,https://www.openstreetmap.org/node/7823415032
+Chennai,Dr. Vijay's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11162390408
+Chennai,"Dr.Agarwal's Eye Hospital Ltd., Anna Nagar",general_hospital,false,mapped,,"No.107, A Block, 3rd Avenue, Anna Nagar Roundana",600102,false,,,https://www.openstreetmap.org/node/6928042666
+Chennai,"Dr.Agarwal's Eye Hospital Ltd., Gopala Puram",general_hospital,false,mapped,,"No-19, Cathedral Road",600086,false,,,https://www.openstreetmap.org/node/7181722911
+Chennai,Dr.Agarwals Eye Hospital,general_hospital,false,mapped,,Chennai,600042,false,,,https://www.openstreetmap.org/node/6928936148
+Chennai,Dr.Duraiswami Eye Hospital,general_hospital,false,mapped,,"No.10/11, Madley Road, T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6928920473
+Chennai,Dr.Kamakshi Memorial Hospital,general_hospital,false,mapped,,"6/13, 3rd Cross Street, Kasthuribai Nagar, Adyar",600020,false,,,https://www.openstreetmap.org/node/6928920472
+Chennai,Dr.Manju Kulkarni Hospital,general_hospital,false,mapped,,"No,18,Nowroji Road",600001,false,,,https://www.openstreetmap.org/node/6933998001
+Chennai,Dr.Mu.Va.Hospital,general_hospital,false,mapped,,"6,Kanniamman,Koil Street,Shenoy Nagar",600032,false,,,https://www.openstreetmap.org/node/6930467954
+Chennai,Drabaranam Pulmonology Clinic,general_hospital,false,mapped,,"Kamaraj Nagar, Thiruvanmiyur",600041,false,opd_clinic,,https://www.openstreetmap.org/node/7823415030
+Chennai,E V Kalyani Medical Centre,general_hospital,false,mapped,,4Second Street Dr Radhakrishnan Road Mylapore,600004,false,,,https://www.openstreetmap.org/node/6936695126
+Chennai,ESI,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/217868140
+Chennai,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/30973308
+Chennai,EV Kalyani Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/211423255
+Chennai,Egmore Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/29116157
+Chennai,Ezhil Hospital,general_hospital,false,mapped,,"583, Thiruvottiyur High Road, Near Apollo, Tondiarpet",600081,false,,,https://www.openstreetmap.org/node/6933737012
+Chennai,Fertility Research Centre,general_hospital,false,mapped,,"6E, Nungambakkam High Road",600034,false,,,https://www.openstreetmap.org/node/6936953154
+Chennai,Fortis Malar Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/218163938
+Chennai,Fourtts India Laboratories,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2124734395
+Chennai,Fousiya Hospital,general_hospital,false,mapped,,"New No: 119, Old No: 56, Ice House Police Station, Triplicane, Dr. Natesan St;Sudandira Nagar",600005,false,,,https://www.openstreetmap.org/node/6926437416
+Chennai,Frontline Eye Hospital,general_hospital,false,mapped,,123 T.T.K. Rood Alwarpet,600018,false,,,https://www.openstreetmap.org/node/6926437405
+Chennai,G K M Hospital Pvt Ltd,general_hospital,false,mapped,,"120/113, Perambur Barracks Road, Purasawalkam",600004,false,,,https://www.openstreetmap.org/node/6926494067
+Chennai,G. R. Hospital & Fertility Centre,general_hospital,false,mapped,,"#12/6, City Link Road, Near NGO Colony Bus Stand",600088,false,,,https://www.openstreetmap.org/node/6926494055
+Chennai,GK Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600011,false,,,https://www.openstreetmap.org/node/7825002782
+Chennai,Gas Hospital,general_hospital,false,mapped,,"3/2, 3/2, Adyar 3rd St, Bakthavatchalam Nagar, Baktavatsalm Nagar, Adyar, Chennai",600020,false,,,https://www.openstreetmap.org/node/7213449202
+Chennai,Gastro Cre Hospital,general_hospital,false,mapped,,"C,57 11Th Cross Thillai Nagar",620018,false,,,https://www.openstreetmap.org/node/6937467152
+Chennai,Genesis Womens Hospital,general_hospital,false,mapped,,"Suthamal Extension, Teynampet, First Main Road",600018,false,,,https://www.openstreetmap.org/node/7257421593
+Chennai,Geri care hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8935514615
+Chennai,Girishwari Hospital Pvt Ltd,general_hospital,false,mapped,,"19, K.B Dasan Road (SIET College Road), Alwarpet",600018,false,,,https://www.openstreetmap.org/node/6928167787
+Chennai,Global Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/170104584
+Chennai,Good Shepard hospital,general_hospital,false,mapped,,Taramani Link Road,,true,,,https://www.openstreetmap.org/node/13155026101
+Chennai,Government Hospital,general_hospital,false,mapped,,"Pudupet, Komaleeswaranpet, Egmore, Chennai",600002,false,,,https://www.openstreetmap.org/node/7252333383
+Chennai,Government Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600082,false,,,https://www.openstreetmap.org/node/7825009815
+Chennai,Government Hospital Alandur,general_hospital,false,mapped,,"Near Rto Office, Alandhur, Sowri Street",600016,false,,,https://www.openstreetmap.org/node/7257421613
+Chennai,Government Hospital For Ladies And Children,general_hospital,false,mapped,,"Koyambedu Market, Virugambakkam, Natesa Nagar,5Th Main Road",600092,false,,,https://www.openstreetmap.org/node/7252333416
+Chennai,"Government Hospital, Adyar",general_hospital,false,mapped,,"Near Adiyar Police Station, Shastri Nagar, Adyar",600020,false,,,https://www.openstreetmap.org/node/7257421559
+Chennai,Government Institute of Rehabilitation Medicine,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1409213345
+Chennai,Government Maternity And Child Hospital,general_hospital,false,mapped,,"United India Nagar, Ayanavaram",600023,false,,,https://www.openstreetmap.org/node/7252333320
+Chennai,Government Peripheral Hospital,general_hospital,false,mapped,,"Tondiarpet, New Washermenpet, Tondiarpet, Kailasam",600081,false,,,https://www.openstreetmap.org/way/217864797
+Chennai,Government Unani Hospital,general_hospital,false,mapped,,"E Kal Mandapam Rd, Panaimarathotti, Pudumani Kuppam, Royapuram, Chennai",600013,false,,,https://www.openstreetmap.org/node/7252333354
+Chennai,Government child birth Hospital,general_hospital,false,mapped,,"Pulla Avenue Corporation School, Shenoy Nagar, Pulla Avenue",600030,false,,,https://www.openstreetmap.org/way/1314584114
+Chennai,Govt Maternity Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275820
+Chennai,Govt Peripheral Hospital KK Nagar,general_hospital,false,mapped,,"Anna Main Rd, Bharathidasan Colony, West Jafferkhanpet, Chennai",600083,false,,,https://www.openstreetmap.org/way/125180726
+Chennai,Govt Peripheral Hospital Periyar Nagar,general_hospital,false,mapped,,"Govt.Peripheral Hospital, Periyar Nagar, Shiva Vishnu Koil, Periyar Nagar, Jaganadhan Salai",600082,false,,,https://www.openstreetmap.org/node/7252333347
+Chennai,Govt. Kilpauk Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1410036059
+Chennai,Govt. Stanley Hospital,general_hospital,false,mapped,,"Mint, Royapuram, Osh Road",600001,false,,,https://www.openstreetmap.org/node/7252333337
+Chennai,Gowri Nursing Home,general_hospital,false,mapped,,"100ft Road, Chennai",,false,,,https://www.openstreetmap.org/way/220821765
+Chennai,Gremaltes Hospital,general_hospital,false,mapped,,"Venkatasamy Nagar, Shenoy Nagar, Chennai",600030,false,,,https://www.openstreetmap.org/node/7824965259
+Chennai,Guest Hospital,general_hospital,false,mapped,,EVR Periyar Salai (Poonamallee High Road),600010,false,,,https://www.openstreetmap.org/way/354243595
+Chennai,Gunasekaran Hospitals Pvt.Ltd,general_hospital,false,mapped,,"No:1, Raj Palace Hotel (Opp), T. Nagar, Crescent Park St",600017,false,,,https://www.openstreetmap.org/node/7257421569
+Chennai,Guru Raghavendra Hospital,general_hospital,false,mapped,,"Sector 11, K. K. Nagar, Chennai",600083,false,,,https://www.openstreetmap.org/node/7252333390
+Chennai,Gynmc PG Block,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/1428318904
+Chennai,HEALTH,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4764302980
+Chennai,Hande Hospital,general_hospital,false,mapped,,"45, Lakshmi Talkies Road",600030,false,,,https://www.openstreetmap.org/node/6926437428
+Chennai,Hande Medical Centre,general_hospital,false,mapped,,"65, Uttamar Gandhi Salai, Chennai",,false,,,https://www.openstreetmap.org/way/354293689
+Chennai,Hariharan Hospital,general_hospital,false,mapped,,"24 and 26, 'Swathi', 29 Th Street",600061,false,,,https://www.openstreetmap.org/node/310909754
+Chennai,Harvey Healthcare Limited,general_hospital,false,mapped,,"Old No 32, New No 12, Conran Smith Road, Gopalapuram",600086,false,,,https://www.openstreetmap.org/node/6929731466
+Chennai,Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/181579506
+Chennai,Helios Hospital Pvt Ltd,general_hospital,false,mapped,,"No.39, Rajalakhsmi Nagar",600042,false,,,https://www.openstreetmap.org/node/6915201226
+Chennai,Hera Hospital,general_hospital,false,mapped,,"No.1, (Opp) To Akr Mahal, Virugambakkam, Soranmbigai Nagar",600092,false,,,https://www.openstreetmap.org/node/7252333352
+Chennai,Herbzalive Ayurveda Hospital,general_hospital,false,mapped,,"Kilpauk, Chennai",600031,false,,,https://www.openstreetmap.org/node/7824965237
+Chennai,Hiba Hospital,general_hospital,false,mapped,,"New No: 53/25, Near L.V. Bank, Triplicane, Big Street",600005,false,,,https://www.openstreetmap.org/node/7252333371
+Chennai,Huma Specialists Hospital and Research Centre Pvt Ltd,general_hospital,false,mapped,,"786 Anna Salai, CIT Nagar West",600035,false,,,https://www.openstreetmap.org/node/6915836812
+Chennai,I K Hospital,general_hospital,false,mapped,,"2/1911, J-Block, 15 Th Main Road, Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/1957904106
+Chennai,ICF Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48741356
+Chennai,IMPCOPS Traditional Hospital,general_hospital,false,mapped,,"34-37, Kalki Krishnamurthy Salai",600041,false,,,https://www.openstreetmap.org/way/29046742
+Chennai,Indian Hospitals,general_hospital,false,mapped,,"No. 1051, P.H.Road, Arumbakkam",600006,false,,,https://www.openstreetmap.org/node/6933038567
+Chennai,Indira Eye Hospital,general_hospital,false,mapped,,No 5 School View Road R K Nagar,600028,false,,,https://www.openstreetmap.org/node/6933038566
+Chennai,Institute of Child Health,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275824
+Chennai,Institute of Obstetrics and Gynaecology dd,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275839
+Chennai,Iswarya Fertility Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13096237915
+Chennai,Iyyappa Multi Speciality Hospitals,general_hospital,false,mapped,,"Perambur, Chennai",600039,false,,,https://www.openstreetmap.org/node/7825002781
+Chennai,"J.K. Hospital, Chennai",general_hospital,false,mapped,,"New No.303,Old No.99, T.H.Road",600081,false,,,https://www.openstreetmap.org/node/6933038486
+Chennai,J.M Hoapital,general_hospital,false,mapped,,"Siruvallur, Perambur, Chennai",600011,false,,,https://www.openstreetmap.org/node/5263563022
+Chennai,JJ Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/597590621
+Chennai,JK Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2072479943
+Chennai,JKCN Complex (Sankara Nethralaya),general_hospital,false,mapped,,Pycrofts Garden Road,600006,false,,,https://www.openstreetmap.org/node/4221573903
+Chennai,Janamma Hospital,general_hospital,false,mapped,,"38/56, Near Bank Of Baroda, Venkata Krishna Road, Jeth Nagar, Mandaveli",600028,false,,,https://www.openstreetmap.org/node/6933010451
+Chennai,Janani Hospital,general_hospital,false,mapped,,"No.7, Mgr Statue, Amman Street, Ramapuram Main Road, Nehru Nagar, Nesapakkam",600078,false,,,https://www.openstreetmap.org/node/7257421615
+Chennai,"Jaya Hospital, Chennai",general_hospital,false,mapped,,"No.3, Kothanda Nadar Nagar, Sriperumbudur, Nenmeli",602105,false,,,https://www.openstreetmap.org/node/6933514302
+Chennai,Jayadev Polyclinic Hospital,general_hospital,false,mapped,,"No : 814, Poonamallee High Road ., Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6933514287
+Chennai,Jayam Polyclinc,general_hospital,false,mapped,,"No-58, M G Road, Thiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/6933510877
+Chennai,Je Nesam Hospital,general_hospital,false,mapped,,"Door No.1, 40Th Street, 1St Floor, Opposite To Jfa, Near Ashok Nagar",600083,false,,,https://www.openstreetmap.org/node/6930163091
+Chennai,Josephs Nursing Home,general_hospital,false,mapped,,"10-A, Dr. Guruswamy Road, Chetpet",600031,false,,,https://www.openstreetmap.org/node/6933510851
+Chennai,K R S Hospitals,general_hospital,false,mapped,,"Tirumurthy Nagar, Nungambakkam, Chennai",600034,false,,,https://www.openstreetmap.org/node/7823776223
+Chennai,K.H.M. Hospital,general_hospital,false,mapped,,"AB-14/4907, Balasubramanian Building, Opposite Sri Ayyappa Temple, 6th Main Road",600040,false,,,https://www.openstreetmap.org/node/295544111
+Chennai,K.H.M. Hospital,general_hospital,false,mapped,,"Kolathur, Villivakkam",600099,false,,,https://www.openstreetmap.org/node/7825009816
+Chennai,K.J. Hospital,general_hospital,false,mapped,,"New-182, Old-927, Poonamalee High Road, Flower Road",600084,false,,,https://www.openstreetmap.org/node/6936669886
+Chennai,K.M. Multi Speciality Hospital,general_hospital,false,mapped,,"# 8 & 9 Annai Velakanni Nagar,Madhavaram Milk Colony",600081,false,,,https://www.openstreetmap.org/node/6937111102
+Chennai,KCK Hospital,general_hospital,false,mapped,,Ponniammanmedu,600099,false,,,https://www.openstreetmap.org/node/7825009803
+Chennai,Kalaignar Karunanidhi Nagar,general_hospital,false,mapped,,,600078,false,,,https://www.openstreetmap.org/node/248420920
+Chennai,Kaliappa Renal Center,general_hospital,false,mapped,,"No.43,Second Main Road,R A Puram",600028,false,,,https://www.openstreetmap.org/node/6926953017
+Chennai,Kalyani Hospital,general_hospital,false,mapped,,"Sudandira Nagar, Royapettah",600014,false,,,https://www.openstreetmap.org/node/7823415037
+Chennai,Kanamapet Government Hospital,general_hospital,false,mapped,,"Kannammapet, Cit Nagar, Chennai",600017,false,,,https://www.openstreetmap.org/node/7257421602
+Chennai,Kanchi Kamakoti Childs Trust Hospital,general_hospital,false,mapped,,"12-A, Nageswara Road, Nungambakkam",600034,false,,,https://www.openstreetmap.org/way/240501607
+Chennai,Kasimedu,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/248560797
+Chennai,Kasturibai Gandhi Hospital,general_hospital,false,mapped,,"Triplicane, Victoria Hostel Road",600005,false,,,https://www.openstreetmap.org/way/211423281
+Chennai,Kauvery Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/354460032
+Chennai,"Kauvery Hospital, Chennai",general_hospital,false,mapped,,"#81, Ttk Road,Alwarpet",600018,false,,,https://www.openstreetmap.org/node/6932103990
+Chennai,Kauvery Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1546917949
+Chennai,Kavery Hospital,general_hospital,false,mapped,,"Cit Colony, Alwarpet",600018,false,,,https://www.openstreetmap.org/node/7257421601
+Chennai,Kaya Skin clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3687711447
+Chennai,Kensington Hospital,general_hospital,false,mapped,,"856,Poonamallee High Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6936684311
+Chennai,Kilpauk Medical College,general_hospital,false,mapped,,"822, Poonamallee High Rd, Near Ega Theatre, Kilpauk, Chennai",600010,false,,,https://www.openstreetmap.org/node/310732936
+Chennai,Kola Saraswathi Agarwal Samaj Health Centre,general_hospital,false,mapped,,"Purasaiwakkam, Chennai",600084,false,,,https://www.openstreetmap.org/node/7824965254
+Chennai,Kolathur Multi Speciality and Research Centre,general_hospital,false,mapped,,"Kaveri Nagar, Kolathur, Chennai",600099,false,,,https://www.openstreetmap.org/node/7825009798
+Chennai,Koncept Hospitals,general_hospital,false,mapped,,,600017,false,,,https://www.openstreetmap.org/node/7823776215
+Chennai,Kottakkal Arya Vaidya Sala,general_hospital,false,mapped,,"Mangesh Street, T Nagar",600017,false,,,https://www.openstreetmap.org/node/6929969774
+Chennai,Krishna Eye And Ent Hospitals,general_hospital,false,mapped,,"No.39, Burkit Road, T. Nagar",600017,false,,,https://www.openstreetmap.org/node/6927292449
+Chennai,Kumaran Hospital Pvt.Ltd.,general_hospital,false,mapped,,"214, E.V.R.Periyar Salai, Poonamalee High Road, Periyar Salai",600010,false,,,https://www.openstreetmap.org/node/6936359972
+Chennai,Kumaran Specialities Hospital,general_hospital,false,mapped,,"No: 46, 1St Avenue, Opp To Canara Bank & Andhra Bank, Ashok Nagar, Chennai",600083,false,,,https://www.openstreetmap.org/node/7257421583
+Chennai,Kummaran Eye Speciality Centre,general_hospital,false,mapped,,"67/79, Choolaimedu High Road",600094,false,,,https://www.openstreetmap.org/node/6933522070
+Chennai,Kvt Health Centre,general_hospital,false,mapped,,"Moolakadai Junction, Moolkadai, Gnt Road, Moolakadai",600060,false,,,https://www.openstreetmap.org/node/6933523232
+Chennai,LK Hospitals,general_hospital,false,mapped,,Chennai,600043,false,,,https://www.openstreetmap.org/node/6915219120
+Chennai,Laksha Hospital,general_hospital,false,mapped,,"No.15, P.S.Sivasamy Salai Road, P.S.Sivasamy Salai",600004,false,,,https://www.openstreetmap.org/node/6932938089
+Chennai,Lakshmi Hospital,general_hospital,false,mapped,,"Near Srinivasa Theatre, West Mambalam, Govindan Road",600033,false,,,https://www.openstreetmap.org/node/6929259906
+Chennai,Lakshmi Maternity Hospital,general_hospital,false,mapped,,"New No.10, Old No.20, 3Road Avenue, Indira Nagar, Adyar",600020,false,,,https://www.openstreetmap.org/node/6936359940
+Chennai,Laser and Laparascopic Hospital,general_hospital,false,mapped,,No.121 G.N.Chetty Road,600017,false,,,https://www.openstreetmap.org/node/6936359923
+Chennai,Life Medhospital,general_hospital,false,mapped,,"32/12, Next To Gopalapuram Boys High School Play Ground, Gopalapuram, Conran Smith Road",600086,false,,,https://www.openstreetmap.org/node/6933833923
+Chennai,Lifeline Rigid Hospital,general_hospital,false,mapped,,"47/3, New Avadi Road,Near Kilpauk Post Office",600010,false,,,https://www.openstreetmap.org/node/6928878284
+Chennai,Lily Shantha Hospital,general_hospital,false,mapped,,"Swarnambigai Nagar, Virugambakkam, Chennai",600093,false,,,https://www.openstreetmap.org/node/7823776227
+Chennai,London Harley Street Women And Fertility Centre,general_hospital,false,mapped,,"12/8, Phase-1, Thirumalai Nagar, Tirumalai Nagar, Perungudi",600096,false,,,https://www.openstreetmap.org/node/7213394742
+Chennai,M N Eye Hospital,general_hospital,false,mapped,,"33, Mahatma Gandhi Road, Sastri Nagar, 2nd Avenue, Adyar",600020,false,,,https://www.openstreetmap.org/node/6934271111
+Chennai,"M N Eye Hospital Private Limited, Tondiarpet",general_hospital,false,mapped,,"No.781, T H Road, Opposite Tondiarpet Police Station",600021,false,,,https://www.openstreetmap.org/node/6915117046
+Chennai,"M.R. Hospital, Chennai",general_hospital,false,mapped,,"New No. 12 Old No.20, Govindan Street Ayyavoo, Naidu Colony, Aminjikarai",600029,false,,,https://www.openstreetmap.org/node/6934271069
+Chennai,MIOT Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1409776420
+Chennai,MMC Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1540976874
+Chennai,Madras Ent Research Foundation,general_hospital,false,mapped,,"15, P.S.Sivasamy Salai, Off Dr.Radhakrishnan Raod) Mylapore",600004,false,,,https://www.openstreetmap.org/node/6928727073
+Chennai,Madras Pinjrapole Veterinary Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48132798
+Chennai,Madras Poly Clinic and R.R. Scan,general_hospital,false,mapped,,5 Kannadasan St.Ranga Rajapuram,600024,false,,,https://www.openstreetmap.org/node/6933828333
+Chennai,Malar Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7652449746
+Chennai,Malligai Hospital,general_hospital,false,mapped,,"Old No 10, New No 33, Agastya Theatre Back Side, Tondiarpet, Kannka Pillai Street",600081,false,,,https://www.openstreetmap.org/node/6915463333
+Chennai,Max Hair Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11834587522
+Chennai,"Medindia Hospitals, Chennai",general_hospital,false,mapped,,"83, Valluvarkottam High Road ( Village Road)",600034,false,,,https://www.openstreetmap.org/node/6937067452
+Chennai,Medway Hospitals,general_hospital,false,mapped,,"Near Corporation Ground, Kodambakkam, Trustpuram 4Th Cross St",,false,,,https://www.openstreetmap.org/node/7252333380
+Chennai,Meenakshi Hospital & Childrens Hospital,general_hospital,false,mapped,,"103-109, Near Valluvarkottam, Nungambakkam, Valluvarkottam High Road",600034,false,,,https://www.openstreetmap.org/node/7252333356
+Chennai,Mehta Hospital,general_hospital,false,mapped,,"No.2 (E), Mcnichols Road, 3 Lane, Chetpet",600031,false,,,https://www.openstreetmap.org/way/217797428
+Chennai,Mercury Hospital,general_hospital,false,mapped,,"Egmore, Chennai",600008,false,,,https://www.openstreetmap.org/node/7824965245
+Chennai,Meridian Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12581525295
+Chennai,Meta Hospital,general_hospital,false,mapped,,Chennai,600003,false,,,https://www.openstreetmap.org/node/7824965238
+Chennai,Military Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/310015097
+Chennai,Military Hospital,general_hospital,false,mapped,,"Mount Poonamalle High Rd, Seven Wells, St.Thomas Mount, Tamil Nadu 600016",,true,,,https://www.openstreetmap.org/node/8105683179
+Chennai,Mint Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1241298308
+Chennai,Mint Hospitals,general_hospital,false,mapped,,"Shastri Nagar, Adyar",600020,false,,,https://www.openstreetmap.org/node/7823415065
+Chennai,Mother's Hospital - General & Laparoscopic center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533546776
+Chennai,Mother's Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533546775
+Chennai,Motherhood Hospital,general_hospital,false,mapped,,"Alwarpet Signal, Alwerpet, T.T..K Road",600018,false,,,https://www.openstreetmap.org/node/7257421557
+Chennai,Mots Hospital,general_hospital,false,mapped,,"264/125, Kilpauk Garden Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6914880552
+Chennai,Murugan Hospitals,general_hospital,false,mapped,,"Kilpauk, Chennai",600010,false,,,https://www.openstreetmap.org/node/7824965243
+Chennai,Mysaan Hospital,general_hospital,false,mapped,,"19/10, Thayar Street, Mount Road",600002,false,,,https://www.openstreetmap.org/node/6931566251
+Chennai,Mythili Hospitals,general_hospital,false,mapped,,"Chetpet, Chennai",600031,false,,,https://www.openstreetmap.org/node/7824965216
+Chennai,N.R. Hospital,general_hospital,false,mapped,,7(1/1A)1st Main Road Jawahar Nagar,600082,false,,,https://www.openstreetmap.org/node/6934325848
+Chennai,N.R. Medical Home Private Limited,general_hospital,false,mapped,,"No 1, Binny Colony, Perambur Barracks Road, Behind Binny Cloth Show Room",600012,false,,,https://www.openstreetmap.org/node/6934325849
+Chennai,N.R.G. Multispeciality Clinic,general_hospital,false,mapped,,"Virugambakkam, Chennai",600092,false,opd_clinic,,https://www.openstreetmap.org/node/7823776244
+Chennai,NRV Hospital,general_hospital,false,mapped,,"86/A, Pandian Cinema Theatre, Kodungaiyur, Kamarajar Salai",600081,false,,,https://www.openstreetmap.org/node/7252256184
+Chennai,Nagamani Hospitals Private Limited,general_hospital,false,mapped,,"# 116,118, Rajarathinam Saalai, (G.A. Road)",600021,false,,,https://www.openstreetmap.org/node/6934325866
+Chennai,Nalam marithuvamanai,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7953367285
+Chennai,Nalamm Hospital Pvt Ltd,general_hospital,false,mapped,,"10A/3 I Cross Street, M K B Nagar",600039,false,,,https://www.openstreetmap.org/node/6934325876
+Chennai,Nandalala Medical Foundation,general_hospital,false,mapped,,"Thoppu New No.2,(Old No.64),Dr.Ranga Road, Abiramapuram",600018,false,,,https://www.openstreetmap.org/node/6934325882
+Chennai,Nandhini Hospital,general_hospital,false,mapped,,"40B, Tansi Nagar Vii St, Velachery",600042,false,,,https://www.openstreetmap.org/node/6934340601
+Chennai,Narayanaa Hospital,general_hospital,false,mapped,,"No.18, Tana Street, Purasawalkam",600007,false,,,https://www.openstreetmap.org/node/6932966221
+Chennai,Navasuja Sankara Nethralaya,general_hospital,false,mapped,,"73 Venkatakrishna Road, Ra Puram",600028,false,,,https://www.openstreetmap.org/node/6934340623
+Chennai,Naz Unani Hospital,general_hospital,false,mapped,,"Poongavanapuram, Chennai",600007,false,,,https://www.openstreetmap.org/node/7824965246
+Chennai,Neomed Hospital - Chennai,general_hospital,false,mapped,,"2181 L Block 12Th Main Road, Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/6934340638
+Chennai,"New Balaji Hospital, Chennai",general_hospital,false,mapped,,"49 Srinivasa Reddu Street,T Nagar",600017,false,,,https://www.openstreetmap.org/node/6934340658
+Chennai,New Hope Indian Specilaity Hospital,general_hospital,false,mapped,,"No 1051, Poonamallee High Road, Arumbakkam",600106,false,,,https://www.openstreetmap.org/node/6934340659
+Chennai,Nichani Health Centre,general_hospital,false,mapped,,"10, Arthoon Road Royapuram",600013,false,,,https://www.openstreetmap.org/node/6934340665
+Chennai,Niranjana Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600082,false,,,https://www.openstreetmap.org/node/7825009819
+Chennai,Nivas Skin Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6185882385
+Chennai,"Noble Hospital, Chennai",general_hospital,false,mapped,,"4 Adiappa Mudali Street,Purasaiwalkam Flowers Road",600084,false,,,https://www.openstreetmap.org/node/6933016136
+Chennai,Noor`S Hospital,general_hospital,false,mapped,,"No.13, Seetharam Nagar, Vii Street, Munsif Garden,Chinnakodungaiyur",600118,false,,,https://www.openstreetmap.org/node/6916178396
+Chennai,Ortho clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1993266486
+Chennai,Orthomed Hospital,general_hospital,false,mapped,,"Royapettah, Chennai",600004,false,,,https://www.openstreetmap.org/node/7823415061
+Chennai,Orthopedic and Specialities Hospital,general_hospital,false,mapped,,"No. 25, 10Th Avenue, Ashoknagar",600083,false,,,https://www.openstreetmap.org/node/6934340749
+Chennai,Padmapriya Hospital Pvt. Ltd.,general_hospital,false,mapped,,"No. -28, 1st Avenue, Indira Nagar, Adyar",600020,false,,,https://www.openstreetmap.org/node/6934340766
+Chennai,Palani Balaji Fertility Centre,general_hospital,false,mapped,,"4/12A, Anna Nagar,Palani",624601,false,,,https://www.openstreetmap.org/node/6934340781
+Chennai,Palaniappa Hospital,general_hospital,false,mapped,,Valluvar Salai,600089,false,,,https://www.openstreetmap.org/node/13694295601
+Chennai,Pallava Hospital,general_hospital,false,mapped,,"No.19A, Next To Bhuari Hotel, Ashok Nagar, First Avenue",600083,false,,,https://www.openstreetmap.org/node/6934340782
+Chennai,Pandalai Hospital,general_hospital,false,mapped,,"Chetpet, Chennai",600031,false,,,https://www.openstreetmap.org/node/7824965223
+Chennai,Parvatham Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600039,false,,,https://www.openstreetmap.org/node/7825009820
+Chennai,Parvathy Hospital,general_hospital,false,mapped,,"Back Side Of Hotel Grand Residence, Karapakkam",600116,false,,,https://www.openstreetmap.org/node/7257421589
+Chennai,Pavithra Hospital,general_hospital,false,mapped,,"7, Ethiraj Samy Salai, Chennai",600118,false,,,https://www.openstreetmap.org/node/3982078512
+Chennai,Pdr Othopaedic Hospital,general_hospital,false,mapped,,"35, Rangan Street, Behind Grt, T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6936684391
+Chennai,Periyar Maniammai Hospital,general_hospital,false,mapped,,"Vepery, Chennai",600007,false,,,https://www.openstreetmap.org/node/7824965262
+Chennai,Police Hospital,general_hospital,false,mapped,,"Egmore, Chennai",600008,false,,,https://www.openstreetmap.org/way/240472123
+Chennai,Ponmalligai Hospitals,general_hospital,false,mapped,,"Alagappa Nagar, Adambakkam, Chennai",600031,false,,,https://www.openstreetmap.org/node/7824965266
+Chennai,Premier Health Center,general_hospital,false,mapped,,"B-Block,1/2 Second Avenue,Anna Nagar",600102,false,,,https://www.openstreetmap.org/node/6933757130
+Chennai,Prime Care Nursing Home,general_hospital,false,mapped,,"44, Shakti Nagar Main Road, Adambakkam, Balaji Nagar, Adambakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/1789987574
+Chennai,Priyas Medical Centre,general_hospital,false,mapped,,"No.849, Near Parvathi Bhavan, Elango Nagar, Kaliamman Koil St",600092,false,,,https://www.openstreetmap.org/node/7252333375
+Chennai,"Psy Hub, Brain and Behaviour",general_hospital,false,mapped,,"Kilpauk, Chennai",600010,false,opd_clinic,,https://www.openstreetmap.org/node/7824965255
+Chennai,Psymed Hospiyal,general_hospital,false,mapped,,"49/2,Harrington Road,Chetput",600031,false,,,https://www.openstreetmap.org/node/6914896269
+Chennai,Puttur Kattu Hospital,general_hospital,false,mapped,,"Purasaiwakkam, Chennai",600084,false,,,https://www.openstreetmap.org/node/7824965229
+Chennai,R. K. Eye Centre,general_hospital,false,mapped,,"No. 14/20, Chari Street, T. Nagar",600017,false,,,https://www.openstreetmap.org/node/6914896215
+Chennai,R.G. Stone Urological Research Institute,general_hospital,false,mapped,,"391/392, Anna Salai, 1st Floor, Miv Complex., Opposite New Bus Stand, Saidapet",600015,false,,,https://www.openstreetmap.org/node/6914896214
+Chennai,R.K. Gynaec And Maternity Hospital,general_hospital,false,mapped,,"866, Poonamallee High Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6914896212
+Chennai,R.R Dental Hospital,general_hospital,false,mapped,,Tailor Estate 2nd Street,,false,,,https://www.openstreetmap.org/way/354840226
+Chennai,R.R. Eye Instutute and Laser Foundation,general_hospital,false,mapped,,"37, Arunachalam Road",600093,false,,,https://www.openstreetmap.org/node/6936339711
+Chennai,R.S. Hospital,general_hospital,false,mapped,,"Vadapalani, Chennai",600026,false,,,https://www.openstreetmap.org/node/7823776196
+Chennai,RR Multispeciality Hospital,general_hospital,false,mapped,,"Near Rathna Cafe Hotel, Triplicane, T.H. Road",600005,false,,,https://www.openstreetmap.org/node/6933910999
+Chennai,Radhatri Nethralaya,general_hospital,false,mapped,,"12, Hindi Prachara Sabha Street, T Nagar",600017,false,,,https://www.openstreetmap.org/node/6926107781
+Chennai,Railway Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48738664
+Chennai,Raju Hospitals,general_hospital,false,mapped,,"No:43, Near Bus Terminus, T. Nagar, South Usman Road",600017,false,,,https://www.openstreetmap.org/node/6914280086
+Chennai,Rakki Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533595574
+Chennai,Rasi Hospital,general_hospital,false,mapped,,"Near Washermanpet Post Office, Oldwashermanpet, Thiruvottiyur High Road",600021,false,,,https://www.openstreetmap.org/node/7252333318
+Chennai,Rathi Med Speciality Hospital,general_hospital,false,mapped,,"63, Old No. 102, Q Block, 3Road Avenue , Annanagar",600040,false,,,https://www.openstreetmap.org/node/6932138889
+Chennai,Red Cross Hospital,general_hospital,false,mapped,,"Chintadripet, Chennai",600002,false,,,https://www.openstreetmap.org/node/7824965264
+Chennai,Relief Dental Hospitals,general_hospital,false,mapped,,Thiruvanmiyur,600041,false,,,https://www.openstreetmap.org/node/7823415021
+Chennai,Retteri Kumaran Hospital,general_hospital,false,mapped,,Kolathur,600099,false,,,https://www.openstreetmap.org/node/7825009807
+Chennai,Robin and Robin Health Care,general_hospital,false,mapped,,162/16 Mangalam Colony 7Th Avennue Anna Nagar,600040,false,,,https://www.openstreetmap.org/node/6931772941
+Chennai,Roselin Gandhi Hospital,general_hospital,false,mapped,,"10/18, Arumugam Street, Old Washermenpet",600021,false,,,https://www.openstreetmap.org/node/6936738654
+Chennai,Rotary Central Margaret Sidney Hospital,general_hospital,false,mapped,,"No. 13, 7Th Street,Nanganallur",600001,false,,,https://www.openstreetmap.org/node/2126461371
+Chennai,Royapettah Government Hospital,general_hospital,false,mapped,,"Royapettah Police Station, Royapettah, Ammaiappan Lane",600014,false,,,https://www.openstreetmap.org/relation/14377391
+Chennai,Rudhra-Chella Clinicare`N`Cure Services,general_hospital,false,mapped,,"599,T.H.Road, Tondiarpet",600081,false,,,https://www.openstreetmap.org/node/6937320470
+Chennai,S K Nursing Home Pvt Ltd,general_hospital,false,mapped,,"No. 1, Duraiswamy Road, Near Vadapalani Temple",600026,false,,,https://www.openstreetmap.org/node/6915413133
+Chennai,"S M Hospital, Chennai",general_hospital,false,mapped,,"B-49B, Dr.Ramasamy Salai, Near Pillayar Koil Bus Stop, K.K Nagar",600078,false,,,https://www.openstreetmap.org/node/6926118208
+Chennai,S.V. Bone And Joint Hospital,general_hospital,false,mapped,,"New No: 177, Old No:77, Rangarajapuram Road, Kodambakkam",600024,false,,,https://www.openstreetmap.org/node/6934018868
+Chennai,SA Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1110191307
+Chennai,SIMS Hospital,general_hospital,false,mapped,,"Tirumurthy Nagar, Nungambakkam, Chennai",600034,false,,,https://www.openstreetmap.org/node/7255706468
+Chennai,"SKS Hospital, Chennai",general_hospital,false,mapped,,"959, Tvs Colony Annanagar West Extension",600101,false,,,https://www.openstreetmap.org/node/6928444701
+Chennai,SMF,general_hospital,false,mapped,,1st Avenue,,false,,,https://www.openstreetmap.org/node/11468740371
+Chennai,SRM Dental Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1015571601
+Chennai,Saanvi Fertility Centre Urology and Stone Centre,general_hospital,false,mapped,,,600004,false,,,https://www.openstreetmap.org/node/7823415083
+Chennai,Sahishnatha Indtitute Of Maternal And Child Health,general_hospital,false,mapped,,"No.2/614A,Philios Street,Neelangarai",600002,false,,,https://www.openstreetmap.org/node/6950288001
+Chennai,Sai Ortho Care Hospital,general_hospital,false,mapped,,"55, Sadulla Street, T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6936708005
+Chennai,Sakthi Hospital &Reasearch Centre Helath Care Organization,general_hospital,false,mapped,,"No: 175, Near Indian Bank, Triplicane, Big Street",600005,false,,,https://www.openstreetmap.org/node/7252333397
+Chennai,Sankar Eye Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600011,false,,,https://www.openstreetmap.org/node/7825009817
+Chennai,Sankara Nethralaya,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/209546207
+Chennai,"Sankara Nethralaya, Chennai",general_hospital,false,mapped,,"(A Unit Of Medical Research Foundation)41/18, College Road, Nungambakkam",600006,false,,,https://www.openstreetmap.org/node/6936134771
+Chennai,"Santhigiri Ayurveda and Siddha Hospital, Chennai",general_hospital,false,mapped,,"No.159 Lloyds Road , Siva .Ent Hospital Building",600014,false,,,https://www.openstreetmap.org/node/6927380447
+Chennai,Santosh Hospital Pvt Ltd,general_hospital,false,mapped,,"No. 1, 7Th Avenue, Besant Nagar. Near Velankanni Church",600020,false,,,https://www.openstreetmap.org/node/6927769046
+Chennai,Santosham Chest Hospital,general_hospital,false,mapped,,"Egmore, Chennai",600008,false,,,https://www.openstreetmap.org/node/7824965221
+Chennai,Sarswathi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/442508332
+Chennai,Sathya Physiotherapy Centre,general_hospital,false,mapped,,"24,Coats Road, T.Nagar",600017,false,,,https://www.openstreetmap.org/node/6936681265
+Chennai,Satish Eye Hospital,general_hospital,false,mapped,,"No. 15, Ormes Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6926055600
+Chennai,Seethapathy Nursing Home,general_hospital,false,mapped,,"241,Royupattak High Road",600014,false,opd_clinic,,https://www.openstreetmap.org/node/6937594692
+Chennai,Selvarangam Hospital,general_hospital,false,mapped,,"C-54, 1 St Main Road, Anna Nagar East, Near Chinthamani Supermarket",600102,false,,,https://www.openstreetmap.org/node/6935274089
+Chennai,Sen Hospital,general_hospital,false,mapped,,"New No. 51, 18,Bunder Garden Street,Perambur,Opposite Lourdes Girls School",600011,false,,,https://www.openstreetmap.org/node/6914768001
+Chennai,Senthil Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1957903721
+Chennai,Seven Wells Hospital,general_hospital,false,mapped,,"Near Seven Wells Police Station, Seven Wells, Amman Koil Street,Chennai-1",600001,false,,,https://www.openstreetmap.org/node/7252333381
+Chennai,Shaarave Hospital,general_hospital,false,mapped,,Mint Street,600001,false,,,https://www.openstreetmap.org/way/1176875169
+Chennai,Shali Day & Night Hospital,general_hospital,false,mapped,,"Vadapalani, Chennai",600094,false,,,https://www.openstreetmap.org/node/7823776213
+Chennai,Shifa Hospital And Reasearch Centre,general_hospital,false,mapped,,"Near Star Theatre, Triplicane, Quaide-Millah High Road",600005,false,opd_clinic,,https://www.openstreetmap.org/node/7252333330
+Chennai,Shreyas hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9980280804
+Chennai,Shri Balaji Hospital - Chennai,general_hospital,false,mapped,,"No-36, Brickkiln Road Near Abirani Theatre",600012,false,,,https://www.openstreetmap.org/node/6934407803
+Chennai,Sindhu hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259129922
+Chennai,"Sinus And Nose Hospital - Mylapore, Chennai",general_hospital,false,mapped,,"35 A, Santhome High Road, Marina Beach",600004,false,,,https://www.openstreetmap.org/node/6934146446
+Chennai,Sir Ivan Stedford Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7843239851
+Chennai,Siva E N T Hospital,general_hospital,false,mapped,,"136 (295), Triplicane High Road",600005,false,,,https://www.openstreetmap.org/node/7181684162
+Chennai,Sooriya Hospital,general_hospital,false,mapped,,"No.1, Near By Avm Studio, Saligramam, Arunachalam St",600093,false,,,https://www.openstreetmap.org/node/6936708989
+Chennai,Soundarapandian Bone and Joint Hospital Research Institute Pvt. Ltd.,general_hospital,false,mapped,,"Aa 16, 3Road Main Road, Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/6914768086
+Chennai,Spot Hospital,general_hospital,false,mapped,,"No.36, Dr. Ambedkar Road, Kodambakkam",600024,false,,,https://www.openstreetmap.org/node/6936976871
+Chennai,Sree Sanjeevi Rayan Hospital,general_hospital,false,mapped,,"MA Nagar, Padiyanallur, Thiruvallur, NH-5, Great Northern Trunk Road, Thiruvallu",600052,false,,,https://www.openstreetmap.org/node/7210899888
+Chennai,Sri Bala Nursing Home,general_hospital,false,mapped,,"46, S.R.P. Kil Street(North) T.V.K.Nagar",600082,false,,,https://www.openstreetmap.org/node/6929255218
+Chennai,Sri Chakra Hospital,general_hospital,false,mapped,,Chennai,,false,,,https://www.openstreetmap.org/node/2145405955
+Chennai,Sri Devi Speciality Hospial,general_hospital,false,mapped,,"New No.4, Old No.1620-A, 16Th Main Road, Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/295552092
+Chennai,Sri Eshodha Hospital,general_hospital,false,mapped,,"No.46, Konnur High Road Ayanavaram",600023,false,,,https://www.openstreetmap.org/node/6934036697
+Chennai,Sri Kalyan Hospital,general_hospital,false,mapped,,"12, First Main Road Kasturba Nagar Adyar",600001,false,,,https://www.openstreetmap.org/node/6914764653
+Chennai,Sri Kumaran Multi Speciality Hospital,general_hospital,false,mapped,,"N0:532, Suriya Narayana Street, Royapuram",600012,false,,,https://www.openstreetmap.org/node/6928327073
+Chennai,Sri Parthasarathy Hospital,general_hospital,false,mapped,,"Narayana Krishnaraja Puram, Triplicane",600005,false,,,https://www.openstreetmap.org/node/7823415088
+Chennai,Sri Raghavendra Hospital (sidha),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14059867401
+Chennai,Sri Ramachandra Medical Centre and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/313027868
+Chennai,Sri Ranga Hospitals,general_hospital,false,mapped,,"No.06, Chokkalingam St, Jeth Nagar, Mandaveli",600028,false,,,https://www.openstreetmap.org/node/7210911300
+Chennai,Sri Sai Krs Hospital,general_hospital,false,mapped,,"No.39, Ashok Nagar, 7Th Avenue",600083,false,,,https://www.openstreetmap.org/node/6926045326
+Chennai,Sri Venkateshwara`s C.M. Hospital,general_hospital,false,mapped,,"No.1, 47th Street, 5th Main Road",600061,false,,,https://www.openstreetmap.org/node/6934186203
+Chennai,Srinivas Priya Hospital (P) Ltd,general_hospital,false,mapped,,"Old No.89,& New No.106 Pate Road Perambur, (Near Perambur Railway Station), Patel Road",600011,false,,,https://www.openstreetmap.org/node/6934246102
+Chennai,"Srinivasa Hospital P P N, Chennai",general_hospital,false,mapped,,"47, Railway Station Road, Near Post Office, Kodambakkam",600024,false,,,https://www.openstreetmap.org/node/6937434309
+Chennai,Sriramachandra Hospital,general_hospital,false,mapped,,"Near Porur Lake, Porur, Ramachandra Nagar",600116,false,,,https://www.openstreetmap.org/node/7257421544
+Chennai,Srisaihospital With Matrinity Facility,general_hospital,false,mapped,,"No: 36, Near Dayasadan Agarwal Vidyalaya, Maduravoyal, V.G.P Amudha Nagar",600095,false,,,https://www.openstreetmap.org/node/7252333346
+Chennai,St Anthony's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12581658601
+Chennai,St. Joseph Cluny Hospital,general_hospital,false,mapped,,"Perambur, Chennai",600082,false,,,https://www.openstreetmap.org/node/7825009790
+Chennai,Standard Hospital,general_hospital,false,mapped,,"No.55, Virugambakkam, Elango Nagar Main Road",600092,false,,,https://www.openstreetmap.org/node/7252333388
+Chennai,Stanley Medical College and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/28345285
+Chennai,Stanley Medical College and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/47416302
+Chennai,Starlight Hospitals Pvt Ltd,general_hospital,false,mapped,,"Old No 3, New 11, North Mada Street, Near Marundeeswarar Temple, Near Thiruvanmiyur Bus Terminus",600041,false,,,https://www.openstreetmap.org/node/6926808792
+Chennai,Subam Specialities Hospitals,general_hospital,false,mapped,,"No. 46, (Opp) Vembulliammal Koil, Virugambakkam, Avm Avenue",600092,false,,,https://www.openstreetmap.org/node/7252333341
+Chennai,Subha Hospital,general_hospital,false,mapped,,"87/38, M.S. Koil Street, Royapuram",600013,false,,,https://www.openstreetmap.org/node/6926060954
+Chennai,"Sudha Hospital, Chennai",general_hospital,false,mapped,,"51/18, Adam Sahib Street, Pumping Station Road, Roya Puram",600013,false,,,https://www.openstreetmap.org/node/6936695226
+Chennai,Sugam Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11782793599
+Chennai,Sugam Hospitals,general_hospital,false,mapped,,"No 107 A, Grand Southern Trunk Road, Chrompet",600044,false,,,https://www.openstreetmap.org/way/354562297
+Chennai,Sugar Hospital,general_hospital,false,mapped,,"Kolathur, Chennai",600099,false,,,https://www.openstreetmap.org/node/7825009805
+Chennai,Sugumar Hospital,general_hospital,false,mapped,,,600003,false,,,https://www.openstreetmap.org/node/7824965211
+Chennai,Sundaram Cancer Centre,general_hospital,false,mapped,,"Flat1/B,Ii Floor,Old#No191,New#297,Precision Diagnostics Complex,Periyar Evr Salai(P.H.Road)Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6936339695
+Chennai,Sundaram Medical Foundation,general_hospital,false,mapped,,"9-C, Shanthi Colony Iv Avenue, Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/295552091
+Chennai,Sunder Eye Hospital,general_hospital,false,mapped,,"W - 98, Second Avenue West Madras Medical Centre",600040,false,,,https://www.openstreetmap.org/node/6932740110
+Chennai,Sunrays Laproscopic Centre,general_hospital,false,mapped,,"Next To Ashok Nagar Bus Statnd, Ashok Nagar, 2Nd Avenue",600083,false,,,https://www.openstreetmap.org/node/7257421540
+Chennai,Swasthik Health Care center,general_hospital,false,mapped,,"Near M.R. Nagar, Bus Stop, Moolakadai, Perambur, Ist Main Road",600039,false,,,https://www.openstreetmap.org/node/7252256177
+Chennai,Swastik Hospital,general_hospital,false,mapped,,"Annamalai Colony, Chennai",600093,false,,,https://www.openstreetmap.org/node/7823776233
+Chennai,"Tamil Nadu Government Dental College & Hospital, Chennai",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/310504820
+Chennai,Tamil Nadu Urological Research Centre,general_hospital,false,mapped,,"No.76,Nelson Manickam Road, Aminjikaral",600026,false,,,https://www.openstreetmap.org/node/6934897845
+Chennai,Tamil Nadu Urological Research Centre Best Kidney Stone Clinic,general_hospital,false,mapped,,"Poonamallee High Road,Arumbakkam LandMark : Next to Chennai Ford LandMark",636106,false,,,https://www.openstreetmap.org/node/7210895386
+Chennai,The Best Hospital Private Ltd,general_hospital,false,mapped,,"Near Power House, Kodambakkam, Vellala Street",600024,false,,,https://www.openstreetmap.org/node/7252333406
+Chennai,The Crescent Hospital,general_hospital,false,mapped,,"Mirsahibpet, Royapettah",600014,false,,,https://www.openstreetmap.org/node/7823415084
+Chennai,The Cresent Hospital,general_hospital,false,mapped,,"New No:91, Old No: 46, Royapettah, Dr. Besant Road",600014,false,,,https://www.openstreetmap.org/node/5336542921
+Chennai,The Shankara Nethralaya Academy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1408942020
+Chennai,"Thulasi Krishna Nursing Home, Kodambakkam",general_hospital,false,mapped,,"# 5, First Street, Taylors Estate, Kodambakkam",600024,false,,,https://www.openstreetmap.org/node/6935224404
+Chennai,Tiruvottiyur Government Hospital,general_hospital,false,mapped,,"Thiruvottiyur Government Hospital, Thiruvottiyur, Thiruvotriyur High Road",600019,false,,,https://www.openstreetmap.org/way/907941478
+Chennai,Titan Eye,general_hospital,false,mapped,,"Road s Enterprises Pvt Limited, Franchisee Of Titan Eye Rbn Tower,Ak-2,4Th Avenue,Shanthi Colony,Annanagar",600040,false,,,https://www.openstreetmap.org/node/6936696240
+Chennai,Tosh Hospitals Private Limited,general_hospital,false,mapped,,"No.34/72, Ormes Road, Kilpauk",600010,false,,,https://www.openstreetmap.org/node/6936316468
+Chennai,Trinity Acute Care Hospital - Chennai,general_hospital,false,mapped,,"No:33, Near Alwarpet Signal, Mylapore, Desikan Road",600004,false,,,https://www.openstreetmap.org/node/6929398895
+Chennai,Triplicane Government Hospital,general_hospital,false,mapped,,"Near V.House Bus Stop, Icce Hpuse, Dr.Bescent Road",600005,false,,,https://www.openstreetmap.org/node/7252333409
+Chennai,Triveni Hospital,general_hospital,false,mapped,,"Mylapore, Chennai",600004,false,,,https://www.openstreetmap.org/node/7823415048
+Chennai,"Trust Hospital, Chennai",general_hospital,false,mapped,,"N0 122,Medavakkam Tank Road,Ayanavaram",600023,false,,,https://www.openstreetmap.org/node/6936696239
+Chennai,Tt Ranganathan Clinical Research Foundation,general_hospital,false,mapped,,"17,Iv Main Road,Indira Nagar",600020,false,,,https://www.openstreetmap.org/way/29046387
+Chennai,Tune 32 Hospital,general_hospital,false,mapped,,"Komaleeswaranpet, Egmore, Chennai",600002,false,,,https://www.openstreetmap.org/node/7824965222
+Chennai,U.K. Hospitals Pvt. Ltd.,general_hospital,false,mapped,,"103/112, D- Block,1st Main Road, Annanagar East",600102,false,,,https://www.openstreetmap.org/node/6936696229
+Chennai,U.S. Hospital,general_hospital,false,mapped,,"Balakumaran Nagar, Kolathur",600099,false,,,https://www.openstreetmap.org/node/7825009823
+Chennai,Udhi Eye Hospitals,general_hospital,false,mapped,,"No. 9, Murrays Gate Road, Alwarpet,Next To Jevnampet Post Office",600018,false,,,https://www.openstreetmap.org/way/156240637
+Chennai,Uma Sankaran Siddha Hospital,general_hospital,false,mapped,,"Radhakrishnan Nagar, Thiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/7823415056
+Chennai,Unani sidha ayurvedha in patient block,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7320948885
+Chennai,V S Hospital,general_hospital,false,mapped,,"Santhi Nagar, Kolathur, Chennai",600082,false,,,https://www.openstreetmap.org/node/7825002779
+Chennai,V.K. Hospital,general_hospital,false,mapped,,"No.77, Dr. Alagappa Road, Purasawalkam",600084,false,,,https://www.openstreetmap.org/node/6936696196
+Chennai,VHS Multispeciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1410844331
+Chennai,VSR Hospital,general_hospital,false,mapped,,"plat no pc 5, black 10, Church road",,false,,,https://www.openstreetmap.org/node/5492573024
+Chennai,Vadapalani Multispeciality Hospital,general_hospital,false,mapped,,"Near Murugan Temple, Vadapalani, Palaniandavar Koil St",600026,false,,,https://www.openstreetmap.org/node/6914927162
+Chennai,Vadivelu Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12619467462
+Chennai,Vasan,general_hospital,false,mapped,,"Anna Salai (Mount Road), Saidapet",600015,false,,,https://www.openstreetmap.org/way/343141649
+Chennai,Vasan Dental Care,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/231052536
+Chennai,Vasan Eye Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1560720462
+Chennai,"Vasan Eye Care Hospital, Neelankarai",general_hospital,false,mapped,,"No 20, Thamirabarani Towers, Ecr Road, Kabaliswarer Nagar, Neelankarai",600041,false,,,https://www.openstreetmap.org/node/6933279103
+Chennai,"Vasan Eye Care Hospital, Perambur",general_hospital,false,mapped,,"#289/149, D.No.149, ,Paper Mills Road, Opp To 70 Feet Road,Perambur",600082,false,,,https://www.openstreetmap.org/node/6916205172
+Chennai,"Vasan Eye Care Hospital, Tondiarpet",general_hospital,false,mapped,,"New No 976, Old No 447, T H Road,Old Washermenpet, Opp To Nirmala Silks,Tondiarpet",600021,false,,,https://www.openstreetmap.org/node/6933802716
+Chennai,"Vasan Eye Care Hospital, Vadapalani",general_hospital,false,mapped,,"D No 154/2, Aroot Road, Vadapalani",600026,false,,,https://www.openstreetmap.org/node/595706154
+Chennai,Vasantha Hospital,general_hospital,false,mapped,,,600014,false,,,https://www.openstreetmap.org/node/7823415059
+Chennai,Vasantha Subramanian Hospitals Pvt Ltd,general_hospital,false,mapped,,"13, East Spurtank Road, Chetpet",600031,false,,,https://www.openstreetmap.org/node/6933794368
+Chennai,Vasanthi Orthopaedic Hospital,general_hospital,false,mapped,,"Cp-50, Razack Garden Main Road, Arumbakkam",600106,false,,,https://www.openstreetmap.org/node/6914880584
+Chennai,"Vasanthram Hospital (P) Ltd.,",general_hospital,false,mapped,,"No.7, Varadappan Street,West Mambalam",600033,false,,,https://www.openstreetmap.org/node/6914911764
+Chennai,Velachery K S Hospital,general_hospital,false,mapped,,"No.14, 10Th Cross Street , A.G.S.Colony, Velachery",600042,false,,,https://www.openstreetmap.org/node/6936663153
+Chennai,Velachery SABA Hospital,general_hospital,false,mapped,,,600042,false,,,https://www.openstreetmap.org/node/3372786283
+Chennai,Venkataeswara Hospitals,general_hospital,false,mapped,,"121-A(New No-36A), Chamiers Road, Nandanam",600035,false,,,https://www.openstreetmap.org/node/375668400
+Chennai,Vepery Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2485567524
+Chennai,Vijaya Heart Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/459648701
+Chennai,Vijaya Heart Foundation - Vijaya Hospital,general_hospital,false,mapped,,"180, Nsk Salai, Vadapalani",600026,false,,,https://www.openstreetmap.org/node/6927647007
+Chennai,Vijaya Institute Of Trauma and Orthopadics,general_hospital,false,mapped,,"No.175, N.S.K.Salai, Vadapalani",600026,false,opd_clinic,,https://www.openstreetmap.org/node/6914880505
+Chennai,Vikram Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/258978417
+Chennai,"Vinayagam Laser Hospital, Chennai",general_hospital,false,mapped,,"194, Old No 289, Lloyd's Road, Avvai Sanmugam Salai, Royapettah",600014,false,,,https://www.openstreetmap.org/node/7181711080
+Chennai,Vishnu Eye Clinic and Laser Foundation,general_hospital,false,mapped,,"No C 46, Near Chintamani, 2nd Avenue, Anna Nagar East",600102,false,,,https://www.openstreetmap.org/node/6927308315
+Chennai,West Madras Medical Centre,general_hospital,false,mapped,,"W-98, Second Avenue Anna Nagar",600040,false,,,https://www.openstreetmap.org/node/6932068862
+Chennai,Women and Children Foundation,general_hospital,false,mapped,,"4 / 1 & 4/2 , Porur Somasundaram, North Usman Road T Nagar",600017,false,,,https://www.openstreetmap.org/node/6936695178
+Chennai,Xcellent Care Superspeciality Hospital,general_hospital,false,mapped,,"7/14, 7Th Cross Street, Rajalakshmi Nagar, Velachery",600042,false,,,https://www.openstreetmap.org/node/6936695177
+Chennai,Yogi Vedha Kumari Hospital,general_hospital,false,mapped,,"Near Central Bank (Bus Stop), Mandaveli, Devanathan St",600028,false,,,https://www.openstreetmap.org/node/6936695172
+Chennai,corporation hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/462740006
+Chennai,skandan nursing home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/591555028
+Chennai,sree dhanalakshmi family clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1315895438
+Chennai,"அறிஞர் அண்ணா அரசு இந்திய,மருத்துவமனை,அரும்பாக்கம்,சென்னை-106",general_hospital,false,mapped,,Anna Arch Road,,false,,,https://www.openstreetmap.org/way/100857284
+Chennai,ஆந்திர மாநில சபா,general_hospital,false,mapped,,"No 11, 12, Dr Durgabai Deshmukh Road,R. A .Puram",600028,false,,,https://www.openstreetmap.org/way/217726810
+Chennai,உழைப்பாளி மருத்துவமனை,general_hospital,false,mapped,,Arunachalam St,,false,,,https://www.openstreetmap.org/node/8108467017
+Chennai,எழும்பூர் அரசு மருத்துவமனை,general_hospital,false,mapped,,,600008,false,,,https://www.openstreetmap.org/way/29115463
+Chennai,புனித இஸ்பேல் மருத்துவமனை,general_hospital,false,mapped,,Mylapore,600004,false,,,https://www.openstreetmap.org/way/35312695
+Chennai,ஹிபா சிறப்பு மருத்துவமனை,general_hospital,false,mapped,,"25,53, Veeraraghava Street (Big St)",600005,true,,,https://www.openstreetmap.org/node/5547728024

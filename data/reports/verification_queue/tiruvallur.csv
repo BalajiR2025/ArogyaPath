@@ -1,0 +1,297 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Tiruvallur,Aravind Eye Hospital,general_hospital,false,mapped,+91 44 4095 6100,"10, Mount Poonamallee Highway, Chennai",600077,false,emergency,,https://www.openstreetmap.org/node/7819840767
+Tiruvallur,Kauvery Hospital,general_hospital,false,mapped,+914440006000,"#199, Luz Church Road, Chennai",600004,false,emergency,,https://www.openstreetmap.org/node/3118864398
+Tiruvallur,Public Health Centre (In Patient Block),general_hospital,false,mapped,044 2489 3172/7008/3101,"174/114, Lake View Road, West Mambalam",600033,false,emergency,,https://www.openstreetmap.org/way/332525434
+Tiruvallur,SRM Hospital,general_hospital,false,mapped,044 2474 4727,"68, Thambiah Road, Duraiswamy Subway, West Mambalam, Chennai, Tamil Nadu 600033, West Mambalam",600033,true,emergency,,https://www.openstreetmap.org/way/350538223
+Tiruvallur,Women And Children Foundation Hospital,general_hospital,false,mapped,"04425508210, 8939957777, 8939917","1279 B, Poompuhar Nagar 1st Main Road",600099,true,maternity,,https://www.openstreetmap.org/node/10261422409
+Tiruvallur,24 Hours Hospital,clinic,false,mapped,,"Karaneeswar Koil Street, Saidapet",600015,false,emergency,,https://www.openstreetmap.org/node/2676678607
+Tiruvallur,ACS Medical College And Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1833926660
+Tiruvallur,Amma Hospital,general_hospital,false,mapped,,"1, 7th street, Choolaimedu high road, Chennai",600094,false,emergency,,https://www.openstreetmap.org/node/1472969165
+Tiruvallur,Apollo Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/132073184
+Tiruvallur,Apollo Speciality Hospital - Block A,general_hospital,false,mapped,,"320, Padma Complex, Anna Salai (Mount Road), Chennai",600035,false,emergency,,https://www.openstreetmap.org/way/315499682
+Tiruvallur,Chennai Corporation 24 Hours Maternity Hospital,general_hospital,false,mapped,,"Jeenis Road, Chennai",600015,false,emergency,,https://www.openstreetmap.org/way/262012749
+Tiruvallur,District Government Hospital - Tiruvallur,general_hospital,false,mapped,,"Sh 57, Hariram Nagar, Poonga Nagar, Kakkalur",602001,false,emergency,,https://www.openstreetmap.org/way/249317000
+Tiruvallur,Divya Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/254986491
+Tiruvallur,Dr. Premkumar's Orthopedic Clinic,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/7254940229
+Tiruvallur,Essvee Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/354290251
+Tiruvallur,Ezhil Hospital,general_hospital,false,mapped,,"Govindan Road, Saidapet",600015,false,emergency;trauma,,https://www.openstreetmap.org/node/5631872277
+Tiruvallur,J.V. Hospitals Llp,general_hospital,false,mapped,,Tailor Estate 1st Street,,false,emergency,,https://www.openstreetmap.org/way/354839873
+Tiruvallur,Jaws Dental Foundation,general_hospital,false,mapped,,"158, 30th Street, Anna Nagar East",600102,false,emergency,,https://www.openstreetmap.org/node/2559180846
+Tiruvallur,MN Eye Hospital,general_hospital,false,mapped,,"781, Thiruvottriyur High Road, Chennai",600021,false,emergency,,https://www.openstreetmap.org/way/361224706
+Tiruvallur,Mahalakshmi Multi-Speciality Hospital,general_hospital,false,mapped,,Chennai - Tiruttani - Renigunta Road,,false,emergency,,https://www.openstreetmap.org/way/354452683
+Tiruvallur,R.K.B. Hospitals,general_hospital,false,mapped,,"#45 , J.N. Road,Oil Mill",602001,false,emergency,,https://www.openstreetmap.org/way/249316510
+Tiruvallur,RMS Ropheka Multi Speciality Hospitals,general_hospital,false,mapped,,"16, Vichoor - Echanguli Road, Chennai",600103,true,dialysis;emergency;maternity;neurology;paediatric;surgery;trauma,,https://www.openstreetmap.org/node/13456132677
+Tiruvallur,Shree Ortho Clinic,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/10742379758
+Tiruvallur,Sri Ramachandra Institute of Higher Education and Research,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/28493363
+Tiruvallur,Sukrthi Nursing Home,general_hospital,false,mapped,,"21, Mullai Street, Chennai",600091,false,emergency,,https://www.openstreetmap.org/node/2669702938
+Tiruvallur,Tamil Nadu Government Multi Super Speciality Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/217960574
+Tiruvallur,Venkata rathnam Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/2607437437
+Tiruvallur,Vinitha Multi Speciality Hospital,general_hospital,false,mapped,,"No 70, Josier Street, Tirumurthy Nagar, Nungambakkam, Chennai",600034,false,emergency,,https://www.openstreetmap.org/way/1264854948
+Tiruvallur,Xcellent Care Hospital,general_hospital,false,mapped,,"7th Cross Street, Rajalaksmi nagar",,false,emergency,,https://www.openstreetmap.org/way/355074781
+Tiruvallur,Ayanavaram 24 hours hospital,general_hospital,false,mapped,+9198843 09028,"304 B, Konnur High Road",600023,true,,,https://www.openstreetmap.org/node/14059898301
+Tiruvallur,BM Hospital,general_hospital,false,mapped,044-22670277,5th Main Road,,false,,,https://www.openstreetmap.org/node/310910945
+Tiruvallur,Biocosmo Healthcare,general_hospital,false,mapped,7200080075,"27, Mahalingapuram Main Road",600034,false,,,https://www.openstreetmap.org/node/5367950021
+Tiruvallur,Chennai Clinical Centres,general_hospital,false,mapped,+919841910001,"6, 16th Cross Street, Chennai",600020,false,,,https://www.openstreetmap.org/way/328706398
+Tiruvallur,Frame of Mind - SCARF Psychiatric Hospital,general_hospital,false,mapped,+919150587361;04426151073; 04426,"R/7a, N Main Rd, Kailash Colony, Sector A, Anna Nagar West Extension, Chennai, Tamil Nadu 600101",,false,,,https://www.openstreetmap.org/node/10271805421
+Tiruvallur,GURU EYE HOSPITAL,general_hospital,false,mapped,+914425980998,"6, SOMU STREET 6th LANE",600013,false,,,https://www.openstreetmap.org/node/4813324323
+Tiruvallur,Helios Advanced Skin Hair & Laser Clinic Pvt Ltd,general_hospital,false,mapped,099400 58215,"Alayam Space 4, Ananda Street",600018,false,,,https://www.openstreetmap.org/node/14105458201
+Tiruvallur,Jananam Fertility Centre,general_hospital,false,mapped,+91 44 4359 0330,"22/10, 11, Kazura Garden, 1st Street, Chennai",600115,false,,,https://www.openstreetmap.org/node/11679595256
+Tiruvallur,K.M. Nursing Home,general_hospital,false,mapped,044 4353 0015,"1/459, 31st St, Sector 6, K. K. Nagar, Chennai, Tamil Nadu 600078",,true,,,https://www.openstreetmap.org/node/8099947735
+Tiruvallur,KS Bone and Joint Clinic - Ortho,general_hospital,false,mapped,98842 83582,"B 50, Gangai Amman Koil St, Jawahar Nagar, West Jafferkhanpet, Chennai, Tamil Nadu 600083",,false,,,https://www.openstreetmap.org/node/8108591031
+Tiruvallur,King Institute of Preventive Medicine and Research,general_hospital,false,mapped,044-22501520,Chennai,600032,false,,,https://www.openstreetmap.org/node/5525433061
+Tiruvallur,New Life Family Hospitals,general_hospital,false,mapped,044 26566823,"4, Church road",,false,,,https://www.openstreetmap.org/node/5492577281
+Tiruvallur,Prashanth Hospitals,general_hospital,false,mapped,+91 44 2243 9494;+91 44 4680 554,"36, Velachery Main Road, Chennai",600042,false,,,https://www.openstreetmap.org/node/8639896900
+Tiruvallur,Prashanth Superspeciality Hospital Kolathur,general_hospital,false,mapped,+914469177777,,,false,,,https://www.openstreetmap.org/way/1155182281
+Tiruvallur,"Qure Ortho Clinic, Physiotherapy, X Ray & Pharmacy",general_hospital,false,mapped,095000 06644,"68, 18th St, Balaji Nagar Extn-II, Vanuvampet, Madipakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/5792664046
+Tiruvallur,Shens Multi-Speciality Hospital,general_hospital,false,mapped,044 2471 5000,"40, 11th Ave, Mettuppalayam, Ashok Nagar, Chennai, Tamil Nadu 600083",,true,,,https://www.openstreetmap.org/node/8111861614
+Tiruvallur,Vasantha Memorial Cancer Centre,general_hospital,false,mapped,+91 9791048379,"No. 33, 35th Street, Opp JFA Showroom, Ashok Nagar, Chennai",600083,false,,,https://www.openstreetmap.org/node/10294576078
+Tiruvallur,Vels Medical College and Hospital,general_hospital,false,mapped,+914435035035,,,false,,,https://www.openstreetmap.org/way/1154910967
+Tiruvallur,ACS Medical College And Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/178105895
+Tiruvallur,ARK Hospital,general_hospital,false,mapped,,Gandhi Road,,false,,,https://www.openstreetmap.org/node/5570522545
+Tiruvallur,Aaditya Kamaraja Eye Hospital,general_hospital,false,mapped,,"No.36, Ist Main Road, Alwarthirunagar Annexe, Alwarthirunagar, Chennai",600087,false,,,https://www.openstreetmap.org/node/6937497904
+Tiruvallur,"Aakash Hospital, Tiruvallur",general_hospital,false,mapped,,T H Road,600019,false,,,https://www.openstreetmap.org/node/6937109075
+Tiruvallur,Abirami Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5227836679
+Tiruvallur,Agarwal Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/156250603
+Tiruvallur,Agarwal Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1955943159
+Tiruvallur,Alpha Hospital,general_hospital,false,mapped,,"Kayalarmedu, Gummidipoondi",601201,false,,,https://www.openstreetmap.org/node/7818702373
+Tiruvallur,"Anand Hospital, Chennai",general_hospital,false,mapped,,"201, Kamarajar Salai Manali Chennai",600068,false,,,https://www.openstreetmap.org/node/6929257550
+Tiruvallur,Annai Hospital,general_hospital,false,mapped,,"Vasantha Nagar, Rajakadai",600019,false,,,https://www.openstreetmap.org/node/7818702409
+Tiruvallur,Annai Siddha Ayurvedha Hospital,general_hospital,false,mapped,,"Ram Nagar, Thirupachur",631203,false,,,https://www.openstreetmap.org/node/7819840731
+Tiruvallur,Apollo Clinic & Pharmacy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/459635161
+Tiruvallur,Apollo Free Emergency Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1948616260
+Tiruvallur,Apollo Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/211260239
+Tiruvallur,Appasamy Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941471945
+Tiruvallur,Appasamy Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941611681
+Tiruvallur,Appolo Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/941621037
+Tiruvallur,Appolo Speciality Hospital Vanagram,general_hospital,false,mapped,,"Plot No 64, Vanagaram-Ambattur Rd, Ayanambakkam",600095,false,,,https://www.openstreetmap.org/node/2966142809
+Tiruvallur,Arjuna Hospital,general_hospital,false,mapped,,,602001,false,,,https://www.openstreetmap.org/node/7819840739
+Tiruvallur,Ashwini Eye Care,general_hospital,false,mapped,,"No.G4, Srivatsa Apartments, Plot No:196, Old Mth Road,Ambattur, Chennai",600053,false,,,https://www.openstreetmap.org/node/1621246558
+Tiruvallur,Athipathy Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/364721502
+Tiruvallur,Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/131961841
+Tiruvallur,B B Hospital,general_hospital,false,mapped,,"No.52, Dayalunagar, Kolathur, Near Villirakham Railway Station",600049,false,,,https://www.openstreetmap.org/node/6936994823
+Tiruvallur,B.M.Orthopaedic Hospital,general_hospital,false,mapped,,"# 3/157, M.T.H.Road, ,Ambattur",600053,false,,,https://www.openstreetmap.org/node/540658116
+Tiruvallur,"B.R.Hospital, Tiruttani",general_hospital,false,mapped,,"10 & 12 Alamaran Street,Tiruttani",631209,false,,,https://www.openstreetmap.org/node/6929625902
+Tiruvallur,Be Well Hospital,general_hospital,false,mapped,,"Mahalakshmi Nagar, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/7819840775
+Tiruvallur,Bhadra Homeo,general_hospital,false,mapped,,"PERUNGUDI, CHENNAI",600096,false,,,https://www.openstreetmap.org/node/1446415367
+Tiruvallur,Bora Hospital,general_hospital,false,mapped,,"Subramania Mudali Street, Saidapet",600015,false,,,https://www.openstreetmap.org/way/337929079
+Tiruvallur,CSI Hospital,general_hospital,false,mapped,,Thiruvallur,602001,false,,,https://www.openstreetmap.org/node/7819840771
+Tiruvallur,Cancer Institute,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/312000326
+Tiruvallur,Cantonment General Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32896904
+Tiruvallur,Cauvery Trust Hospital,general_hospital,false,mapped,,"No.36, Ponnankinaru Street, Villivakkam",600049,false,,,https://www.openstreetmap.org/node/6914768063
+Tiruvallur,Chamdhi Netralayam Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9717766098
+Tiruvallur,Chennai Fertility Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/354814307
+Tiruvallur,Chennai Heritage Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/355067576
+Tiruvallur,Chennai Medical Centre Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4486583996
+Tiruvallur,Chennai National Hospital Speciality Clinics,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1104433136
+Tiruvallur,Chennai Skin Foundation,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2587530810
+Tiruvallur,Chennai Urology & Robotics Institute,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1373636356
+Tiruvallur,Cherish Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1234813078
+Tiruvallur,Chinna Porur Government Hospital,general_hospital,false,mapped,,"Hospital Rd, Sairam Avenue, Valasaravakkam, Chennai",600089,false,,,https://www.openstreetmap.org/node/7257421549
+Tiruvallur,Chinnammal Ent Hospital,general_hospital,false,mapped,,"No 387 Drr Complex 1st Floor,Opposite Indian Oil Petrol Pump,Trunk Road,Karaiyanchavadi,Chennai",600056,false,,,https://www.openstreetmap.org/node/6930464973
+Tiruvallur,Cholayil Sanjeevanam Ayurveda,general_hospital,false,mapped,,"50, Block 1 1st Flr Amm Towers",600037,false,,,https://www.openstreetmap.org/node/6930489015
+Tiruvallur,"Commissioner of Police office, Greater chennai Police",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12146055740
+Tiruvallur,Corporation Baby Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/217846762
+Tiruvallur,Corporation Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/303590777
+Tiruvallur,Cure Well Hospital,general_hospital,false,mapped,,Nazarathpettai,600069,false,,,https://www.openstreetmap.org/node/7819840743
+Tiruvallur,D R J Hospital P. Ltd.,general_hospital,false,mapped,,"No: 9, 100 Feet Road, Nehru National Highway, Kolathur",600099,false,,,https://www.openstreetmap.org/node/6936369001
+Tiruvallur,D.R.R. Eye Hospital,general_hospital,false,mapped,,"399, Trunk Road, Karayanchavadi, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/6915520031
+Tiruvallur,DPS Hospital,general_hospital,false,mapped,,"Nambi Nagar, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/7819840741
+Tiruvallur,Dr Agarwals Eye Hospital Ltd,general_hospital,false,mapped,,No 157 Jawaharlala Nehru Road,602001,false,,,https://www.openstreetmap.org/node/6932453594
+Tiruvallur,Dr Kabir's Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296731781
+Tiruvallur,Dr Sridhars'Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296732187
+Tiruvallur,Dr Venugopals' Sundaram Clini,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2296731456
+Tiruvallur,Dr. Agarwal's Eye Hospital,general_hospital,false,mapped,,"No:3,1st Floor, Main Road,Kamaraj Nagar, Avadi,Chennai",600071,false,,,https://www.openstreetmap.org/node/6928030150
+Tiruvallur,Dr. Arvind Vision Care,general_hospital,false,mapped,,"Old No.61New No.3,Reddy Palayam Road,Mugappair West",600037,false,,,https://www.openstreetmap.org/node/6928330859
+Tiruvallur,Dr. Janardhanan Multispeciality Dental Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2253361647
+Tiruvallur,Dr. Mehta's Hospitals - Global Campus,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1289802426
+Tiruvallur,Dr. Nesam Multispeciality Dental Hospital,general_hospital,false,mapped,,"Tiruvallur High Road, Manavalanagar",602002,false,,,https://www.openstreetmap.org/node/7819840784
+Tiruvallur,Dr. Sarojini Hospital,general_hospital,false,mapped,,Gandhi Road,602001,false,,,https://www.openstreetmap.org/node/7819840804
+Tiruvallur,Dr. Vijay's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11162390408
+Tiruvallur,Dr.Agarwals Eye Hospital,general_hospital,false,mapped,,Chennai,600042,false,,,https://www.openstreetmap.org/node/6928936148
+Tiruvallur,Dr.Bala Lakshmi Hospital,general_hospital,false,mapped,,"Mookambigai Nagar, Ponneri",601204,false,,,https://www.openstreetmap.org/node/7818702424
+Tiruvallur,Dr.Bhats Eye Hospital,general_hospital,false,mapped,,"Vijoya Complex,No.1.M.J.H.Road,Ambattur,Chennai",600053,false,,,https://www.openstreetmap.org/node/6928800365
+Tiruvallur,Dr.Prabhu Shankar Child Care,general_hospital,false,mapped,,MGM Nagar,602001,false,,,https://www.openstreetmap.org/node/7819840734
+Tiruvallur,Dr.Rai Cbcc Centre,general_hospital,false,mapped,,"Saveetha Dental College, Chennai, 162,Saveetha Dental College Campus Velappanchavadi, Poonamallee High Road",600077,false,,,https://www.openstreetmap.org/node/7252333399
+Tiruvallur,ESI,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/217868140
+Tiruvallur,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/30973308
+Tiruvallur,"ESI Hospital, Minjur",general_hospital,false,mapped,,Minjur,601203,false,,,https://www.openstreetmap.org/node/7818702363
+Tiruvallur,EV Kalyani Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/211423255
+Tiruvallur,Egmore Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/29116157
+Tiruvallur,Firm Hospital,general_hospital,false,mapped,,"No.65, Near K4 Police Station, Anna Nagar Chennai, R- Block, 12Th Street",600040,false,,,https://www.openstreetmap.org/node/7252333403
+Tiruvallur,Fortis Malar Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/218163938
+Tiruvallur,G S Hospital,general_hospital,false,mapped,,"Kaladipet, Tiruvottiyur, Chennai",600019,false,,,https://www.openstreetmap.org/node/7818702395
+Tiruvallur,G.K. Hospital,general_hospital,false,mapped,,Manavalanagar,602002,false,,,https://www.openstreetmap.org/node/7819840795
+Tiruvallur,Gastro Cre Hospital,general_hospital,false,mapped,,"C,57 11Th Cross Thillai Nagar",620018,false,,,https://www.openstreetmap.org/node/6937467152
+Tiruvallur,Geri care hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8935514615
+Tiruvallur,Global Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/170104584
+Tiruvallur,Good Shepard hospital,general_hospital,false,mapped,,Taramani Link Road,,true,,,https://www.openstreetmap.org/node/13155026101
+Tiruvallur,Gov Sub Urban Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5229996823
+Tiruvallur,"Government E.N.T Hospital,Nindra",general_hospital,false,mapped,,,517591,false,,,https://www.openstreetmap.org/node/7113926690
+Tiruvallur,Government Hospital Kadhavoor,general_hospital,false,mapped,,"Kadhavoor, Ambattur, Main Raod",602024,false,,,https://www.openstreetmap.org/node/7252256215
+Tiruvallur,Government Hospital Vanganur,general_hospital,false,mapped,,"Variyar Nagar, Vanganur, C.G.N.Kandigai,Vanganur",631304,false,,,https://www.openstreetmap.org/node/7252256175
+Tiruvallur,"Government Hospital, Avadi",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/1567143411
+Tiruvallur,"Government Hospital, Gummudipoondi",general_hospital,false,mapped,,"Government Hospital, Gummudipoondi, Kotta Karai, Gummidipoondi, Main Raod",601201,false,,,https://www.openstreetmap.org/node/7252256187
+Tiruvallur,"Government Hospital, Nagalapuram",general_hospital,false,mapped,,Nagalapuram,517589,false,,,https://www.openstreetmap.org/node/8764110005
+Tiruvallur,"Government Hospital, Nemam",general_hospital,false,mapped,,"Near Amman Kovil, Nemam, Nemam Village Main Road",600124,false,,,https://www.openstreetmap.org/node/7252333317
+Tiruvallur,"Government Hospital, Poonamallee",general_hospital,false,mapped,,"Government Taluk Hospital, Poonamallee Bus Stand, Poonamallee, Trunk Road",600056,false,,,https://www.openstreetmap.org/way/33630155
+Tiruvallur,"Government Hospital, R.K.Pet",general_hospital,false,mapped,,"Near By E.B Hospital Road, R.K.Pet, Pudur Road",631303,false,,,https://www.openstreetmap.org/node/7252256213
+Tiruvallur,"Government Hospital, Uthukottai",general_hospital,false,mapped,,"Government Aringar Anna Hospital, Uthukottai, Uthukottai, Ellapuram, Main Road",602026,false,,,https://www.openstreetmap.org/node/7252256181
+Tiruvallur,"Government Hospital, Velliyur",general_hospital,false,mapped,,"Near Karumariyamman Koil, Velliyur",601103,false,,,https://www.openstreetmap.org/node/7252256197
+Tiruvallur,Government Institute of Rehabilitation Medicine,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1409213345
+Tiruvallur,"Govt Hospital, Alamathi",general_hospital,false,mapped,,"Near Alamthi Padavattamman Kovil, Alamathi",600052,false,,,https://www.openstreetmap.org/node/7252256167
+Tiruvallur,Govt Maternity Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275820
+Tiruvallur,Govt. Kilpauk Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1410036059
+Tiruvallur,Gowri Nursing Home,general_hospital,false,mapped,,"100ft Road, Chennai",,false,,,https://www.openstreetmap.org/way/220821765
+Tiruvallur,Gowtham Clinic,general_hospital,false,mapped,,"Thyagarajapuram, Tiruvottiyur, Chennai",600019,false,opd_clinic,,https://www.openstreetmap.org/node/7818702364
+Tiruvallur,Grace Hospital,general_hospital,false,mapped,,"Cth Road,Pattabiram",600072,false,,,https://www.openstreetmap.org/node/5227833113
+Tiruvallur,Grace Medical Centre,general_hospital,false,mapped,,"No:208, J.N. Road, Periyakuppam",602003,false,,,https://www.openstreetmap.org/node/6926049936
+Tiruvallur,Gynmc PG Block,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/1428318904
+Tiruvallur,HEALTH,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4764302980
+Tiruvallur,Hande Medical Centre,general_hospital,false,mapped,,"65, Uttamar Gandhi Salai, Chennai",,false,,,https://www.openstreetmap.org/way/354293689
+Tiruvallur,Hasini Eye Care Clinic and General Hospital,general_hospital,false,mapped,,Tharadi,601204,false,,,https://www.openstreetmap.org/node/7818702392
+Tiruvallur,Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/181579506
+Tiruvallur,Herbocare Hospital,general_hospital,false,mapped,,Poonga Nagar,602003,false,,,https://www.openstreetmap.org/node/7819840732
+Tiruvallur,ICF Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48741356
+Tiruvallur,Immanuel Hosptal,general_hospital,false,mapped,,"221, Nehru Bazaar Road, Avadi",600054,false,,,https://www.openstreetmap.org/node/6950427127
+Tiruvallur,Institute of Child Health,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275824
+Tiruvallur,Institute of Obstetrics and Gynaecology dd,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/320275839
+Tiruvallur,Iswarya Fertility Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13096237915
+Tiruvallur,JJ Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/597590621
+Tiruvallur,JK Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2072479943
+Tiruvallur,JKCN Complex (Sankara Nethralaya),general_hospital,false,mapped,,Pycrofts Garden Road,600006,false,,,https://www.openstreetmap.org/node/4221573903
+Tiruvallur,Janani Hospital,general_hospital,false,mapped,,"SP Nagar, Thiruvallur",602001,false,,,https://www.openstreetmap.org/node/7819840729
+Tiruvallur,Jeyam Multi Speciality Hospitals,general_hospital,false,mapped,,Ponneri,601204,false,,,https://www.openstreetmap.org/node/7818702394
+Tiruvallur,Julia Hospital,general_hospital,false,mapped,,Uthukkottai,602026,false,,,https://www.openstreetmap.org/node/7818702400
+Tiruvallur,"K.M. Hospitals, Chennai",general_hospital,false,mapped,,"No.167,E.H.Road,Vyasarpadi,Sharma Nagar,Chennai",600019,false,,,https://www.openstreetmap.org/node/6933869777
+Tiruvallur,Kadambathur Government Hospital,general_hospital,false,mapped,,Kadambathur,631203,false,,,https://www.openstreetmap.org/way/1172617297
+Tiruvallur,Kalaignar Karunanidhi Nagar,general_hospital,false,mapped,,,600078,false,,,https://www.openstreetmap.org/node/248420920
+Tiruvallur,Kannimaram Hospital,general_hospital,false,mapped,,"Alwartirunagar, Valasaravakkam, Chennai",600087,false,,,https://www.openstreetmap.org/node/7819840745
+Tiruvallur,Karthik Hospital,general_hospital,false,mapped,,"No 727 To 730, T H Road, T S R Nagar,Thiruvottiyur Chennai",600019,false,,,https://www.openstreetmap.org/node/6936294078
+Tiruvallur,Kasimedu,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/248560797
+Tiruvallur,Kauvery Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/354460032
+Tiruvallur,Kaya Skin clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3687711447
+Tiruvallur,Kilpauk Medical College,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/310732936
+Tiruvallur,Kvt Health Speciality Hospital,general_hospital,false,mapped,,"Near Pavithra Hospital, Chennai, Plot No 1,2,3 , Ethirajaswamy Salai, Erukkanchery",600118,false,,,https://www.openstreetmap.org/node/7252333396
+Tiruvallur,L Rapha Life Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11081786797
+Tiruvallur,LK Hospitals,general_hospital,false,mapped,,Chennai,600043,false,,,https://www.openstreetmap.org/node/6915219120
+Tiruvallur,"Lake View Hospital, Tiruvallur",general_hospital,false,mapped,,"#100 A, Perambur -Redhills Road ,Near Secretariat Colony Bus Stop,Lakshmipuram",600099,false,,,https://www.openstreetmap.org/node/6932938090
+Tiruvallur,Laxmi Clinic,general_hospital,false,mapped,,"Steward Pet, Thiruttani",631209,false,opd_clinic,,https://www.openstreetmap.org/node/7819840774
+Tiruvallur,Logidasan's Hospital,general_hospital,false,mapped,,"14, Rajaji St, Manavalanagar",602002,false,,,https://www.openstreetmap.org/node/6933833903
+Tiruvallur,M N Eye Hospital,general_hospital,false,mapped,,Minjur,601203,false,,,https://www.openstreetmap.org/node/7818702361
+Tiruvallur,M.A. Nursing Home,general_hospital,false,mapped,,"Rajakadai, Tiruvottiyur, Chennai",600019,false,opd_clinic,,https://www.openstreetmap.org/node/7818702362
+Tiruvallur,MIOT Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1409776420
+Tiruvallur,MJ Orthocare Hospital,general_hospital,false,mapped,,,602001,false,,,https://www.openstreetmap.org/node/7819840740
+Tiruvallur,MMC Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1540976874
+Tiruvallur,Madras Pinjrapole Veterinary Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48132798
+Tiruvallur,Malar Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7652449746
+Tiruvallur,"Mangalam Hospital, Tiruvallur",general_hospital,false,mapped,,"No.1, J.C.N. Street, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/6927054448
+Tiruvallur,Max Hair Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11834587522
+Tiruvallur,Md Hussain Hospital,general_hospital,false,mapped,,"Kannappasamy Nagar, Puzhal",600066,false,,,https://www.openstreetmap.org/node/7818702399
+Tiruvallur,Meenakshi Mission Hospital,general_hospital,false,mapped,,Madurai,625020,false,,,https://www.openstreetmap.org/node/7819840797
+Tiruvallur,Meridian Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12581525295
+Tiruvallur,Military Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/310015097
+Tiruvallur,Military Hospital,general_hospital,false,mapped,,"Mount Poonamalle High Rd, Seven Wells, St.Thomas Mount, Tamil Nadu 600016",,true,,,https://www.openstreetmap.org/node/8105683179
+Tiruvallur,Mint Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1241298308
+Tiruvallur,Mother Joseph Hospital,general_hospital,false,mapped,,Arambakkam,524401,false,,,https://www.openstreetmap.org/node/7818702375
+Tiruvallur,Mother's Hospital - General & Laparoscopic center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533546776
+Tiruvallur,Mother's Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533546775
+Tiruvallur,Nalam marithuvamanai,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7953367285
+Tiruvallur,Nivas Skin Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6185882385
+Tiruvallur,Om Shakthi Hospital,general_hospital,false,mapped,,"No. 11, Old B.O.B. St. Secretariate Colony",600053,false,,,https://www.openstreetmap.org/node/6934340710
+Tiruvallur,Ortho clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1993266486
+Tiruvallur,PMS Hospital,general_hospital,false,mapped,,Ponneri,601204,false,,,https://www.openstreetmap.org/node/7818702366
+Tiruvallur,Palani Balaji Fertility Centre,general_hospital,false,mapped,,"4/12A, Anna Nagar,Palani",624601,false,,,https://www.openstreetmap.org/node/6934340781
+Tiruvallur,Palaniappa Hospital,general_hospital,false,mapped,,Valluvar Salai,600089,false,,,https://www.openstreetmap.org/node/13694295601
+Tiruvallur,Point B,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5892971290
+Tiruvallur,Ponneri Government Hospital,general_hospital,false,mapped,,"Government Non Taluk Hospital, Ponneri, Ponneri, Minjur, Main Raod",601204,false,,,https://www.openstreetmap.org/node/7252256166
+Tiruvallur,Prasad Multispeciality Hospital,general_hospital,false,mapped,,"Kaladipet, Tondiarpet, Chennai",600019,false,,,https://www.openstreetmap.org/node/7818702357
+Tiruvallur,Primary health Center,general_hospital,true,mapped,,,602024,false,,,https://www.openstreetmap.org/node/7653041585
+Tiruvallur,Prime Care Nursing Home,general_hospital,false,mapped,,"44, Shakti Nagar Main Road, Adambakkam, Balaji Nagar, Adambakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/1789987574
+Tiruvallur,Pulicat Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1075113443
+Tiruvallur,R.R Dental Hospital,general_hospital,false,mapped,,Tailor Estate 2nd Street,,false,,,https://www.openstreetmap.org/way/354840226
+Tiruvallur,RMK Hospital,general_hospital,false,mapped,,Kavaraipettai,601206,false,,,https://www.openstreetmap.org/node/7818702398
+Tiruvallur,Railway Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/48738664
+Tiruvallur,Rakki Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1533595574
+Tiruvallur,Rakshith Hospitals,general_hospital,false,mapped,,"153, Arcot Road, Sai Square Complex Valasaravakkam Chennai Chennai",600087,false,,,https://www.openstreetmap.org/node/6914280093
+Tiruvallur,Ramdas Hospital,general_hospital,false,mapped,,"Ettima Nagar, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/7819840803
+Tiruvallur,"Rohit Hospital, Tiruvallur",general_hospital,false,mapped,,"#98/1031, T H Road Kaladipet Chennai Chennai",600019,false,,,https://www.openstreetmap.org/node/6930080547
+Tiruvallur,Royal Hospital - Chennai,general_hospital,false,mapped,,"1, Jawaharlal Nehru Street, Valasarawakkam, Alwarthirunagar",600087,false,,,https://www.openstreetmap.org/node/6936244762
+Tiruvallur,SA Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1110191307
+Tiruvallur,SKS Physiotherapy Clinic & Rehab Center - Perumalpattu (Veppampattu),general_hospital,false,mapped,,"A2, Bhargavi nagar, perumalpattu",602024,false,,,https://www.openstreetmap.org/node/12432339927
+Tiruvallur,SM Hospital,general_hospital,false,mapped,,Thiruvallur,602001,false,,,https://www.openstreetmap.org/node/7819840763
+Tiruvallur,SMF,general_hospital,false,mapped,,1st Avenue,,false,,,https://www.openstreetmap.org/node/11468740371
+Tiruvallur,SRM Dental Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1015571601
+Tiruvallur,Sai Hospital,general_hospital,false,mapped,,Kavaraipettai,601206,false,,,https://www.openstreetmap.org/node/7818702397
+Tiruvallur,Sai Multispeciality Hospital,general_hospital,false,mapped,,Kilacheri,631402,false,,,https://www.openstreetmap.org/node/7819840760
+Tiruvallur,Sankara Eye Hospital,general_hospital,false,mapped,,"Vimlapuram, Chinnasekkadu, Manali",600068,false,,,https://www.openstreetmap.org/node/7818702393
+Tiruvallur,Sankara Nethralaya,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/209546207
+Tiruvallur,Sarswathi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/442508332
+Tiruvallur,Saveetha Rural Health Centre,general_hospital,false,mapped,,Kilacheri,631402,false,,,https://www.openstreetmap.org/node/7819840736
+Tiruvallur,Senthil Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1957903721
+Tiruvallur,Shanthi Hospital,general_hospital,false,mapped,,"Alwarthirunagar, Chennai",600087,false,,,https://www.openstreetmap.org/node/7819840806
+Tiruvallur,Shreyas hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9980280804
+Tiruvallur,Sir Ivan Stedford Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7843239851
+Tiruvallur,Spandana Surgical Centre,general_hospital,false,mapped,,"Swarnapuri-Ground Floor, 6/13, J.J.Nagar West",600037,false,,,https://www.openstreetmap.org/node/6936315219
+Tiruvallur,Sri Chakra Hospital,general_hospital,false,mapped,,Chennai,,false,,,https://www.openstreetmap.org/node/2145405955
+Tiruvallur,Sri Jayendra Saraswati Ayurveda Hospital,general_hospital,false,mapped,,Nazarathpettai,600069,false,,,https://www.openstreetmap.org/node/7819840785
+Tiruvallur,Sri Kumaran Health Centre,general_hospital,false,mapped,,"No:1419, Chennai, 200 Feet,Retteri Junction,Kolathur",600099,false,,,https://www.openstreetmap.org/node/6934326572
+Tiruvallur,Sri Raghavendra Hospital (sidha),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14059867401
+Tiruvallur,Sri Ramachandra Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5225824334
+Tiruvallur,Sri Ramachandra Medical Centre and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/313027868
+Tiruvallur,Srinivas Eye Hospital,general_hospital,false,mapped,,"335, Thirucalluvar Salai Panneer Nagar, Mugapair Chennai",600037,false,,,https://www.openstreetmap.org/node/6914768085
+Tiruvallur,Srinivasa Medicals,general_hospital,false,mapped,,Thiruttani,631209,false,opd_clinic,,https://www.openstreetmap.org/node/7819840783
+Tiruvallur,Srm Speciality Hospital,general_hospital,false,mapped,,"50 Bharathi Street, Ramapuram",600089,false,,,https://www.openstreetmap.org/node/1015571498
+Tiruvallur,Sss Hospital,general_hospital,false,mapped,,"No: 924, T H Road Near Ellaiamman Koil",600019,false,,,https://www.openstreetmap.org/node/6934903332
+Tiruvallur,St Anthony's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12581658601
+Tiruvallur,St. Anthony's Hospital,general_hospital,false,mapped,,Puzhal,600066,false,,,https://www.openstreetmap.org/node/7818702420
+Tiruvallur,Stanley Medical College and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/28345285
+Tiruvallur,Stanley Medical College and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/47416302
+Tiruvallur,"Subam Hospital, Tiruvallur",general_hospital,false,mapped,,"No. 166, Jawaharlal Nehru Road, Oil Mill Bus Stop",602001,false,,,https://www.openstreetmap.org/node/6933332545
+Tiruvallur,Sugam Hospital,general_hospital,false,mapped,,"Thiruvotriyur Market, Chennai, No.349,Thiruvotriyur High Road, Thiruvotriyur, Chennai- 600 019",600019,false,,,https://www.openstreetmap.org/node/7252256194
+Tiruvallur,Sugam Hospital,general_hospital,false,mapped,,Peddikuppam,601201,false,,,https://www.openstreetmap.org/node/7818702378
+Tiruvallur,Sugam Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11782793599
+Tiruvallur,"Sugam Hospital, Tiruvallur",general_hospital,false,mapped,,"#349, ,Thiruvottiyur High Road,Thiruvottiyur",600019,false,,,https://www.openstreetmap.org/node/6935224405
+Tiruvallur,Sugam Hospitals,general_hospital,false,mapped,,"No 107 A, Grand Southern Trunk Road, Chrompet",600044,false,,,https://www.openstreetmap.org/way/354562297
+Tiruvallur,Suman Hospital,general_hospital,false,mapped,,"Rajakadai, Tiruvottiyur",600019,false,,,https://www.openstreetmap.org/node/7818702367
+Tiruvallur,"Suriya Hospital, Tiruvallur",general_hospital,false,mapped,,"32,J.N.Road",602001,false,,,https://www.openstreetmap.org/node/6932623618
+Tiruvallur,Sushrutha Surgical Hospital,general_hospital,false,mapped,,"NGO Nagar, Ponneri",601204,false,,,https://www.openstreetmap.org/node/7818702383
+Tiruvallur,Swift Clinic,general_hospital,false,mapped,,Ponneri,601204,false,opd_clinic,,https://www.openstreetmap.org/node/7818702350
+Tiruvallur,Taj Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7652446229
+Tiruvallur,"Tamil Nadu Government Dental College & Hospital, Chennai",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/310504820
+Tiruvallur,Tanker Dialysis Foundation Unit,general_hospital,false,mapped,,"Next To Kamarajar Illam, T. Nagar ,Chennai, Tamil Nadu, Ellora Apartments, Flat , 4D, 4Th Floor, 20 Tirumurthy Street",600017,false,,,https://www.openstreetmap.org/node/7252333369
+Tiruvallur,Thangam Hospital,general_hospital,false,mapped,,Ponneri,601204,false,,,https://www.openstreetmap.org/node/7818702372
+Tiruvallur,The Royal Mayush Hospital,general_hospital,false,mapped,,"Kumaran Nagar, Sevvapet",602025,false,,,https://www.openstreetmap.org/node/7819840793
+Tiruvallur,The Shankara Nethralaya Academy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1408942020
+Tiruvallur,Thendral Skin and Dental Hospital,general_hospital,false,mapped,,MGM Nagar,602001,false,,,https://www.openstreetmap.org/node/7819840782
+Tiruvallur,Thiruninravur Government Hospital,general_hospital,false,mapped,,"Near Water Tank, Thirunindravur, Angalamman Kovil Main St",602024,false,,,https://www.openstreetmap.org/node/7252333405
+Tiruvallur,Thiruvalangadu Government Hospital,general_hospital,false,mapped,,"Near Bdo Office, Thiruvelangadu, Main Raod",631210,false,,,https://www.openstreetmap.org/way/830928050
+Tiruvallur,Thiruvallur Urban Maternity Centre,general_hospital,false,mapped,,MGM Nagar,602001,false,,,https://www.openstreetmap.org/node/7819840764
+Tiruvallur,"Tiruthani, Government Hospital",general_hospital,false,mapped,,"Government Taluk Hospital, Tiruthani, Government Girls.Hr.Sec.School, Tiruttani, Arumuga Samy Koil Street",631209,false,,,https://www.openstreetmap.org/node/7252256164
+Tiruvallur,Trinity Acute Care,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/209413524
+Tiruvallur,Uma Hospital,general_hospital,false,mapped,,"Bharathi Nagar, Lakshmipuram",600099,false,,,https://www.openstreetmap.org/node/7818702358
+Tiruvallur,Unani sidha ayurvedha in patient block,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7320948885
+Tiruvallur,VHS Multispeciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1410844331
+Tiruvallur,VSR Hospital,general_hospital,false,mapped,,"plat no pc 5, black 10, Church road",,false,,,https://www.openstreetmap.org/node/5492573024
+Tiruvallur,Vadivelu Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12619467462
+Tiruvallur,Valarmathi Hospital,general_hospital,false,mapped,,"Mothilal Street, MGM Nagar",602001,false,,,https://www.openstreetmap.org/node/7819840744
+Tiruvallur,Vanaja Hospital,general_hospital,false,mapped,,"#4/198 & 199, M.A.Koil St,M.A.Nagar,Redhills",600052,false,,,https://www.openstreetmap.org/node/6914911759
+Tiruvallur,"Vandana Hospital, Tiruvallur",general_hospital,false,mapped,,"No.96, Village Street, Tollgate, Sathuma Nagar",600019,false,,,https://www.openstreetmap.org/node/6931010523
+Tiruvallur,Vasan,general_hospital,false,mapped,,"Anna Salai (Mount Road), Saidapet",600015,false,,,https://www.openstreetmap.org/way/343141649
+Tiruvallur,Vasan Dental Care,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/231052536
+Tiruvallur,Vasan Eye Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1560720462
+Tiruvallur,"Vasan Eye Care Hospital, Tiruvallur",general_hospital,false,mapped,,"No.780, Trunk Road, Poonamalle",600056,false,,,https://www.openstreetmap.org/node/6933797537
+Tiruvallur,"Vasan Eye Care Hospital, Valasaravakkam",general_hospital,false,mapped,,"No 50, Arcot Road, Valasaravakkam",600087,false,,,https://www.openstreetmap.org/node/6933831617
+Tiruvallur,Vasan Eyes Care Hospital,general_hospital,false,mapped,,Poonga Nagar,602001,false,,,https://www.openstreetmap.org/node/7819840788
+Tiruvallur,Vasantha Hospital,general_hospital,false,mapped,,"No-04, Annai Gangammal Nagar, Satiamurhu Nagar, Thiruvattiyur",600019,false,,,https://www.openstreetmap.org/node/7181795816
+Tiruvallur,Vasanthi Dental Hospital,general_hospital,false,mapped,,Valasaravakkam,600087,false,,,https://www.openstreetmap.org/node/7819840748
+Tiruvallur,Veecare Eye Hospital,general_hospital,false,mapped,,"4/579, Chennai, 4/579 Rajiv Gandhi Salai",600041,false,,,https://www.openstreetmap.org/node/6936469837
+Tiruvallur,Velachery SABA Hospital,general_hospital,false,mapped,,,600042,false,,,https://www.openstreetmap.org/node/3372786283
+Tiruvallur,Vepery Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2485567524
+Tiruvallur,Vijaya Heart Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/459648701
+Tiruvallur,Vijayalakshmi Hospital,general_hospital,false,mapped,,MGM Nagar,602001,false,opd_clinic,,https://www.openstreetmap.org/node/7819840756
+Tiruvallur,Vikram Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/258978417
+Tiruvallur,Vivekanandha,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4554279725
+Tiruvallur,corporation hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/462740006
+Tiruvallur,sree dhanalakshmi family clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1315895438
+Tiruvallur,"அறிஞர் அண்ணா அரசு இந்திய,மருத்துவமனை,அரும்பாக்கம்,சென்னை-106",general_hospital,false,mapped,,Anna Arch Road,,false,,,https://www.openstreetmap.org/way/100857284
+Tiruvallur,உழைப்பாளி மருத்துவமனை,general_hospital,false,mapped,,Arunachalam St,,false,,,https://www.openstreetmap.org/node/8108467017

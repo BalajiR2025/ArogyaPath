@@ -1,0 +1,11 @@
+district,expected_name,category,lookup_hint
+Chennai,Government Omandurar Medical College Hospital,medical_college,"Search OSM/Wikidata or TN Health directory for ""Government Omandurar Medical College Hospital, Chennai, Tamil Nadu"" and add via manual CSV import."
+Tiruvallur,Government Medical College Hospital Tiruvallur,medical_college,"Search OSM/Wikidata or TN Health directory for ""Government Medical College Hospital Tiruvallur, Tiruvallur, Tamil Nadu"" and add via manual CSV import."
+Chengalpattu,Chengalpattu Medical College Hospital,medical_college,"Search OSM/Wikidata or TN Health directory for ""Chengalpattu Medical College Hospital, Chengalpattu, Tamil Nadu"" and add via manual CSV import."
+Ranipet,Government District Headquarters Hospital Walajapet,district_hq,"Search OSM/Wikidata or TN Health directory for ""Government District Headquarters Hospital Walajapet, Ranipet, Tamil Nadu"" and add via manual CSV import."
+Tirupathur,Government District Headquarters Hospital Tirupathur,district_hq,"Search OSM/Wikidata or TN Health directory for ""Government District Headquarters Hospital Tirupathur, Tirupathur, Tamil Nadu"" and add via manual CSV import."
+Cuddalore,Government Medical College Hospital Chidambaram,medical_college,"Search OSM/Wikidata or TN Health directory for ""Government Medical College Hospital Chidambaram, Cuddalore, Tamil Nadu"" and add via manual CSV import."
+Namakkal,Government Medical College Hospital Namakkal,medical_college,"Search OSM/Wikidata or TN Health directory for ""Government Medical College Hospital Namakkal, Namakkal, Tamil Nadu"" and add via manual CSV import."
+Namakkal,Government District Headquarters Hospital Namakkal,district_hq,"Search OSM/Wikidata or TN Health directory for ""Government District Headquarters Hospital Namakkal, Namakkal, Tamil Nadu"" and add via manual CSV import."
+Nilgiris,Government Medical College Hospital Udhagamandalam,medical_college,"Search OSM/Wikidata or TN Health directory for ""Government Medical College Hospital Udhagamandalam, Nilgiris, Tamil Nadu"" and add via manual CSV import."
+Nilgiris,Government District Headquarters Hospital Ooty,district_hq,"Search OSM/Wikidata or TN Health directory for ""Government District Headquarters Hospital Ooty, Nilgiris, Tamil Nadu"" and add via manual CSV import."

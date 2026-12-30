@@ -1,0 +1,38 @@
+complaint_area: skin
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Rapidly spreading rash with facial/throat swelling, breathing trouble, or non-blanching purple spots requires immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): முகம்/தொண்டை வீக்கம், மூச்சுத் திணறல் அல்லது அழுத்தினால் மறையாத தடிப்புகளுக்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது 24x7 அவசர மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Swelling of lips/tongue/face, difficulty breathing, dizziness, fever with purple spots, or blistering."
+    warning_signs_ta: "உதடு/நாக்கு/முகம் வீக்கம், மூச்சுத் திணறல், தலைசுற்றல் அல்லது கொப்புளங்களுடன் காய்ச்சல்."
+    when_to_go_to_hospital_en: "Immediately — go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency Hospital"
+    facility_type_ta: "24x7 அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Spreading skin infection, painful swelling, or rash with fever should be seen by a doctor today."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): பரவும் தோல் தொற்று, வலிமிகுந்த வீக்கம் அல்லது காய்ச்சலுடன் கூடிய தடிப்புக்கு இன்று மருத்துவப் பரிசோதனை தேவை."
+    what_to_do_now_en: "Keep the area clean and uncovered/loosely covered, avoid scratching, and visit a clinic today."
+    what_to_do_now_ta: "அந்த இடத்தைச் சுத்தமாக வைக்கவும், சொறிவதைத் தவிர்க்கவும், இன்றுக்குள் மருத்துவரைப் பார்க்கவும்."
+    warning_signs_en: "Facial/throat swelling, trouble breathing, high fever, red streaks spreading, or severe pain."
+    warning_signs_ta: "முகம்/தொண்டை வீக்கம், மூச்சுத் திணறல், அதிக காய்ச்சல் அல்லது கடுமையான வலி."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if breathing or swelling worsens."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; மூச்சு அல்லது வீக்கம் அதிகரித்தால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "Primary Health Centre (PHC) / CHC / Dermatology OPD"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) / CHC / தோல் மருத்துவப் பிரிவு"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild localised rash or itching without fever or allergic danger signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): காய்ச்சல் அல்லது ஒவ்வாமை அபாய அறிகுறிகள் இல்லாத லேசான தோல் தடிப்பு/அரிப்பு."
+    what_to_do_now_en: "Avoid harsh soaps or scratching, and visit a local clinic if it persists or spreads."
+    what_to_do_now_ta: "கடுமையான சோப்பு மற்றும் சொறிவதைத் தவிர்க்கவும்; நீடித்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Fever, pus, rapidly spreading redness, blistering, or lip/eye swelling."
+    warning_signs_ta: "காய்ச்சல், சீழ், வேகமாகப் பரவும் சிவப்பு, கொப்புளங்கள் அல்லது உதடு/கண் வீக்கம்."
+    when_to_go_to_hospital_en: "If rash spreads, becomes painful, or fever develops."
+    when_to_go_to_hospital_ta: "தடிப்பு பரவினால், வலி ஏற்பட்டால் அல்லது காய்ச்சல் வந்தால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Keep skin clean and dry, wear loose cotton clothing, and use cool compresses for itching."
+    home_care_ta: "தோலைச் சுத்தமாகவும் உலர்ந்ததாகவும் வைத்திருக்கவும், தளர்வான பருத்தி ஆடை அணியவும்."

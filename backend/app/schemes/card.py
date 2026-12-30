@@ -77,6 +77,36 @@ def _build_qr_image(target_url: str) -> ImageReader:
     return ImageReader(buf)
 
 
+def draw_pdf_brand_mark(pdf: canvas.Canvas, x: float, y: float, size: float = 34.0) -> None:
+    """Draw the reversed Pulse Path ArogyaPath brand mark in ReportLab vector graphics."""
+    s = size / 64.0
+    pdf.saveState()
+    pdf.setStrokeColor(colors.white)
+    pdf.setLineWidth(4.5 * s)
+    pdf.setLineCap(1)
+    pdf.setLineJoin(1)
+    pdf.roundRect(x + 6 * s, y + 6 * s, 52 * s, 52 * s, 14 * s, stroke=1, fill=0)
+    # Pulse path in PDF bottom-left coordinate space (flip y = 64 - svg_y)
+    pts = [
+        (12, 22),
+        (20, 27),
+        (24, 30),
+        (28, 44),
+        (34, 19),
+        (39, 37),
+        (43, 30),
+        (52, 40),
+    ]
+    p = pdf.beginPath()
+    p.moveTo(x + pts[0][0] * s, y + pts[0][1] * s)
+    for px, py in pts[1:]:
+        p.lineTo(x + px * s, y + py * s)
+    pdf.drawPath(p, stroke=1, fill=0)
+    pdf.setFillColor(colors.HexColor("#34D399"))
+    pdf.circle(x + 52 * s, y + 40 * s, 4 * s, stroke=0, fill=1)
+    pdf.restoreState()
+
+
 def generate_scheme_card_pdf(
     scheme: SchemeRuleSpec,
     *,
@@ -92,16 +122,18 @@ def generate_scheme_card_pdf(
     content_width = width - 2 * margin_x
 
     # Header banner
-    pdf.setFillColor(colors.HexColor("#0F5E4E"))
+    pdf.setFillColor(colors.HexColor("#0B5D6B"))
     pdf.rect(0, height - 92, width, 92, stroke=0, fill=1)
+    draw_pdf_brand_mark(pdf, margin_x, height - 63, size=34.0)
 
+    text_x = margin_x + 44.0
     pdf.setFillColor(colors.white)
     title = scheme.name_ta if (language == "ta" and scheme.name_ta) else scheme.name
     _draw_mixed_string(
         pdf,
-        margin_x,
+        text_x,
         height - 42,
-        f"ArogyaPath - {title}"[:72],
+        f"ArogyaPath - {title}"[:68],
         tamil_font=tamil_font,
         size=15,
     )
@@ -111,7 +143,7 @@ def generate_scheme_card_pdf(
         if language == "ta"
         else f"Level: {scheme.level.upper()} | Status: {scheme.status} | Last verified: {scheme.last_verified}"
     )
-    _draw_mixed_string(pdf, margin_x, height - 68, subtitle, tamil_font=tamil_font, size=10)
+    _draw_mixed_string(pdf, text_x, height - 68, subtitle, tamil_font=tamil_font, size=10)
 
     y = height - 125.0
     pdf.setFillColor(colors.black)

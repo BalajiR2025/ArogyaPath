@@ -1,0 +1,38 @@
+complaint_area: diabetes_and_bp
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Blood sugar or blood pressure symptoms with unresponsiveness, chest pain, fainting, fits, or stroke signs require immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): சர்க்கரை அல்லது இரத்த அழுத்த அறிகுறிகளுடன் மயக்கம், நெஞ்சு வலி, வலிப்பு அல்லது பக்கவாத அறிகுறிகள் இருப்பதால் உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go to a 24x7 emergency hospital. If the person is awake and able to swallow and low sugar is suspected, give a sweet drink or glucose while arranging emergency care."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும். நபர் விழித்திருந்து விழுங்க முடிந்தால் மற்றும் சர்க்கரை குறைவாக இருந்தால் இனிப்பு நீர்/குளுக்கோஸ் கொடுக்கலாம்; மயக்கமாக இருந்தால் வாயில் எதுவும் கொடுக்க வேண்டாம்."
+    warning_signs_en: "Unconsciousness, fits, chest pain, face drooping, arm weakness, slurred speech, or sudden confusion."
+    warning_signs_ta: "மயக்கம், வலிப்பு, நெஞ்சு வலி, முகம் கோணுதல், கை/கால் தளர்ச்சி, பேச்சு குழறுதல் அல்லது திடீர் குழப்பம்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency Hospital with ICU and Cardiac/Stroke care"
+    facility_type_ta: "ICU மற்றும் இதய/பக்கவாத சிகிச்சை வசதி கொண்ட 24x7 அவசர மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Uncontrolled sugar or blood pressure symptoms with dizziness or shakiness need a same-day medical check."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): தலைசுற்றல் அல்லது நடுக்கத்துடன் கூடிய சர்க்கரை/இரத்த அழுத்த மாற்றங்களுக்கு இன்று மருத்துவப் பரிசோதனை தேவை."
+    what_to_do_now_en: "Sit down safely, check blood sugar/BP if a meter is available, avoid driving, and see a doctor today."
+    what_to_do_now_ta: "பாதுகாப்பாக உட்காரவும், கருவி இருந்தால் சர்க்கரை/BP அளவைச் சரிபார்க்கவும், இன்று மருத்துவரை அணுகவும்."
+    warning_signs_en: "Fainting, chest pain, severe headache, blurred vision, slurred speech, weakness, or confusion."
+    warning_signs_ta: "மயக்கம், நெஞ்சு வலி, கடுமையான தலைவலி, பார்வை மங்கல், பேச்சு குழறுதல் அல்லது திடீர் குழப்பம்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if any warning sign appears."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "General Hospital / CHC / NCD Clinic"
+    facility_type_ta: "பொது மருத்துவமனை / CHC / தொற்றா நோய் (NCD) கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild or routine diabetes/BP check-in without emergency warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): அவசர அபாய அறிகுறிகள் இல்லாத சாதாரண சர்க்கரை/BP நிலை."
+    what_to_do_now_en: "Continue your regular prescribed schedule and follow up with your doctor at your next routine visit."
+    what_to_do_now_ta: "உங்கள் வழக்கமான மருத்துவரின் ஆலோசனைப்படி தொடர்ந்து கண்காணிக்கவும்."
+    warning_signs_en: "Dizziness, sweating/shakiness, chest pain, severe headache, blurred vision, or weakness."
+    warning_signs_ta: "தலைசுற்றல், வியர்வை/நடுக்கம், நெஞ்சு வலி, கடுமையான தலைவலி, பார்வை மங்கல் அல்லது தளர்ச்சி."
+    when_to_go_to_hospital_en: "If sugar/BP readings stay abnormal or any warning sign develops."
+    when_to_go_to_hospital_ta: "சர்க்கரை/BP அளவு தொடர்ந்து மாறுபட்டால் அல்லது அபாய அறிகுறி தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) / NCD Clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) / NCD கிளினிக்"
+    home_care_en: "Eat regular balanced meals, stay hydrated, and keep a log of your sugar or blood pressure readings."
+    home_care_ta: "சரியான நேரத்தில் சமச்சீரான உணவு உண்ணவும், நீர் அருந்தவும், சர்க்கரை/BP அளவுகளைக் குறித்து வைக்கவும்."

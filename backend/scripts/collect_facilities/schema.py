@@ -83,6 +83,7 @@ class RawFacilityCandidate(BaseModel):
     lat: float = Field(ge=-90.0, le=90.0)
     lon: float = Field(ge=-180.0, le=180.0)
     open_24x7: bool = False
+    is_major: bool = False
     capabilities: list[str] = Field(default_factory=list)
     schemes_accepted: list[str] = Field(default_factory=list)
     sources: list[SourceRecord] = Field(min_length=1)

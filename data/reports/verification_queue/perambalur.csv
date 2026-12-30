@@ -1,0 +1,84 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Perambalur,Ajay Bone Joint Hospital,general_hospital,false,mapped,,"Sangupettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637027
+Perambalur,Amma Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637023
+Perambalur,Annai Hospital,general_hospital,false,mapped,,Venketwasapuram,621212,false,,,https://www.openstreetmap.org/node/7846637094
+Perambalur,"Annai Hospital, Venkadesapuram",general_hospital,false,mapped,,"#29, Venkadesapuram,Trichy Main Road",621212,false,,,https://www.openstreetmap.org/node/6934267059
+Perambalur,Anv Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637075
+Perambalur,Arokya Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637044
+Perambalur,Arputha Hospital,general_hospital,false,mapped,,"Sungu Pettai, Venketwasapuram",621220,false,,,https://www.openstreetmap.org/node/7846637081
+Perambalur,Arputhaa Medical Care Hospital,general_hospital,false,mapped,,"482/2B, Trichy Main Road, Venketwasapuram",621212,false,,,https://www.openstreetmap.org/node/6934749519
+Perambalur,As Hospiital,general_hospital,false,mapped,,Ethraj Nagar,621704,false,,,https://www.openstreetmap.org/node/7832015573
+Perambalur,Atlas Hospital,general_hospital,false,mapped,,"Thuraimangalam, Perambalu",621212,false,,,https://www.openstreetmap.org/node/7846637039
+Perambalur,Chellam Hospital,general_hospital,false,mapped,,"Velankanni, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637078
+Perambalur,Child Hospital,general_hospital,false,mapped,,Ayan Peraiyur,621117,false,,,https://www.openstreetmap.org/node/7846637026
+Perambalur,Devi Hospital,general_hospital,false,mapped,,"474-A, Near Rani Hotel, Perambalur, Four Road Perambalur",621212,false,,,https://www.openstreetmap.org/node/7257346757
+Perambalur,Dhana Lakshmi Srinivasan Super Speciality Hospital,general_hospital,false,mapped,,,621212,false,,,https://www.openstreetmap.org/node/7846637079
+Perambalur,Dhanalakshmi Srinivasan Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637076
+Perambalur,Dhanalakshmi Srinivasan Medical College & Hospital,general_hospital,false,mapped,,"Nh-45, National Highway, Siruvachur, Trichy Chennai Main Road, Perambalur",621212,false,,,https://www.openstreetmap.org/way/1000546403
+Perambalur,Dr. Devarajan Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637045
+Perambalur,Dr. G.S Memorial Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637024
+Perambalur,Dr. Gunagomathy Hospital,general_hospital,false,mapped,,"Sungu Pettai, Venketwasapuram",621212,false,,,https://www.openstreetmap.org/node/7846637077
+Perambalur,ESI Hospital,general_hospital,false,mapped,,"Alagappa Nagar, Vila Ngara",621704,false,,,https://www.openstreetmap.org/node/7832015592
+Perambalur,Ezhil Surgical and Maternity Hospital,general_hospital,false,mapped,,"Bus Stand Back Side,Near Avarikarai",621704,false,,,https://www.openstreetmap.org/node/6933734655
+Perambalur,"Golden Hospital, Ariyalur",general_hospital,false,mapped,,"Ariyalur - Sendurai Rd, Periyar Nagar, Vila Ngara, Ariyalur",621704,false,,,https://www.openstreetmap.org/node/6926068988
+Perambalur,Government Eye Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637047
+Perambalur,"Government General Hospital, Kadugur",general_hospital,false,mapped,,Kadugur,621718,false,,,https://www.openstreetmap.org/node/7257348904
+Perambalur,Government Hospital,general_hospital,false,mapped,,Ezhumoor,621115,false,,,https://www.openstreetmap.org/node/7846637061
+Perambalur,Government Hospital,general_hospital,false,mapped,,Vadakkalur,621108,false,,,https://www.openstreetmap.org/node/7846637083
+Perambalur,Government Hospital,general_hospital,false,mapped,,Keezhapermbalur,621716,false,,,https://www.openstreetmap.org/node/7846637086
+Perambalur,Government Hospital,general_hospital,false,mapped,,Perambalur,621108,false,,,https://www.openstreetmap.org/node/7846637098
+Perambalur,Government Hospital,general_hospital,false,mapped,,Kadambur,621110,false,,,https://www.openstreetmap.org/node/7846637029
+Perambalur,Government Hospital,general_hospital,false,mapped,,Brumadesam,621116,false,,,https://www.openstreetmap.org/node/7846637092
+Perambalur,Government Hospital,general_hospital,false,mapped,,Perambalur,621713,false,,,https://www.openstreetmap.org/node/7846637074
+Perambalur,Government Hospital Anukkur,general_hospital,false,mapped,,"Govt. Hr.Sec. School Back Side, Veppanthattai Main Road, Anukur",621219,false,,,https://www.openstreetmap.org/node/7262949132
+Perambalur,"Government Hospital, Adhanur",general_hospital,false,mapped,,"Near Adhanur Super Market, Adhanur",621708,false,,,https://www.openstreetmap.org/node/7257348913
+Perambalur,"Government Hospital, Ariyalur",general_hospital,false,mapped,,"Nearariyalur Bazaar Post Office, Ariyalur Government Hospital",621704,false,,,https://www.openstreetmap.org/node/7257156039
+Perambalur,"Government Hospital, Krishnapuram",general_hospital,false,mapped,,"Athur Road, Krishnapuram",621103,false,,,https://www.openstreetmap.org/node/7262800531
+Perambalur,"Government Hospital, Kuzhumoor",general_hospital,false,mapped,,"Kulumor, Thittakudi Main Road",621716,false,,,https://www.openstreetmap.org/node/7262949158
+Perambalur,"Government Hospital, Perambalur",general_hospital,false,mapped,,"District Hospital, Near Weekly Market, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7257346785
+Perambalur,"Government Hospital, Sendurai",general_hospital,false,mapped,,"Government Hospital Road, Sendurai, Anna Nagar",621714,false,,,https://www.openstreetmap.org/node/7257346752
+Perambalur,"Government Hospital, Veppur",general_hospital,false,mapped,,"Government Hospital, Near Government Hr.Sec. School, Veppur",621717,false,,,https://www.openstreetmap.org/node/7262949128
+Perambalur,Herbocare Hospital,general_hospital,false,mapped,,Perambalur,621220,false,,,https://www.openstreetmap.org/node/7846637066
+Perambalur,Imaigal Eye Care Hospital,general_hospital,false,mapped,,"Venkatesapuram, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637035
+Perambalur,Infant Jesus Hospital,general_hospital,false,mapped,,"Vedaranyam, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637054
+Perambalur,Joseph Eye Hospital,general_hospital,false,mapped,,# 9 B Venkadeshapuram,621212,false,,,https://www.openstreetmap.org/node/6929386151
+Perambalur,Joseph Eye Hospital,general_hospital,false,mapped,,Vila Ngara,621704,false,,,https://www.openstreetmap.org/node/7832015585
+Perambalur,KMS Hospital,general_hospital,false,mapped,,"No . 46, Trichy Main Road, Meala Agraharam, Min Nagar, Ariyalur",621704,false,,,https://www.openstreetmap.org/node/7257156027
+Perambalur,KMS Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637033
+Perambalur,Kvs Hospital,general_hospital,false,mapped,,"2400/271A, Near Ariyalur Collectorate Office, Ariyalur, Jkm Main Road",621704,false,,,https://www.openstreetmap.org/node/7257156022
+Perambalur,Lakshmi Hospital,general_hospital,false,mapped,,"7A/44-1D, Roever School Road, Perambalur, Madhanagopalapuram,Perambalur",621212,false,,,https://www.openstreetmap.org/node/6934422514
+Perambalur,M.G. Hospital,general_hospital,false,mapped,,"Thuraimangalam, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637065
+Perambalur,MM Hospital,general_hospital,false,mapped,,"Near To Government Committee, Rajaji Nagar, Railwaystation Road",621713,false,,,https://www.openstreetmap.org/node/7257155977
+Perambalur,MTR Hospital,general_hospital,false,mapped,,"255G/9A, Near Ulavar Sandhai, Perambalur, North Madavi Main Road, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7257346806
+Perambalur,Madhu Hospital,general_hospital,false,mapped,,"178D/195, Near Municipality Office, Perambalur, North Street ,Ariyalur Main Road, Perambalur",621220,false,,,https://www.openstreetmap.org/node/7257346802
+Perambalur,Niranjan Hospital,general_hospital,false,mapped,,"229-A19, Near Taluk Office, Perambalur, Mettu Street, Renga Nagar",621212,false,,,https://www.openstreetmap.org/node/7257346759
+Perambalur,Nivedha Hospital,general_hospital,false,mapped,,"Near Perumalkoil, Ariyalur, Perumalkoil Street",621704,false,,,https://www.openstreetmap.org/node/7257155974
+Perambalur,Om Sri Bhogar Siddha Clinic,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,opd_clinic,,https://www.openstreetmap.org/node/7846637025
+Perambalur,Padalur Government Hospital,general_hospital,false,mapped,,"Uothathur Road, Padalur, Government . Primary Health Centre",621109,false,,,https://www.openstreetmap.org/node/7257155987
+Perambalur,Ponnaiah Hospital,general_hospital,false,mapped,,"Thuraimangalam, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637058
+Perambalur,Ponnusamy Hospital,general_hospital,false,mapped,,,621704,false,,,https://www.openstreetmap.org/node/7832015619
+Perambalur,Pradeep Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637093
+Perambalur,R.R Hospital,general_hospital,false,mapped,,"11 A/ 11 C, Near Subramaniankoil, Ariyalur, Thandavariyan Street",621704,false,,,https://www.openstreetmap.org/node/7257155968
+Perambalur,Raja Clinic,general_hospital,false,mapped,,"Ezhilagam, Ethraj Nagar",621704,false,opd_clinic,,https://www.openstreetmap.org/node/7832015563
+Perambalur,Raja Speciality Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637049
+Perambalur,Raswanth Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637019
+Perambalur,Reality Hospital,general_hospital,false,mapped,,Arumbavur,621103,false,,,https://www.openstreetmap.org/node/7846637053
+Perambalur,Rhythm Super Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12078459438
+Perambalur,S. Elangovam,general_hospital,false,mapped,,,621704,false,,,https://www.openstreetmap.org/node/7832015574
+Perambalur,S.R Hospital,general_hospital,false,mapped,,"Near Perambalur Road, Ariyalur, Sambasivan Pillai Street",621704,false,,,https://www.openstreetmap.org/node/7257155971
+Perambalur,"SKS Hospital, Perambalur",general_hospital,false,mapped,,"#61, Trichy Main Road ,Vengatesapuram",621212,false,,,https://www.openstreetmap.org/node/6928312065
+Perambalur,STS Hospital,general_hospital,false,mapped,,"Perambalur, Kunnam",621708,false,,,https://www.openstreetmap.org/node/7846637042
+Perambalur,Santhi Hospital,general_hospital,false,mapped,,,621704,false,,,https://www.openstreetmap.org/node/7832015596
+Perambalur,Selvas Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637068
+Perambalur,Sembiyan Pulmo Care Hospital,general_hospital,false,mapped,,,621713,false,,,https://www.openstreetmap.org/node/7846637038
+Perambalur,Shri Sabapathy Ayurveda Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637091
+Perambalur,Sidharth Eye and ENT Hospital,general_hospital,false,mapped,,Ethraj Nagar,621704,false,,,https://www.openstreetmap.org/node/7832015618
+Perambalur,"Siva Hospital, Perambalur",general_hospital,false,mapped,,"#153,Venkatesapuram",621212,false,,,https://www.openstreetmap.org/node/6914927121
+Perambalur,Sudhan Hospital,general_hospital,false,mapped,,,621704,false,,,https://www.openstreetmap.org/node/7832015549
+Perambalur,VGR Hospital,general_hospital,false,mapped,,Ethraj Nagar,621704,false,,,https://www.openstreetmap.org/node/7832015614
+Perambalur,"Vasan Eye Care Hospital, Perambalur",general_hospital,false,mapped,,"No 183, A-Nhb Road, Near Old Bus Stand, Perambalur",621212,false,,,https://www.openstreetmap.org/node/6933318009
+Perambalur,Velmurgan Nature Cure Hospital,general_hospital,false,mapped,,"Sungu Pettai, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7846637069
+Perambalur,Velmurugan Nature Cure Hospital,general_hospital,false,mapped,,Perambalur,621212,false,,,https://www.openstreetmap.org/node/7846637022
+Perambalur,Venkatesan Hospital,general_hospital,false,mapped,,"Near Sbi, Perambalur, Venkatesapuram, Perambalur",621212,false,,,https://www.openstreetmap.org/node/7257348874
+Perambalur,Wednary Hospital,general_hospital,false,mapped,,Perambalur,621708,false,,,https://www.openstreetmap.org/node/7846637048
+Perambalur,hospital ground,general_hospital,false,mapped,,mallapappy,,false,,,https://www.openstreetmap.org/node/7339894592

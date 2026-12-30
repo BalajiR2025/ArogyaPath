@@ -71,6 +71,13 @@ def recommend_facilities_endpoint(
     )
 
 
+@router.get("/facilities/districts", response_model=list[str])
+def list_configured_districts(request: Request) -> list[str]:
+    """Return the configured target districts for the directory filter."""
+    settings: Settings = request.app.state.settings
+    return list(settings.facility_districts)
+
+
 @router.get("/facilities/directory", response_model=FacilityDirectoryResponse)
 def list_directory_facilities(
     request: Request,
@@ -79,12 +86,13 @@ def list_directory_facilities(
     speciality: str | None = Query(default=None),
     scheme: str | None = Query(default=None),
     is_24x7: bool | None = Query(default=None),
+    is_major: bool | None = Query(default=None),
     confidence_tier: str | None = Query(default=None),
     limit: int = Query(default=100, ge=1, le=500),
     offset: int = Query(default=0, ge=0),
     db: Session = Depends(get_db),
 ) -> FacilityDirectoryResponse:
-    """Filter facilities for Find Hospitals (district, class, speciality, scheme, 24x7, tier)."""
+    """Filter facilities for Find Hospitals (district, class, speciality, scheme, 24x7, major, tier)."""
     settings: Settings = request.app.state.settings
     index = _get_index(request)
     records = index.all_records()
@@ -104,11 +112,13 @@ def list_directory_facilities(
             continue
         if is_24x7 is not None and rec.is_24x7 is not is_24x7:
             continue
+        if is_major is not None and rec.is_major is not is_major:
+            continue
         if confidence_tier and rec.confidence_tier.lower() != confidence_tier.strip().lower():
             continue
         matched.append(rec)
 
-    matched.sort(key=lambda r: (TIER_PRIORITY.get(r.confidence_tier, 2), r.district, r.name))
+    matched.sort(key=lambda r: (TIER_PRIORITY.get(r.confidence_tier, 2), not r.is_major, r.district, r.name))
     page_items = matched[offset : offset + limit]
     return FacilityDirectoryResponse(
         total=len(matched),
@@ -127,6 +137,7 @@ def list_directory_facilities(
                 lat=rec.lat,
                 lon=rec.lon,
                 is_24x7=rec.is_24x7,
+                is_major=rec.is_major,
                 accepts_108=rec.accepts_108,
                 capabilities=sorted(rec.capabilities),
                 schemes_accepted=sorted(rec.schemes_accepted),
@@ -177,6 +188,7 @@ def get_facility_detail(
         lat=facility.lat,
         lon=facility.lon,
         is_24x7=facility.is_24x7,
+        is_major=facility.is_major,
         accepts_108=facility.accepts_108,
         capabilities=sorted(caps),
         schemes_accepted=sorted(facility.schemes_supported_json or []),
@@ -204,8 +216,11 @@ def get_emergency_nearest(
     settings: Settings = request.app.state.settings
     index = _get_index(request)
 
+    candidates = index.nearby_candidates(
+        lat, lon, max_radius_km=settings.facility_max_radius_km
+    )
     rec_response = recommend_facilities(
-        index.all_records(),
+        candidates,
         level=TriageLevel.RED,
         need=need,
         lat=lat,

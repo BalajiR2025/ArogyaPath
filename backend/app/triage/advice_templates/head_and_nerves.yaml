@@ -1,0 +1,38 @@
+complaint_area: head_and_nerves
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Neurological warning signs (stroke signs, fits, unresponsiveness, or sudden worst headache) need immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): பக்கவாத அறிகுறிகள், வலிப்பு, சுயநினைவின்மை அல்லது திடீர் கடுமையான தலைவலிக்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital. Note the exact time symptoms started. Do not give food or water if drowsy."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது அருகிலுள்ள 24x7 அவசர மருத்துவமனைக்குச் செல்லவும். அறிகுறி தொடங்கிய நேரத்தைக் குறித்துக் கொள்ளவும்."
+    warning_signs_en: "Face drooping, arm/leg weakness, slurred speech, fits, stiff neck with fever, or loss of consciousness."
+    warning_signs_ta: "முகம் கோணுதல், கை/கால் தளர்ச்சி, பேச்சு குழறுதல், வலிப்பு, காய்ச்சலுடன் கழுத்து இறுக்கம் அல்லது மயக்கம்."
+    when_to_go_to_hospital_en: "Immediately — every minute matters for brain emergencies."
+    when_to_go_to_hospital_ta: "உடனடியாக — மூளை தொடர்பான அவசர நிலைகளில் ஒவ்வொரு நிமிடமும் முக்கியம்."
+    facility_type_en: "24x7 Stroke / Neurology & Emergency Hospital with CT scan"
+    facility_type_ta: "CT ஸ்கேன் வசதி கொண்ட 24x7 பக்கவாத / நரம்பியல் அவசர மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Headache with dizziness or confusion should be evaluated by a doctor today."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): தலைசுற்றல் அல்லது குழப்பத்துடன் கூடிய தலைவலிக்கு இன்று மருத்துவர் பரிசோதனை தேவை."
+    what_to_do_now_en: "Rest in a quiet place, avoid driving, and see a doctor today."
+    what_to_do_now_ta: "அமைதியான இடத்தில் ஓய்வெடுக்கவும், வாகனம் ஓட்டுவதைத் தவிர்க்கவும், இன்று மருத்துவரைப் பார்க்கவும்."
+    warning_signs_en: "Sudden worst-ever headache, vision changes, weakness, slurred speech, fits, or fever with stiff neck."
+    warning_signs_ta: "திடீர் தாங்க முடியாத தலைவலி, பார்வை மாற்றம், கை/கால் தளர்ச்சி, பேச்சு குழறுதல் அல்லது வலிப்பு."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if any warning sign develops."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "General Hospital / CHC / Doctor Clinic"
+    facility_type_ta: "பொது மருத்துவமனை / CHC / மருத்துவர் கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild headache without neurological or emergency warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): நரம்பியல் அபாய அறிகுறிகள் இல்லாத லேசான தலைவலி."
+    what_to_do_now_en: "Rest, hydrate, and consult a doctor if the headache keeps returning or lasts more than a couple of days."
+    what_to_do_now_ta: "ஓய்வெடுத்து நீர் அருந்தவும்; தலைவலி தொடர்ந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Sudden severe headache, neck stiffness, fever, confusion, weakness, or vision problems."
+    warning_signs_ta: "திடீர் கடுமையான தலைவலி, கழுத்து இறுக்கம், காய்ச்சல், குழப்பம், தளர்ச்சி அல்லது பார்வைக் கோளாறு."
+    when_to_go_to_hospital_en: "If headache becomes severe, persists, or any warning sign appears."
+    when_to_go_to_hospital_ta: "தலைவலி கடுமையானால், நீடித்தால் அல்லது அபாய அறிகுறி தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local OPD clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Rest in a calm dimly lit room, drink water, and avoid bright screens."
+    home_care_ta: "அமைதியான அறையில் ஓய்வெடுக்கவும், போதுமான நீர் குடிக்கவும், திரைப் பயன்பாட்டைக் குறைக்கவும்."

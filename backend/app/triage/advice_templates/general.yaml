@@ -1,0 +1,38 @@
+complaint_area: general
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): One or more emergency danger signs were detected that require immediate medical attention."
+    level_and_why_ta: "அவசரம் (சிவப்பு): உடனடி மருத்துவ உதவி தேவைப்படும் ஒன்று அல்லது அதற்கு மேற்பட்ட அவசர அபாய அறிகுறிகள் கண்டறியப்பட்டுள்ளன."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital now."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது அருகிலுள்ள 24x7 அவசர சிகிச்சை மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Unresponsiveness, trouble breathing, chest pain, heavy bleeding, fits, or sudden weakness/confusion."
+    warning_signs_ta: "மயக்கம், மூச்சுத் திணறல், நெஞ்சு வலி, அதிக இரத்தப்போக்கு, வலிப்பு அல்லது திடீர் குழப்பம்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency Hospital"
+    facility_type_ta: "24x7 அவசர சிகிச்சை மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Your symptoms should be evaluated by a doctor today to be safe."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): பாதுகாப்பிற்காக இன்றுக்குள் மருத்துவர் பரிசோதனை பெறுவது அவசியம்."
+    what_to_do_now_en: "Arrange a clinic or hospital visit today and avoid strenuous activity. Seek emergency care immediately if symptoms worsen."
+    what_to_do_now_ta: "இன்றுக்குள் மருத்துவமனை அல்லது கிளினிக்கிற்குச் செல்லவும்; அறிகுறிகள் அதிகரித்தால் உடனே அவசர சிகிச்சை பெறவும்."
+    warning_signs_en: "Chest pain, trouble breathing, fainting, fits, heavy bleeding, high fever, or sudden confusion."
+    warning_signs_ta: "நெஞ்சு வலி, மூச்சுத் திணறல், மயக்கம், வலிப்பு, அதிக இரத்தப்போக்கு, அதிக காய்ச்சல் அல்லது திடீர் குழப்பம்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if any warning sign appears."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "CHC / General Hospital / Doctor Clinic"
+    facility_type_ta: "CHC / பொது மருத்துவமனை / மருத்துவர் கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): No emergency or urgent warning signs were detected from your answers."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): உங்கள் பதில்களின் அடிப்படையில் அவசர அபாய அறிகுறிகள் எதுவும் கண்டறியப்படவில்லை."
+    what_to_do_now_en: "Rest, monitor how you feel, and visit a local clinic if symptoms continue or worsen."
+    what_to_do_now_ta: "ஓய்வெடுத்து அறிகுறிகளைக் கவனிக்கவும்; அறிகுறிகள் தொடர்ந்தால் அல்லது அதிகரித்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Chest pain, difficulty breathing, persistent vomiting, high fever, dizziness, or new severe pain."
+    warning_signs_ta: "நெஞ்சு வலி, மூச்சுத் திணறல், தொடர் வாந்தி, அதிக காய்ச்சல், தலைசுற்றல் அல்லது கடுமையான வலி."
+    when_to_go_to_hospital_en: "If symptoms worsen, do not improve after 2 days, or any warning sign appears."
+    when_to_go_to_hospital_ta: "அறிகுறிகள் அதிகரித்தால், 2 நாட்களுக்குப் பிறகும் குறையவில்லை என்றால் அல்லது அபாய அறிகுறி தோன்றினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local OPD clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Rest well, drink clean water, and monitor your symptoms."
+    home_care_ta: "நன்கு ஓய்வெடுக்கவும், போதுமான சுத்தமான நீர் அருந்தவும், அறிகுறிகளைக் கவனிக்கவும்."

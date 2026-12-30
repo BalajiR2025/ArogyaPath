@@ -1,0 +1,101 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Dharmapuri,கவண் மருத்துவமனை,general_hospital,false,mapped,+91 72005 38080; +91 72005 48080,"2/343-A, Dharmapuri - Morappur - Harur Road",,false,emergency,,https://www.openstreetmap.org/node/13430865260
+Dharmapuri,Ac Hospitals,general_hospital,false,mapped,,201 Second Agraharam Salem,636001,false,,,https://www.openstreetmap.org/node/6934419910
+Dharmapuri,Amirtham Hospital,general_hospital,false,mapped,,"Behind To Lord Siva Temple, Bommidi, Salem Main Rd. Bommidi",635301,false,,,https://www.openstreetmap.org/node/6915223373
+Dharmapuri,Ammakannu Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884109
+Dharmapuri,Ap Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884099
+Dharmapuri,Arul Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884126
+Dharmapuri,Ayyappa Hospital,general_hospital,false,mapped,,"48, Andal Street,Sewapet,Salem",636002,false,,,https://www.openstreetmap.org/node/6936708021
+Dharmapuri,BGR Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884111
+Dharmapuri,Balaji Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263850
+Dharmapuri,Balaji children's hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/6367893400
+Dharmapuri,Baleguli HSC,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12452672027
+Dharmapuri,Chandhiralingam Hospital,general_hospital,false,mapped,,Madapalli,635653,false,,,https://www.openstreetmap.org/node/7839263843
+Dharmapuri,D.N.V Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884135
+Dharmapuri,Dharmapuri Cancer Centre,general_hospital,false,mapped,,"Indhira Nagar, Dharmapur",636701,false,,,https://www.openstreetmap.org/node/7838884144
+Dharmapuri,Dharmapuri Medl College Hospital,general_hospital,false,mapped,,"Indhira Nagar, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/7262595338
+Dharmapuri,Dnv Ortho Care,general_hospital,false,mapped,,"Nh 7, Indhira Nagar, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/7262595363
+Dharmapuri,"Dr. Agarwals Eye Hospital , Dharmapuri",general_hospital,false,mapped,,"Opp Hotel Rama Boarding & Near Malabar Gold House, Dharmapuri, Nethaji Byepass Road",636701,false,,,https://www.openstreetmap.org/node/6928039756
+Dharmapuri,Dr. Boopathi Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263824
+Dharmapuri,Dr. Govindaswamy Puttur Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263861
+Dharmapuri,G V Jayam Hospital,general_hospital,false,mapped,,"1015 E2 , Gopal Street , Ponammapet",636001,false,,,https://www.openstreetmap.org/node/6926494062
+Dharmapuri,G.K.Hospital,general_hospital,false,mapped,,"Palacode, Dharmapuri, Sh-17, Malur Hosur Adiyamancottah Road",636808,false,,,https://www.openstreetmap.org/node/7262801831
+Dharmapuri,GBR Fertility Centre and Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263863
+Dharmapuri,"Goverment Hospital, Bairanatham",general_hospital,false,mapped,,"Bommidi - Bayarnatham - Menasi Rd, Bairanatham",636905,false,,,https://www.openstreetmap.org/node/7262595337
+Dharmapuri,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1803671351
+Dharmapuri,Government Hospital Chinnankuppam,general_hospital,false,mapped,,Chinnankuppam,636903,false,,,https://www.openstreetmap.org/node/7262595418
+Dharmapuri,Government Hospital Kadaimadai,general_hospital,false,mapped,,Kadamadai,636810,false,,,https://www.openstreetmap.org/node/7262595435
+Dharmapuri,Government Hospital Kadathur,general_hospital,false,mapped,,Kadathur,635303,false,,,https://www.openstreetmap.org/node/7262595346
+Dharmapuri,Government Hospital Palacode,general_hospital,false,mapped,,"Thiruvalluvar Nagar, Palacode",636808,false,,,https://www.openstreetmap.org/node/6367890819
+Dharmapuri,Government Hospital Panchapalli,general_hospital,false,mapped,,"Panchapalli Building, Near Bus Stand, Panchapalli",636808,false,,,https://www.openstreetmap.org/node/7262801806
+Dharmapuri,"Government Hospital, Boothanatham",general_hospital,false,mapped,,Boothanatham,636904,false,,,https://www.openstreetmap.org/node/7262595348
+Dharmapuri,"Government Hospital, Harur",general_hospital,false,mapped,,Harur Gh,636903,false,,,https://www.openstreetmap.org/node/7262595458
+Dharmapuri,"Government Hospital, Indur",general_hospital,false,mapped,,Indur,636803,false,,,https://www.openstreetmap.org/node/7262595400
+Dharmapuri,"Government Hospital, Jakkasamudram",general_hospital,false,mapped,,"Ward No 2, Panchayat Office, Near Co-Op Society, Jakkasamuthiram",636805,false,,,https://www.openstreetmap.org/node/7262801856
+Dharmapuri,"Government Hospital, Keeraipatti",general_hospital,false,mapped,,"Harur - Sitheri Road, Keeraipatti",636903,false,,,https://www.openstreetmap.org/node/7262595369
+Dharmapuri,"Government Hospital, Naripalli",general_hospital,false,mapped,,"Thiruvannamalai - Harur Road, Dharmapuri",636906,false,,,https://www.openstreetmap.org/node/7262595360
+Dharmapuri,"Government Hospital, Pennagaram",general_hospital,false,mapped,,"Pennagaram Government Hospital, Pennagaram Gh",636810,false,,,https://www.openstreetmap.org/node/7262595349
+Dharmapuri,Gowri Eye Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884137
+Dharmapuri,Guru Hospital,general_hospital,false,mapped,,Indhira Nagar,636701,false,,,https://www.openstreetmap.org/node/7838884167
+Dharmapuri,Herbo Care,general_hospital,false,mapped,,Vaniyambadi,635601,false,,,https://www.openstreetmap.org/node/7839263845
+Dharmapuri,"J S Hospital, Dharmapuri",general_hospital,false,mapped,,"5-A Ramakrishna Road , Salem",636001,false,,,https://www.openstreetmap.org/node/6933038501
+Dharmapuri,Jyothi Laser Eye Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884104
+Dharmapuri,K. B. Hospital,general_hospital,false,mapped,,"Back To Rajagopal Gounder Park, Ck Srinivasa Rao Street, Senkodipuram, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/6914764640
+Dharmapuri,K. J. Hospital,general_hospital,false,mapped,,"Near To Sri Ranga Stores, Nedumaran Nagar, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/7262595358
+Dharmapuri,K.S. Hospital,general_hospital,false,mapped,,"7/1, Ck Srinivasa Rao St, Near Bus Stand, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/6359513314
+Dharmapuri,K.V. Hospital - Senthil Kidney Centre,general_hospital,false,mapped,,"Near To Senthil Hr.Scool, Dharmapuri, Dharmapuri, Gandhinagar, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/7211594053
+Dharmapuri,KGM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367892611
+Dharmapuri,Kala Eye Hospital,general_hospital,false,mapped,,Indhira Nagar,636701,false,,,https://www.openstreetmap.org/node/7838884165
+Dharmapuri,Kamala Hospital,general_hospital,false,mapped,,"Sree Krishna Complex, 256, Second Agraharam, Salem",636001,false,,,https://www.openstreetmap.org/node/4305461792
+Dharmapuri,Kamala Nehru Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884103
+Dharmapuri,Kamatchi Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884153
+Dharmapuri,Krishna Eye Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/6359513312
+Dharmapuri,Kumaran Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263830
+Dharmapuri,Kumudha Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884134
+Dharmapuri,Lakshmipati ENT Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263835
+Dharmapuri,Mahendran Dental Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884141
+Dharmapuri,Mary Hospital,general_hospital,false,mapped,,"St.Mary'S Hospital, Near Vallalar Arivalayam, Dharmapuri, South Narashimma Achari St, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/7262595404
+Dharmapuri,Mohanraj ChildrenS Hospital,general_hospital,false,mapped,,"214, 2nd Agraharam Salem",636001,false,,,https://www.openstreetmap.org/node/6914880569
+Dharmapuri,Nagaraj Hospital,general_hospital,false,mapped,,"Senthil Nagar, Virupakshipuram",636701,false,,,https://www.openstreetmap.org/node/7838884100
+Dharmapuri,Nagaraj Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884117
+Dharmapuri,Nanjaya Hospital,general_hospital,false,mapped,,"Near PWD Office, Salem - Tirupattur Main Road, Harur",636903,false,,,https://www.openstreetmap.org/node/7262595383
+Dharmapuri,Navina Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884163
+Dharmapuri,Nithya Hospital,general_hospital,false,mapped,,"14 B, Salem Main Rd, Dharmapuri, Opp.To Dharmapuri Medical College Hospital, Dharmapuri., Opp.To Medical College Hospital, Dharmapuri.",636701,false,,,https://www.openstreetmap.org/node/6928851171
+Dharmapuri,P.M.K. Hospital,general_hospital,false,mapped,,"# 3 , C.K.Srinivasa Rao St",636701,false,,,https://www.openstreetmap.org/node/6933992452
+Dharmapuri,Pappireddipatti Government Hospital,general_hospital,false,mapped,,Pappiredipatti Government Hospital,636905,false,,,https://www.openstreetmap.org/node/7262595387
+Dharmapuri,Pks Hospital,general_hospital,false,mapped,,"40, Ammapet Main Road Salem",636001,false,,,https://www.openstreetmap.org/node/6933137208
+Dharmapuri,Pragadeesh Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884143
+Dharmapuri,Pranitha Hospital,general_hospital,false,mapped,,"84 J, Salme Main Rd, Dharmapuri, Dharmapuri, Behind To Hdfw Bank",636702,false,,,https://www.openstreetmap.org/node/7262595442
+Dharmapuri,R.K.Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367914489
+Dharmapuri,RR.Ortho Clinic,general_hospital,false,mapped,,Tirupattur,635601,false,opd_clinic,,https://www.openstreetmap.org/node/7839263811
+Dharmapuri,Raaj Ortho Care Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884162
+Dharmapuri,"Raja Hospital, Dharmapuri",general_hospital,false,mapped,,Salem Main Road,635301,false,,,https://www.openstreetmap.org/node/6936339732
+Dharmapuri,Rajarajan Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884150
+Dharmapuri,SSS Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884119
+Dharmapuri,Samvruth Hospital,general_hospital,false,mapped,,Virupakshipuram,636701,false,,,https://www.openstreetmap.org/node/7838884149
+Dharmapuri,Samyuktha Hospital,general_hospital,false,mapped,,Narasimmachari,636701,false,,,https://www.openstreetmap.org/node/7838884155
+Dharmapuri,Sapthaghiri Hospital,general_hospital,false,mapped,,"Kamarajar Nagar, Vellore",635601,false,,,https://www.openstreetmap.org/node/7839263823
+Dharmapuri,Sarvana Hospital Pvt. Ltd.,general_hospital,false,mapped,,"210, Veeranam Main Road, Ponnammapet",636001,false,,,https://www.openstreetmap.org/node/6933876607
+Dharmapuri,Senthil ortho,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6359513390
+Dharmapuri,Shyam Sundar Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884105
+Dharmapuri,Sree Dhanalakshmi Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884172
+Dharmapuri,Sri Annai Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884124
+Dharmapuri,Sri Priya Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884174
+Dharmapuri,Sri Ramakrishna Hospital,general_hospital,false,mapped,,"17-0-Nethaji Bye Pass Road,Tamil Nadu,Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/6914937635
+Dharmapuri,Sri Sai Sakthi Siddha Hospital,general_hospital,false,mapped,,,636705,false,,,https://www.openstreetmap.org/node/7838884115
+Dharmapuri,Ssk Hospital,general_hospital,false,mapped,,Indhira Nagar,636701,false,,,https://www.openstreetmap.org/node/7838884133
+Dharmapuri,Subam Hospital,general_hospital,false,mapped,,Harur Bypass Road,636903,false,,,https://www.openstreetmap.org/node/9794308417
+Dharmapuri,Sugam Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884125
+Dharmapuri,Sundaramurthy Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884159
+Dharmapuri,Supa Hospital,general_hospital,false,mapped,,"#37, Siddha Veerappa Chetty Street,Near ,Near Bus Stand",636701,false,,,https://www.openstreetmap.org/node/6359513313
+Dharmapuri,Thangam Hospital,general_hospital,false,mapped,,"76-41 C., Near To Kvbank, Dharmapuri, Indra Nagar",636701,false,,,https://www.openstreetmap.org/node/6367892632
+Dharmapuri,The Light Eye Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884106
+Dharmapuri,"Thoppur,Government Hospital",general_hospital,false,mapped,,"Thoppur CHC, Samuthayakudam, Thoppur, Thoppur Ulavarsanthai",636352,false,,,https://www.openstreetmap.org/node/7262595396
+Dharmapuri,Tribal Hospital,general_hospital,false,mapped,,"Near To Oht, Sittilingi, Sittilingi (V), Kottapatti(Po), Harur(Tk)",636906,false,,,https://www.openstreetmap.org/node/7262595443
+Dharmapuri,Usha Hospital,general_hospital,false,mapped,,Nethaji Bypass,636701,false,,,https://www.openstreetmap.org/node/7838884145
+Dharmapuri,Vasan Eye Care-Dharmapuri,general_hospital,false,mapped,,"P.R.Sundaram Street, Dharmapuri",636701,false,,,https://www.openstreetmap.org/node/6359499512
+Dharmapuri,Venkatesh Ortho Trauma Hospital,general_hospital,false,mapped,,Narasimmachari St,636701,false,,,https://www.openstreetmap.org/node/7838884116
+Dharmapuri,Vijaya Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884166
+Dharmapuri,Vimala Eye Hospital,general_hospital,false,mapped,,Tirupattur,635601,false,,,https://www.openstreetmap.org/node/7839263867
+Dharmapuri,Vinod Child Care,general_hospital,false,mapped,,Nedumaran Nagar,636701,false,opd_clinic,,https://www.openstreetmap.org/node/7838884101
+Dharmapuri,Vishal Hospital,general_hospital,false,mapped,,,636701,false,,,https://www.openstreetmap.org/node/7838884102

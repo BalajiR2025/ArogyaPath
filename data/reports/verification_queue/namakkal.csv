@@ -1,0 +1,119 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Namakkal,Doctor visit,clinic,false,mapped,,"Kaveri river road, Kallipalayam, Namakkal",637208,false,maternity,,https://www.openstreetmap.org/node/6226262937
+Namakkal,Government Hospital,general_hospital,false,mapped,,"Pallipalayam, Near Bus Stand",638006,false,emergency,,https://www.openstreetmap.org/node/1668205465
+Namakkal,Government Hospital,general_hospital,false,mapped,,"Vengarai, Namakkal",637208,false,emergency,,https://www.openstreetmap.org/node/6142600896
+Namakkal,"Government Hospital, Velur",general_hospital,false,mapped,,paramathi velur,638182,false,emergency,,https://www.openstreetmap.org/node/6169665438
+Namakkal,"Government Hospital Blood Bank, Rasipuram",general_hospital,true,mapped,4287222878,Rasipuram,637408,true,,,https://www.openstreetmap.org/node/6886284730
+Namakkal,Aachi Hospital,general_hospital,false,mapped,,"Near Lic Office,Velur",638182,false,,,https://www.openstreetmap.org/node/7257155958
+Namakkal,Aburvaa Ayurveda Hospital,general_hospital,false,mapped,,Namakkal,637001,false,,,https://www.openstreetmap.org/node/7840527198
+Namakkal,Aishwarya Hospital,general_hospital,false,mapped,,"No.1, Trichy Main Rd, Near Vasan Eye Care, Namakkal,",637001,false,,,https://www.openstreetmap.org/node/7257348886
+Namakkal,Alpha Life Urology & Andrology Centre,general_hospital,false,mapped,,Swamy Nagar,637001,false,,,https://www.openstreetmap.org/node/7840527185
+Namakkal,Annai Eye Hospital,general_hospital,false,mapped,,Thillaipuram,637001,false,opd_clinic,,https://www.openstreetmap.org/node/3491021005
+Namakkal,Aravind Hospital,general_hospital,false,mapped,,"Mirudhu 55-B,Gandhi Salai,Rasipuram",637001,false,,,https://www.openstreetmap.org/node/6933992459
+Namakkal,Aravinth Hospital,general_hospital,false,mapped,,"17, Rengar Sannathi St, Senthamangalam Road, Namakkal",637001,false,,,https://www.openstreetmap.org/node/3491011539
+Namakkal,Aruthra Hospital,general_hospital,false,mapped,,Thillaipuram,637001,false,,,https://www.openstreetmap.org/node/3491011540
+Namakkal,B.M Hospital,general_hospital,false,mapped,,Swamy Nagar,637001,false,,,https://www.openstreetmap.org/node/7840527193
+Namakkal,Balaji Hospital,general_hospital,false,mapped,,"Jettikula Street,Kottai Road",637001,false,,,https://www.openstreetmap.org/node/3491021009
+Namakkal,Bharathi Hospital,general_hospital,false,mapped,,"Salem Main Road, Near Kms Lodge, Namakkal",637001,false,,,https://www.openstreetmap.org/node/3491021006
+Namakkal,"Bharathi Hospital, Salem",general_hospital,false,mapped,,"No-452, 454 Salem Main Road",637001,false,,,https://www.openstreetmap.org/node/6929372897
+Namakkal,C.M. Speciality Hospital and Jaya Lizarov Centre,general_hospital,false,mapped,,"Plot B-3, Co-Operative Colony, Gandhi Nagar, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7257348878
+Namakkal,Chellam Hospitals,general_hospital,false,mapped,,"4A, ,Dr. Sankaran Road",637001,false,,,https://www.openstreetmap.org/node/3490980498
+Namakkal,Cheran Hospital,general_hospital,false,mapped,,"#27-A, Sankari Bye-Pass Road,Pallipalayam",638006,false,,,https://www.openstreetmap.org/node/6930352206
+Namakkal,Cm Hospital,general_hospital,false,mapped,,Mohanur Road,637001,false,,,https://www.openstreetmap.org/node/6929737147
+Namakkal,Deepthi Hospital,general_hospital,false,mapped,,"31 A, Mohanur Main Road, Namakkal, Opp. To District Munsif Court",637001,false,,,https://www.openstreetmap.org/node/3490980499
+Namakkal,Dhanvanthri Hospital,general_hospital,false,mapped,,"Pallakkapalayam, Bhavani",638008,false,,,https://www.openstreetmap.org/node/7840527201
+Namakkal,Dhanvantri Multi Speciality Hospital,general_hospital,false,mapped,,Tiruchengode,638008,false,,,https://www.openstreetmap.org/node/7840527177
+Namakkal,Dr. A. Nagarajan Children's Hospital,general_hospital,false,mapped,,K K Nagar,637001,false,,,https://www.openstreetmap.org/node/7840527237
+Namakkal,Dr. Kandasamy Hospital,general_hospital,false,mapped,,"Ganesapuram, Kamaraj Nagar",637001,false,,,https://www.openstreetmap.org/node/7840527217
+Namakkal,Ganga Hospital,general_hospital,false,mapped,,"69/12 A, Trichy Main Road, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7257348883
+Namakkal,Goverment Hospital,general_hospital,false,mapped,,Paramathi,,false,,,https://www.openstreetmap.org/node/2104589916
+Namakkal,"Goverment Hospital, Nallur",general_hospital,false,mapped,,"Opp District Central Co-operative Bank, Kandampalayam",637203,false,,,https://www.openstreetmap.org/node/7257346829
+Namakkal,Government Hospital,general_hospital,false,mapped,,,637303,false,,,https://www.openstreetmap.org/node/7840527227
+Namakkal,Government Hospital,general_hospital,false,mapped,,"2/43-Prp Complex, Pusuchatram",637018,false,,,https://www.openstreetmap.org/node/7210861817
+Namakkal,Government Hospital,general_hospital,false,mapped,,"Opp Revenue Divisional Office, Thillaipuram, Namakkal",637001,false,,,https://www.openstreetmap.org/way/342052679
+Namakkal,Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1573966869
+Namakkal,Government Hospital Kabilarmalai,general_hospital,false,mapped,,"P.Velur Road, Kabilarmalai, Muthaliyar Street",637204,false,,,https://www.openstreetmap.org/node/7257155984
+Namakkal,Government Hospital Kadachanallur,general_hospital,false,mapped,,Kadachanallur,637215,false,,,https://www.openstreetmap.org/node/7257346791
+Namakkal,"Government Hospital, Alampatti",general_hospital,false,mapped,,"Bus Stand, Alampatti",637020,false,,,https://www.openstreetmap.org/node/7257156050
+Namakkal,"Government Hospital, Eragudi",general_hospital,false,mapped,,Eragudi,621001,false,,,https://www.openstreetmap.org/node/7257348868
+Namakkal,"Government Hospital, Komarapalayam",general_hospital,false,mapped,,"Komarapalayam - Idappadi Road, Nadaraj Nagar, Near Bus Stand, Komarapalayam",638183,false,,,https://www.openstreetmap.org/node/7262800530
+Namakkal,"Government Hospital, Manmangalam",general_hospital,false,mapped,,"Government Hospital, Manmangalam, Karur Salem Bye Pass Road",639006,false,,,https://www.openstreetmap.org/node/7257155954
+Namakkal,"Government Hospital, Mohanur",general_hospital,false,mapped,,"Valatapatty Road, Mohanur, Rc Strret",637015,false,,,https://www.openstreetmap.org/node/7257156025
+Namakkal,"Government Hospital, Namagiripettai",general_hospital,false,mapped,,"Near Municipality Office, Namagiripettai",637406,false,,,https://www.openstreetmap.org/node/7262800508
+Namakkal,"Government Hospital, Rasipuram",general_hospital,false,mapped,,"Rasipuram, Near Old Bus Stand",637408,false,,,https://www.openstreetmap.org/node/7262800435
+Namakkal,"Government Hospital, Valayapatty",general_hospital,false,mapped,,"Trichy Road Near, Valayapatty",637020,false,,,https://www.openstreetmap.org/node/7257156052
+Namakkal,"Government Hospital, Velauthapalayam",general_hospital,false,mapped,,"Government Hospital, Velayuthampalayam, Tnpl Road",639117,false,,,https://www.openstreetmap.org/node/7257156041
+Namakkal,"Government Hospital, Vennandur",general_hospital,false,mapped,,"Vennandur, Attaiyampatti Main Road",637505,false,,,https://www.openstreetmap.org/node/7262919431
+Namakkal,Ilamurugan Hospital,general_hospital,false,mapped,,R.P Pudur,637001,false,,,https://www.openstreetmap.org/node/3491011541
+Namakkal,Imayam Speciality Hospital,general_hospital,false,mapped,,"Nethaji Nagar, Andavar Nagar",637001,false,,,https://www.openstreetmap.org/node/7840527233
+Namakkal,"Indira Hospital, Namakkal",general_hospital,false,mapped,,"High School Road, Paramathi Velur",638182,false,,,https://www.openstreetmap.org/node/6933038556
+Namakkal,J.K.K. Trust Hospital,general_hospital,false,mapped,,"Pallipalayam Road, Komarapalayam",641653,false,,,https://www.openstreetmap.org/node/7262800506
+Namakkal,Jayaa Hospital,general_hospital,false,mapped,,"Sankari Main Road, Tiruchengode",637213,false,,,https://www.openstreetmap.org/node/6933514292
+Namakkal,Kandamalai Hospital,general_hospital,false,mapped,,"Nehru Nagar, Mohanur",637015,false,,,https://www.openstreetmap.org/node/7257155975
+Namakkal,Kathir Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1522268832
+Namakkal,Kathiravan Hospital,general_hospital,false,mapped,,R.P Pudur,637001,false,,,https://www.openstreetmap.org/node/7840527184
+Namakkal,Kiruba Hospital,general_hospital,false,mapped,,"K K Nagar, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7840527186
+Namakkal,"Krishna Hospital, Namakkal",general_hospital,false,mapped,,"#100/1, Opp T.C.M.S. Petrol Bunk,Vellore Road",637211,false,,,https://www.openstreetmap.org/node/7211594048
+Namakkal,Latha Eye Hospital,general_hospital,false,mapped,,"63-A, Thuraiyur Road",637001,false,,,https://www.openstreetmap.org/node/6914768096
+Namakkal,M.M. Hospital,general_hospital,false,mapped,,"6/288, Trichy Main Rd, Andavar Nagar, Namakkal",637001,false,,,https://www.openstreetmap.org/node/4416236993
+Namakkal,"M.R. Hospital, Namakkal",general_hospital,false,mapped,,"#30, Theradi Street",637408,false,,,https://www.openstreetmap.org/node/6934271064
+Namakkal,Maharaja Speciality Hospital,general_hospital,false,mapped,,"Near, Ayyappan Kovil, Namakkal, 78 - C , Mohanur Road Namakkal",637001,false,,,https://www.openstreetmap.org/node/3490959722
+Namakkal,Maharishi Eye Hospital,general_hospital,false,mapped,,"SP Pudur, Kamaraj Nagar, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7840527220
+Namakkal,"Manickampalayam, Government Hospital",general_hospital,false,mapped,,"Manickampalayam Bus Stop Near, Manickampalayam, Mettu Theru",637202,false,,,https://www.openstreetmap.org/node/7262949133
+Namakkal,Manickkam Hospital,general_hospital,false,mapped,,"418, Anna Salai, Rasipuram",637408,false,,,https://www.openstreetmap.org/node/6934730901
+Namakkal,Manoharan Hospital,general_hospital,false,mapped,,"Ganesapuram, Kamaraj Nagar",637001,false,opd_clinic,,https://www.openstreetmap.org/node/3490992393
+Namakkal,"Maruthi Hospital, Namakkal",general_hospital,false,mapped,,"#123, Salem Road,Opposite Pandian Hotel",637001,false,,,https://www.openstreetmap.org/node/3491021007
+Namakkal,Namakkal Neurocare Hospital,general_hospital,false,mapped,,"S P Pudur, Thillaipuram, Periyapatti",637001,false,,,https://www.openstreetmap.org/node/7840527235
+Namakkal,Natasan Hospital,general_hospital,false,mapped,,Thillaipuram,637001,false,,,https://www.openstreetmap.org/node/7840527213
+Namakkal,Nila Hospital,general_hospital,false,mapped,,"743/A-1, A-2, M.N.R Vazhagam Salem Raod",637001,false,,,https://www.openstreetmap.org/node/3491021008
+Namakkal,Nirmala Hospital,general_hospital,false,mapped,,"No.5, Paramathi Road, Namakkal",637001,false,,,https://www.openstreetmap.org/node/3490992394
+Namakkal,P.N Hospital,general_hospital,false,mapped,,K K Nagar,637001,false,,,https://www.openstreetmap.org/node/7840527190
+Namakkal,Poornima Hospital,general_hospital,false,mapped,,Thillaipuram,637001,false,,,https://www.openstreetmap.org/node/7840527176
+Namakkal,Pragalath Hospital,general_hospital,false,mapped,,,637001,false,,,https://www.openstreetmap.org/node/7840527216
+Namakkal,R K Eye Care Center,general_hospital,false,mapped,,"18 A/1, Ganapathy Vilas Rice Mill Street Rasipuram Post",637408,false,,,https://www.openstreetmap.org/node/7210947158
+Namakkal,"R.K. Hospital, Namakkal",general_hospital,false,mapped,,"11A, Mohanur Road, OppositeSouth School",637001,false,,,https://www.openstreetmap.org/node/3490959723
+Namakkal,Ramesh ENT & Skin Care,general_hospital,false,mapped,,"Ganesapuram, Kamaraj Nagar",637001,false,opd_clinic,,https://www.openstreetmap.org/node/7840527189
+Namakkal,Rasi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10188915792
+Namakkal,"SPM Medical Centre,Tiruchengode",general_hospital,false,mapped,,"158-1, Tiruchengode, Sankari Road",637211,false,,,https://www.openstreetmap.org/node/7262800507
+Namakkal,Sabari Childrens Hospital,general_hospital,false,mapped,,,637001,false,,,https://www.openstreetmap.org/node/3490980501
+Namakkal,Sabari Eye Hospital,general_hospital,false,mapped,,"Four Roads, , P. Velur (P.O)",638182,false,,,https://www.openstreetmap.org/node/6914927116
+Namakkal,Saravana Hospital,general_hospital,false,mapped,,"Trichy Main Road, Namakkal",637001,false,,,https://www.openstreetmap.org/node/3490992395
+Namakkal,Sendamangalam Government Hospital,general_hospital,false,mapped,,"Sendamangalam Government Hospital, Sendamangalam, Namakkal Main Road",637409,false,,,https://www.openstreetmap.org/node/7262949141
+Namakkal,Shanmuga Heart Centre,general_hospital,false,mapped,,"Near Anjaneyar Temple, Namakkal, Kottai Main Road Namakkal",637001,false,,,https://www.openstreetmap.org/node/7257348888
+Namakkal,"Shanthi Hospitals, Namakkal",general_hospital,false,mapped,,"60/65, Rangar Sannathi Street",637001,false,,,https://www.openstreetmap.org/node/6934670210
+Namakkal,Shree Akhshaya Hospital,general_hospital,false,mapped,,"Salem Road, R.P Pudur",637001,false,,,https://www.openstreetmap.org/node/7840527229
+Namakkal,Shri Vigneshwaran Hospital,general_hospital,false,mapped,,"#3, Main Road",637409,false,,,https://www.openstreetmap.org/node/6934291852
+Namakkal,Soorya Multispecialty Hospital,general_hospital,false,mapped,,"Erode Main Road, Tiruchengode, Bungalow Nagar",637211,false,,,https://www.openstreetmap.org/node/7262800488
+Namakkal,Sree Karunya Hospital,general_hospital,false,mapped,,"Sultanpet, Paramathi Velur",638182,false,,,https://www.openstreetmap.org/node/6936707995
+Namakkal,Sri Dhanvanthries Hospital,general_hospital,false,mapped,,R.P Pudur,637001,false,,,https://www.openstreetmap.org/node/7840527236
+Namakkal,Sri Kumaran E N T Hospital,general_hospital,false,mapped,,"SH 79A, Pallipalayam",638008,false,,,https://www.openstreetmap.org/node/7213437226
+Namakkal,Sri Malar Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3490944209
+Namakkal,"Sri Nidhi Hospital, Namakkal",general_hospital,false,mapped,,"#94-A, Kuttai Mela St,R.P.Pudur",637001,false,,,https://www.openstreetmap.org/node/6914957591
+Namakkal,Sri Ragavendra Hospital,general_hospital,false,mapped,,"Thillaipuram, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7210861812
+Namakkal,Sri Ramana Hospital,general_hospital,false,mapped,,Senthamangalam,637001,false,,,https://www.openstreetmap.org/node/7840527200
+Namakkal,Sri Shanmuga Hospital,general_hospital,false,mapped,,"14 / A Thiruchengode Main Road, Pallipalayam Erode",638006,false,,,https://www.openstreetmap.org/node/6914937687
+Namakkal,Sudha Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10188898650
+Namakkal,Sugam Children's Hospital,general_hospital,false,mapped,,Andavar Nagar,637001,false,,,https://www.openstreetmap.org/node/7840527191
+Namakkal,"Sugam Hospital, Karur",general_hospital,false,mapped,,"Four Roads Bus Stop, Paramathi Velur, Opp. To Betel Market",638182,false,,,https://www.openstreetmap.org/node/6936310649
+Namakkal,"Sugam Hospital,Rasipuram",general_hospital,false,mapped,,"114,F, Opp To Union Office, Rasipuram, Anna Salai",637408,false,,,https://www.openstreetmap.org/node/7262800442
+Namakkal,Suguna Hospital Tiruchengode,general_hospital,false,mapped,,"187/2, Erode Main Road, Tiruchengode, Bungalow Nagar",637211,false,,,https://www.openstreetmap.org/node/7262800515
+Namakkal,"Surya Hospital, Namakkal",general_hospital,false,mapped,,4-B- Salem Main Road,637001,false,,,https://www.openstreetmap.org/node/6928839614
+Namakkal,T.C.A Hospital Tiruchengode,general_hospital,false,mapped,,"Tiruchengode, Sannathi Street",637211,false,,,https://www.openstreetmap.org/node/7262800464
+Namakkal,"Thangam Hospital,Namakkal",general_hospital,false,mapped,,"Dr.Sankaran Road, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7257348939
+Namakkal,Thangavel Skin Care,general_hospital,false,mapped,,R.P Pudur,637001,false,opd_clinic,,https://www.openstreetmap.org/node/7840527182
+Namakkal,Thirunavukarasu Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3484885543
+Namakkal,Tiruchengode Government Hospital,general_hospital,false,mapped,,"Tiruchengode, Velur Road",637211,false,,,https://www.openstreetmap.org/node/7262800540
+Namakkal,"Tiruchengode, Goverment Hospital",general_hospital,false,mapped,,Tiruchengode,637211,false,,,https://www.openstreetmap.org/node/7262800438
+Namakkal,Tirukumaran Hospitals,general_hospital,false,mapped,,"West Muniappan Koil Street, (Opposite Siddhartha Lodge ),Anangoor Road, Tiruchengode",637213,false,,,https://www.openstreetmap.org/node/6936359888
+Namakkal,"Vairam Hospital,Namakkal",general_hospital,false,mapped,,"Eb Colony, Namakkal, Paramathi Road",637001,false,,,https://www.openstreetmap.org/node/3490992396
+Namakkal,Vanitha Child Care & Skin Hospital,general_hospital,false,mapped,,,637001,false,,,https://www.openstreetmap.org/node/7840527214
+Namakkal,"Vasan Eye Care Hospital, Namakkal",general_hospital,false,mapped,,"No 106-B, Sivananam Street, Ganesha Puram",637001,false,,,https://www.openstreetmap.org/node/6933320512
+Namakkal,Vasantham Hospital,general_hospital,false,mapped,,"Thillaipuram, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7840527180
+Namakkal,Vignesh Hospital,general_hospital,false,mapped,,"Thillaipuram, Namakkal",637001,false,,,https://www.openstreetmap.org/node/7840527209
+Namakkal,Vinayaga hospital  seeragapadi,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5238962721
+Namakkal,Vinayaka mission Kirubananadah variyar medical college hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4774253423
+Namakkal,Visaalam Hospitals,general_hospital,false,mapped,,"9A, Sankagiri Bye Pass Road, Pallipalayam Road",638006,false,,,https://www.openstreetmap.org/node/6915825172
+Namakkal,Vivekananda Medical Care Hospital,general_hospital,false,mapped,,"Tiruchengode, Elyampalayam",637205,false,,,https://www.openstreetmap.org/node/7257346821
+Namakkal,dr.thangavel dch hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7161554514
+Namakkal,surya hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7161554517
+Namakkal,vims,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/242954798

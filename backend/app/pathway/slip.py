@@ -18,6 +18,7 @@ from app.schemes.card import (
     _draw_mixed_string,
     _ensure_tamil_font_registered,
     _wrap_mixed_lines,
+    draw_pdf_brand_mark,
 )
 
 
@@ -83,25 +84,27 @@ def generate_referral_slip_pdf(
     content_width = width - 2 * margin_x
 
     banner_hex = (
-        "#991B1B" if triage_level == "RED" else "#B45309" if triage_level == "AMBER" else "#0F5E4E"
+        "#991B1B" if triage_level == "RED" else "#B45309" if triage_level == "AMBER" else "#0B5D6B"
     )
     pdf.setFillColor(colors.HexColor(banner_hex))
     pdf.rect(0, height - 88, width, 88, stroke=0, fill=1)
+    draw_pdf_brand_mark(pdf, margin_x, height - 60, size=34.0)
 
+    text_x = margin_x + 44.0
     pdf.setFillColor(colors.white)
     heading = (
         f"ஆரோக்கியப்பாதை பரிந்துரை சீட்டு — நிலை: {triage_level}"
         if language == "ta"
         else f"ArogyaPath Referral Slip - Level: {triage_level}"
     )
-    _draw_mixed_string(pdf, margin_x, height - 38, heading, tamil_font=tamil_font, size=15)
+    _draw_mixed_string(pdf, text_x, height - 38, heading, tamil_font=tamil_font, size=15)
 
     sub = (
         f"வழக்கு எண்: {case_id[:12]} | நிலை: {case_state}"
         if language == "ta"
         else f"Case ID: {case_id[:12]} | State: {case_state}"
     )
-    _draw_mixed_string(pdf, margin_x, height - 64, sub, tamil_font=tamil_font, size=10)
+    _draw_mixed_string(pdf, text_x, height - 64, sub, tamil_font=tamil_font, size=10)
 
     y = height - 118.0
     pdf.setFillColor(colors.black)

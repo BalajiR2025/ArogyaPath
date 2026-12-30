@@ -1,15 +1,20 @@
 """Admin-protected endpoints for role verification and filtered audit inspection."""
 
 from datetime import datetime, timezone
+import os
+from typing import Any
 
-from fastapi import APIRouter, Depends, Query
+from fastapi import APIRouter, Depends, Query, Request
 from sqlalchemy import select
 from sqlalchemy.orm import Session
 
 from app.core.audit import AuditRepository
+from app.core.config import get_settings
 from app.core.database import get_db
 from app.core.security import Principal, Role, require_roles
+from app.llm.router import LLMRouterProvider, load_providers_config
 from app.models.auth import AuditLog
+from app.models.llm_usage import LLMDailyUsage
 from app.schemas.audit import AuditEntryResponse, AuditVerificationResponse
 
 router = APIRouter(prefix="/admin", tags=["admin"])
@@ -106,3 +111,49 @@ def verify_audit_log(
         broken_at_id=result.broken_at_id,
         reason=result.reason,
     )
+
+
+@router.get("/llm-providers")
+def list_llm_provider_health(
+    request: Request,
+    _principal: Principal = Depends(require_roles(Role.ADMIN, Role.CLINICIAN)),
+    db: Session = Depends(get_db),
+) -> list[dict[str, Any]]:
+    """Return per-provider health, daily usage, and failure counts (never exposes API keys)."""
+    active = getattr(request.app.state, "llm_provider", None)
+    if isinstance(active, LLMRouterProvider):
+        return active.get_health_snapshot()
+
+    settings = get_settings()
+    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
+    configs = load_providers_config(settings.llm_providers_config or None)
+    out: list[dict[str, Any]] = []
+    for cfg in configs:
+        row = db.execute(
+            select(LLMDailyUsage).where(
+                LLMDailyUsage.provider == cfg.name,
+                LLMDailyUsage.usage_date == today,
+            )
+        ).scalar_one_or_none()
+        env_attr = cfg.api_key_env.lower()
+        has_key = bool(
+            (getattr(settings, env_attr, "") if cfg.api_key_env and hasattr(settings, env_attr) else "")
+            or (os.environ.get(cfg.api_key_env, "") if cfg.api_key_env else "")
+        )
+        out.append(
+            {
+                "name": cfg.name,
+                "model": cfg.model,
+                "priority": cfg.priority,
+                "enabled": cfg.enabled,
+                "external_synthetic_only": cfg.external_synthetic_only,
+                "has_api_key": has_key,
+                "rpm_limit": cfg.rpm,
+                "rpd_limit": cfg.rpd,
+                "requests_used_today": int(row.request_count) if row else 0,
+                "recent_failures": int(row.failure_count) if row else 0,
+                "circuit_open": False,
+                "cooldown_remaining_seconds": 0.0,
+            }
+        )
+    return out

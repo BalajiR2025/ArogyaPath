@@ -15,6 +15,11 @@ if str(BACKEND_DIR) not in sys.path:
 
 from app.core.config import get_settings  # noqa: E402
 from scripts.collect_facilities.abdm_hfr import parse_abdm_hfr_files  # noqa: E402
+from scripts.collect_facilities.completeness import (  # noqa: E402
+    CompletenessReport,
+    check_major_hospital_completeness,
+    write_missing_major_hospitals_csv,
+)
 from scripts.collect_facilities.empanelment import parse_empanelment_files  # noqa: E402
 from scripts.collect_facilities.merge_and_dedupe import (  # noqa: E402
     DedupeResult,
@@ -23,6 +28,7 @@ from scripts.collect_facilities.merge_and_dedupe import (  # noqa: E402
 )
 from scripts.collect_facilities.osm_overpass import collect_osm_overpass  # noqa: E402
 from scripts.collect_facilities.tn_govt import parse_tn_govt_files  # noqa: E402
+from scripts.collect_facilities.wikidata import collect_wikidata_hospitals  # noqa: E402
 
 DEFAULT_RAW_DIR = REPO_ROOT / "data" / "raw"
 DEFAULT_REPORTS_DIR = REPO_ROOT / "data" / "reports"
@@ -44,6 +50,7 @@ def write_facilities_csv(facilities: list[MergedFacility], out_csv: Path) -> Non
         "pincode",
         "phone",
         "open_24x7",
+        "is_major",
         "capabilities",
         "schemes_accepted",
         "sources_json",
@@ -69,6 +76,7 @@ def write_facilities_csv(facilities: list[MergedFacility], out_csv: Path) -> Non
                     "pincode": fac.pincode,
                     "phone": fac.phone,
                     "open_24x7": "true" if fac.open_24x7 else "false",
+                    "is_major": "true" if fac.is_major else "false",
                     "capabilities": ";".join(fac.capabilities),
                     "schemes_accepted": ";".join(fac.schemes_accepted),
                     "sources_json": json.dumps([s.model_dump() for s in fac.sources], ensure_ascii=False),
@@ -80,8 +88,12 @@ def write_facilities_csv(facilities: list[MergedFacility], out_csv: Path) -> Non
             )
 
 
-def write_reports(result: DedupeResult, reports_dir: Path) -> tuple[Path, Path, Path]:
-    """Write data_quality_report.md, verification_queue.csv, and uncertain_duplicates.csv."""
+def write_reports(
+    result: DedupeResult,
+    reports_dir: Path,
+    completeness: CompletenessReport | None = None,
+) -> tuple[Path, Path, Path]:
+    """Write data_quality_report.md, verification_queue.csv (+ per-district), missing_major_hospitals.csv, and uncertain_duplicates.csv."""
     reports_dir.mkdir(parents=True, exist_ok=True)
     merged = result.merged
     total = len(merged)
@@ -89,6 +101,7 @@ def write_reports(result: DedupeResult, reports_dir: Path) -> tuple[Path, Path, 
     by_district = Counter(f.district for f in merged)
     by_class = Counter(f.facility_class for f in merged)
     by_tier = Counter(f.confidence_tier for f in merged)
+    major_count = sum(1 for f in merged if f.is_major)
     with_phone = sum(1 for f in merged if f.phone.strip())
     with_caps = sum(1 for f in merged if len(f.capabilities) > 0)
     with_24x7 = sum(1 for f in merged if f.open_24x7)
@@ -97,11 +110,30 @@ def write_reports(result: DedupeResult, reports_dir: Path) -> tuple[Path, Path, 
     pct_caps = (100.0 * with_caps / total) if total else 0.0
     pct_24x7 = (100.0 * with_24x7 / total) if total else 0.0
 
+    missing_by_dist = Counter(m.district for m in (completeness.missing if completeness else []))
+    missing_lines: list[str] = []
+    if completeness is not None:
+        missing_lines = [
+            "",
+            "## Major Hospitals Completeness",
+            f"- Expected checklist hospitals: {completeness.expected_count}",
+            f"- Matched in dataset: {completeness.matched_count}",
+            f"- Still missing (see `missing_major_hospitals.csv`): {len(completeness.missing)}",
+            "",
+            "| District | Missing Major Hospitals |",
+            "| --- | ---: |",
+            *[
+                f"| {d} | {missing_by_dist.get(d, 0)} |"
+                for d in sorted(set(by_district.keys()) | set(missing_by_dist.keys()))
+            ],
+        ]
+
     report_lines = [
         "# ArogyaPath Facility Data Quality Report",
         "",
         f"**Generated at (UTC):** {datetime.now(timezone.utc).isoformat()}",
         f"**Total canonical facilities:** {total}",
+        f"**Major hospitals (`is_major=true`):** {major_count}",
         f"**Merged duplicates (<= 100 m):** {result.merged_duplicate_count}",
         f"**Uncertain pairs for manual review:** {len(result.uncertain_pairs)}",
         f"**Share with phone number:** {with_phone}/{total} ({pct_phone:.1f}%)",
@@ -122,9 +154,10 @@ def write_reports(result: DedupeResult, reports_dir: Path) -> tuple[Path, Path, 
         "| Tier | Count |",
         "| --- | ---: |",
         *[f"| {t} | {c} |" for t, c in sorted(by_tier.items())],
+        *missing_lines,
         "",
         "## Permitted & Refused Sources",
-        "- **Used:** OpenStreetMap via Overpass API (Map data © OpenStreetMap contributors, ODbL); manual official files in `data/raw/` if supplied (CMCHIS, PM-JAY, TN Health DH/CHC/PHC, ABDM HFR).",
+        "- **Used:** OpenStreetMap via Overpass API (Map data © OpenStreetMap contributors, ODbL); Wikidata SPARQL (CC0 1.0); manual official files in `data/raw/` if supplied (CMCHIS, PM-JAY, TN Health DH/CHC/PHC, ABDM HFR).",
         "- **Not Permitted / Excluded:** Automated scraping of `pmjay.gov.in`, `cmchistn.com`, `tnhealth.tn.gov.in`, anonymous bulk scraping of `facility.abdm.gov.in`, Google Maps, and paid/aggregator directories.",
     ]
     report_path = reports_dir / "data_quality_report.md"
@@ -148,41 +181,62 @@ def write_reports(result: DedupeResult, reports_dir: Path) -> tuple[Path, Path, 
             f.name,
         )
     )
+    queue_fields = [
+        "district",
+        "name",
+        "facility_class",
+        "is_major",
+        "confidence_tier",
+        "phone",
+        "address",
+        "pincode",
+        "open_24x7",
+        "capabilities",
+        "schemes_accepted",
+        "source_url",
+    ]
+
+    def _queue_dict(f: MergedFacility) -> dict[str, str]:
+        return {
+            "district": f.district,
+            "name": f.name,
+            "facility_class": f.facility_class,
+            "is_major": "true" if f.is_major else "false",
+            "confidence_tier": f.confidence_tier,
+            "phone": f.phone,
+            "address": f.address,
+            "pincode": f.pincode,
+            "open_24x7": "true" if f.open_24x7 else "false",
+            "capabilities": ";".join(f.capabilities),
+            "schemes_accepted": ";".join(f.schemes_accepted),
+            "source_url": f.sources[0].url,
+        }
+
     queue_path = reports_dir / "verification_queue.csv"
     with queue_path.open("w", encoding="utf-8", newline="") as fh:
-        writer = csv.DictWriter(
-            fh,
-            fieldnames=[
-                "district",
-                "name",
-                "facility_class",
-                "confidence_tier",
-                "phone",
-                "address",
-                "pincode",
-                "open_24x7",
-                "capabilities",
-                "schemes_accepted",
-                "source_url",
-            ],
-        )
+        writer = csv.DictWriter(fh, fieldnames=queue_fields)
         writer.writeheader()
         for f in queue_rows:
-            writer.writerow(
-                {
-                    "district": f.district,
-                    "name": f.name,
-                    "facility_class": f.facility_class,
-                    "confidence_tier": f.confidence_tier,
-                    "phone": f.phone,
-                    "address": f.address,
-                    "pincode": f.pincode,
-                    "open_24x7": "true" if f.open_24x7 else "false",
-                    "capabilities": ";".join(f.capabilities),
-                    "schemes_accepted": ";".join(f.schemes_accepted),
-                    "source_url": f.sources[0].url,
-                }
-            )
+            writer.writerow(_queue_dict(f))
+
+    # Split verification queue by district for parallel team calling
+    per_dist_dir = reports_dir / "verification_queue"
+    per_dist_dir.mkdir(parents=True, exist_ok=True)
+    by_dist_queue: dict[str, list[MergedFacility]] = {}
+    for f in queue_rows:
+        by_dist_queue.setdefault(f.district, []).append(f)
+    for dist_name, dist_rows in by_dist_queue.items():
+        slug = dist_name.lower().replace(" ", "_")
+        with (per_dist_dir / f"{slug}.csv").open("w", encoding="utf-8", newline="") as fh:
+            writer = csv.DictWriter(fh, fieldnames=queue_fields)
+            writer.writeheader()
+            for f in dist_rows:
+                writer.writerow(_queue_dict(f))
+
+    if completeness is not None:
+        write_missing_major_hospitals_csv(
+            completeness.missing, reports_dir / "missing_major_hospitals.csv"
+        )
 
     uncertain_path = reports_dir / "uncertain_duplicates.csv"
     with uncertain_path.open("w", encoding="utf-8", newline="") as fh:
@@ -213,7 +267,7 @@ def run_collection(
     out_csv: Path = DEFAULT_OUTPUT_CSV,
     use_cache: bool = True,
 ) -> DedupeResult:
-    """Run Overpass + data/raw parsers, merge/dedupe, write seed CSV and quality reports."""
+    """Run Overpass + Wikidata + data/raw parsers, merge/dedupe, check completeness, write CSV & reports."""
     settings = get_settings()
     districts = settings.facility_districts
     allowed_set = set(districts)
@@ -228,13 +282,26 @@ def run_collection(
             use_cache=use_cache,
         )
     )
+    wiki_candidates, _ = collect_wikidata_hospitals(
+        districts,
+        cache_dir=raw_dir / "cache",
+        user_agent=settings.collector_user_agent,
+        refresh=not use_cache,
+    )
+    candidates.extend(wiki_candidates)
     candidates.extend(parse_empanelment_files(raw_dir, allowed_districts=allowed_set))
     candidates.extend(parse_tn_govt_files(raw_dir, allowed_districts=allowed_set))
     candidates.extend(parse_abdm_hfr_files(raw_dir, allowed_districts=allowed_set))
 
     result = merge_and_dedupe_facilities(candidates)
+    completeness = check_major_hospital_completeness(
+        result.merged,
+        districts=districts,
+        raw_dir=raw_dir,
+        wikidata_candidates=wiki_candidates,
+    )
     write_facilities_csv(result.merged, out_csv)
-    write_reports(result, reports_dir)
+    write_reports(result, reports_dir, completeness=completeness)
     return result
 
 

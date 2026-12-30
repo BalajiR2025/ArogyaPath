@@ -1,0 +1,38 @@
+complaint_area: eye
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Sudden vision loss, chemical splash in the eye, penetrating eye injury, or severe eye pain with headache needs immediate emergency eye care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): திடீர் பார்வை இழப்பு, கண்ணில் இரசாயனம் படுதல், கூர்மையான காயம் அல்லது கடுமையான கண் வலிக்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "If a chemical splashed in the eye, rinse gently with clean water continuously for 15–20 minutes and go to emergency care immediately. Do not press or rub the eye."
+    what_to_do_now_ta: "கண்ணில் இரசாயனம் பட்டால் சுத்தமான நீரால் 15–20 நிமிடங்கள் தொடர்ந்து கழுவி, உடனடியாக அவசர மருத்துவமனைக்குச் செல்லவும். கண்ணைத் தேய்க்க வேண்டாம்."
+    warning_signs_en: "Sudden blurred/lost vision, severe pain, blood inside the eye, chemical exposure, or light sensitivity."
+    warning_signs_ta: "திடீர் பார்வை மங்கல்/இழப்பு, கடுமையான வலி, கண்ணில் இரத்தம் அல்லது வெளிச்சத்தைப் பார்க்க முடியாமை."
+    when_to_go_to_hospital_en: "Immediately — go to an emergency or eye hospital right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர அல்லது கண் மருத்துவமனைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency & Ophthalmology (Eye) Hospital"
+    facility_type_ta: "24x7 அவசர மற்றும் கண் மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Painful red eye, discharge, or vision disturbance needs a same-day doctor or eye clinic check."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): வலிமிகுந்த கண் சிவப்பு, நீர்/சீழ் வடிதல் அல்லது பார்வை மாற்றத்திற்கு இன்று மருத்துவப் பரிசோதனை தேவை."
+    what_to_do_now_en: "Avoid rubbing your eye, remove contact lenses if worn, and visit an eye clinic or hospital today."
+    what_to_do_now_ta: "கண்ணைத் தேய்க்க வேண்டாம், லென்ஸ் அணிந்திருந்தால் அகற்றி, இன்றுக்குள் கண் மருத்துவரைப் பார்க்கவும்."
+    warning_signs_en: "Sudden vision loss, worsening pain, severe light sensitivity, or swelling around the eye."
+    warning_signs_ta: "திடீர் பார்வை இழப்பு, அதிகரிக்கும் வலி, வெளிச்சம் கூசுதல் அல்லது கண்ணைச் சுற்றி வீக்கம்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately if vision drops."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; பார்வை குறைந்தால் உடனே செல்லவும்."
+    facility_type_en: "Eye Clinic / General Hospital Ophthalmology OPD"
+    facility_type_ta: "கண் கிளினிக் / பொது மருத்துவமனை கண் மருத்துவப் பிரிவு"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild eye irritation or dryness without pain or vision changes."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): வலி அல்லது பார்வை மாற்றம் இல்லாத லேசான கண் எரிச்சல்."
+    what_to_do_now_en: "Rest your eyes and visit a local clinic if redness or irritation persists."
+    what_to_do_now_ta: "கண்களுக்கு ஓய்வு கொடுத்து, சிவப்பு அல்லது எரிச்சல் தொடர்ந்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "Pain, blurred vision, pus discharge, or extreme light sensitivity."
+    warning_signs_ta: "வலி, பார்வை மங்கல், சீழ் வடிதல் அல்லது வெளிச்சம் கூசுதல்."
+    when_to_go_to_hospital_en: "If redness spreads, pain begins, or vision changes."
+    when_to_go_to_hospital_ta: "சிவப்பு அதிகரித்தால், வலி வந்தால் அல்லது பார்வை மாறினால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Rinse gently with clean water if dusty, avoid rubbing, and rest from screens."
+    home_care_ta: "தூசி பட்டிருந்தால் சுத்தமான நீரால் மெதுவாகக் கழுவவும், கண்களைத் தேய்க்க வேண்டாம்."

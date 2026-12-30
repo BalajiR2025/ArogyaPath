@@ -267,12 +267,12 @@ def test_importer_rejects_missing_sources_and_imports_districts_csv_cleanly(
     with pytest.raises(ValueError, match="sources"):
         parse_facility_csv(bad_csv)
 
+    from app.core.config import get_settings
+
     rows = parse_facility_csv(DEFAULT_DISTRICTS_CSV)
     assert len(rows) > 0
-    assert all(
-        r.district in {"Chennai", "Tiruvallur", "Kancheepuram", "Chengalpattu", "Ranipet"}
-        for r in rows
-    )
+    allowed_districts = set(get_settings().facility_districts)
+    assert all(r.district in allowed_districts for r in rows)
     assert not any("SYNTHETIC" in r.name.upper() for r in rows)
 
     summary = import_facilities_csv(db_session, DEFAULT_DISTRICTS_CSV)

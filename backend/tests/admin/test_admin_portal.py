@@ -87,6 +87,7 @@ def _seed_users(db: Session) -> dict[str, User]:
             role=Role.CLINICIAN.value,
             password_hash=hash_password("clinician-pass-1"),
             display_label="Dr. Synthetic Clinician",
+            verified_by_admin=True,
         ),
         "admin": User(
             username="admin1",
@@ -348,6 +349,7 @@ def test_production_mode_ignores_unapproved_rules_until_clinician_approves(
     with TestClient(dev_app) as dev_client:
         admin_hdrs = _login(dev_client, "admin1", "admin-pass-1")
         patient_hdrs = _login(dev_client, "patient1", "patient-pass-1")
+        clinician_hdrs = _login(dev_client, "clinician1", "clinician-pass-1")
         _grant_triage_consent(dev_client, patient_hdrs)
 
         draft_yaml = SYNTH_RULE_YAML_V2.replace("SYNTH_RULE_01", "SYNTH_PROD_GATE_99")
@@ -376,8 +378,13 @@ def test_production_mode_ignores_unapproved_rules_until_clinician_approves(
     # In production, even with allow_draft_rules=True env flag, unapproved rule is ignored
     prod_app = create_app(prod_settings, llm_provider=None)
     with TestClient(prod_app) as prod_client:
-        patient_hdrs = _login(prod_client, "patient1", "patient-pass-1")
-        clinician_hdrs = _login(prod_client, "clinician1", "clinician-pass-1")
+        # Password login is refused in production; reuse JWTs signed with the shared secret
+        assert (
+            prod_client.post(
+                "/auth/login", json={"username": "patient1", "password": "patient-pass-1"}
+            ).status_code
+            == 403
+        )
 
         prod_triage_before = prod_client.post(
             "/triage/start",
@@ -537,7 +544,11 @@ def test_scheme_doc_upload_rebuilds_index_and_audits(
 
     corpus_dir = tmp_path / "scheme_corpus"
     corpus_dir.mkdir(parents=True, exist_ok=True)
+    index_dir = tmp_path / "scheme_index"
     client.app.state.scheme_corpus_dir = corpus_dir  # type: ignore[union-attr]
+    client.app.state.settings = client.app.state.settings.model_copy(  # type: ignore[union-attr]
+        update={"schemes_index_dir": str(index_dir)}
+    )
     client.app.state.scheme_embedding_backend = HashingEmbeddingBackend(dimension=256)  # type: ignore[union-attr]
 
     # Unsupported extension rejected

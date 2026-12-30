@@ -29,6 +29,9 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "HS256"
     anon_token_expire_minutes: int = 120
     user_token_expire_minutes: int = 480
+    allow_password_login: bool = True
+    google_client_id: str = ""
+    bootstrap_admin_email: str = ""
 
     cors_origins: list[str] = Field(
         default_factory=lambda: [
@@ -40,12 +43,20 @@ class Settings(BaseSettings):
     )
 
     llm_provider: str = "ollama"
+    allow_external_llm: bool = True
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.0-flash"
+    groq_api_key: str = ""
+    openrouter_api_key: str = ""
+    mistral_api_key: str = ""
+    cerebras_api_key: str = ""
     ollama_url: str = "http://localhost:11434"
     ollama_model: str = "qwen2.5:3b"
     llm_timeout_seconds: float = 6.0
     llm_max_retries: int = 1
+    llm_providers_config: str = ""
+    llm_pinned_provider: str = ""
+    llm_pinned_model: str = ""
 
     facility_road_factor: float = 1.35
     facility_average_speed_kmph: float = 35.0
@@ -59,6 +70,21 @@ class Settings(BaseSettings):
             "Kancheepuram",
             "Chengalpattu",
             "Ranipet",
+            "Vellore",
+            "Tirupathur",
+            "Tiruvannamalai",
+            "Villupuram",
+            "Kallakurichi",
+            "Cuddalore",
+            "Krishnagiri",
+            "Dharmapuri",
+            "Salem",
+            "Namakkal",
+            "Erode",
+            "Tiruppur",
+            "Coimbatore",
+            "Nilgiris",
+            "Perambalur",
         ]
     )
     overpass_url: str = "https://overpass-api.de/api/interpreter"
@@ -66,7 +92,7 @@ class Settings(BaseSettings):
 
     schemes_embedding_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
     schemes_index_dir: str = "app/schemes/index_data"
-    schemes_similarity_threshold: float = 0.35
+    schemes_similarity_threshold: float = 0.42
     schemes_helpline: str = "104 (Tamil Nadu Health Helpline) / 1800-425-3993 (CMCHIS)"
 
     reminder_scheduler_enabled: bool = False
@@ -86,6 +112,7 @@ class Settings(BaseSettings):
     max_upload_bytes: int = 10_485_760
     triage_retention_days: int = 30
     retention_purge_enabled: bool = False
+    triage_max_questions: int = 8
 
 
 @lru_cache

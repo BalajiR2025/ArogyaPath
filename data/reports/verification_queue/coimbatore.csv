@@ -1,0 +1,468 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Coimbatore,G. Kuppuswamy Naidu Memorial Hospital,general_hospital,false,mapped,04222245000,"P.B. No. 6327, Nethaji Road, Pappanaickenpalayam, Coimbatore – 641037",641037,false,emergency,,https://www.openstreetmap.org/relation/2295479
+Coimbatore,"Government Medical College Hospital, Palakkad",general_hospital,true,mapped,+91 491 2974125,"Salem-Kochi-Kanyakumari Highway, Palakkad",678013,false,emergency;maternity;paediatric;surgery;trauma,,https://www.openstreetmap.org/way/580583015
+Coimbatore,Karpagam Faculty Of Medical Sciences And Research,general_hospital,false,mapped,"0422-6464433, 6452888","Karpagam College Road, Othakkalmandapam",641032,false,emergency,,https://www.openstreetmap.org/node/4285718048
+Coimbatore,Kumaran Medical Center-Multispeciality Hospital,general_hospital,false,mapped,0422 2226222,"499/500, Sathyamangalam Road, Coimbatore",641035,false,cardiology;dialysis;emergency;maternity;paediatric;trauma,,https://www.openstreetmap.org/way/750002368
+Coimbatore,Sankara Eye Hospital,general_hospital,false,mapped,0422 2666450,"16A, Sivanandapuram, Sathy Road",641035,false,emergency,,https://www.openstreetmap.org/way/133736673
+Coimbatore,Sri Ramakrishna Hospital,general_hospital,false,mapped,+91422350000,"395, Sarojini Naidu Road",641044,true,emergency,,https://www.openstreetmap.org/way/506409030
+Coimbatore,Bethesda Hospital,general_hospital,false,mapped,,"Kovilmedu Road, Coimbatore",641025,false,emergency,,https://www.openstreetmap.org/node/4571552072
+Coimbatore,Coimbatore Kidney Centre,general_hospital,false,mapped,,"738-B, Pulia Klam Road Puliakulam",641045,false,emergency,,https://www.openstreetmap.org/node/1474518448
+Coimbatore,Coimbatore Medical College Hospital,general_hospital,false,mapped,,"D.No.173, Krishnasamy Road, Near Brookfield Mall, R.S Puram, Brook Band Road",641002,false,emergency,,https://www.openstreetmap.org/way/377993519
+Coimbatore,Dr. Jose Mathew,clinic,false,mapped,,,,false,trauma,,https://www.openstreetmap.org/node/8850823609
+Coimbatore,FIMS Hospitals | Best Multispeciality Hospital In Sonipat,general_hospital,false,mapped,,"131001, Bahalgarh Road, Sonipat",641024,false,cardiology;emergency,,https://www.openstreetmap.org/way/497318360
+Coimbatore,Ganga Hospital,general_hospital,false,mapped,,"Nesavaalar Colony, Saibaba Koil, Saibaba Colony",641011,false,emergency,,https://www.openstreetmap.org/way/133072618
+Coimbatore,"Gem Hospital, Coimbatore",general_hospital,false,mapped,,"45A, Pankaja Mill Road, Coimbatore, Ramanathapuram",641045,false,emergency,,https://www.openstreetmap.org/way/193354097
+Coimbatore,Government District Hospital Palakkad,general_hospital,true,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/192490622
+Coimbatore,Government Hospital Mettupalayam,general_hospital,false,mapped,,"ooty road, Mettupalayam",641301,false,emergency,,https://www.openstreetmap.org/node/1470789493
+Coimbatore,Government Urban Primary Health Center,general_hospital,false,mapped,,"Idikarai Road, Thudiyalur",641034,false,emergency,,https://www.openstreetmap.org/node/4275430420
+Coimbatore,Government primary health center,general_hospital,false,mapped,,"Karamadai - Kariyampalayam Road, Karamadai",641104,false,emergency,,https://www.openstreetmap.org/node/5296581883
+Coimbatore,Health and Wellness Centre,clinic,false,mapped,,,,false,maternity,,https://www.openstreetmap.org/node/10587611616
+Coimbatore,Hindustan Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1470835849
+Coimbatore,K T V R Group Hospital,general_hospital,false,mapped,,"P.B.No -2750, Narayana Guru Hospital, Road Sai Baba Colony",641011,false,emergency,,https://www.openstreetmap.org/node/1425221969
+Coimbatore,K.R. Hospital,general_hospital,false,mapped,,,,true,emergency,,https://www.openstreetmap.org/node/1470942537
+Coimbatore,KG Eye Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1469101395
+Coimbatore,"Kongunad Hospital, Coimbatore",general_hospital,false,mapped,,"11Th Street, Tatabad, Gandipuram, Coimbatore",641012,false,emergency,,https://www.openstreetmap.org/node/832779637
+Coimbatore,Kovai Medical Centre and Hospital,general_hospital,false,mapped,,"Pb No 3209, Avinashi Road, Coimbatore",641014,false,cardiology;emergency;maternity;paediatric;surgery,,https://www.openstreetmap.org/way/356877719
+Coimbatore,Masonic Medical Centre For Children,general_hospital,false,mapped,,"232, Race Course Coimatore",641018,false,emergency,,https://www.openstreetmap.org/node/1467928839
+Coimbatore,Palana Institute Of Medical Science,general_hospital,false,mapped,,"Nh-47, Kannadi",678701,false,emergency,,https://www.openstreetmap.org/way/203317234
+Coimbatore,"Sakthi Nursing Home, Mettupalayam",clinic,false,mapped,,"281/2, Kamaraj Nagar Mettupalayam",641305,false,emergency,,https://www.openstreetmap.org/node/1470820491
+Coimbatore,Sheela Clinic,general_hospital,false,mapped,,"Tatabad, Coimbatore, East Power House Road",641012,false,emergency,,https://www.openstreetmap.org/node/832779865
+Coimbatore,Sree Andal Hospital,general_hospital,false,mapped,,"Vilankurichi, Coimbatore, Bharathi Nagar",641035,false,maternity,,https://www.openstreetmap.org/node/6928852611
+Coimbatore,"Surya Hospital, Coimbatore",general_hospital,false,mapped,,"Anna Nagar,Ganapathy, Coimbatore, Sathy Main Road",641006,false,emergency,,https://www.openstreetmap.org/node/1039493036
+Coimbatore,Thayarammal poly clinic,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1474451371
+Coimbatore,Vasan Eye Care Hospital,general_hospital,false,mapped,,"No. 777, Puliyakulam Road, Laxmi Mills Jn, P N Palayam",641037,false,emergency,,https://www.openstreetmap.org/node/1474518445
+Coimbatore,Aravind Eye Hospital (City Centre),general_hospital,false,mapped,91-422-2540400,Cowley Brown Rd,641002,false,,,https://www.openstreetmap.org/node/4315800697
+Coimbatore,Arunai Hospitals,general_hospital,false,mapped,+91 422 453 0142,,,false,,,https://www.openstreetmap.org/node/12285349823
+Coimbatore,District Ayurveda Hospital palakkad,general_hospital,false,mapped,+91-491-2546260,,,false,,,https://www.openstreetmap.org/way/802559567
+Coimbatore,Dr. S. G. Rajarathinam Hospital,general_hospital,false,mapped,+914222236730,"Vivekananda Road, Ram Nagar, Coimbatore - 641009",641009,false,,,https://www.openstreetmap.org/node/330070077
+Coimbatore,Eye Trust Hospital,general_hospital,false,mapped,0422-4366927,"80, Sivananda Colony Main Road",641012,false,,,https://www.openstreetmap.org/node/5774631561
+Coimbatore,Hari eye hospital,general_hospital,false,mapped,7812849936,,,false,,,https://www.openstreetmap.org/node/13661533274
+Coimbatore,"K. G. Hospital, Coimbatore",general_hospital,false,mapped,04222212121; 04222212129,"Opp To Taluk Office, 5, Government Arts College Road, Coimbatore",641018,true,,,https://www.openstreetmap.org/node/337604253
+Coimbatore,PSG Hospital Blood Bank,general_hospital,false,mapped,4222570170,"Avinashi Road, Kalluri Nagar, Peelamedu, PSG Medical College And Hospital Campus, Coimbatore",641004,true,,,https://www.openstreetmap.org/node/6886497264
+Coimbatore,"Sri Lakshmi Hospital, Coimbatore",general_hospital,false,mapped,+914222644133,"A Unit 07, S L Hospital (P) Ltd. 61, Pongiammal St, Ratinapuri",641027,false,,,https://www.openstreetmap.org/node/4426171975
+Coimbatore,AB Child Care Hospital,general_hospital,false,mapped,,Singanallur,641005,false,,,https://www.openstreetmap.org/way/1252960440
+Coimbatore,AR Medical Centre,general_hospital,false,mapped,,"12/1, Tagore Rd, Poosaripalayam, Manikarampalayam, Ganapathypudur",641006,false,,,https://www.openstreetmap.org/node/7257155938
+Coimbatore,ASSISI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9610935574
+Coimbatore,Aadhar Multi-speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10788272228
+Coimbatore,Abinand Hospital,general_hospital,false,mapped,,"237-F/7, Sundarapuram, Coimbatore, Pollachi Road",641024,false,,,https://www.openstreetmap.org/way/497318359
+Coimbatore,"Abirami Hospital, Coimbatore",general_hospital,false,mapped,,"No. 33, Madukkarai Main Rd, Sundarapuram",641024,false,,,https://www.openstreetmap.org/node/7257166877
+Coimbatore,Ahalia Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/374149841
+Coimbatore,Ahalia Ayurveda Medicine Manufacture Unit,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11111061305
+Coimbatore,Ahalia Eye Hospital,general_hospital,false,mapped,,"P.B. No.120, Kanal Pirivu,Nh-47, Near Nalayar,Before Walayar Check Post , Elapully",678557,false,,,https://www.openstreetmap.org/way/374149838
+Coimbatore,Ahalia Women And Children's Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11111058505
+Coimbatore,Ahalya Diabetes Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9000487653
+Coimbatore,Air Force Hospital Sulur,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557250183
+Coimbatore,Airforce Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/442528852
+Coimbatore,Aiswarya Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/840630245
+Coimbatore,Akila Medicals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1468079184
+Coimbatore,Akshaya Clinic,general_hospital,false,mapped,,Coimbatore,641038,false,opd_clinic,,https://www.openstreetmap.org/node/7844009755
+Coimbatore,Akshaya Maternity Center,general_hospital,false,mapped,,"Near United Bank Of India, Vadavalli-Thondamuthur Road, Vadavalli",641041,false,,,https://www.openstreetmap.org/node/7257183990
+Coimbatore,Alamelu Balaji Hospital (P) Ltd. - Tirupur,general_hospital,false,mapped,,"No.23,Shri Vidhya Nagar Iiird Street,College Road",641603,false,,,https://www.openstreetmap.org/node/6927545530
+Coimbatore,"Ambal Malumichampatty, Coimbatore",general_hospital,false,mapped,,"Settipalayam, Malumichampatti",641050,false,,,https://www.openstreetmap.org/node/7257166752
+Coimbatore,Anurag Hospital,general_hospital,false,mapped,,"8, Krishna Nagar,Sowripalayam Main Road,Sowripalayam",641028,false,,,https://www.openstreetmap.org/way/464308337
+Coimbatore,Aparna Hospital,general_hospital,false,mapped,,"450-D, Palaghat Main Road, Kuniamuthur",641008,false,,,https://www.openstreetmap.org/node/6936708037
+Coimbatore,Arasu Medicals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473830522
+Coimbatore,Arathana Hospital,general_hospital,false,mapped,,"Opposite To N.M Petrol Bunk , Pollachi",642002,false,,,https://www.openstreetmap.org/node/6914911782
+Coimbatore,Aravind Eye Hospital Peelamedu,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1560820275
+Coimbatore,Aravindan Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2465106156
+Coimbatore,Arc Fertility Hospital,general_hospital,false,mapped,,Puliakulam,641037,false,opd_clinic,,https://www.openstreetmap.org/node/7844131967
+Coimbatore,Arogyodayam Ayurveda Hospital,general_hospital,false,mapped,,Kalpathy,678011,false,,,https://www.openstreetmap.org/node/7726064434
+Coimbatore,Arogyodayam Ayurveda Hospital,general_hospital,false,mapped,,Kalpathy,678003,false,,,https://www.openstreetmap.org/node/7726064461
+Coimbatore,Ars Hospitals - Tirupur,general_hospital,false,mapped,,"1st Cross Street, Thennampalayam Extension Palladam Road, Tirupur",641604,false,,,https://www.openstreetmap.org/node/6932321427
+Coimbatore,Arya Vaidya Pharmacy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3204361323
+Coimbatore,Ascent ENT Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10915623208
+Coimbatore,Ashwin Hospital,general_hospital,false,mapped,,"Sathy Main Road, Alamu Nagar Road, Near Gp Theatre, Gandhipuram",641012,false,,,https://www.openstreetmap.org/node/1913565236
+Coimbatore,Aswin Hospital,general_hospital,false,mapped,,"Tatabad, Saibaba",641043,false,,,https://www.openstreetmap.org/node/7844009725
+Coimbatore,Athani Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/374137855
+Coimbatore,Avitis Palakkad Town Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/188434225
+Coimbatore,Avm Hospital- Pollachi,general_hospital,false,mapped,,"Palaghat, Pollachi",642001,false,,,https://www.openstreetmap.org/node/7252225701
+Coimbatore,Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10773482783
+Coimbatore,Ayurvedhik dispensary ആയുർവേദിക് ഡിസ്‌പെൻസറി Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11104102367
+Coimbatore,BKR Heart Center,general_hospital,false,mapped,,"Sivananda Colony, Tatabad",641012,false,,,https://www.openstreetmap.org/node/4407829092
+Coimbatore,Baalaje Hospital,general_hospital,false,mapped,,Thondamuthur Main road,641041,false,,,https://www.openstreetmap.org/node/4421640990
+Coimbatore,Bala Hospital,general_hospital,false,mapped,,"Trichy Rd, Bharathi Nagar, Ramanathapuram",641045,false,,,https://www.openstreetmap.org/node/803091648
+Coimbatore,"Balaji Hospital, Sulur",general_hospital,false,mapped,,"160, Trichy Rd, Mathiyalagan Nagar, Sulur",641402,false,,,https://www.openstreetmap.org/node/7257155922
+Coimbatore,Balaji Nursing Home,general_hospital,false,mapped,,"48, Cowley Brown Road, R.S. Puram",641002,false,,,https://www.openstreetmap.org/node/1472212557
+Coimbatore,Becker Manual Hospital,general_hospital,false,mapped,,,641012,false,,,https://www.openstreetmap.org/node/7844131995
+Coimbatore,Bethany Medical Centre,general_hospital,false,mapped,,"Coimbatore District, Anaikatti",641108,false,,,https://www.openstreetmap.org/node/7257155924
+Coimbatore,Bethel Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473802741
+Coimbatore,Bethel Hospital Pvt. Ltd. - Coimbatore,general_hospital,false,mapped,,"223, Dr. Rajendra Prasad Road (100 Feet Road), Gandhipuram",641012,false,,,https://www.openstreetmap.org/node/6914767991
+Coimbatore,"Bishop Walsh Memorial Hospital, Coimbatore",general_hospital,false,mapped,,"1/182, Thadagam Road, Perinayakkanpalayam, Coimbatore, Chinna Thadagam",641108,false,,,https://www.openstreetmap.org/node/7257156015
+Coimbatore,Blind Society Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2376659470
+Coimbatore,Bragathi Hospital,general_hospital,false,mapped,,"336, Chinnasamy Naidu Road, Sidhapudhur, Balasundharam Layout, Coimbatore",641044,false,,,https://www.openstreetmap.org/way/1487718752
+Coimbatore,CHC KODUVAYUR,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8903377517
+Coimbatore,CT Scan Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32743332
+Coimbatore,Chinniampalayam Venkateshwara Hospital,general_hospital,false,mapped,,"Chinniampalayam Venkateshwara Hospital, Avinashi Road",641062,false,,,https://www.openstreetmap.org/node/6930487814
+Coimbatore,Chitra Medical Centre & Scans,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1558066500
+Coimbatore,Chycartist Hospital,general_hospital,false,mapped,,"Lakshmipuram, Uppilipalayam",641015,false,,,https://www.openstreetmap.org/node/7844058270
+Coimbatore,City Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473802712
+Coimbatore,Clinic - Dr.Rajashree,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1474872830
+Coimbatore,Coimbatore Bone and Joint Foundation (P) Ltd.,general_hospital,false,mapped,,"#1091, Mettupalayam Road ,North Coimbatore Bus Stop",641002,false,,,https://www.openstreetmap.org/node/1464278789
+Coimbatore,Coimbatore Child Trust Hospital,general_hospital,false,mapped,,"111, Nanjappa Nagar, Trichy Road,Singanallur Road,Petrol Bunk",641005,false,,,https://www.openstreetmap.org/way/498988417
+Coimbatore,Coimbatore Corporation Maternity Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/777638193
+Coimbatore,Coimbatore Corporation Urban Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13390367103
+Coimbatore,Coimbatore Diabetes Foundation,general_hospital,false,mapped,,"I.O.B Colony ,Maruthamalai",641045,false,,,https://www.openstreetmap.org/way/380074539
+Coimbatore,"Community Health Center, Kozhinjampara",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10750573859
+Coimbatore,Community Health Centre Koduvayur,general_hospital,false,mapped,,"Palakkad - Koduvayur - Meenakshipuram Road, koduvayur",678501,false,,,https://www.openstreetmap.org/node/4935386182
+Coimbatore,DJ Child Clinic (Dr. Thyagarajan),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14161840554
+Coimbatore,Deepa Hospital,general_hospital,false,mapped,,"55 / 27, 65/27 Stanes 2nd Street,Odakadu Road,Avinashi Road",641602,false,,,https://www.openstreetmap.org/node/6914917478
+Coimbatore,"Deepam Hospital, Ramanathapuram",general_hospital,false,mapped,,"# 687, Trichy Road, Ramanathapuram",641045,false,,,https://www.openstreetmap.org/way/48846712
+Coimbatore,Devi Hospital,general_hospital,false,mapped,,,641011,false,,,https://www.openstreetmap.org/node/7343511629
+Coimbatore,Devikripa Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9000417329
+Coimbatore,"Dj Jothipuram, Coimbatore",general_hospital,false,mapped,,"Mettupalayam Road, Ayyasamy Nagar, Jothipuram",641047,false,,,https://www.openstreetmap.org/node/7257348867
+Coimbatore,Dr Agarwal's,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13297209213
+Coimbatore,Dr K Padmavathy Hospital,general_hospital,false,mapped,,"5/25, Mattupalyam Road, Kavundampalyam",641030,false,,,https://www.openstreetmap.org/node/6936695107
+Coimbatore,Dr N S Palaniappan Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/740883509
+Coimbatore,Dr. Arjun Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/155623691
+Coimbatore,Dr. BRJ Ortho Centre,general_hospital,false,mapped,,"281, NSR Rd, Kuppakonam Pudur, Saibaba Colony",641043,false,,,https://www.openstreetmap.org/node/7210924997
+Coimbatore,Dr. Felix Hospital,general_hospital,false,mapped,,,641005,false,,,https://www.openstreetmap.org/node/7844058299
+Coimbatore,Dr. G. Thiagarajan's Memorial Hospital,general_hospital,false,mapped,,"Dami Nagar, Puliakulam",641045,false,,,https://www.openstreetmap.org/node/7844131979
+Coimbatore,Dr. K Shitra Hospital,general_hospital,false,mapped,,"P.N. Pudur, Coimbatore",641041,false,,,https://www.openstreetmap.org/node/7844131983
+Coimbatore,Dr. Muthu's Ortho Centre-Coimbatore,general_hospital,false,mapped,,"687,Trichy Road ,Ramanathapuram, Opposite Alvernia School",641045,false,,,https://www.openstreetmap.org/node/6928752789
+Coimbatore,Dr. Raja Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14307195842
+Coimbatore,"Dr.Manoharan Hospital, Thadagam, Coimbatore",general_hospital,false,mapped,,"Thadagam Main Rd, Gandhi Park, R S Puram West, Coimbatore",641002,false,,,https://www.openstreetmap.org/node/7257183966
+Coimbatore,Dr.Sivakani Hospital Pvt Ltd,general_hospital,false,mapped,,"Udumalpet, Tiruppur",642126,false,,,https://www.openstreetmap.org/node/6933959219
+Coimbatore,Dr.U.S.Prakash's Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1468079553
+Coimbatore,ECHS,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4402079982
+Coimbatore,ECHS Polyclinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4402079983
+Coimbatore,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1813679504
+Coimbatore,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6356067518
+Coimbatore,ESI Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1447982783
+Coimbatore,ESI MEDICAL,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11111062263
+Coimbatore,Elappully Government Hospital (2),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/798794279
+Coimbatore,Elappully Government Taluk Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/798793680
+Coimbatore,Ellen Multispeciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/321420767
+Coimbatore,Esaf Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/475101797
+Coimbatore,Eye Foundation,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12150112177
+Coimbatore,FHC PERUVEMBA,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8906193018
+Coimbatore,Fair Pharma,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1051328350
+Coimbatore,Family Health Center Ozhalapathy,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/975558859
+Coimbatore,"Family Health Center, Peruvemba",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8948019533
+Coimbatore,Family Health Centre Anakkatty,general_hospital,false,mapped,,Sholayur Grama Panchayat,,false,,,https://www.openstreetmap.org/node/7541310738
+Coimbatore,"Family Health Centre, Kanjikode",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1044112741
+Coimbatore,"Family Welfare Centre, Peruvamba",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/863734504
+Coimbatore,Forest Dispensary Walayar,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/9072645195
+Coimbatore,G R Hospital,general_hospital,false,mapped,,"30, Ram Gardens, Sowripalayam Road Udayampalayam",641028,false,,,https://www.openstreetmap.org/node/4603303688
+Coimbatore,GMC & ESI Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/678830304
+Coimbatore,GP Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/321420772
+Coimbatore,"Ganapathy Pc Sundarapuram,",general_hospital,false,mapped,,"Sundarapuram, Lic Colony, Coimbatore",641024,false,,,https://www.openstreetmap.org/node/7257166879
+Coimbatore,"Ganga Medical Centre and Hospitals Pvt. Ltd ,Ramnagar",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/741020155
+Coimbatore,Garnett Memorial Eye Hospital,general_hospital,false,mapped,,"Bungalowmedu, Mettupalayam",641301,false,,,https://www.openstreetmap.org/node/6925987225
+Coimbatore,"Geethasree Hospital, Coimbatore",general_hospital,false,mapped,,"No: 103, Sathy Road, Near Kalapatti Pirivu, Poonthottam Nagar, Saravanampatti, Coimbatore",641035,false,,,https://www.openstreetmap.org/node/7257155919
+Coimbatore,Global Ortho & Trauma Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/651641257
+Coimbatore,Gobi Medical Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13645086001
+Coimbatore,Gokulam ortho hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12285255906
+Coimbatore,"Governmemt Hospital, Somanur",general_hospital,false,mapped,,"29 A, Panjayath Office, Somanur, Near Panjayath Office",641668,false,,,https://www.openstreetmap.org/node/7257155991
+Coimbatore,"Government Ayurveda Dispensary, Attapallam",general_hospital,false,mapped,,Pudussery,,false,,,https://www.openstreetmap.org/way/996819128
+Coimbatore,"Government Ayurveda Dispensary, Kozhinjampara",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10747769682
+Coimbatore,"Government Ayurveda Dispensary, Pudussery",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9579953217
+Coimbatore,"Government Homeo Dispensary, Chandrapuram",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/991530949
+Coimbatore,"Government Homeo Dispensary, Kanjikode",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9756608517
+Coimbatore,"Government Homoeo Dispensary, Kozhinjampara",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10747829857
+Coimbatore,"Government Hospital, Annur",general_hospital,false,mapped,,"Near Indian Overseas Bank, Annur, Coimbatore Road",641653,false,,,https://www.openstreetmap.org/node/7257348866
+Coimbatore,"Government Hospital, Kinathukadavu",general_hospital,false,mapped,,"Near Telephone Exchange, Periyar Nagar, Shivaloganathar Koil Street",642109,false,,,https://www.openstreetmap.org/node/7257166819
+Coimbatore,"Government Hospital, Kozhiinjampara",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10750578545
+Coimbatore,"Government Hospital, Kuruchi",general_hospital,false,mapped,,"415, Kupuchipalayam Road, M.T.P Road, Near Ration Shop, P.N. Palayam, Coimbatore",641021,false,,,https://www.openstreetmap.org/node/7257183942
+Coimbatore,"Government Hospital, Madukkarai",general_hospital,false,mapped,,"Madukkarai, Annanagar",641105,false,,,https://www.openstreetmap.org/node/7257166779
+Coimbatore,"Government Hospital, Mettupalayam",general_hospital,false,mapped,,"Near Canara Bank, Mettupalayam, Ooty Road, Mettupalayam",641301,false,,,https://www.openstreetmap.org/node/7262949168
+Coimbatore,"Government Hospital, Perianaickenpalaym",general_hospital,false,mapped,,"Perianaickenpalaym, Near Register Office, P.N.Palayam, Railway Feeder Road",641020,false,,,https://www.openstreetmap.org/node/7257348938
+Coimbatore,"Government Hospital, Pollachi",general_hospital,false,mapped,,"Government . Hospital Pollachi, Near Pollachi Head Post Office, Pollachi, Udumalpet Road",642001,false,,,https://www.openstreetmap.org/node/7252225774
+Coimbatore,"Government Hospital, Sulur",general_hospital,false,mapped,,"Sulur Government Hospital, Near Bus Stand, Somanur, Trichy Road",641402,false,,,https://www.openstreetmap.org/node/7257183915
+Coimbatore,Government Thaluk Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7389295796
+Coimbatore,"Government Women and Children hospital, Palakkad (Govt. District Hospital (Pregnancy Ward)",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/194250064
+Coimbatore,Government ayurvedic Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11110271396
+Coimbatore,Gowtham Hospital,general_hospital,false,mapped,,414/1- Palakad Main Road,641008,false,,,https://www.openstreetmap.org/node/6926049956
+Coimbatore,"Guru Kirupa Hospital, Pn Palayam, Coimbatore",general_hospital,false,mapped,,"Palayam, Coimbatore, Near Mask, Mettupalayam Road",641020,false,,,https://www.openstreetmap.org/node/7257184001
+Coimbatore,Gvt: Hospital Sholayoor,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11111096735
+Coimbatore,H. S. Hospital,general_hospital,false,mapped,,"20/A, Coimbatore, Goundampalayam",641030,false,,,https://www.openstreetmap.org/node/6926437444
+Coimbatore,"Harini Shravan, Coimbatore",general_hospital,false,mapped,,"Near Gks Bus Stop, Coimbatore, Vgv Janani Nagar,Saravanampatti",641035,false,,,https://www.openstreetmap.org/node/7257156002
+Coimbatore,Health Center & EDC,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1481158131
+Coimbatore,Heart care Hospital - Dr. Balaji,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1528969449
+Coimbatore,"Hem Hospital- Thudiaylur, Coimbatore",general_hospital,false,mapped,,"Thudiyalur, Coimbatore, Vishwanathapuram",641034,false,,,https://www.openstreetmap.org/node/7257155982
+Coimbatore,"Hindusthan Hospital, Coimbatore",general_hospital,false,mapped,,"S F No 522/3, Udayampalayam Road, Nava India, Hindustan College Road",641028,false,,,https://www.openstreetmap.org/node/6936359961
+Coimbatore,Homeo Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/580682499
+Coimbatore,"I.C.C Hospital For Women & Children, Coimbatore",general_hospital,false,mapped,,"Town Hall, Coimbatore, Ismail Street",641001,false,,,https://www.openstreetmap.org/node/7257183926
+Coimbatore,"I.J.Hospital, Kuniayamuthur, Coimbatore",general_hospital,false,mapped,,"Edayarpalayam Pirivu,Kuniyamuthur, Coimbatore, Lakshmi Nagar",641008,false,,,https://www.openstreetmap.org/node/7257166815
+Coimbatore,Immaculate Conception Convent Hospital,general_hospital,false,mapped,,"37, Ismail Rowther Street",641001,false,,,https://www.openstreetmap.org/node/6933038573
+Coimbatore,Immanuel Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473262765
+Coimbatore,Ingrid Kowski Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10727150524
+Coimbatore,"Ishaiah Hospital, Coimbatore",general_hospital,false,mapped,,"Opp To City Police Commissioner Off., Coimbatore, Hosur Road",641037,false,,,https://www.openstreetmap.org/node/7257183978
+Coimbatore,Iswarya Hospital,general_hospital,false,mapped,,"R S Puram, Coimbatore",641002,false,,,https://www.openstreetmap.org/node/7844132004
+Coimbatore,J M Polyclinic,general_hospital,false,mapped,,"No. 42, New Scheme Road, Pollachi",642001,false,opd_clinic,,https://www.openstreetmap.org/node/6933038506
+Coimbatore,"J.M.Hospital, Edayarpalayam",general_hospital,false,mapped,,"11/40A, Edayarpalayam, Coimbatore, Thadagam Road",641025,false,,,https://www.openstreetmap.org/node/7257155935
+Coimbatore,"JP Hospital, Pollachi",general_hospital,false,mapped,,"42, Raja Mill Road, Palaghat, Pollachi",642001,false,,,https://www.openstreetmap.org/node/7252225771
+Coimbatore,JP Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254473
+Coimbatore,"Jeevan Clinic and Hospital, Coimbatore",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/777638186
+Coimbatore,"Joseph Hospital, Coimbatore",general_hospital,false,mapped,,"10Th Cross, Thirumagal Nagar, Peelamedu, Pudur",641004,false,,,https://www.openstreetmap.org/node/6932200240
+Coimbatore,K Jagathnathan Hospital,general_hospital,false,mapped,,Thudiyalur,641034,false,,,https://www.openstreetmap.org/node/7844132014
+Coimbatore,K N Children Hospital,general_hospital,false,mapped,,"6/13, Town Extn 1 St, Dharapuram Road , Dharapuram Road",641604,false,,,https://www.openstreetmap.org/node/6915202963
+Coimbatore,K. J. Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1474923291
+Coimbatore,K.B.S. Hospital,general_hospital,false,mapped,,PN Palayam,641044,false,opd_clinic,,https://www.openstreetmap.org/node/7844131978
+Coimbatore,K.M. Hospitals,general_hospital,false,mapped,,"110/14, Municipaloff Near, Pollachi, Palakkad Main Road",642001,false,,,https://www.openstreetmap.org/node/6936384095
+Coimbatore,KGM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/777217560
+Coimbatore,"KGM Hospital, Chinniampalayam",general_hospital,false,mapped,,"Avinashi Road - Coimbatore, Chinniyampalayam",641062,false,,,https://www.openstreetmap.org/way/1234645168
+Coimbatore,KMCH Sulur Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557251358
+Coimbatore,"KR Hospital, Karamadai",general_hospital,false,mapped,,"Karamadai, Coimbatore, Kannar Palayam Road",641104,false,,,https://www.openstreetmap.org/node/7257346796
+Coimbatore,Kalpana Medical Centre,general_hospital,false,mapped,,Mettupalayam Road,641030,false,,,https://www.openstreetmap.org/way/133035201
+Coimbatore,Kalpaviruksha Ayurvedic Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1470953869
+Coimbatore,Kamala Prakash Hospital,general_hospital,false,mapped,,Chithra,641014,false,,,https://www.openstreetmap.org/node/7844132000
+Coimbatore,"Kamalaprakasam, Kalapatti",general_hospital,false,mapped,,"Saravanampatti - Kalapatti Road, Kalapatti, Coimbatore",641048,false,,,https://www.openstreetmap.org/node/7257155948
+Coimbatore,Kandaswamy Sidhq Hospital,general_hospital,false,mapped,,,641043,false,,,https://www.openstreetmap.org/node/7844009749
+Coimbatore,Kannadi Government Homeo Dispensary,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1070120923
+Coimbatore,Karuna Medical College Chittur,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9000417331
+Coimbatore,"Kiruba Hospital, Koilmedu,Coimbatore",general_hospital,false,mapped,,"Kovilmedu Road, Coimbatore",641025,false,,,https://www.openstreetmap.org/node/4571573811
+Coimbatore,"Kiruba Hospital, Mettupalayam",general_hospital,false,mapped,,"Parry Company Road, 18B, Badarakaliamman, Vasantham Bagar, Koil Road, Mettupalayam",641305,false,,,https://www.openstreetmap.org/node/6930111461
+Coimbatore,Koushikha Hospital,general_hospital,false,mapped,,135-A Saradha Mill Road Sundarapuram,641024,false,,,https://www.openstreetmap.org/node/6929976817
+Coimbatore,Kovai Diabetes Speciality Centre and Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/740151967
+Coimbatore,Kovai Ent Hospital and Research Centre,general_hospital,false,mapped,,"Sathy Main Road, (Near Bsnal Exchange)Ganapathy",641006,false,,,https://www.openstreetmap.org/node/6929951553
+Coimbatore,"Kowsalya Medical Centre, Pollachi",general_hospital,false,mapped,,"Nh 209, Mahalingapuram, Pollachi, New Scheme Road",642001,false,,,https://www.openstreetmap.org/node/7252225716
+Coimbatore,Kps Hospitals Pvt Ltd,general_hospital,false,mapped,,"Mettupalayam, Coimbatore, Annur Road",641301,false,,,https://www.openstreetmap.org/node/6929921348
+Coimbatore,Krishna Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1240248192
+Coimbatore,LG Multi Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557252573
+Coimbatore,Lakshmi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/802551387
+Coimbatore,Lakshmi Narayana Hospital,general_hospital,false,mapped,,"Sekharipuram, Kalpathy",678010,false,,,https://www.openstreetmap.org/node/7726064462
+Coimbatore,Lalitha Hospital,general_hospital,false,mapped,,828-A Cross Cut Road Power House Gandhipuram,641012,false,,,https://www.openstreetmap.org/node/6936359924
+Coimbatore,Leo Ortho care Hospital,general_hospital,false,mapped,,Ramanathapuram,641045,false,opd_clinic,,https://www.openstreetmap.org/node/5643927426
+Coimbatore,"Lotus Eye Care Hospital Ltd, Coimbatore",general_hospital,false,mapped,,"770, 12, Avinashi Rd, Tnhb Colony, Indira Nagar, Civil Aerodrome Post, Peelamedu",641014,false,,,https://www.openstreetmap.org/node/6934271130
+Coimbatore,"Lotus Eye Care Hospital, Coimbatore",general_hospital,false,mapped,,Venkitasamy Road,641014,false,,,https://www.openstreetmap.org/node/4379089793
+Coimbatore,M. V. Eye Care Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/740646248
+Coimbatore,MRS Hospital & Fertility centre,general_hospital,false,mapped,,"Opp To Atsc Theatre, Pollachi, Mhss Back Side",642001,false,,,https://www.openstreetmap.org/node/6934271048
+Coimbatore,Madhavi Amma Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1992047901
+Coimbatore,Madurai Eye Center,general_hospital,false,mapped,,"137 East Periasamy Road, R.S. Puram",641018,false,,,https://www.openstreetmap.org/node/6936609173
+Coimbatore,Mak Hospital,general_hospital,false,mapped,,Hosimin Nagar,641043,false,,,https://www.openstreetmap.org/node/7844132016
+Coimbatore,Malabar Hopital,general_hospital,false,mapped,,"NH 47, By Pass Road, Yakkara(West), Near Manapulli Kanu",,false,,,https://www.openstreetmap.org/way/580805969
+Coimbatore,Malar Hpl Goundanpalayam,general_hospital,false,mapped,,"Goundampalayam, Coimbatore, Peons Colony",641030,false,,,https://www.openstreetmap.org/node/7257156017
+Coimbatore,Manonmani Hospital,general_hospital,false,mapped,,R S Puram,641002,false,,,https://www.openstreetmap.org/node/1472212062
+Coimbatore,Manu Hospital- Coimbatore,general_hospital,false,mapped,,"Ramanathapuram, Coimbatore, Sungam Bypass Road",641045,false,,,https://www.openstreetmap.org/node/7257183983
+Coimbatore,Martin Homoeopathy,general_hospital,false,mapped,,Varadharajapuram,641005,false,,,https://www.openstreetmap.org/way/1252961263
+Coimbatore,Masani Hospital,general_hospital,false,mapped,,,641011,false,,,https://www.openstreetmap.org/node/7844009748
+Coimbatore,Mcv Memorial Ent Trust Hospital,general_hospital,false,mapped,,106 Palghat Road Pollachi Pollachi,642001,false,,,https://www.openstreetmap.org/node/6934670898
+Coimbatore,"Medwin Hospital, Coimbatore",general_hospital,false,mapped,,"Opposite To Stock Exchange Trichy Road Kothari Layout, Coimbatore, Oppst Stock Exchange",641045,false,,,https://www.openstreetmap.org/node/7257183920
+Coimbatore,Meenakshi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/133851136
+Coimbatore,Moses Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1474413414
+Coimbatore,Mother Josephine Memorial Hospital,general_hospital,false,mapped,,Malampuzha,678651,false,,,https://www.openstreetmap.org/node/7726064427
+Coimbatore,"Mouthi Hospital Vadavalli, Coimbatore",general_hospital,false,mapped,,"84/2, Alamaram Busstop,Vadavalli, Coimbatore, Maruthamalai Main Road",641041,false,,,https://www.openstreetmap.org/node/6914880547
+Coimbatore,Muruganatham Clinic,general_hospital,false,mapped,,"Jawahar Nagar, Saibaba Colony",641011,false,opd_clinic,,https://www.openstreetmap.org/node/7844009707
+Coimbatore,N M Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/739720633
+Coimbatore,N R Hospital,general_hospital,false,mapped,,"R S Puram, Coimbatore",641002,false,,,https://www.openstreetmap.org/node/7844131974
+Coimbatore,NM Hospital,general_hospital,false,mapped,,"Annur, Coimbatore, Covai Main Road",641653,false,,,https://www.openstreetmap.org/node/7257348893
+Coimbatore,NRP Hospitals,general_hospital,false,mapped,,"Lic Agent Colony, Sundarapuram",641024,false,,,https://www.openstreetmap.org/way/497318366
+Coimbatore,Nandha Hospital,general_hospital,false,mapped,,"41,Bharathiyur Road,New Siddhapudur,Coimbatore",641044,false,,,https://www.openstreetmap.org/node/6934340596
+Coimbatore,Narmada Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/840630252
+Coimbatore,Nataraj Medical Care Center Private Limited,general_hospital,false,mapped,,"14/11-A, Bazaar Street, Madukkarai",641105,false,,,https://www.openstreetmap.org/node/6934340612
+Coimbatore,Natraj Hospital,general_hospital,false,mapped,,"Palathurai Road,Madukkarai",641105,false,,,https://www.openstreetmap.org/node/7257166809
+Coimbatore,Nehru Urology Centre,general_hospital,false,mapped,,"3rd Street West, Bharathi Colony",641004,false,,,https://www.openstreetmap.org/node/7257184018
+Coimbatore,Nilampathi Health Sub Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1043703114
+Coimbatore,Nithya Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/840630290
+Coimbatore,Nivarithi Hospital,general_hospital,false,mapped,,"Behind Church, Coimbatore, Pioneernagar Jothipuram",641047,false,,,https://www.openstreetmap.org/node/7257348898
+Coimbatore,OSM Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14110945405
+Coimbatore,"Om Sakthi Hospital, Coimbatore",general_hospital,false,mapped,,"Redfields Road, Coimbatore, Appusamy Naidu Layout",641045,false,,,https://www.openstreetmap.org/node/7257184021
+Coimbatore,Onecare Ortho Hospital,general_hospital,false,mapped,,,641011,false,,,https://www.openstreetmap.org/node/7844009711
+Coimbatore,Ortho Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254474
+Coimbatore,Ortho One,general_hospital,false,mapped,,Tiruchi Road,,false,,,https://www.openstreetmap.org/node/4259650392
+Coimbatore,Ortho One Orthopaedic Speciality Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/740654813
+Coimbatore,P S G Cules Hospital,general_hospital,false,mapped,,,641025,false,,,https://www.openstreetmap.org/node/7844009754
+Coimbatore,PSG Hospitals,general_hospital,false,mapped,,"P.O. Box. No.1674,Peelamedu,Near Psg College Of Technology",641004,false,,,https://www.openstreetmap.org/node/1423948022
+Coimbatore,Paavai ENT Hospital,general_hospital,false,mapped,,"Kuppakonam Pudur, Saibaba Colony",641011,false,,,https://www.openstreetmap.org/node/7844009763
+Coimbatore,Padmavathy Hospital,general_hospital,false,mapped,,"5 / 25, M T P Road, Kavundampalayam",641030,false,,,https://www.openstreetmap.org/node/6934340771
+Coimbatore,Palakkad Co-Operative Hospital,general_hospital,false,mapped,,Court Road,678001,false,,,https://www.openstreetmap.org/way/192490632
+Coimbatore,Palakkad Institute of Medical Sciences,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1448125409
+Coimbatore,"Park Hospital, Coimbatore",general_hospital,false,mapped,,Kalapatti Main Road Near Sitra Civil Aerodrome Post,641014,false,,,https://www.openstreetmap.org/node/6914767996
+Coimbatore,Parvathy Hospitals,general_hospital,false,mapped,,R S Puram,641002,false,,,https://www.openstreetmap.org/node/7844131975
+Coimbatore,Pavithra Medical Centre,general_hospital,false,mapped,,"Chinna Thadagam, Coimbatore, Pannimadai Road",641108,false,,,https://www.openstreetmap.org/node/7257156021
+Coimbatore,Pee Vee Hospital,general_hospital,false,mapped,,"167 , Raja Street, Sathyamangalam",638402,false,,,https://www.openstreetmap.org/node/6935170181
+Coimbatore,"Peoples Medical Centre, Coimbatore",general_hospital,false,mapped,,"Near Railway Gate, Coimbatore, Gandhi Nagar, Irugur",641103,false,,,https://www.openstreetmap.org/node/7257183943
+Coimbatore,Pills Hospital,general_hospital,false,mapped,,"70/53, Pollachi, Bharathi Street Magalingapuram",642002,false,,,https://www.openstreetmap.org/node/7252225811
+Coimbatore,Podanur Government Hospital,general_hospital,false,mapped,,"Corporation Office, Podanur, Satthiram Veethi",641023,false,,,https://www.openstreetmap.org/node/7257183917
+Coimbatore,Ponnaiah Hospital,general_hospital,false,mapped,,"R.S.Puram, Coimbatore, Tv Samy Road East",641002,false,,,https://www.openstreetmap.org/node/7257183906
+Coimbatore,"Ponni Hospital, Coimbatore",general_hospital,false,mapped,,"42-1, Chettipalayam Road,Palladam",641664,false,,,https://www.openstreetmap.org/node/6932045300
+Coimbatore,"Prabhu Hospital, Pc Pollachi",general_hospital,false,mapped,,"Near Ganesh Departmental Store, Pollachi, New Scheme Road",642002,false,,,https://www.openstreetmap.org/node/7252225698
+Coimbatore,Pranav Clinic,general_hospital,false,mapped,,,,false,paediatric,,https://www.openstreetmap.org/node/6917388569
+Coimbatore,Preetam's Cardio Care,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1472215145
+Coimbatore,Preethi Medical Centre,general_hospital,false,mapped,,"100 Feet Rd, Opposite C.S.I.Church, Near Abhirami Hotel, Gandipuram",641012,false,,,https://www.openstreetmap.org/node/7257183976
+Coimbatore,Prema Hospital 24 Hours,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557517988
+Coimbatore,Primary Health Center Pudunagaram,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/977118350
+Coimbatore,Primary Health Center Sholayur,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/827558978
+Coimbatore,Primary Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/8903348317
+Coimbatore,Primary Health Centre Kodumbu,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/863726472
+Coimbatore,Primary Health Centre Kodumbu (Sub Centre),general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/863726471
+Coimbatore,Primary Health Centre Polpully,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/863734503
+Coimbatore,"Primary Health Centre, Marutharoad",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/863726473
+Coimbatore,"Primary Health Centre, Nalleppilly",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/827565106
+Coimbatore,"Primary Health Centre, Vannamada",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/863734506
+Coimbatore,Primary Health Health Center Malampuzha,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/465354296
+Coimbatore,Primary Health centres Peruvemba,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7516882121
+Coimbatore,"Priya Hospital, Coimbatore",general_hospital,false,mapped,,"U 80, Kovaipudur",641014,false,,,https://www.openstreetmap.org/node/6936305098
+Coimbatore,Priya Orthopaedic Center,general_hospital,false,mapped,,"24, Andal Srinivasam Layout Udumelpet",642126,false,,,https://www.openstreetmap.org/node/6914896275
+Coimbatore,Pukra Super Speciality Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557249442
+Coimbatore,Punarnava Ayurveda,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1311199045
+Coimbatore,R A Medical Center and Hospital,general_hospital,false,mapped,,"416, Co-Operative Colony, Mtp",641301,false,,,https://www.openstreetmap.org/node/6914896231
+Coimbatore,"R V Hospital, Coimbatore",general_hospital,false,mapped,,"No. 78B, Kowai Road, Unnur",641653,false,,,https://www.openstreetmap.org/node/6914896226
+Coimbatore,R. A. Hospital,general_hospital,false,mapped,,"1-B,Ariyan Soap Colony,Police Kandasamy Street,Ramanathapuram",641045,false,,,https://www.openstreetmap.org/node/6914896216
+Coimbatore,R.G. Hospital,general_hospital,false,mapped,,"78 B, Annur, Coimbatore, Covai Road",641653,false,,,https://www.openstreetmap.org/node/7257348933
+Coimbatore,R.S Hospital,general_hospital,false,mapped,,"RS Puram, Coimbatore",641002,false,,,https://www.openstreetmap.org/node/7844131992
+Coimbatore,RMCH Emergency Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14303949800
+Coimbatore,Raaj Dental Hospital,general_hospital,false,mapped,,K.Pudur,641038,false,,,https://www.openstreetmap.org/node/7844009721
+Coimbatore,Rafa Hospital,general_hospital,false,mapped,,Pudur,641045,false,,,https://www.openstreetmap.org/node/7844132001
+Coimbatore,Rajagambiram Dental Hospital,general_hospital,false,mapped,,"Prakasam, Town Hall",641001,false,,,https://www.openstreetmap.org/node/7844132003
+Coimbatore,"Rajah Hospital, Coimbatore",general_hospital,false,mapped,,"Peelamedu, Coimbatore, Gandhiji Stret",641004,false,,,https://www.openstreetmap.org/node/6936339717
+Coimbatore,"Rajalakshmi Hospital, Coimbatore",general_hospital,false,mapped,,"Rs Puram, Coimbatore, Sambandam Road",641002,false,,,https://www.openstreetmap.org/node/7257183995
+Coimbatore,Rajam Medical Centre & Hospital,general_hospital,false,mapped,,"#190, 191, Pollachi Road,Near Lic Colony,Industrial Estate Post",641021,false,,,https://www.openstreetmap.org/way/497317279
+Coimbatore,Raksha Medical Centre,general_hospital,false,mapped,,"41A, Chettipalayam Rd, Mettur, Podanur",641023,false,,,https://www.openstreetmap.org/node/7257183965
+Coimbatore,Ramakrishna Hospital,general_hospital,false,mapped,,,641044,false,,,https://www.openstreetmap.org/node/7844131986
+Coimbatore,Ramana Gounder Medical Trust Hospital,general_hospital,false,mapped,,"Mettupalayam Road, Near Lg Company, Thudiyalur",641034,false,,,https://www.openstreetmap.org/node/7257156011
+Coimbatore,Ramvel Hospital,general_hospital,false,mapped,,"13/1, Bharathi Nagar, Kamarajar Road, Uppilipalayam Post",641015,false,,,https://www.openstreetmap.org/node/6932203509
+Coimbatore,Ramvel Hospital,general_hospital,false,mapped,,Ramanathapuram,641045,false,,,https://www.openstreetmap.org/node/7844131980
+Coimbatore,"Ranga Hospital, Velandipalayam",general_hospital,false,mapped,,"Near Avila Convent,Velandipalayam, Coimbatore, Thadagam Road",641025,false,,,https://www.openstreetmap.org/node/6932159823
+Coimbatore,"Rani Nursing Home, Selvapuram, Coimbatore",general_hospital,false,mapped,,"Selvapuram, Coimbatore, Perur Main Road",641026,false,,,https://www.openstreetmap.org/node/7257183907
+Coimbatore,Ranjan Medical Centre Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557513720
+Coimbatore,Ranjith Dental Hospital,general_hospital,false,mapped,,Edayarpalayam,641025,false,opd_clinic,,https://www.openstreetmap.org/node/7844009706
+Coimbatore,Rao Hospital,general_hospital,false,mapped,,"119, 120, West Periaswamy Road R S Puram u",641002,false,,,https://www.openstreetmap.org/node/6932162502
+Coimbatore,Rao Hospital,general_hospital,false,mapped,,"R S Puram, Coimbatore",641002,false,,,https://www.openstreetmap.org/node/7844131999
+Coimbatore,Rasi Hospital,general_hospital,false,mapped,,"558, D B Road R S Puram",641002,false,,,https://www.openstreetmap.org/node/1472230522
+Coimbatore,"Revathi Hospital, Selvapuram",general_hospital,false,mapped,,"Selvapuram, Coimbatore, Perur Main Road",641026,false,,,https://www.openstreetmap.org/node/7257184012
+Coimbatore,Rex Ortho Hospital,general_hospital,false,mapped,,Shanmugam Road,641002,false,opd_clinic,,https://www.openstreetmap.org/node/4470920289
+Coimbatore,Richmond Hospital,general_hospital,false,mapped,,"No.1287, Trichy Road, Opposite Icici Bank",641018,false,,,https://www.openstreetmap.org/node/6932012014
+Coimbatore,Rishi Hospital,general_hospital,false,mapped,,,678001,false,,,https://www.openstreetmap.org/node/7726064442
+Coimbatore,"Roselet Medical Centre,Coimbatore",general_hospital,false,mapped,,"Opposite To Water Tank, Coimbatore, Car Street, Sowripalayam",641028,false,,,https://www.openstreetmap.org/node/7257183959
+Coimbatore,Roselet Medical ObgandSurgical Centre,general_hospital,false,mapped,,"263, Annamalai Nagar,Sowripalayam",641028,false,,,https://www.openstreetmap.org/node/6937401730
+Coimbatore,Royal Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557522767
+Coimbatore,"S.N. Hospital, Pollachi",general_hospital,false,mapped,,"Pollachi, Nethaji Road",642001,false,,,https://www.openstreetmap.org/node/7252225742
+Coimbatore,S.V. Medical Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1443872548
+Coimbatore,SREC Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/247177822
+Coimbatore,SS Hospital Coimbatore,general_hospital,false,mapped,,"No 17, Police Quarters Rd,Ganapathy, Coimbatore, V.O.C. Nagar",641006,false,,,https://www.openstreetmap.org/node/7257155969
+Coimbatore,"Sabari Hospital, Coimbatore",general_hospital,false,mapped,,"Opp Church Road, Coimbatore, Nsr Road, Saibaba Colony",641011,false,,,https://www.openstreetmap.org/node/7257183964
+Coimbatore,Sai Hospital,general_hospital,false,mapped,,"7/328, Thoppampatti Pirivu, Coimbatore, Mettupalayam Road.",641017,false,,,https://www.openstreetmap.org/node/7257156018
+Coimbatore,Sai Shraddha Hospitality,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1472192499
+Coimbatore,Sakthi Fertility Hospital,general_hospital,false,mapped,,,641011,false,,,https://www.openstreetmap.org/node/7844009743
+Coimbatore,"Sampath Hospital ,S.S.Kulam",general_hospital,false,mapped,,"Koilpalayam, Coimbatore, Sathy Road",641107,false,,,https://www.openstreetmap.org/node/7257156060
+Coimbatore,"Sangeetha Hospital, Coimbatore",general_hospital,false,mapped,,"5/402-H,Kuniamuthur",641008,false,,,https://www.openstreetmap.org/node/6935188981
+Coimbatore,"Sangeetha Hospital, Kuniyamuthur",general_hospital,false,mapped,,"402-H, Thiruvalluvar Nagar,Kuniyamuthur, Coimbatore, Pallakad Main Road",641008,false,,,https://www.openstreetmap.org/node/7257183972
+Coimbatore,"Sanjeevani Hospital And Maternity Home, Annur",general_hospital,false,mapped,,"69/2, Annur, Coimbatore, Covai Road",641001,false,,,https://www.openstreetmap.org/node/6936428062
+Coimbatore,"Sankara Eye Hospital, Coimbatore",general_hospital,false,mapped,,"Srivari Kikani Centre,R.S.Puram",641002,false,,,https://www.openstreetmap.org/node/6936443894
+Coimbatore,Santhi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5300435426
+Coimbatore,Santhigiri Ayurvedic Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9404089428
+Coimbatore,Santhiya Hospital,general_hospital,false,mapped,,"Santhya Hpl, sirumugai, Coimbatore",641302,false,,,https://www.openstreetmap.org/node/7257184026
+Coimbatore,Santhosham Hospital,general_hospital,false,mapped,,"No 5,6 Srinagar,Udumal Pet",642126,false,,,https://www.openstreetmap.org/node/6927670945
+Coimbatore,Saranya Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/580417858
+Coimbatore,Saraswathi Hospital,general_hospital,false,mapped,,"152A, Near Bypass Junction, Coimbatore, Trichy Road,Chinthamani pudur",641103,false,,,https://www.openstreetmap.org/node/7257183988
+Coimbatore,Saravana Dental Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/330069980
+Coimbatore,Sarvam Institute of ENT & Research,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1528973359
+Coimbatore,Sathya Medical Centre & Hospital,general_hospital,false,mapped,,Tatabad,641012,false,,,https://www.openstreetmap.org/node/7844131982
+Coimbatore,Sathyan Eye Care Hospital & Coimbatore Glaucoma Foundation,general_hospital,false,mapped,,"#77, Om Sakthi Nagar, Sowripalayam Pirivu, Saravanampatty, Off Trichy Road",641035,false,,,https://www.openstreetmap.org/node/7257184003
+Coimbatore,Seesha - Karunya Rural Community Hospital,general_hospital,false,mapped,,"Siruvani Main Road, Karunya Nagar",641114,false,,,https://www.openstreetmap.org/node/7257166766
+Coimbatore,Seesha Karunya Community Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/740884933
+Coimbatore,Seethalakshmi Maternity Hospital,general_hospital,false,mapped,,"Sukrawar Pettai, R S Puram, Coimbatore",641001,false,,,https://www.openstreetmap.org/node/7844131987
+Coimbatore,Seetharam Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/497325630
+Coimbatore,"Seetharam Hospital, Coimbatore",general_hospital,false,mapped,,"Near Gandhi Park, Coimbatore, Ponnaiyarajapuram",641007,false,,,https://www.openstreetmap.org/node/7257183974
+Coimbatore,Sengaliappan Nursing Home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/343436821
+Coimbatore,"Sengottaiah Hospital, Coimbatore",general_hospital,false,mapped,,"454-A, Tatabad, Gandhipuram, Coimbatore, Dr.Radhakrishnan Road",641012,false,,,https://www.openstreetmap.org/node/7257183971
+Coimbatore,Senthil Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/330070075
+Coimbatore,Serene Ninan's Hospital,general_hospital,false,mapped,,Parakkunnam,678001,false,,,https://www.openstreetmap.org/node/7726064460
+Coimbatore,Shanmuga Hospital Rs Puram,general_hospital,false,mapped,,"Rs Puram, Near Maruthi Lodge, Coimbatore, Venkatakrishna Road",641002,false,,,https://www.openstreetmap.org/node/7257183914
+Coimbatore,"Shanthi Hospital, Pollachi",general_hospital,false,mapped,,"Neaer Rajeshwari Hall, Pollachi, Palladam Road",642002,false,,,https://www.openstreetmap.org/node/7252225815
+Coimbatore,Shanthi Medical Foundation,general_hospital,false,mapped,,"128/2, Singanallur, Coimbatore, Trichy Road",641005,false,,,https://www.openstreetmap.org/node/7257348895
+Coimbatore,Shivada Ayurvedic Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9179257520
+Coimbatore,"Shree Hospital, Puliakulam, Coimbatore",general_hospital,false,mapped,,"Puliyakulam,Near Mahindra Pumps, Coimbatore, Dhamu Nagar",641045,false,,,https://www.openstreetmap.org/node/7257183911
+Coimbatore,Shree Saravana Nursing Home,general_hospital,false,mapped,,"356, D.B.Road, R.S.Puram",641002,false,opd_clinic,,https://www.openstreetmap.org/node/6934424352
+Coimbatore,"Shree Siva Hospital, Ganapathy,",general_hospital,false,mapped,,"Ganapathi, Coimbatore, Athipalayam Pirivu",641006,false,,,https://www.openstreetmap.org/node/1469149130
+Coimbatore,Shree Sivaa Hospital,general_hospital,false,mapped,,"61, Sathy Rd, Ganapathy, Athipalayam Pirivu, Sri Laxmi Nagar, Ganapathypudur, Coimbatore",641006,false,,,https://www.openstreetmap.org/node/7210911318
+Coimbatore,"ShreeHospital ,Negamam",general_hospital,false,mapped,,"Negamam,Near Busstand, Pollachi, Sinduluppu Road,Dharapuram Road",642120,false,,,https://www.openstreetmap.org/node/7252225813
+Coimbatore,"Shri Hari Hospital, Coimbatore",general_hospital,false,mapped,,NSR Road,641011,false,,,https://www.openstreetmap.org/node/4510663590
+Coimbatore,Singanallur Government Hospital,general_hospital,false,mapped,,"D.No.569, Vasantha Mill Bus Stop, Singanallur, Trichy Road, Anaiyankadu Road",641005,false,,,https://www.openstreetmap.org/node/7257183916
+Coimbatore,Sitalakshmi Hospital,general_hospital,false,mapped,,R S Puram,641002,false,,,https://www.openstreetmap.org/node/1472211741
+Coimbatore,Siva Meds Multispeciality Hospital,general_hospital,false,mapped,,"Bharathi Street, Pollachi, Mahalingapuram",642002,false,,,https://www.openstreetmap.org/node/6928561478
+Coimbatore,SivaShakthi hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32790741
+Coimbatore,Sivashantha Mother & Child Health Centre,general_hospital,false,mapped,,"Pn Pudur, Coimbatore, New Thillai Nagar,Marurutamalai Main Road",641041,false,,,https://www.openstreetmap.org/node/7257183997
+Coimbatore,"Smyle Hospital, Mettupalayam",general_hospital,false,mapped,,"Karamadai Road, Mettupalayam, Teachers Colony",641301,false,,,https://www.openstreetmap.org/node/6936708074
+Coimbatore,Snekaram Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/497325631
+Coimbatore,Snekaram Multi Specality Hospital,general_hospital,false,mapped,,"5-1, Venkateshwara Layout, Lic-Colony, Selvapuram",641026,false,,,https://www.openstreetmap.org/node/6936708084
+Coimbatore,Snr Eye Hospital,general_hospital,false,mapped,,No.10 Yasodha Ramalingam Layout Bye Pass Road,642126,false,,,https://www.openstreetmap.org/node/6929386713
+Coimbatore,Somu medicals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1468079158
+Coimbatore,Sowmiya Hospital,general_hospital,false,mapped,,"115, Bharathi Nagar ,K.N.P. Road Karamadai",641104,false,,,https://www.openstreetmap.org/node/6935172371
+Coimbatore,Sowmiya Hospital,general_hospital,false,mapped,,"Karamadai, Kannar Palayam",641104,false,,,https://www.openstreetmap.org/node/7257346766
+Coimbatore,Spt Hospitals,general_hospital,false,mapped,,"50,Vivekanandha Road,Rama Nagar, Opposite Meena Eye Hospital",641009,false,,,https://www.openstreetmap.org/node/6936677079
+Coimbatore,Sree Abishek Hospitals,general_hospital,false,mapped,,"Plot No 1, Raju Garden, Thadagam Road, T V S Nagar, Edayarpalayam Post",641025,false,,,https://www.openstreetmap.org/node/6928817376
+Coimbatore,Sree Sakthi Medicals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14307195556
+Coimbatore,Sree Subiksha Hospital,general_hospital,false,mapped,,"Vadavalli, Coimbatore, Mahaveer Road",641041,false,,,https://www.openstreetmap.org/node/7257156045
+Coimbatore,Sri Balaji Hospitals,general_hospital,false,mapped,,"# 314, Pollachi Main Road, Sundarapuram",641024,false,,,https://www.openstreetmap.org/way/497317281
+Coimbatore,Sri Guru Hospital,general_hospital,false,mapped,,"Prakasam, Town Hall",641008,false,,,https://www.openstreetmap.org/node/7844132009
+Coimbatore,Sri Guru Hospital Pvt Ltd,general_hospital,false,mapped,,"129, Narasimhanaicken Palayam",641031,false,,,https://www.openstreetmap.org/node/6926369631
+Coimbatore,Sri Krishna Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1557254475
+Coimbatore,"Sri Kumaran Hospital, Tiruppur",general_hospital,false,mapped,,"774 - P. N. Road, Near Nre Bus Stand",641602,false,,,https://www.openstreetmap.org/node/1775980979
+Coimbatore,Sri Maruthi Medical Center and Hospital,general_hospital,false,mapped,,"3/3318, Mtp Road, K.Vadamadurai",641017,false,,,https://www.openstreetmap.org/node/6915018753
+Coimbatore,"Sri Meenakshi Hospital, Kuniamuthur",general_hospital,false,mapped,,"Kuniyamuthur, Coimbatore, Palakkad Main Road",641008,false,,,https://www.openstreetmap.org/node/7257183913
+Coimbatore,"Sri Ramakrishna Hospital, Coimbatore",general_hospital,false,mapped,,"395, Sarojini Naidu Road",,false,,,https://www.openstreetmap.org/way/738467952
+Coimbatore,Sri Ramana Hospital,general_hospital,false,mapped,,"297&298, D B Road, R S Puram",641002,false,,,https://www.openstreetmap.org/node/6914937646
+Coimbatore,"Sri Sakthi Hospital, Ganapathi, Coimbatore",general_hospital,false,mapped,,"Bharathi Nagar,Ganapathi, Coimbatore, Nehru Nagar,Police Qts Road",641006,false,,,https://www.openstreetmap.org/node/6914937682
+Coimbatore,Sri Venkateswara Kinnathukadavu,general_hospital,false,mapped,,"Kinathukadavu, Near Sbi, Coimbatore, Covai Main Road",642109,false,,,https://www.openstreetmap.org/node/7257166845
+Coimbatore,Sri Vishnu Priya Hospital,general_hospital,false,mapped,,"R.S. Puram, Coimbatore",641001,false,,,https://www.openstreetmap.org/node/7844131988
+Coimbatore,Sri Vishnu Priyaa Hospitals Pvt Ltd,general_hospital,false,mapped,,"16, Shivaji Colony Edayarpalyam",641025,false,,,https://www.openstreetmap.org/node/6936708011
+Coimbatore,Sri senthur hospital,general_hospital,false,mapped,,Vellienkadu to Karamadai Road,,false,,,https://www.openstreetmap.org/node/14158871271
+Coimbatore,Srigiri Ayurvedic Hospital,general_hospital,false,mapped,,"R S Puram, Coimbatore",641001,false,,,https://www.openstreetmap.org/node/7844131977
+Coimbatore,Srinivas Hospital,general_hospital,false,mapped,,"G.V. Residency, Mullai Nagar",641015,false,,,https://www.openstreetmap.org/node/7844058258
+Coimbatore,"Srinivasa Hospital, Sirumugai",general_hospital,false,mapped,,"Ganapathi,Near Annapoorna Hotel, Coimbatore, Bharathi Nagar",641006,false,,,https://www.openstreetmap.org/node/6914768031
+Coimbatore,Sruti Hospitals,general_hospital,false,mapped,,"7,Ramachandra Road,R.S.Puram",641002,false,,,https://www.openstreetmap.org/node/6937527640
+Coimbatore,"St Lukes Hospital, Coimbatore",general_hospital,false,mapped,,"18-G, Ashok Layout, Civil Aerodrome Road",641014,false,,,https://www.openstreetmap.org/node/6926055606
+Coimbatore,St. Mary's Hospital,general_hospital,false,mapped,,"Kurichi, Pothanur, Coimbatore, St.Joseph Church Road",641023,false,,,https://www.openstreetmap.org/node/7257184008
+Coimbatore,St. Marys Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/640746755
+Coimbatore,St.Francis Shanti Hospital,general_hospital,false,mapped,,Chittur,678102,false,,,https://www.openstreetmap.org/node/7726064415
+Coimbatore,"Sub Centre ,Elappully-III",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/863726474
+Coimbatore,Sub Centre Vadakarapathy,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/863734507
+Coimbatore,Subbiah Nadar Krishnammal Selvam Hospital,general_hospital,false,mapped,,"No. 6, Agraharam, Mettupalayam",642110,false,,,https://www.openstreetmap.org/node/6935172366
+Coimbatore,Subbu Hospital,general_hospital,false,mapped,,"7, North Care Street Karamadai Karamadai",641104,false,,,https://www.openstreetmap.org/node/4878918577
+Coimbatore,Subu Hospital,general_hospital,false,mapped,,,641008,false,,,https://www.openstreetmap.org/node/7844132002
+Coimbatore,Sudha Hospital,general_hospital,false,mapped,,"17A, Rs Puram, Near Kumaran Hpl, Coimbatore, Cowley Brown Road",641002,false,,,https://www.openstreetmap.org/node/7257183925
+Coimbatore,Sumith Hospital,general_hospital,false,mapped,,"467 A, Peelamedu, Coimbatore, Vilankurichi Road",641004,false,,,https://www.openstreetmap.org/node/6936310680
+Coimbatore,Sumith Hospital,general_hospital,false,mapped,,"Edayarpalayam, Coimbatore",641025,false,,,https://www.openstreetmap.org/node/7844009703
+Coimbatore,Sundakamuthur Government Hospital,general_hospital,false,mapped,,"Hospital, Sundakkamuthur, Hospital Veethy",641010,false,,,https://www.openstreetmap.org/way/676200805
+Coimbatore,"Supa Hospital, Coimbatore",general_hospital,false,mapped,,# 64/299 V C V Pettai Mettupalayam Mettupalayam,642110,false,,,https://www.openstreetmap.org/node/6932706208
+Coimbatore,"Suriya Hospital, Coimbatore",general_hospital,false,mapped,,"10 & 10 - A, Arignar Anna Street, Annur Road, Meettupalayam",641301,false,,,https://www.openstreetmap.org/node/6932664462
+Coimbatore,"Surya Hospital, Pollachi",general_hospital,false,mapped,,"Near Mahalingapuram, Pollachi, New Scheme Road",642002,false,,,https://www.openstreetmap.org/node/7252225834
+Coimbatore,Suwaathi Hospital,general_hospital,false,mapped,,"25, Ishwarya Nagar, Udamalpet Post",641001,false,,,https://www.openstreetmap.org/node/6934960148
+Coimbatore,Swami Dayananda Jayavarthanavelu Rural & Tribal Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/806110417
+Coimbatore,Swami Vivekananda Medical Mission Hospital,general_hospital,false,mapped,,"Mannarkkad - Anakkatti Road, Agali, Palakkad",678581,false,,,https://www.openstreetmap.org/node/7726009226
+Coimbatore,T.M.Palayam PHC,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/777636349
+Coimbatore,TNAU Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4703147672
+Coimbatore,"Taluk Head Quarters Hospital, Chittur",general_hospital,true,mapped,,"14/60, SH25, Chittur-Nallepilly Road, chittur",678101,false,,,https://www.openstreetmap.org/way/376054099
+Coimbatore,Telugupalayam Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5338403022
+Coimbatore,The Arya Vaidya Chikitsalayam and Research Institue,general_hospital,false,mapped,,"Post Box No : 7012 ,Trichy Road ,Ramanathapuram",641045,false,,,https://www.openstreetmap.org/node/6929292296
+Coimbatore,The Balakrishnan Hospital,general_hospital,false,mapped,,#205 100 Feet Road Tatabad,641012,false,,,https://www.openstreetmap.org/node/6934738477
+Coimbatore,The Eye Foundation,general_hospital,false,mapped,,"Railway Station Road, Mettupalayam",641301,false,,,https://www.openstreetmap.org/node/2320548617
+Coimbatore,The Eye Foundaton,general_hospital,false,mapped,,"582-A , D B Road, R, S, Puram",641002,false,,,https://www.openstreetmap.org/node/1473830523
+Coimbatore,The Pollachi Cardiac Center,general_hospital,false,mapped,,"5/400, Tamil Mani Nagar, Coimbatore Road, Pollachi",642002,false,,,https://www.openstreetmap.org/node/6934749612
+Coimbatore,Thirumalai Hospital,general_hospital,false,mapped,,"Venkatesa Colony, Pollachi, Vallalar Street",642001,false,opd_clinic,,https://www.openstreetmap.org/node/7252225775
+Coimbatore,"Thondamuthur, Government Hospital",general_hospital,false,mapped,,"Near Police Station & Opposite Maraiamman Koil, Thondamuthur, Narasipuram Road",641109,false,,,https://www.openstreetmap.org/node/7257184011
+Coimbatore,Tribal Speciality Hospital Kottathara,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/983593496
+Coimbatore,U.K. Hospital,general_hospital,false,mapped,,"Aishwarya Nagar,Udumalpet",642126,false,,,https://www.openstreetmap.org/node/6936696234
+Coimbatore,"Urban Primary Health Centre, Diara Street",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/9259905960
+Coimbatore,"V. G. Hospital, Thudiyalur",general_hospital,false,mapped,,"76/A, Coimbatore-Mettupalayam Road, Thudiyalur",641034,false,,,https://www.openstreetmap.org/node/6936696197
+Coimbatore,"V.R.Hospital, Coimbatore",general_hospital,false,mapped,,"Vinayagapuram, Coimbatore, Vilankurichi Road",641035,false,,,https://www.openstreetmap.org/node/7257156023
+Coimbatore,VGM Hospital,general_hospital,false,mapped,,"2100,Trichy Road, Rajalakshmi Mills Stop",641005,false,,,https://www.openstreetmap.org/node/6928594608
+Coimbatore,"VGM Hospital, Coimbatore",general_hospital,false,mapped,,"76/A, Coimbatore, Singanallur",641020,false,,,https://www.openstreetmap.org/node/7257183946
+Coimbatore,Vadugapalayam Government Hospital,general_hospital,false,mapped,,"Vadugapalayam Urban Health Centre, Ngm College, Pollachi, Vadugaplayam",642001,false,,,https://www.openstreetmap.org/node/7252225822
+Coimbatore,Vagai Government Hospital,general_hospital,false,mapped,,"Pappampatti Road, Coimbatore, Vagarayampalayam",641659,false,,,https://www.openstreetmap.org/node/7257155979
+Coimbatore,Valayar Vetinary Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/958451261
+Coimbatore,Vallalar Hospitals (Pvt) Ltd,general_hospital,false,mapped,,"285-A Marudhamalai Main Rod , Mullai Nagar",641041,false,,,https://www.openstreetmap.org/node/6914927152
+Coimbatore,"Vasan Eye Care Hospital, Coimbatore",general_hospital,false,mapped,,"81/83, T V Sami Road West, Opp To Kamatchiamman Temple, R S Puram",641002,false,,,https://www.openstreetmap.org/node/6934018833
+Coimbatore,"Vasan Eye Care Hospital, Kuniamuthoor",general_hospital,false,mapped,,"No 450-D, Palakkad Main Road, Kuniamuthoor",641008,false,,,https://www.openstreetmap.org/node/3781623526
+Coimbatore,"Vasan Eye Care Hospital, Pollachi",general_hospital,false,mapped,,"Ka Complex, 32, New Scheme Road, Pollachi Pollachi",642001,false,,,https://www.openstreetmap.org/node/6916194406
+Coimbatore,"Vasan Eye Care Hospital, Tirupur",general_hospital,false,mapped,,"No 83, Perumanallur Road, Nesavalar Colony, Tirupur",641602,false,,,https://www.openstreetmap.org/node/6933797532
+Coimbatore,Vasan eye Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1051328428
+Coimbatore,Vasavi Hospital,general_hospital,false,mapped,,"No. 608, Big Bazaar Street",641001,false,,,https://www.openstreetmap.org/node/6914911765
+Coimbatore,Vedanayagam Hospital (P) Limited,general_hospital,false,mapped,,"New No.52 ,Old No.133 , East Bashyakaralu Road,R.S. Puram,End Of Maruthi Theatre Road",641002,false,,,https://www.openstreetmap.org/node/6928304820
+Coimbatore,Veeku Hospital,general_hospital,false,mapped,,"19,Cowley Brown Road, R.S Puram,Cbe-02",641002,false,,,https://www.openstreetmap.org/node/6915464620
+Coimbatore,Vega ENT Hospitals,general_hospital,false,mapped,,"#30, Guru Govind Singh Road Off.,Cowley Brown Road,R. S. Puram",641002,false,,,https://www.openstreetmap.org/node/1472211318
+Coimbatore,"Vela Hospital, Singanallur, Coimbatore",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1149074106
+Coimbatore,Vennila Hospital,general_hospital,false,mapped,,Selvapuram,641026,false,,,https://www.openstreetmap.org/node/7844131991
+Coimbatore,"Vikaram ENT Hospital, Coimbatore",general_hospital,false,mapped,,"69, West Venkatasamy Road, R S Puram",641002,false,,,https://www.openstreetmap.org/node/6914895660
+Coimbatore,Vimal Jothi Hospital,general_hospital,false,mapped,,"Near Visuvasapuram Busstop, Coimbatore, Sathu Main Raod,Saravanampatti",641035,false,,,https://www.openstreetmap.org/node/7257156048
+Coimbatore,Vimal jothi,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4825348621
+Coimbatore,Vishnu Ent Hospital - Coimbatore,general_hospital,false,mapped,,"109, N.S.R. Road, Near Pullamaram Bus Stop Sai Baba Colony",641011,false,,,https://www.openstreetmap.org/node/6934430447
+Coimbatore,Vishnu Hospital,general_hospital,false,mapped,,"Sukrawar Pettai, R S Puram",641011,false,,,https://www.openstreetmap.org/node/7844131964
+Coimbatore,Welcare Hospital,general_hospital,false,mapped,,Ukkadam,641008,false,,,https://www.openstreetmap.org/node/7844131994
+Coimbatore,"Womens Medical Centre, Coimbatore",general_hospital,false,mapped,,"Rs Puram, Near Flower Market, Sukrawar Pettai,Coimbatore",641002,false,,,https://www.openstreetmap.org/node/1466917439
+Coimbatore,bhagirathi hospital,general_hospital,false,mapped,,Thudialur to Kanuvai Road,,false,,,https://www.openstreetmap.org/node/6392075888
+Coimbatore,burma doctor hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7007490376
+Coimbatore,government sub health center,general_hospital,false,mapped,,Kurunthamalai road,641104,false,,,https://www.openstreetmap.org/node/6122615798
+Coimbatore,homeo doctor,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6872614308

@@ -1,0 +1,42 @@
+complaint_area: skin
+questions:
+  - id: ql_skin_anaphylaxis
+    text_en: "Is there sudden swelling of the lips, tongue, or face with hives or itching?"
+    text_ta: "உதடு, நாக்கு அல்லது முகம் திடீரென வீங்கி அரிப்பு உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: anaphylaxis_swelling
+    informs_rules: [TOX_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_skin_non_blanching
+    text_en: "Are there purple or red spots on the skin that do not fade when pressed?"
+    text_ta: "தோலில் அழுத்தினாலும் மறையாத சிவப்பு அல்லது ஊதா புள்ளிகள் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: non_blanching_rash
+    informs_rules: [PED_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_skin_burn
+    text_en: "Is there a large, deep, or blistering burn on the skin?"
+    text_ta: "தோலில் பெரிய அல்லது ஆழமான தீக்காயம் மற்றும் கொப்புளங்கள் உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: deep_large_burn
+    informs_rules: [BLEED_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 15
+    is_red_flag: true
+    review: needed
+  - id: ql_skin_deep_wound
+    text_en: "Is there a deep open skin cut that may need stitches?"
+    text_ta: "தோலில் தையல் போட வேண்டிய ஆழமான வெட்டு காயம் உள்ளதா?"
+    answer_type: choice
+    ontology_feature: deep_wound_needing_stitches
+    informs_rules: [BLEED_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 40
+    is_red_flag: false
+    review: needed

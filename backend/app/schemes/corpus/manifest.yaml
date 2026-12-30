@@ -1,0 +1,41 @@
+documents:
+  - filename: esic_medical_benefit.txt
+    scheme_code: esic
+    scheme_name: ESIC Medical Benefit
+    scheme_level: central
+    language: en
+    doc_title: Employees State Insurance Corporation (ESIC) Medical Benefits
+    source_url: https://www.esic.gov.in/medical-benefits
+    last_verified: "2026-12-29T09:18:41+00:00"
+  - filename: cmchis_summary_note.txt
+    scheme_code: cmchis
+    scheme_name: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)
+    scheme_level: state
+    language: en
+    doc_title: CMCHIS Official Summary & Eligibility (TN)
+    source_url: https://www.cmchistn.com/
+    last_verified: "2026-12-29T09:18:41+00:00"
+  - filename: mrmbs_summary_note.txt
+    scheme_code: mrmbs
+    scheme_name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)
+    scheme_level: state
+    language: en
+    doc_title: MRMBS Official Maternity Benefit Summary (TN)
+    source_url: https://picme.tn.gov.in/
+    last_verified: "2026-12-29T09:18:41+00:00"
+  - filename: pmjay_summary_note.txt
+    scheme_code: pmjay
+    scheme_name: Ayushman Bharat Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
+    scheme_level: central
+    language: en
+    doc_title: AB-PMJAY Official Summary & Senior Coverage
+    source_url: https://nha.gov.in/PM-JAY
+    last_verified: "2026-12-29T09:18:41+00:00"
+  - filename: private_programmes_note.txt
+    scheme_code: arogya_sanjeevani
+    scheme_name: Arogya Sanjeevani Standard Health Insurance Policy (IRDAI)
+    scheme_level: central
+    language: en
+    doc_title: IRDAI Arogya Sanjeevani & Hospital Charity Programmes
+    source_url: https://irdai.gov.in/health-insurance
+    last_verified: "2026-12-29T09:18:41+00:00"

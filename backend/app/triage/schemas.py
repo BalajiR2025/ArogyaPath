@@ -188,13 +188,19 @@ class RuleHitResult(BaseModel):
 
 
 class ClarifyingQuestion(BaseModel):
-    """Yes/no clarifying question mapped to an ontology symptom or flag."""
+    """Clarifying question mapped to an ontology symptom or clinical feature."""
 
     id: str
     ontology_id: str
     question_en: str
     question_ta: LocalizedLabel
     max_potential_level: TriageLevel
+    complaint_area: str = "general"
+    answer_type: Literal["yes_no", "choice", "duration", "free_text"] = "yes_no"
+    informs_rules: list[str] = Field(default_factory=list)
+    is_red_flag: bool = False
+    rephrased_text: str | None = None
+    clarification_retry: bool = False
 
 
 class TriageEvaluation(BaseModel):

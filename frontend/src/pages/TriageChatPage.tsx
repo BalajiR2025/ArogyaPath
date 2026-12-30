@@ -1,7 +1,13 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { MicIcon, StethoscopeIcon } from "../components/Icons";
-import { answerTriageQuestions, ApiHttpError, startTriageSession } from "../services/api";
+import {
+  answerTriageQuestions,
+  ApiHttpError,
+  routeFirstMessage,
+  startTriageSession,
+  undoLastTriageAnswer,
+} from "../services/api";
 import { getAuthState, saveAuthState } from "../services/offlineCache";
 import { enqueueTriageCase, newClientUuid } from "../services/offlineQueue";
 import { evaluateOfflineTriage } from "../services/offlineTriage";
@@ -18,24 +24,41 @@ interface TriageChatPageProps {
     ageYears: number | null;
     pregnant: boolean | null;
   } | null;
+  onRouteTarget?: (target: "schemes" | "hospitals") => void;
   onComplete: (result: TriageResultResponse, inputText: string) => void;
 }
 
 type WizardStep = "age" | "pregnant" | "symptoms" | "clarify";
 
-export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProps) {
+interface ChatBubble {
+  id: string;
+  sender: "user" | "assistant";
+  text: string;
+}
+
+export function TriageChatPage({
+  lang,
+  prefill,
+  onRouteTarget,
+  onComplete,
+}: TriageChatPageProps) {
   const { t } = useTranslation();
   const [step, setStep] = useState<WizardStep>(prefill ? "symptoms" : "age");
   const [ageYears, setAgeYears] = useState<number | null>(prefill?.ageYears ?? null);
   const [pregnant, setPregnant] = useState<boolean | null>(prefill?.pregnant ?? null);
   const [symptomText, setSymptomText] = useState("");
+  const [freeReplyText, setFreeReplyText] = useState("");
   const [listening, setListening] = useState(false);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [neutralNotice, setNeutralNotice] = useState<string | null>(null);
   const [sessionResult, setSessionResult] = useState<TriageResultResponse | null>(null);
-  const [askedCount, setAskedCount] = useState(0);
+  const [chatBubbles, setChatBubbles] = useState<ChatBubble[]>([]);
+  const [whyOpen, setWhyOpen] = useState(false);
 
   const speechAvailable = isSpeechRecognitionSupported();
+  const maxQ = sessionResult?.max_questions ?? 8;
+  const askedCount = sessionResult ? (sessionResult.questions_asked_count ?? 0) + 1 : 1;
 
   const stepNumber = step === "age" ? 1 : step === "pregnant" ? 2 : step === "symptoms" ? 3 : 4;
   const totalSteps = sessionResult && sessionResult.open_questions.length > 0 ? 4 : 3;
@@ -59,9 +82,6 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
       if (err.status === 502 || err.status === 504) {
         return t("triage.error");
       }
-      if (err.status >= 500) {
-        return t("triage.errorServer");
-      }
       return t("triage.errorServer");
     }
     return t("triage.error");
@@ -82,27 +102,40 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
     setStep("symptoms");
   }
 
-  function handleMic() {
+  function handleMic(target: "initial" | "reply") {
     if (!speechAvailable || listening) return;
     setListening(true);
     startSpeechRecognition(lang, {
-      onTranscript: (text) => setSymptomText((prev) => (prev ? `${prev} ${text}` : text)),
+      onTranscript: (text) => {
+        if (target === "initial") {
+          setSymptomText((prev) => (prev ? `${prev} ${text}` : text));
+        } else {
+          setFreeReplyText((prev) => (prev ? `${prev} ${text}` : text));
+        }
+      },
       onError: () => setListening(false),
       onEnd: () => setListening(false),
     });
   }
 
+  function questionDisplayText(q: TriageResultResponse["open_questions"][number]): string {
+    if (q.rephrased_text && q.rephrased_text.trim()) return q.rephrased_text;
+    return lang === "ta" ? q.question_ta : q.question_en;
+  }
+
   async function handleSubmitSymptoms(e: React.FormEvent) {
     e.preventDefault();
-    if (!symptomText.trim()) return;
+    const trimmed = symptomText.trim();
+    if (!trimmed) return;
     setLoading(true);
     setError(null);
+    setNeutralNotice(null);
 
     if (!navigator.onLine) {
       const clientId = newClientUuid();
       const offlineRes = evaluateOfflineTriage({
         clientId,
-        text: symptomText.trim(),
+        text: trimmed,
         language: lang,
         ageYears,
         pregnant,
@@ -111,20 +144,39 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
         client_id: clientId,
         member_id: prefill?.memberId ?? null,
         language: lang,
-        raw_input: symptomText.trim(),
+        raw_input: trimmed,
         final_level: offlineRes.level,
         reasons: offlineRes.reasons,
         rule_hits: offlineRes.rule_hits.map((h) => ({ rule_id: h.rule_id, version: h.version })),
         created_at: offlineRes.created_at,
       });
       setLoading(false);
-      onComplete(offlineRes, symptomText.trim());
+      onComplete(offlineRes, trimmed);
       return;
     }
 
     try {
+      // First-message intent check (falls through gracefully if route endpoint is unmocked)
+      const routed = await routeFirstMessage(trimmed, lang === "ta" ? "ta" : "en").catch(() => null);
+      if (routed && routed.intent === "scheme_question" && onRouteTarget) {
+        onRouteTarget("schemes");
+        return;
+      }
+      if (routed && routed.intent === "hospital_search" && onRouteTarget) {
+        onRouteTarget("hospitals");
+        return;
+      }
+      if (routed && (routed.intent === "general_health_info" || routed.intent === "other")) {
+        setNeutralNotice(
+          lang === "ta"
+            ? routed.neutral_reply_ta || routed.neutral_reply_en || ""
+            : routed.neutral_reply_en || ""
+        );
+        return;
+      }
+
       const res = await startTriageSession({
-        text: symptomText.trim(),
+        text: trimmed,
         language: lang === "ta" ? "ta" : "en",
         age_years: ageYears,
         sex: pregnant === true ? "f" : "unknown",
@@ -132,11 +184,16 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
         member_id: prefill?.memberId ?? null,
       });
       if (res.level === "RED" || res.open_questions.length === 0) {
-        onComplete(res, symptomText.trim());
+        onComplete(res, trimmed);
         return;
       }
+      const firstQ = res.open_questions[0];
+      setChatBubbles([
+        { id: "u_0", sender: "user", text: trimmed },
+        { id: `q_${firstQ.id}`, sender: "assistant", text: questionDisplayText(firstQ) },
+      ]);
       setSessionResult(res);
-      setAskedCount(1);
+      setWhyOpen(false);
       setStep("clarify");
     } catch (err) {
       setError(formatTriageError(err));
@@ -145,20 +202,55 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
     }
   }
 
-  async function handleAnswerQuestion(questionId: string, answer: boolean) {
+  async function submitAnswerPayload(
+    questionId: string,
+    payload: { answer?: boolean | null; free_text?: string | null; duration_hours?: number | null },
+    userBubbleText: string
+  ) {
     if (!sessionResult) return;
     setLoading(true);
     setError(null);
+    setWhyOpen(false);
     try {
       const updated = await answerTriageQuestions(sessionResult.session_id, [
-        { question_id: questionId, answer },
+        { question_id: questionId, ...payload },
       ]);
       if (updated.level === "RED" || updated.open_questions.length === 0) {
         onComplete(updated, symptomText.trim());
         return;
       }
+      const nextQ = updated.open_questions[0];
+      const nextPrompt = nextQ.clarification_retry
+        ? `${lang === "ta" ? "சற்று தெளிவாகக் கூறவும்: " : "Could you clarify: "}${questionDisplayText(nextQ)}`
+        : questionDisplayText(nextQ);
+      setChatBubbles((prev) => [
+        ...prev,
+        { id: `u_${Date.now()}`, sender: "user", text: userBubbleText },
+        { id: `a_${Date.now()}`, sender: "assistant", text: nextPrompt },
+      ]);
+      setFreeReplyText("");
       setSessionResult(updated);
-      setAskedCount((c) => Math.min(3, c + 1));
+    } catch (err) {
+      setError(formatTriageError(err));
+    } finally {
+      setLoading(false);
+    }
+  }
+
+  async function handleUndoLast() {
+    if (!sessionResult) return;
+    setLoading(true);
+    setError(null);
+    setWhyOpen(false);
+    try {
+      const reverted = await undoLastTriageAnswer(sessionResult.session_id);
+      const q = reverted.open_questions[0];
+      setChatBubbles((prev) => {
+        const sliced = prev.length > 2 ? prev.slice(0, -2) : prev;
+        if (!q) return sliced;
+        return [...sliced.slice(0, -1), { id: `a_${Date.now()}`, sender: "assistant", text: questionDisplayText(q) }];
+      });
+      setSessionResult(reverted);
     } catch (err) {
       setError(formatTriageError(err));
     } finally {
@@ -167,6 +259,7 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
   }
 
   const currentQuestion = sessionResult?.open_questions[0] ?? null;
+  const understoodEntries = Object.entries(sessionResult?.understood_summary || {});
 
   return (
     <section
@@ -201,6 +294,16 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
           >
             {t("emergency.call108")}
           </a>
+        </div>
+      ) : null}
+
+      {neutralNotice ? (
+        <div
+          role="status"
+          data-testid="intent-neutral-reply"
+          className="p-4 rounded-2xl bg-[#E6F3F5] border border-[#99CDD6] text-[#084752] font-semibold text-sm"
+        >
+          {neutralNotice}
         </div>
       ) : null}
 
@@ -265,7 +368,7 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
           {speechAvailable ? (
             <button
               type="button"
-              onClick={handleMic}
+              onClick={() => handleMic("initial")}
               data-testid="voice-mic-btn"
               className="w-full min-h-[56px] px-5 rounded-xl bg-slate-800 hover:bg-slate-900 text-white font-bold text-base flex items-center justify-center gap-2.5 ap-motion"
             >
@@ -305,18 +408,97 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
 
       {step === "clarify" && currentQuestion ? (
         <div className="space-y-4" data-testid="step-clarify">
-          <div className="text-xs font-bold text-[#084752] bg-[#E6F3F5] px-3 py-1.5 rounded-full inline-block border border-[#99CDD6]">
-            {t("triage.questionProgress", { current: askedCount, total: 3 })}
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div
+              data-testid="clarify-progress-badge"
+              className="text-xs font-bold text-[#084752] bg-[#E6F3F5] px-3 py-1.5 rounded-full border border-[#99CDD6]"
+            >
+              {t("triage.questionProgress", { current: askedCount, total: maxQ })}
+            </div>
+            {sessionResult?.can_undo ? (
+              <button
+                type="button"
+                disabled={loading}
+                onClick={() => void handleUndoLast()}
+                data-testid="undo-answer-btn"
+                className="min-h-[40px] px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 text-xs font-bold"
+              >
+                Undo last answer
+              </button>
+            ) : null}
           </div>
-          <p className="text-sm font-semibold text-slate-600">{t("triage.clarifyHint")}</p>
-          <div className="p-4 rounded-2xl bg-slate-50 border border-slate-200 text-lg font-extrabold text-slate-900">
-            {lang === "ta" ? currentQuestion.question_ta : currentQuestion.question_en}
+
+          <div className="space-y-2.5 max-h-[260px] overflow-y-auto p-1" data-testid="chat-bubbles">
+            {chatBubbles.map((b) => (
+              <div
+                key={b.id}
+                className={`flex ${b.sender === "user" ? "justify-end" : "justify-start"}`}
+              >
+                <div
+                  className={`max-w-[85%] px-4 py-3 rounded-2xl text-sm font-semibold leading-relaxed ${
+                    b.sender === "user"
+                      ? "bg-[#0B5D6B] text-white rounded-br-sm"
+                      : "bg-slate-100 text-slate-900 border border-slate-200 rounded-bl-sm"
+                  }`}
+                >
+                  {b.text}
+                </div>
+              </div>
+            ))}
           </div>
+
+          <div>
+            <button
+              type="button"
+              data-testid="why-asked-btn"
+              onClick={() => setWhyOpen((o) => !o)}
+              className="text-xs font-bold text-[#0B5D6B] underline min-h-[36px]"
+            >
+              Why am I being asked this?
+            </button>
+            {whyOpen ? (
+              <div
+                data-testid="why-asked-panel"
+                className="mt-1.5 p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700"
+              >
+                Checking feature <strong>{currentQuestion.ontology_id.replace(/_/g, " ")}</strong>
+                {currentQuestion.informs_rules && currentQuestion.informs_rules.length > 0
+                  ? ` (informs rule${currentQuestion.informs_rules.length > 1 ? "s" : ""}: ${currentQuestion.informs_rules.join(", ")})`
+                  : ""}
+                .
+              </div>
+            ) : null}
+          </div>
+
+          {currentQuestion.answer_type === "duration" ? (
+            <div className="grid gap-2 sm:grid-cols-3">
+              {[
+                { label: "< 6 hours", hours: 4 },
+                { label: "1 day", hours: 24 },
+                { label: "3+ days", hours: 72 },
+              ].map((d) => (
+                <button
+                  key={d.hours}
+                  type="button"
+                  disabled={loading}
+                  onClick={() =>
+                    void submitAnswerPayload(currentQuestion.id, { duration_hours: d.hours }, d.label)
+                  }
+                  className="min-h-[48px] px-3 rounded-xl bg-[#E6F3F5] border border-[#99CDD6] text-[#084752] font-bold text-sm"
+                >
+                  {d.label}
+                </button>
+              ))}
+            </div>
+          ) : null}
+
           <div className="grid gap-3 sm:grid-cols-2">
             <button
               type="button"
               disabled={loading}
-              onClick={() => handleAnswerQuestion(currentQuestion.id, true)}
+              onClick={() =>
+                void submitAnswerPayload(currentQuestion.id, { answer: true }, t("triage.yes"))
+              }
               data-testid="clarify-yes-btn"
               className="min-h-[56px] px-5 rounded-xl bg-[#B91C1C] hover:bg-[#991B1B] text-white font-extrabold text-lg ap-motion"
             >
@@ -325,13 +507,67 @@ export function TriageChatPage({ lang, prefill, onComplete }: TriageChatPageProp
             <button
               type="button"
               disabled={loading}
-              onClick={() => handleAnswerQuestion(currentQuestion.id, false)}
+              onClick={() =>
+                void submitAnswerPayload(currentQuestion.id, { answer: false }, t("triage.no"))
+              }
               data-testid="clarify-no-btn"
               className="min-h-[56px] px-5 rounded-xl bg-[#0B5D6B] hover:bg-[#084752] text-white font-extrabold text-lg ap-motion"
             >
               {t("triage.no")}
             </button>
           </div>
+
+          <form
+            onSubmit={(e) => {
+              e.preventDefault();
+              if (!freeReplyText.trim()) return;
+              void submitAnswerPayload(
+                currentQuestion.id,
+                { free_text: freeReplyText.trim() },
+                freeReplyText.trim()
+              );
+            }}
+            className="flex flex-wrap gap-2 pt-2 border-t border-slate-200"
+          >
+            <input
+              type="text"
+              aria-label="Reply in your own words"
+              data-testid="clarify-free-text-input"
+              value={freeReplyText}
+              onChange={(e) => setFreeReplyText(e.target.value)}
+              placeholder="Or type / speak your answer..."
+              className="flex-1 min-w-[200px] min-h-[48px] px-3 rounded-xl border border-slate-300 text-sm"
+            />
+            {speechAvailable ? (
+              <button
+                type="button"
+                onClick={() => handleMic("reply")}
+                className="min-h-[48px] px-3 rounded-xl bg-slate-800 text-white font-bold text-sm"
+              >
+                <MicIcon className="w-4 h-4" />
+              </button>
+            ) : null}
+            <button
+              type="submit"
+              disabled={loading || !freeReplyText.trim()}
+              data-testid="clarify-free-text-send"
+              className="min-h-[48px] px-4 rounded-xl bg-slate-900 text-white font-bold text-sm disabled:opacity-50"
+            >
+              Send
+            </button>
+          </form>
+
+          {understoodEntries.length > 0 ? (
+            <div
+              data-testid="understood-summary-live"
+              className="p-3 rounded-xl bg-slate-50 border border-slate-200 text-xs text-slate-700"
+            >
+              <strong className="text-slate-900">Understood so far: </strong>
+              {understoodEntries
+                .map(([k, v]) => `${k.replace(/_/g, " ")} (${v})`)
+                .join(", ")}
+            </div>
+          ) : null}
         </div>
       ) : null}
     </section>

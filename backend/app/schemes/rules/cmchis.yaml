@@ -2,6 +2,13 @@ id: cmchis
 name: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)
 name_ta: முதலமைச்சரின் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் (CMCHIS)
 level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+  - low_income
+  - maternity
+  - senior
+  - children
 criteria:
   mode: all
   conditions:

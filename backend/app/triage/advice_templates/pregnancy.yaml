@@ -1,0 +1,38 @@
+complaint_area: pregnancy
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Pregnancy warning signs (bleeding, severe headache/vision changes, severe belly pain, water breaking, or reduced baby movement) require immediate obstetric emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): கர்ப்ப கால அபாய அறிகுறிகளுக்கு (இரத்தப்போக்கு, கடுமையான தலைவலி/பார்வை மங்கல், கடுமையான வயிற்று வலி, பனிக்குடம் உடைதல் அல்லது குழந்தை அசைவு குறைதல்) உடனடி மகப்பேறு அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go directly to a 24x7 maternity emergency hospital. Lie on your left side while waiting."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது 24x7 மகப்பேறு அவசர மருத்துவமனைக்குச் செல்லவும். உதவி வரும் வரை இடது பக்கமாகச் சாய்ந்து படுக்கவும்."
+    warning_signs_en: "Any vaginal bleeding, severe headache, blurred vision, sudden face/hand swelling, fits, fluid leak, or reduced baby movement."
+    warning_signs_ta: "யோனி இரத்தப்போக்கு, கடுமையான தலைவலி, பார்வை மங்கல், முகம்/கை வீக்கம், வலிப்பு அல்லது குழந்தை அசைவு குறைதல்."
+    when_to_go_to_hospital_en: "Immediately — call 108 or go to maternity emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே 108-க்கு அழைக்கவும் அல்லது மகப்பேறு அவசரப் பிரிவுக்குச் செல்லவும்."
+    facility_type_en: "24x7 Maternity / CEmONC Hospital"
+    facility_type_ta: "24x7 மகப்பேறு மற்றும் CEmONC அவசர மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): New discomfort or pain during pregnancy should be checked promptly by a maternity doctor or nurse today."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): கர்ப்ப காலத்தில் ஏற்படும் புதிய வலி அல்லது அசௌகரியத்தை இன்று மகப்பேறு மருத்துவர் பரிசோதிக்க வேண்டும்."
+    what_to_do_now_en: "Rest on your left side, stay hydrated, and visit your maternity clinic or hospital today."
+    what_to_do_now_ta: "இடது பக்கமாக ஓய்வெடுத்து, இன்றுக்குள் உங்கள் மகப்பேறு கிளினிக் அல்லது மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Vaginal bleeding, water breaking, severe pain, headache, vision blur, swelling, or decreased baby movement."
+    warning_signs_ta: "இரத்தப்போக்கு, நீர் கசிவு, கடுமையான வலி, தலைவலி, பார்வை மங்கல், வீக்கம் அல்லது குழந்தை அசைவு குறைதல்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if any warning sign starts."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; அபாய அறிகுறி தோன்றினால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "Maternity Hospital / CHC / PHC with ANC care"
+    facility_type_ta: "மகப்பேறு மருத்துவமனை / CHC / PHC"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): No pregnancy emergency warning signs were reported."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): கர்ப்ப கால அவசர அபாய அறிகுறிகள் எதுவும் கண்டறியப்படவில்லை."
+    what_to_do_now_en: "Continue your scheduled antenatal check-ups and monitor baby movements daily."
+    what_to_do_now_ta: "உங்கள் வழக்கமான கர்ப்பகாலப் பரிசோதனைகளைத் தொடரவும், குழந்தையின் அசைவுகளைக் கவனிக்கவும்."
+    warning_signs_en: "Any bleeding, fluid leakage, severe headache, blurred vision, swelling, fever, or reduced baby movement."
+    warning_signs_ta: "இரத்தப்போக்கு, நீர் கசிவு, கடுமையான தலைவலி, பார்வை மங்கல், வீக்கம், காய்ச்சல் அல்லது குழந்தை அசைவு குறைதல்."
+    when_to_go_to_hospital_en: "If any warning sign appears or discomfort worsens."
+    when_to_go_to_hospital_ta: "ஏதேனும் அபாய அறிகுறி தோன்றினால் அல்லது அசௌகரியம் அதிகரித்தால்."
+    facility_type_en: "Antenatal Clinic / PHC / Maternity Centre"
+    facility_type_ta: "கர்ப்பகாலப் பரிசோதனை மையம் / PHC"
+    home_care_en: "Rest adequately, drink clean water, eat nutritious small meals, and keep your antenatal card ready."
+    home_care_ta: "நன்கு ஓய்வெடுக்கவும், போதுமான நீர் மற்றும் சத்தான உணவு உட்கொள்ளவும்."

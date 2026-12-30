@@ -18,13 +18,28 @@ from scripts.collect_facilities.schema import (
 OSM_COPYRIGHT_URL = "https://www.openstreetmap.org/copyright"
 OSM_SOURCE_NAME = "OpenStreetMap (Overpass API) — © OpenStreetMap contributors"
 
-# (south, west, north, east) approximate bounding boxes covering the 5 target TN districts.
+# (south, west, north, east) approximate bounding boxes covering the 20 northern TN districts.
 DISTRICT_BBOXES: dict[str, tuple[float, float, float, float]] = {
     "Chennai": (12.90, 80.14, 13.23, 80.33),
     "Tiruvallur": (12.95, 79.60, 13.56, 80.35),
     "Kancheepuram": (12.60, 79.45, 13.08, 80.10),
     "Chengalpattu": (12.35, 79.72, 12.98, 80.28),
     "Ranipet": (12.78, 79.10, 13.25, 79.65),
+    "Vellore": (12.70, 78.65, 13.10, 79.25),
+    "Tirupathur": (12.30, 78.38, 12.80, 78.80),
+    "Tiruvannamalai": (12.00, 78.65, 12.80, 79.65),
+    "Villupuram": (11.80, 79.10, 12.45, 80.02),
+    "Kallakurichi": (11.55, 78.65, 12.15, 79.35),
+    "Cuddalore": (11.25, 78.90, 11.92, 79.88),
+    "Krishnagiri": (12.15, 77.50, 12.90, 78.60),
+    "Dharmapuri": (11.80, 77.75, 12.50, 78.65),
+    "Salem": (11.35, 77.65, 12.05, 78.85),
+    "Namakkal": (11.00, 77.80, 11.60, 78.55),
+    "Erode": (11.05, 76.85, 11.85, 77.95),
+    "Tiruppur": (10.50, 77.05, 11.40, 77.85),
+    "Coimbatore": (10.65, 76.65, 11.45, 77.35),
+    "Nilgiris": (11.20, 76.22, 11.72, 77.05),
+    "Perambalur": (11.08, 78.65, 11.52, 79.22),
 }
 
 
@@ -71,13 +86,36 @@ def _infer_district_from_tags_or_point(
         "chengalpattu": "Chengalpattu",
         "chengalpet": "Chengalpattu",
         "ranipet": "Ranipet",
+        "vellore": "Vellore",
+        "tirupathur": "Tirupathur",
+        "thirupathur": "Tirupathur",
+        "tiruvannamalai": "Tiruvannamalai",
+        "thiruvannamalai": "Tiruvannamalai",
+        "villupuram": "Villupuram",
+        "viluppuram": "Villupuram",
+        "kallakurichi": "Kallakurichi",
+        "cuddalore": "Cuddalore",
+        "krishnagiri": "Krishnagiri",
+        "dharmapuri": "Dharmapuri",
+        "salem": "Salem",
+        "namakkal": "Namakkal",
+        "erode": "Erode",
+        "tiruppur": "Tiruppur",
+        "tirupur": "Tiruppur",
+        "coimbatore": "Coimbatore",
+        "nilgiris": "Nilgiris",
+        "the nilgiris": "Nilgiris",
+        "perambalur": "Perambalur",
     }
     for key, canonical in aliases.items():
         if key in raw_dist:
             return canonical
+    if fallback_district in DISTRICT_BBOXES:
+        s, w, n, e = DISTRICT_BBOXES[fallback_district]
+        if s <= lat <= n and w <= lon <= e:
+            return fallback_district
     # Check Chennai tighter bbox first before overlapping Tiruvallur/Chengalpattu edges
-    for dist_name in ("Chennai", "Ranipet", "Kancheepuram", "Chengalpattu", "Tiruvallur"):
-        s, w, n, e = DISTRICT_BBOXES[dist_name]
+    for dist_name, (s, w, n, e) in DISTRICT_BBOXES.items():
         if s <= lat <= n and w <= lon <= e:
             return dist_name
     return fallback_district

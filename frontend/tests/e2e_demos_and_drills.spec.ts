@@ -291,7 +291,7 @@ async function setupScenarioRoutes(
 }
 
 async function runSymptomInput(page: Page, symptomText: string, ageYears: string, pregnantChoice: "yes" | "no") {
-  await page.goto("/");
+  await page.goto("/app");
   await expect(page.getByTestId("disclaimer-footer")).toContainText("108");
   const toggleBtn = page.getByTestId("lang-toggle");
   if ((await toggleBtn.textContent())?.includes("English")) {
@@ -352,7 +352,7 @@ test("Demo Scenario (d): Household asks about scheme -> eligibility, citations, 
   context,
 }) => {
   await setupScenarioRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
   await page.getByTestId("lang-toggle").click();
   await page.getByTestId("home-schemes-btn").click();
   await page.getByTestId("consent-accept-btn").click();
@@ -372,12 +372,13 @@ test("Demo Scenario (e): Offline emergency screen after network cut shows cached
   context,
 }) => {
   await setupScenarioRoutes(context);
-  await page.goto("/");
+  await page.goto("/app");
   await page.getByTestId("lang-toggle").click();
   await page.getByTestId("home-sos-btn").click();
   await expect(page.getByTestId("emergency-page")).toBeVisible();
   await expect(page.getByText("SYNTHETIC District Hospital Alpha")).toBeVisible();
 
+  await page.getByTestId("brand-home-btn").click();
   await context.setOffline(true);
   await page.reload();
   await page.getByTestId("home-sos-btn").click();

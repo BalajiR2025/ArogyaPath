@@ -1,0 +1,142 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Vellore,Christian Medical College Hospital,general_hospital,false,mapped,0416-2281000;+91 9498760000,"Ida Scudder Road, Vellore",632004,false,maternity;paediatric;surgery;trauma,,https://www.openstreetmap.org/way/120272987
+Vellore,CHAD (CMC) Hospital,general_hospital,false,mapped,,Bagayam,,false,emergency,,https://www.openstreetmap.org/node/1754861232
+Vellore,CMC Ranipet,general_hospital,false,mapped,,,,false,cardiology;dialysis;neurology;surgery;trauma,,https://www.openstreetmap.org/relation/17951167
+Vellore,Government Primary Healthcare Centre,general_hospital,true,mapped,,"Thiruvalam CHC, Opp. Government Boys Hr. Sec School, Thiruvalam, Sivanandha Nagar",632515,false,emergency,,https://www.openstreetmap.org/way/1169319670
+Vellore,Nathan dental clinic,general_hospital,false,mapped,,"9, Venkatraman Nagar 1st st.,, vellore",632006,false,trauma,,https://www.openstreetmap.org/node/10735185863
+Vellore,Dr Thirumal Babu,general_hospital,false,mapped,9003070065,Thennamara Theru,,false,,,https://www.openstreetmap.org/node/7200398285
+Vellore,A.S.A Hospital,general_hospital,false,mapped,,"Sathuvachari,Vellore",632009,false,,,https://www.openstreetmap.org/node/6915394481
+Vellore,Agarval Eye Hospital,general_hospital,false,mapped,,"Kannadasan Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140573
+Vellore,Akshaya General and Dental Hospital,general_hospital,false,mapped,,"Venkatraman Nagar, Katpadi",632006,false,,,https://www.openstreetmap.org/node/7825122263
+Vellore,Al Aqsa Unani Hospital,general_hospital,false,mapped,,Ambur,635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140519
+Vellore,Annamalai Hospital,general_hospital,false,mapped,,,632001,false,,,https://www.openstreetmap.org/node/7825122322
+Vellore,Annamalai Hospital,general_hospital,false,mapped,,"5A, Dwaraga Pillayar Street, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7262801765
+Vellore,Apollo KH Hospital,general_hospital,false,mapped,,"Ranipet, Vellore - Chennai Rd, Melvisharam",632509,false,,,https://www.openstreetmap.org/node/7257289086
+Vellore,Ar-Rahaman Hospital,general_hospital,false,mapped,,",Ameenabad",635751,false,,,https://www.openstreetmap.org/node/6914764647
+Vellore,Arakkonam Government General Hospital,general_hospital,false,mapped,,Arakkonam,631001,false,,,https://www.openstreetmap.org/node/4748988038
+Vellore,Arcot Govt Hospital,general_hospital,false,mapped,,"Near Govt. Boys Higher Sec. School, Arcot",632503,false,,,https://www.openstreetmap.org/node/7257289114
+Vellore,Arun Hospital,general_hospital,false,mapped,,"Vellore, Thiyagarajapuram",632001,false,,,https://www.openstreetmap.org/node/7257289043
+Vellore,Aruna Eye Hospital,general_hospital,false,mapped,,"Vasanthapuram, Kosapet",632001,false,,,https://www.openstreetmap.org/node/7825122306
+Vellore,Attupakkam Government Hospital,general_hospital,false,mapped,,"Near By Government Arts College, Attupakkam, Senthamangalam Main Road",631051,false,,,https://www.openstreetmap.org/way/1197979254
+Vellore,B.M. Silver Jubilee Multi Speciality Hospital,general_hospital,false,mapped,,"No.41, Dharga Road,Pallavaram",632001,false,,,https://www.openstreetmap.org/node/6929359056
+Vellore,BPR Hospital,general_hospital,false,mapped,,,632006,false,,,https://www.openstreetmap.org/node/7825122323
+Vellore,"Baba Hospital, Sathuvachari",general_hospital,false,mapped,,"Behind Sub Court, Phase 2, Sathuvachari, Vellore",632009,false,,,https://www.openstreetmap.org/node/7257421542
+Vellore,Balaji Hospital,general_hospital,false,mapped,,Thirumalaikodi,632055,false,,,https://www.openstreetmap.org/node/7825122312
+Vellore,Best Hospital,general_hospital,false,mapped,,"Mahalakshmi Nagar, Thorapadi",632055,false,,,https://www.openstreetmap.org/node/7825122257
+Vellore,Bethel Eye and General Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140522
+Vellore,Bethesda Mission Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140588
+Vellore,C.M Dental Clinic and Hospital,general_hospital,false,mapped,,Konavattam,632013,false,,,https://www.openstreetmap.org/node/7825122267
+Vellore,Christian Medical College Schell Eye Hospital,general_hospital,false,mapped,,"Arni Road,Kosapet, Vellore,Tamil Nadu",632001,false,,,https://www.openstreetmap.org/node/7825122294
+Vellore,Church Hospital,general_hospital,false,mapped,,"R N Palayam, Vellore",632001,false,,,https://www.openstreetmap.org/node/7825122250
+Vellore,Cure Multispeciality Hospital,general_hospital,false,mapped,,Kosapet,632001,false,,,https://www.openstreetmap.org/node/7825122271
+Vellore,DSF Hospital,general_hospital,false,mapped,,Sathuvachari,632009,false,,,https://www.openstreetmap.org/node/7825122295
+Vellore,Danu's Home,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140545
+Vellore,Dinesh Hospital,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140526
+Vellore,"Dinesh Hospital, Vellore",general_hospital,false,mapped,,"Polur - Vellore Rd, Ramalinga Nagar, Edyansathu, Vellore",632002,false,,,https://www.openstreetmap.org/node/7257289077
+Vellore,"Dr Sivakumar Multi Speciality Hospital, Vellore",general_hospital,false,mapped,,"Vellore, C-3 Arcot Rd Sathuvachari, Vellore -632009",632009,false,,,https://www.openstreetmap.org/node/6936709044
+Vellore,Dr. Agarwal`S Eye Hospital Ltd,general_hospital,false,mapped,,"No.19/1, Officers Line",632001,false,,,https://www.openstreetmap.org/node/6937498370
+Vellore,Dr. Pari's Hospital,general_hospital,false,mapped,,Sankaranpalayam,632001,false,,,https://www.openstreetmap.org/node/7825122277
+Vellore,Dr. Santhakumari Hospital,general_hospital,false,mapped,,"Vellore, Thennamaram st",632001,false,,,https://www.openstreetmap.org/node/7257289127
+Vellore,Dr. Venkateswara Rao Hospital,general_hospital,false,mapped,,Saidapet,632004,false,,,https://www.openstreetmap.org/node/7825122262
+Vellore,"Dr.S,R.Ashokan",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7174210785
+Vellore,Dr.Thangamma Nursing And Paramedical College Hospital,general_hospital,false,mapped,,"Thirupathur, Vallalar Nagar, Thirupathur",635601,false,,,https://www.openstreetmap.org/node/6933876224
+Vellore,"Durai Hospital, Thirupathur",general_hospital,false,mapped,,"Kaliamman Temple Street, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7262801854
+Vellore,Fathima Hospital,general_hospital,false,mapped,,Sarbanamedu,632012,false,,,https://www.openstreetmap.org/node/7825122282
+Vellore,"Fathima Hospital, Arcot",general_hospital,false,mapped,,"Fathima Hospital, Arcot, Elankuppan Street",632503,false,,,https://www.openstreetmap.org/node/7257289062
+Vellore,G P Hospital,general_hospital,false,mapped,,Srinivasan Nagar,632001,false,,,https://www.openstreetmap.org/node/7825122255
+Vellore,G.K Hospital,general_hospital,false,mapped,,"Plot No: 6, 7 & 8, Sipcot Housing Colony, Near, Bhel, Sipcot, Ranipet",632403,false,,,https://www.openstreetmap.org/node/6926055930
+Vellore,Gem Hospital,general_hospital,false,mapped,,"Indira Nagar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140541
+Vellore,Gita Mathai Hospital,general_hospital,false,mapped,,Kosapet,632001,false,,,https://www.openstreetmap.org/node/7825122290
+Vellore,"Gopalakrishna Hospital, Gudiyatham",general_hospital,false,mapped,,"18, Kosa Annamalai St, Chunambupet, Ambapuram, Gudiyattam",632602,false,,,https://www.openstreetmap.org/node/7257421526
+Vellore,Goverment Hospital Punnai,general_hospital,false,mapped,,"Near By Middle School, Punnai, Gandhi Salai",631051,false,,,https://www.openstreetmap.org/node/7257421546
+Vellore,Government Hospital,general_hospital,false,mapped,,"Periya, Vangatasamuthiram",635811,false,,,https://www.openstreetmap.org/node/7840140582
+Vellore,"Government Hospital ,Karadikuppam",general_hospital,false,mapped,,"Kulatheri, Karadikuppam, Road Street",632505,false,,,https://www.openstreetmap.org/node/7257421616
+Vellore,Government Hospital Ambur,general_hospital,false,mapped,,"Nethaji Road, Flower Bazar, Ambur",635802,false,,,https://www.openstreetmap.org/node/7257289111
+Vellore,Government Hospital K.V.Kuppam,general_hospital,false,mapped,,"K.V.Kuppam Phc, Nil, K.V.Kuppam, Melmoil Road",632201,false,,,https://www.openstreetmap.org/node/7257421579
+Vellore,Government Hospital Kalavai,general_hospital,false,mapped,,"Kalavai, Near Pajanai Kovil, Agaram, Agaram Road",632506,false,,,https://www.openstreetmap.org/node/7257289116
+Vellore,Government Hospital Kangkuppam,general_hospital,false,mapped,,"Govt Hospital, Kanguppam",632209,false,,,https://www.openstreetmap.org/node/7257421534
+Vellore,Government Hospital Valayathur,general_hospital,false,mapped,,"Near Lake, Valayathur, Arani Road",632504,false,,,https://www.openstreetmap.org/node/7257289033
+Vellore,"Government Hospital, Alangayam",general_hospital,false,mapped,,"Opp. Bus Stand, Alangayam, Vaniyambadi Road",635701,false,,,https://www.openstreetmap.org/node/7257518710
+Vellore,"Government Hospital, Arcadu",general_hospital,false,mapped,,"Near St.Marry Church, Arcadu",605755,false,,,https://www.openstreetmap.org/node/7262595377
+Vellore,"Government Hospital, Banavaram",general_hospital,false,mapped,,"Railway Station, Main Road Street, Banavaram",632505,false,,,https://www.openstreetmap.org/node/7257421574
+Vellore,"Government Hospital, Gudiyatham",general_hospital,false,mapped,,"Ambapuram, Gudiyattam",632602,false,,,https://www.openstreetmap.org/way/485799111
+Vellore,"Government Hospital, Natrampalli",general_hospital,false,mapped,,"Natrampalli Rd, Natrampalli",635852,false,,,https://www.openstreetmap.org/node/7257518774
+Vellore,"Government Hospital, Sholingar",general_hospital,false,mapped,,"Government Hospital Sholinghur, Near District Munsif And Judicial Magistrate Courts, Sholinghur, Sholinghur To Kaveripakkam Road",631102,false,,,https://www.openstreetmap.org/node/7252333331
+Vellore,"Government Hospital, Vaduganthangal",general_hospital,false,mapped,,"Vaduganthangal CHC, Near Panchyat Ofice, Vaduganthangal, Gudiyatham ,Katpadi Road",632204,false,,,https://www.openstreetmap.org/node/7257421535
+Vellore,Government Pentland Hospital,general_hospital,false,mapped,,"Government Pentland Hospital, Near Sri Krishna Residancy, Vellroe, Government Pentland Hospital Road",632001,false,,,https://www.openstreetmap.org/node/7257289049
+Vellore,"Gs Hospital, Thirupathur",general_hospital,false,mapped,,"Thirupathur, Thirutpathur, 45/30.Dharmaraja Koil Street,Thirupathur-635601",635601,false,,,https://www.openstreetmap.org/node/7257518746
+Vellore,Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/370765052
+Vellore,Herbocare Hospital,general_hospital,false,mapped,,,632006,false,,,https://www.openstreetmap.org/node/7825122238
+Vellore,Ida Sophia Scudder Urban Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14067828491
+Vellore,JJ Ravi Hospital,general_hospital,false,mapped,,"Sainathapuram, RV Nagar",632002,false,,,https://www.openstreetmap.org/node/7825122311
+Vellore,Jamia Darussalam Hospital,general_hospital,false,mapped,,"Oomerabad, J.D. Hospital, Oomerabad",635808,false,,,https://www.openstreetmap.org/node/6933010457
+Vellore,Jansi Hospital,general_hospital,false,mapped,,Konnavattam,632014,false,,,https://www.openstreetmap.org/node/7825122298
+Vellore,"Jaya Hospital, Arcot",general_hospital,false,mapped,,"No 30, Thukapier Street, New Vellore Main Road, Arcot",632503,false,,,https://www.openstreetmap.org/node/6933514297
+Vellore,Jayanthi Hospital,general_hospital,false,mapped,,Sathuvachari,632009,false,,,https://www.openstreetmap.org/node/7825122292
+Vellore,Jothi Hospital,general_hospital,false,mapped,,Velapadi,632001,false,,,https://www.openstreetmap.org/node/7825122313
+Vellore,K K R Hospital,general_hospital,false,mapped,,Velapadi,632001,false,,,https://www.openstreetmap.org/node/7825122265
+Vellore,K.K.S.Clinic,general_hospital,false,mapped,,"Krishnapuram, Ambur",635802,false,opd_clinic,,https://www.openstreetmap.org/node/7840140510
+Vellore,"K.S. Hospital, Thirupathur",general_hospital,false,mapped,,"Peeran Line, Achamangalam, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7257518770
+Vellore,KM Hospital,general_hospital,false,mapped,,"Anandha Nagar, Vellore",635802,false,,,https://www.openstreetmap.org/node/7840140529
+Vellore,KM NU Hospitals,general_hospital,false,mapped,,"Solur, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140509
+Vellore,"Kalpana Hospital, Sholinghur",general_hospital,false,mapped,,"Sholinghur, 75-A, Post Office Street, Sholinghur",631102,false,,,https://www.openstreetmap.org/node/7252333410
+Vellore,"Kalyani Gajendran Hospital, Thirupathur",general_hospital,false,mapped,,"18, Cutchery Street Thirupathur, Thirupathur, 18, Cutchery Street, Thirupathur",635601,false,,,https://www.openstreetmap.org/node/6927001630
+Vellore,"Kumaran Hospital, Arakkonam",general_hospital,false,mapped,,Arakkonam,631001,false,,,https://www.openstreetmap.org/node/4749162022
+Vellore,"Kumaran Hospital, Vellore",general_hospital,false,mapped,,Kalinjur Kalinjur Gandhi Nagar Vellore,632006,false,,,https://www.openstreetmap.org/node/6936359962
+Vellore,Kurinji Hospital,general_hospital,false,mapped,,,632006,false,,,https://www.openstreetmap.org/node/7825122256
+Vellore,Lakshmi Hospital,general_hospital,false,mapped,,,632001,false,,,https://www.openstreetmap.org/node/7825122305
+Vellore,Lakshmi Hospital,general_hospital,false,mapped,,"Vaniyambadi Main Rd, Sakthi Nagar, Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7257518709
+Vellore,"Lakshmi Hospital, Vellore",general_hospital,false,mapped,,"Tarapada Vedu, Taj Complex, No. 7/8, Pilliyar Kovil Street, Road, Vellore",632007,false,,,https://www.openstreetmap.org/node/6936359946
+Vellore,"Ls Hospital, Thirupathyur",general_hospital,false,mapped,,"Thirupathur, 95, Cutchery Street, Tirupattur- 635001",635601,false,,,https://www.openstreetmap.org/node/6929388075
+Vellore,MHC Mental Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1754861222
+Vellore,Madhanur Government Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14021562750
+Vellore,"Mummy Hospital, Vellore",general_hospital,false,mapped,,"Vellore, Masilamani Hostel Road, Officers Line",632001,false,,,https://www.openstreetmap.org/node/7257289055
+Vellore,Nalam Medical Center and Hospital,general_hospital,false,mapped,,"44,Arcot Road, Phase -Ii,Sathuvachary",632009,false,,,https://www.openstreetmap.org/node/6932966222
+Vellore,Naruvi Hospitals,general_hospital,false,mapped,,,632004,false,,,https://www.openstreetmap.org/node/7825122317
+Vellore,Nirmal Eye Hospital,general_hospital,false,mapped,,,632004,false,,,https://www.openstreetmap.org/node/7825122288
+Vellore,Panapakkam Government Hospital,general_hospital,false,mapped,,"Bus Stand, Panapakkam, Kanchipuram Mani Road",631052,false,,,https://www.openstreetmap.org/node/7257289064
+Vellore,Paratharami Government Hospital,general_hospital,false,mapped,,"Paratharami PHC, Gangai Amman Kovil Near, Paradharami, Gudiyatham To Katpadi Road",632603,false,,,https://www.openstreetmap.org/node/7252333326
+Vellore,Pasumathur Government Hospital,general_hospital,false,mapped,,"Pasumathur PHC, Near Government .Hr.School, Pasumathur, Netteri Road",635803,false,,,https://www.openstreetmap.org/node/7257289044
+Vellore,Pernampattu Government Hospital,general_hospital,false,mapped,,"Near Bus Stand, Pernampattu, Ambur Main Road",635810,false,,,https://www.openstreetmap.org/node/7257421605
+Vellore,Poigai Government Hospital,general_hospital,false,mapped,,"Channai To Bangalore High Way, Poigai, Poigai",632114,false,,,https://www.openstreetmap.org/node/7257289024
+Vellore,"Ponnambalam Hospital, Arcot",general_hospital,false,mapped,,"Arcot, Vedagiri Street, Arcot-632503",632503,false,,,https://www.openstreetmap.org/node/7257289084
+Vellore,Premji Neuro Hospital,general_hospital,false,mapped,,"Bagayam, Palavansathu",632002,false,,,https://www.openstreetmap.org/node/7825122319
+Vellore,Pudupettai Government Hospital,general_hospital,false,mapped,,"G.Boys Hr.Sec.School, Pudupettai, Athumadu Pudupettai",635651,false,,,https://www.openstreetmap.org/node/7257518786
+Vellore,Rafeeq Hospital,general_hospital,false,mapped,,"Ambur, Oomerroad",635802,false,,,https://www.openstreetmap.org/node/7257289068
+Vellore,"Ragavendra Hospital, Thirupathur",general_hospital,false,mapped,,"Thirupathur, Dharmaraja Koil Street, Thirupathur",635601,false,,,https://www.openstreetmap.org/node/7257518692
+Vellore,Rajeswari Hospital,general_hospital,false,mapped,,"Ranipet, Arcot Road, Ranipet",632401,false,,,https://www.openstreetmap.org/node/7257289089
+Vellore,Ramachandra Hospital,general_hospital,false,mapped,,"Sainathapuram, RV Nagar",632001,false,,,https://www.openstreetmap.org/node/7825122240
+Vellore,Rasi Skin Cosmetic & Laser Clinic,general_hospital,false,mapped,,Sathuvachari,632009,false,opd_clinic,,https://www.openstreetmap.org/node/7825122236
+Vellore,Riya Hospital,general_hospital,false,mapped,,"Marapattu, Vasiyam nadu",,false,,,https://www.openstreetmap.org/node/7840140534
+Vellore,"Ruhsa, Kavanur",general_hospital,false,mapped,,"Ruhsa Campus, Kavanur, Ruhsa Campus, Kavanur",632209,false,,,https://www.openstreetmap.org/node/7257421567
+Vellore,S.K. Nambi Hospital,general_hospital,false,mapped,,"Velapadi, Vellore",632001,false,opd_clinic,,https://www.openstreetmap.org/node/7825122246
+Vellore,"Sakthi Amma Hospital, Vellore",general_hospital,false,mapped,,"14 / 87, Vellore, 7Th Cross, Phase - 1, Housing Board Office Road, Sathuvachari",632009,false,,,https://www.openstreetmap.org/node/7257421598
+Vellore,Sandhya Hospital,general_hospital,false,mapped,,"Vellore, Sathuvachary, Phase-I, Vallalar",632009,false,,,https://www.openstreetmap.org/node/6936770777
+Vellore,Sankari Hospital,general_hospital,false,mapped,,"#32, G.P.H. Road,Kosapet",632001,false,,,https://www.openstreetmap.org/node/7181669848
+Vellore,Sarada Multispeciality Hospital,general_hospital,false,mapped,,"Vellore, Phase-2 , Sathuvachari",632009,false,,,https://www.openstreetmap.org/node/7257421568
+Vellore,Satish Eye Hospital,general_hospital,false,mapped,,"Arni Road, Kosapet",632001,false,,,https://www.openstreetmap.org/node/7825122304
+Vellore,Scudder Memorial Hospital,general_hospital,false,mapped,,"Smh Hospital, Ranipet, Kellys Road, Navalpur, Ranipet",632401,false,,,https://www.openstreetmap.org/relation/17706234
+Vellore,Serkadu Government Hospital,general_hospital,false,mapped,,"Serkadu PHC, Near Panchayay Office, Serkadu, Perumal Koil Street",632106,false,,,https://www.openstreetmap.org/node/7257421609
+Vellore,Shivam Hospital,general_hospital,false,mapped,,,632006,false,,,https://www.openstreetmap.org/node/7825122251
+Vellore,Sri Narayani Hospital and Research Centre,general_hospital,false,mapped,,"Thirumalaikodi,Near Narayani Amman Tmple",632055,false,,,https://www.openstreetmap.org/node/6914957590
+Vellore,Sruthi Speciality Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140551
+Vellore,Sterling Diabetes Hospital,general_hospital,false,mapped,,"Suthanthira Ponvizha Nagar, Gandhi Nagar",632006,false,,,https://www.openstreetmap.org/node/7825122268
+Vellore,Storke Hospital,general_hospital,false,mapped,,"Virupatchipuram, RV Nagar",632002,false,,,https://www.openstreetmap.org/node/7825122270
+Vellore,Swamy Hospital,general_hospital,false,mapped,,"Gudiyatham, Punganur Amman Koil Street",632602,false,,,https://www.openstreetmap.org/node/7257421612
+Vellore,Swasam Naturecure and Yoga Hospital,general_hospital,false,mapped,,Gandhi Nagar,632006,false,,,https://www.openstreetmap.org/node/7825122245
+Vellore,T.G.P. Hospital,general_hospital,false,mapped,,Ambur,635802,false,,,https://www.openstreetmap.org/node/7840140547
+Vellore,"The Schieffelin Institute Of Health Research & Training Centre, Karigiri",general_hospital,false,mapped,,"Karigiri, The Schieffelin Institute Of Health Research & Training Centre, Karigiri",632106,false,,,https://www.openstreetmap.org/node/6936684357
+Vellore,Tirupattur Government Hospital,general_hospital,false,mapped,,"Thirupathur, Plot:20, Sathiya Saibaba Garden Tirupattur",635601,false,,,https://www.openstreetmap.org/node/7257518722
+Vellore,Vallipattu Government Hospital,general_hospital,false,mapped,,"Vallipattu, Hospital Road",635752,false,,,https://www.openstreetmap.org/node/7257518697
+Vellore,Vaniyambadi Government Hospital,general_hospital,false,mapped,,"No:894, Near Bsnl Office, Katharpettai, Vaniyambadi Urban, Weekly Markat Road",635751,false,,,https://www.openstreetmap.org/node/7257518741
+Vellore,"Varshini Hospital, Vellore",general_hospital,false,mapped,,"Vellore, Arani Road, Velapadi",632001,false,,,https://www.openstreetmap.org/node/7257289036
+Vellore,"Vasan Eye Care Hospital, Vellore",general_hospital,false,mapped,,"No 30 /1, Officers Lane",632001,false,,,https://www.openstreetmap.org/node/6933824568
+Vellore,"Vasantha Hospital, Vaniyambadi",general_hospital,false,mapped,,"Vaniyambadi, 4, P.J.Nehru Road, Vaniyambadi",635751,false,,,https://www.openstreetmap.org/node/7257518682
+Vellore,Vellore District Headquarters Hospital,general_hospital,false,mapped,,"Government Hospital Walajapet, State Bank Of India Near, Walajapet, Mbt Road",632513,false,,,https://www.openstreetmap.org/node/7257289057
+Vellore,Vellore Eye and Dental Hospital,general_hospital,false,mapped,,"#10, 19Th Cross, Phase Ii,Sathuvachary",632009,false,,,https://www.openstreetmap.org/node/6932166589
+Vellore,Vellore Hospital,general_hospital,false,mapped,,,632001,false,,,https://www.openstreetmap.org/node/7825122249
+Vellore,Vellore Medical College And Hospital,general_hospital,false,mapped,,"Gvmch, Near By Venkateswara Polytechnic, Adukkamparai, Arani Road, Opposite Staff Quarters",632011,false,,,https://www.openstreetmap.org/node/7257289063
+Vellore,"Velu Hospital, Arakkonam",general_hospital,false,mapped,,Arakkonam,631001,false,,,https://www.openstreetmap.org/node/4749162021
+Vellore,Venkatasamuthiram Government Hospital,general_hospital,false,mapped,,"Venkatasamuthiram PHC, Near Bus Stop, Venkatasamuthiram, Vanaiyambadi Road",635811,false,,,https://www.openstreetmap.org/node/7257289083
+Vellore,Vittal Hospital,general_hospital,false,mapped,,"Naganadi, Ambur",635802,false,,,https://www.openstreetmap.org/node/7840140583
+Vellore,Walajapet Government Hospital,general_hospital,false,mapped,,"Madras Bombay Trunk Rd,Walajapet",632513,false,,,https://www.openstreetmap.org/node/7257289130

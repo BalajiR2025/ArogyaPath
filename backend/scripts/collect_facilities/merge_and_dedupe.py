@@ -89,6 +89,7 @@ class MergedFacility(BaseModel):
     lat: float
     lon: float
     open_24x7: bool
+    is_major: bool = False
     capabilities: list[str]
     schemes_accepted: list[str]
     sources: list[SourceRecord]
@@ -152,14 +153,14 @@ def merge_and_dedupe_facilities(
     """Merge duplicates within 100 m (matching normalized name/address) and flag uncertain pairs."""
     ref_now = now or datetime.now(timezone.utc)
     merged: list[MergedFacility] = []
+    by_district: dict[str, list[int]] = {}
     uncertain: list[UncertainDuplicatePair] = []
     merged_count = 0
 
     for cand in candidates:
         matched_idx: int | None = None
-        for idx, existing in enumerate(merged):
-            if existing.district != cand.district:
-                continue
+        for idx in by_district.get(cand.district, ()):
+            existing = merged[idx]
             decision, dist_m, sim = _should_merge_or_flag(existing, cand)
             if decision == "merge":
                 matched_idx = idx
@@ -183,6 +184,7 @@ def merge_and_dedupe_facilities(
                 official_list_named_speciality=cand.official_list_named_speciality,
                 now=ref_now,
             )
+            new_idx = len(merged)
             merged.append(
                 MergedFacility(
                     name=cand.name,
@@ -196,6 +198,11 @@ def merge_and_dedupe_facilities(
                     lat=cand.lat,
                     lon=cand.lon,
                     open_24x7=cand.open_24x7,
+                    is_major=(
+                        cand.is_major
+                        or cand.facility_class in {"medical_college", "multispeciality_hospital"}
+                        or cand.facility_type == "district"
+                    ),
                     capabilities=sorted(set(cand.capabilities)),
                     schemes_accepted=sorted(set(cand.schemes_accepted)),
                     sources=list(cand.sources),
@@ -205,6 +212,7 @@ def merge_and_dedupe_facilities(
                     official_list_named_speciality=cand.official_list_named_speciality,
                 )
             )
+            by_district.setdefault(cand.district, []).append(new_idx)
             continue
 
         merged_count += 1
@@ -212,6 +220,12 @@ def merge_and_dedupe_facilities(
         if CLASS_PRIORITY[cand.facility_class] > CLASS_PRIORITY[cur.facility_class]:
             cur.facility_class = cand.facility_class
             cur.facility_type = cand.facility_type
+        cur.is_major = (
+            cur.is_major
+            or cand.is_major
+            or cur.facility_class in {"medical_college", "multispeciality_hospital"}
+            or cur.facility_type == "district"
+        )
         if not cur.address and cand.address:
             cur.address = cand.address
         if not cur.pincode and cand.pincode:

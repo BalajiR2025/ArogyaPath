@@ -33,6 +33,10 @@ STREET_DOOR_RE = re.compile(
     re.IGNORECASE,
 )
 PINCODE_RE = re.compile(r"\b(?:pin(?:code)?\s*[:\-]?\s*)?6\d{5}\b", re.IGNORECASE)
+PAN_ID_RE = re.compile(r"\b[A-Z]{5}\d{4}[A-Z]\b")
+LONG_ID_DIGITS_RE = re.compile(r"\b\d{6,}\b")
+DR_PREFIX_RE = re.compile(r"\bDr\.?\s+[A-Z][a-z]+(?:\s+[A-Z][a-z]+)?\b")
+TAMIL_NAME_RE = re.compile(r"(?:என்\s+பெயர்|பெயர்\s*[:\-]?)\s*[^\s,\.\n]{2,30}")
 
 
 def redact_pii(text: str) -> str:
@@ -40,6 +44,8 @@ def redact_pii(text: str) -> str:
     redacted = EMAIL_RE.sub("[REDACTED_EMAIL]", text)
     redacted = PHONE_RE.sub("[REDACTED_PHONE]", redacted)
     redacted = AADHAAR_RE.sub("[REDACTED_ID]", redacted)
+    redacted = PAN_ID_RE.sub("[REDACTED_ID]", redacted)
+    redacted = LONG_ID_DIGITS_RE.sub("[REDACTED_ID]", redacted)
     redacted = ADDRESS_LINE_RE.sub("[REDACTED_ADDRESS]", redacted)
     redacted = STREET_DOOR_RE.sub("[REDACTED_ADDRESS]", redacted)
     redacted = PINCODE_RE.sub("[REDACTED_PIN]", redacted)
@@ -47,5 +53,12 @@ def redact_pii(text: str) -> str:
         lambda m: m.group(0).replace(m.group(1), "[REDACTED_NAME]"), redacted
     )
     redacted = TITLE_NAME_RE.sub("[REDACTED_NAME]", redacted)
+    redacted = DR_PREFIX_RE.sub("[REDACTED_NAME]", redacted)
     redacted = IAM_NAME_RE.sub("I am [REDACTED_NAME]", redacted)
+    redacted = TAMIL_NAME_RE.sub("பெயர் [REDACTED_NAME]", redacted)
     return redacted
+
+
+def scrub_for_external_llm(text: str) -> str:
+    """Scrub PII before any prompt is transmitted to an external LLM provider."""
+    return redact_pii(text)

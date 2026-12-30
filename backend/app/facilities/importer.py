@@ -145,6 +145,7 @@ class FacilityCSVRow(BaseModel):
     pincode: str = ""
     phone: str = ""
     open_24x7: bool
+    is_major: bool = False
     capabilities: list[str] = Field(default_factory=list)
     schemes_accepted: list[str] = Field(default_factory=list)
     sources_json: list[dict[str, str]] = Field(default_factory=list)
@@ -303,6 +304,11 @@ def import_facilities_csv(db: Session, csv_path: Path = DEFAULT_DISTRICTS_CSV) -
                 lat=row.lat,
                 lon=row.lon,
                 is_24x7=row.open_24x7,
+                is_major=(
+                    row.is_major
+                    or resolved_class in {"medical_college", "multispeciality_hospital"}
+                    or row.type == "district"
+                ),
                 accepts_108=row.open_24x7,
                 schemes_supported_json=row.schemes_accepted,
                 sources_json=row.sources_json,
@@ -327,6 +333,11 @@ def import_facilities_csv(db: Session, csv_path: Path = DEFAULT_DISTRICTS_CSV) -
             facility.lat = row.lat
             facility.lon = row.lon
             facility.is_24x7 = row.open_24x7
+            facility.is_major = (
+                row.is_major
+                or resolved_class in {"medical_college", "multispeciality_hospital"}
+                or row.type == "district"
+            )
             facility.accepts_108 = row.open_24x7
             facility.schemes_supported_json = row.schemes_accepted
             facility.sources_json = row.sources_json

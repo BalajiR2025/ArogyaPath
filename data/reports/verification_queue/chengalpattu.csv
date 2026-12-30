@@ -1,0 +1,214 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Chengalpattu,Apollo Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/132073184
+Chengalpattu,Christdas hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/4740298625
+Chengalpattu,Karpaga Vinayaga Institute Of Medical Sciences,general_hospital,false,mapped,,"Karpaga Vinayaga Nagar, Palayanoor Post, Madhuranthagam Taluk, Kanchipuram",,false,emergency,,https://www.openstreetmap.org/node/3082849503
+Chengalpattu,Melmaruvathur Adhiparasakthi Institute of Medical Sciences and Research,general_hospital,false,mapped,,Melmaruvathur,603319,false,emergency,,https://www.openstreetmap.org/way/1017039653
+Chengalpattu,Mother And Child Care Centre,clinic,false,mapped,,"Krishna Nagar, Muthamizh Nagar, Pallavaram",600043,false,maternity;paediatric,,https://www.openstreetmap.org/node/7823212556
+Chengalpattu,Sukrthi Nursing Home,general_hospital,false,mapped,,"21, Mullai Street, Chennai",600091,false,emergency,,https://www.openstreetmap.org/node/2669702938
+Chengalpattu,government child health center,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/4740298624
+Chengalpattu,4 Squares Dentistry,general_hospital,false,mapped,044 4859 2044,"141-168, New Kunagkurichi, Gowriwakkam, Sembakkam, Chennai",600117,false,,,https://www.openstreetmap.org/node/9444720904
+Chengalpattu,Jananam Fertility Centre,general_hospital,false,mapped,+91 44 4359 0330,"22/10, 11, Kazura Garden, 1st Street, Chennai",600115,false,,,https://www.openstreetmap.org/node/11679595256
+Chengalpattu,Kottakkal Arya Vaidhyasala,general_hospital,false,mapped,04464553525,,,false,,,https://www.openstreetmap.org/node/5302938624
+Chengalpattu,Prashanth Hospitals,general_hospital,false,mapped,+91 44 2243 9494;+91 44 4680 554,"36, Velachery Main Road, Chennai",600042,false,,,https://www.openstreetmap.org/node/8639896900
+Chengalpattu,"Qure Ortho Clinic, Physiotherapy, X Ray & Pharmacy",general_hospital,false,mapped,095000 06644,"68, 18th St, Balaji Nagar Extn-II, Vanuvampet, Madipakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/5792664046
+Chengalpattu,S B Hospital,general_hospital,false,mapped,+919514577333,"1/79, Rajiv Gandhi Salai, Navalur",600130,false,,,https://www.openstreetmap.org/node/9591995528
+Chengalpattu,Sanjeevani Ayurvedic Hospital,general_hospital,false,mapped,9500071332,"1/341, Gangai Amman Kovil Street",,false,,,https://www.openstreetmap.org/node/8197934476
+Chengalpattu,A.G Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906868
+Chengalpattu,AG Multi Speciality Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906814
+Chengalpattu,AM Hospital,general_hospital,false,mapped,,"Medavakkam, Nanmangalam",600117,false,,,https://www.openstreetmap.org/node/7822543430
+Chengalpattu,Agaram Hospital,general_hospital,false,mapped,,Vilvarayanallur,603306,false,,,https://www.openstreetmap.org/node/7820652191
+Chengalpattu,Al Elaj Accupressure and Health Centre,general_hospital,false,mapped,,"Chambers Colony, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543502
+Chengalpattu,Amrita Homeopathy Speciality Clinic,general_hospital,false,mapped,,Tambaram,600059,false,opd_clinic,,https://www.openstreetmap.org/node/7821906841
+Chengalpattu,Annai Teresa Hospital,general_hospital,false,mapped,,Medavakkam,600100,false,,,https://www.openstreetmap.org/node/7822260038
+Chengalpattu,Annai Therasa Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259008321
+Chengalpattu,Apollo Hospital,general_hospital,false,mapped,,Melmaruvathur,603319,false,,,https://www.openstreetmap.org/node/7820652159
+Chengalpattu,Apollo Hospital,general_hospital,false,mapped,,"Kalyana Nagar, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906869
+Chengalpattu,Arokia Annai Hospital,general_hospital,false,mapped,,Urapakkam,603202,false,,,https://www.openstreetmap.org/node/7820874263
+Chengalpattu,Arokya Annai Hospital,general_hospital,false,mapped,,,603202,false,,,https://www.openstreetmap.org/node/7820874203
+Chengalpattu,Arokya Hospital,general_hospital,false,mapped,,"Pankaja Ammal Nagar, Madambakkam",603202,false,,,https://www.openstreetmap.org/node/7820874255
+Chengalpattu,Arul Hospital,general_hospital,false,mapped,,"Kalyana Nagar, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906866
+Chengalpattu,Asha Hospital,general_hospital,false,mapped,,Pavunjur,603312,false,,,https://www.openstreetmap.org/node/7820652139
+Chengalpattu,Athipathy Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/364721502
+Chengalpattu,Avinash Ortho Hospital,general_hospital,false,mapped,,Nanmangalam,600117,false,,,https://www.openstreetmap.org/node/7822543395
+Chengalpattu,Ayurveda Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/131961841
+Chengalpattu,Bagavathy Hospital,general_hospital,false,mapped,,J C K Nagar,603001,false,,,https://www.openstreetmap.org/node/7820802410
+Chengalpattu,Balaji Heart Care Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11002658418
+Chengalpattu,Bedhesda hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259141323
+Chengalpattu,Bhadra Homeo,general_hospital,false,mapped,,"PERUNGUDI, CHENNAI",600096,false,,,https://www.openstreetmap.org/node/1446415367
+Chengalpattu,Centre For Vision and Eye Surgery,general_hospital,false,mapped,,Sholinganallur,600119,false,,,https://www.openstreetmap.org/node/7822259992
+Chengalpattu,Chellam Super Speciality Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5090924224
+Chengalpattu,Chennai Best Acupuncture Clinic in OMR Padur,general_hospital,false,mapped,,"Annai Theresa Street, Kazhipattur",603103,false,,,https://www.openstreetmap.org/node/9952825959
+Chengalpattu,Chennai Emergency Care Centre,general_hospital,false,mapped,,Pammal,600075,false,,,https://www.openstreetmap.org/node/7823212561
+Chengalpattu,Chennai Urology & Robotics Institute,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1373636356
+Chengalpattu,Chettinad hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/98357534
+Chengalpattu,Child Care Clinic,general_hospital,false,mapped,,"N.G.O Colony, Guduvanchery",603202,false,opd_clinic,,https://www.openstreetmap.org/node/7820874252
+Chengalpattu,Children Care Centre,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906862
+Chengalpattu,Contonment Board General Hospital,general_hospital,false,mapped,,Pallavaram,600044,false,,,https://www.openstreetmap.org/node/7823212640
+Chengalpattu,DAE Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/353073527
+Chengalpattu,Deen Hospital,general_hospital,false,mapped,,"Sriram Nagar, Poonamallee",600056,false,,,https://www.openstreetmap.org/node/7823212575
+Chengalpattu,Deenan Health Care,general_hospital,false,mapped,,"Lakshmi Narayana Nagar, Pammal",600075,false,,,https://www.openstreetmap.org/node/7823212603
+Chengalpattu,Deepam Hospital,general_hospital,false,mapped,,Guduvanchery,603202,false,opd_clinic,,https://www.openstreetmap.org/node/7820874268
+Chengalpattu,Deepam Medfirst Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13994416401
+Chengalpattu,Deepam Rehabilitation Centre,general_hospital,false,mapped,,"Vijayanagaram, Medavakkam",600073,false,,,https://www.openstreetmap.org/node/7822259984
+Chengalpattu,Dental College & Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11804254199
+Chengalpattu,Dhanraj Hospital,general_hospital,false,mapped,,Alandu,600016,false,,,https://www.openstreetmap.org/node/7823212579
+Chengalpattu,Dhanvantri Multi Speciality,general_hospital,false,mapped,,Oggiyamduraipakkam,600097,false,,,https://www.openstreetmap.org/node/7822260033
+Chengalpattu,Dhanwantari Hospital,general_hospital,false,mapped,,Chromepet,600044,false,,,https://www.openstreetmap.org/node/7822543490
+Chengalpattu,Dhanwanthralaya Ayurveda Speciality Hospital,general_hospital,false,mapped,,Tambaram,600059,false,,,https://www.openstreetmap.org/node/7821906907
+Chengalpattu,Dr Mohan's Diabetes Hospital,general_hospital,false,mapped,,"2, Kalidasar Street",600059,false,,,https://www.openstreetmap.org/node/3157617785
+Chengalpattu,Dr. Ashok Kumar Children's Hospital,general_hospital,false,mapped,,"Nagappa Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543491
+Chengalpattu,Dr. Chitra Hospital,general_hospital,false,mapped,,Maduranthakam,603306,false,,,https://www.openstreetmap.org/node/7820652202
+Chengalpattu,Dr. Gomathi Hospital,general_hospital,false,mapped,,"Madhuvappar Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543402
+Chengalpattu,Dr. Habeb Child Care Hospital,general_hospital,false,mapped,,"Abdul Kalam Nagar, Periyar Nagar, Pallavaram",600043,false,,,https://www.openstreetmap.org/node/7823212567
+Chengalpattu,Dr. JRK Hospital,general_hospital,false,mapped,,Kundrathur,600069,false,,,https://www.openstreetmap.org/node/7823212608
+Chengalpattu,Dr. KK eye care center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5087493227
+Chengalpattu,Dr. Mehta Hospital,general_hospital,false,mapped,,"Ranganathapuram, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906859
+Chengalpattu,Dr. Seshagiri Clinic,general_hospital,false,mapped,,Tambaram,600045,false,opd_clinic,,https://www.openstreetmap.org/node/7821906833
+Chengalpattu,Dr. Velmurugan Hospital,general_hospital,false,mapped,,Pallikaranai,600100,false,,,https://www.openstreetmap.org/node/7822543424
+Chengalpattu,ESIC Dispensary,general_hospital,false,mapped,,Maduranthakam,603306,false,opd_clinic,,https://www.openstreetmap.org/node/7820652172
+Chengalpattu,Fourtts India Laboratories,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2124734395
+Chengalpattu,G.V. Hospital,general_hospital,false,mapped,,"Iyyapa Nagar, Kayarambedu",603202,false,,,https://www.openstreetmap.org/node/7820874226
+Chengalpattu,Ganesh Hospital,general_hospital,false,mapped,,"Yeswanth Nagar, Madambakkam",600126,false,,,https://www.openstreetmap.org/node/7822259987
+Chengalpattu,Global Hospital,general_hospital,false,mapped,,"Kailash Nagar, Medavakkam",600100,false,,,https://www.openstreetmap.org/node/7822260056
+Chengalpattu,Government Health Center,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5258976324
+Chengalpattu,Government Hospital,general_hospital,false,mapped,,Madambakkam,600126,false,,,https://www.openstreetmap.org/node/7822260040
+Chengalpattu,Government Hospital of Thoracic Medicine,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/31240956
+Chengalpattu,Government Primary Health Centre,general_hospital,false,mapped,,"Kambar Road, Maraimalai Nagar",603209,false,,,https://www.openstreetmap.org/way/1358386128
+Chengalpattu,Government Veterinary Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259088422
+Chengalpattu,Government hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5300479525
+Chengalpattu,Government siddha hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7266259287
+Chengalpattu,Govt Primary Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/368307280
+Chengalpattu,Gowri Nursing Home,general_hospital,false,mapped,,"100ft Road, Chennai",,false,,,https://www.openstreetmap.org/way/220821765
+Chengalpattu,Gunam Hospital,general_hospital,false,mapped,,Kanchipuram,602109,false,,,https://www.openstreetmap.org/node/7823212578
+Chengalpattu,H&M Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11865553974
+Chengalpattu,HCG Cancer Centre,general_hospital,false,mapped,,"Kothandam Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543433
+Chengalpattu,HCL Health Care,general_hospital,false,mapped,,"Elcot Sez, Sholinganallur",600119,false,,,https://www.openstreetmap.org/node/7822259986
+Chengalpattu,Hale and Healthy Hospitals,general_hospital,false,mapped,,Thiruvanmiyur,600041,false,opd_clinic,,https://www.openstreetmap.org/node/7823212570
+Chengalpattu,Happy Clinic Hospital,general_hospital,false,mapped,,Kottivakkam,600041,false,,,https://www.openstreetmap.org/node/7823212610
+Chengalpattu,Hindusthan Hospital,general_hospital,false,mapped,,Nanmangalam,600117,false,,,https://www.openstreetmap.org/node/7822543444
+Chengalpattu,Homeopathic Clinic,general_hospital,false,mapped,,Guduvanchery,603202,false,opd_clinic,,https://www.openstreetmap.org/node/7820874209
+Chengalpattu,Hosanna Hospital,general_hospital,false,mapped,,"Ganesh Nagar, Urapakkam",603210,false,,,https://www.openstreetmap.org/node/7820874289
+Chengalpattu,Inbam Hospital,general_hospital,false,mapped,,"Selvam Nagar, Pallikaranai",600100,false,,,https://www.openstreetmap.org/node/7822543438
+Chengalpattu,JIP Hospital,general_hospital,false,mapped,,"Muthamizh Nagar, Pallavaram",600074,false,opd_clinic,,https://www.openstreetmap.org/node/7823212562
+Chengalpattu,JSP Hospital,general_hospital,false,mapped,,JCK Nagar,603101,false,,,https://www.openstreetmap.org/node/7820802351
+Chengalpattu,Jawahar Hospital,general_hospital,false,mapped,,"Jayasamy Nagar, Tambaram",600059,false,,,https://www.openstreetmap.org/node/7821906855
+Chengalpattu,Jaya ENT Clinic,general_hospital,false,mapped,,Madambakkam,600073,false,opd_clinic,,https://www.openstreetmap.org/node/7822259994
+Chengalpattu,Jaya Sri Hospital,general_hospital,false,mapped,,Alandur,600016,false,,,https://www.openstreetmap.org/node/7823212623
+Chengalpattu,Jayam Hospital,general_hospital,false,mapped,,Thoraipakkam,600097,false,,,https://www.openstreetmap.org/node/7822260021
+Chengalpattu,Jyothi Siddha Ayurveda Hospital,general_hospital,false,mapped,,"Ranganathapuram, Tambaram",600045,false,opd_clinic,,https://www.openstreetmap.org/node/7821906836
+Chengalpattu,Karthick Children's Hospital,general_hospital,false,mapped,,Medavakkam,600100,false,,,https://www.openstreetmap.org/node/7822260016
+Chengalpattu,Kathir Memorial Hospital,general_hospital,false,mapped,,"Melakottaiyur, Kandigai",600048,false,,,https://www.openstreetmap.org/node/7820874273
+Chengalpattu,Kauvery Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1546917949
+Chengalpattu,Kavitha Ortho and Multi Speciality Hospital,general_hospital,false,mapped,,"Jamin Rayapettah, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543399
+Chengalpattu,Kaya Skin clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3687711447
+Chengalpattu,Kedar Hospital,general_hospital,false,mapped,,"Subbiah Nagar, Iyyappanthangal",600056,false,,,https://www.openstreetmap.org/node/7823212624
+Chengalpattu,Kidney Hospital and Diagnostic Centre,general_hospital,false,mapped,,"Pallavapuram, Chromepet",600044,false,opd_clinic,,https://www.openstreetmap.org/node/7822543429
+Chengalpattu,Kokila Siddha Hospital,general_hospital,false,mapped,,Chromepet,600044,false,,,https://www.openstreetmap.org/node/7822543459
+Chengalpattu,L Rapha Life Care Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11081786797
+Chengalpattu,LK Hospitals,general_hospital,false,mapped,,Chennai,600043,false,,,https://www.openstreetmap.org/node/6915219120
+Chengalpattu,LPR Hospital,general_hospital,false,mapped,,"Vishnu Nagar, Tambaram",600063,false,,,https://www.openstreetmap.org/node/7821906837
+Chengalpattu,Lakshmi Siddha Clinic,general_hospital,false,mapped,,Pammal,600044,false,opd_clinic,,https://www.openstreetmap.org/node/7823212586
+Chengalpattu,Lakshya fertility hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4911075821
+Chengalpattu,Magna Open Health Service,general_hospital,false,mapped,,"Abnirami Nagar, Urapakkam",603210,false,,,https://www.openstreetmap.org/node/7820874248
+Chengalpattu,Malar Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7652449746
+Chengalpattu,Marhura hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5321368440
+Chengalpattu,Maternity and Child Care Hospital,general_hospital,false,mapped,,"Munusamy Nagar, Vimala Nagar, Medavakkam",600100,false,opd_clinic,,https://www.openstreetmap.org/node/7822260025
+Chengalpattu,Medforte Health Care,general_hospital,false,mapped,,Pallavaram,600043,false,,,https://www.openstreetmap.org/node/7823212633
+Chengalpattu,Moorthy Hospital,general_hospital,false,mapped,,"Tirukkalukkundram, Mahabalipuram",603104,false,,,https://www.openstreetmap.org/node/7820652205
+Chengalpattu,Mother Care Hospital,general_hospital,false,mapped,,Kelambakkam,603308,false,,,https://www.openstreetmap.org/node/7820652201
+Chengalpattu,Mudugurai Hospital,general_hospital,false,mapped,,Mudugarai,603306,false,,,https://www.openstreetmap.org/node/7820652170
+Chengalpattu,Mugavari Eye Hospital and Research Institute,general_hospital,false,mapped,,"Munusamy Nagar, Vimala Nagar, Medavakkam",600100,false,,,https://www.openstreetmap.org/node/7822260055
+Chengalpattu,Muthu Multi Speciality Hospital and Pharmacy,general_hospital,false,mapped,,"Devi Karumariamman Nagar, Pallikaranai",600100,false,,,https://www.openstreetmap.org/node/7822543455
+Chengalpattu,N S Hospital,general_hospital,false,mapped,,Tambaram,600045,false,opd_clinic,,https://www.openstreetmap.org/node/7821906817
+Chengalpattu,Nalam Hospital,general_hospital,false,mapped,,"Ambedkar Nagar, Manapakkam",600116,false,,,https://www.openstreetmap.org/node/7823212581
+Chengalpattu,Nithya Gurru Hospital,general_hospital,false,mapped,,"Ambika Nagar, Urapakkam, Perungalathur",603210,false,,,https://www.openstreetmap.org/node/7820874220
+Chengalpattu,PK Multi Speciality Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906834
+Chengalpattu,Paranur Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11004625313
+Chengalpattu,Parvathy Ortho Hospital,general_hospital,false,mapped,,"Ethirajpuram, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906871
+Chengalpattu,Peeram Hospital Private Limited,general_hospital,false,mapped,,,600045,false,,,https://www.openstreetmap.org/node/7821906825
+Chengalpattu,Prayoga Hospital,general_hospital,false,mapped,,"Madambakkam, Rajakilpakkam",600073,false,,,https://www.openstreetmap.org/node/7822260043
+Chengalpattu,Prime Care Nursing Home,general_hospital,false,mapped,,"44, Shakti Nagar Main Road, Adambakkam, Balaji Nagar, Adambakkam, Chennai, Tamil Nadu 600088",,false,,,https://www.openstreetmap.org/node/1789987574
+Chengalpattu,Private Hospital,general_hospital,false,mapped,,Madhuranthakam,603306,false,,,https://www.openstreetmap.org/node/7820652157
+Chengalpattu,Promed Hospital,general_hospital,false,mapped,,"Kottivakkam, Near Tiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/7823212607
+Chengalpattu,Punarjeevan Hospital,general_hospital,false,mapped,,Siruseri,603103,false,,,https://www.openstreetmap.org/node/7820874276
+Chengalpattu,Puthur Kattu,general_hospital,false,mapped,,Chromepet,600047,false,opd_clinic,,https://www.openstreetmap.org/node/7822543448
+Chengalpattu,RKP Hospital,general_hospital,false,mapped,,"Vaithiyalingam Nagar, Nanmangalam",600117,false,,,https://www.openstreetmap.org/node/7822543452
+Chengalpattu,Radha Nantha Homeo Clinic,general_hospital,false,mapped,,"Perumbakkam, Medavakkam",600100,false,opd_clinic,,https://www.openstreetmap.org/node/7822259982
+Chengalpattu,Radial Ortho Speciality Hospital,general_hospital,false,mapped,,Medavakkam,600100,false,,,https://www.openstreetmap.org/node/7822260018
+Chengalpattu,Rainbow Women and Children's Hospital,general_hospital,false,mapped,,"Muthulingam, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906876
+Chengalpattu,Raindew Hospital,general_hospital,false,mapped,,"Tambaram Flyover, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906889
+Chengalpattu,Raj Joty Eye Hospital,general_hospital,false,mapped,,"Nehru Nagar, Nanmangalam",600117,false,,,https://www.openstreetmap.org/node/7822543471
+Chengalpattu,Raja Hospital,general_hospital,false,mapped,,Thiruporur,603110,false,,,https://www.openstreetmap.org/node/7820652132
+Chengalpattu,Rajan Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2210056220
+Chengalpattu,Rakshith Hospital,general_hospital,false,mapped,,Thandalam,603105,false,opd_clinic,,https://www.openstreetmap.org/node/7820652130
+Chengalpattu,Raman Hospital,general_hospital,false,mapped,,,603001,false,,,https://www.openstreetmap.org/node/7820802359
+Chengalpattu,Ramana Child Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906857
+Chengalpattu,Rathna Hospital,general_hospital,false,mapped,,,600016,false,,,https://www.openstreetmap.org/node/7823212573
+Chengalpattu,"Ray's Head, Neck Care Centre-ENT and Dental Clinic",general_hospital,false,mapped,,"Nagappa Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543406
+Chengalpattu,Rotary Hospital,general_hospital,false,mapped,,"Desumugi Pet, Oragadam",603109,false,,,https://www.openstreetmap.org/node/7820652150
+Chengalpattu,S.S. Hospital,general_hospital,false,mapped,,Alandur,600016,false,,,https://www.openstreetmap.org/node/7823212576
+Chengalpattu,S.V. Hospital,general_hospital,false,mapped,,"Kailash Nagar, Medavakkam",600100,false,,,https://www.openstreetmap.org/node/7822260004
+Chengalpattu,SRM Global Hospitals,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14233280718
+Chengalpattu,SV Hospital,general_hospital,false,mapped,,Bhagat Singh Nagar,600097,false,,,https://www.openstreetmap.org/node/7822260009
+Chengalpattu,Saaol Heart Centre,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906832
+Chengalpattu,Sai Babaji's Accupuncture Centre,general_hospital,false,mapped,,"Santhosapuram, Medavakkam",600073,false,,,https://www.openstreetmap.org/node/7822260007
+Chengalpattu,Sai Fertility Centre and Hospital,general_hospital,false,mapped,,Gokulapuram,603001,false,,,https://www.openstreetmap.org/node/7820802404
+Chengalpattu,Sai Nursing Home and Maternity Hospital,general_hospital,false,mapped,,"Kamatchiamman Nagar, Poonamallee",600122,false,,,https://www.openstreetmap.org/node/7823212630
+Chengalpattu,Sai Vijay Ayurvedic Herbal Health Care,general_hospital,false,mapped,,Tambaram,600059,false,,,https://www.openstreetmap.org/node/7821906895
+Chengalpattu,Sanjeevi's Ayurveda Therapy Centre,general_hospital,false,mapped,,"Balaji Nagar, Madambakkam",600126,false,,,https://www.openstreetmap.org/node/7822260027
+Chengalpattu,Sanjeevi's Ayush Hospital,general_hospital,false,mapped,,"Sivagami Nagar, Tambaram, Medavakkam",600100,false,,,https://www.openstreetmap.org/node/7821906812
+Chengalpattu,Saradha Hospital,general_hospital,false,mapped,,"Balaji Nagar, Perungalathur",600063,false,opd_clinic,,https://www.openstreetmap.org/node/7820874260
+Chengalpattu,Saraswathy Hospital,general_hospital,false,mapped,,"Nehru Nagar, Chromepet",600044,false,opd_clinic,,https://www.openstreetmap.org/node/7822543500
+Chengalpattu,Sarjana Hospital,general_hospital,false,mapped,,"Mullai Nagar, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906842
+Chengalpattu,Sarswathi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/442508332
+Chengalpattu,Sayee Hospitals,general_hospital,false,mapped,,Chromepet,600044,false,opd_clinic,,https://www.openstreetmap.org/node/7822543434
+Chengalpattu,Seshagiri Hospital,general_hospital,false,mapped,,"Ranganathapuram, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906860
+Chengalpattu,Shadithya Hospital,general_hospital,false,mapped,,Pallavaram,600043,false,,,https://www.openstreetmap.org/node/7823212616
+Chengalpattu,Shailaja Hospital,general_hospital,false,mapped,,Chromepet,600044,false,,,https://www.openstreetmap.org/node/7822543489
+Chengalpattu,Shakthi Hospital,general_hospital,false,mapped,,"Valmiki Nagar, Kannappa Nagar, Thiruvanmiyur",600041,false,,,https://www.openstreetmap.org/node/7823212559
+Chengalpattu,Shanthi General Hospital,general_hospital,false,mapped,,"Ranga Colony, Sembakkam, Rajakilpakkam",600073,false,,,https://www.openstreetmap.org/node/7822260011
+Chengalpattu,Shri Adithya Ayurveda Clinic,general_hospital,false,mapped,,Tambaram,600059,false,opd_clinic,,https://www.openstreetmap.org/node/7821906838
+Chengalpattu,Shri Balaji Diabetes Hospital,general_hospital,false,mapped,,Medavakkam,600100,false,,,https://www.openstreetmap.org/node/7822260032
+Chengalpattu,Shri Maruthi Multi Speciality Hospital,general_hospital,false,mapped,,Maduranthakam,603306,false,opd_clinic,,https://www.openstreetmap.org/node/7820652140
+Chengalpattu,Shri Sai Children's Hospital and Dental Clinic,general_hospital,false,mapped,,Karappakam,600097,false,,,https://www.openstreetmap.org/node/7822259995
+Chengalpattu,Sindhu hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5259129922
+Chengalpattu,Sivanthi Heart Care,general_hospital,false,mapped,,"Kundrathur, Sikkarayapuram",600069,false,opd_clinic,,https://www.openstreetmap.org/node/7823212577
+Chengalpattu,Sree Devi Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906853
+Chengalpattu,Sri Balaji Hospital,general_hospital,false,mapped,,"Vengaivasal, Medavakkam",600100,false,,,https://www.openstreetmap.org/node/7822260001
+Chengalpattu,Sri Brinda Clinic,general_hospital,false,mapped,,Tambaram,600064,false,opd_clinic,,https://www.openstreetmap.org/node/7821906816
+Chengalpattu,Sri Chakra Hospital,general_hospital,false,mapped,,Chennai,,false,,,https://www.openstreetmap.org/node/2145405955
+Chengalpattu,Sri Jaya Hospital,general_hospital,false,mapped,,Kundrathur,600069,false,opd_clinic,,https://www.openstreetmap.org/node/7823212569
+Chengalpattu,Sri Jayam Hospital,general_hospital,false,mapped,,"Tambaram West, Tambaram",600045,false,,,https://www.openstreetmap.org/node/7821906887
+Chengalpattu,Sri Kamatchi Hospital,general_hospital,false,mapped,,"Balaji Nagar, Perungalathur",600063,false,,,https://www.openstreetmap.org/node/7820874240
+Chengalpattu,Sri Meenachi Hospital,general_hospital,false,mapped,,Kandigai,600048,false,,,https://www.openstreetmap.org/node/7820874217
+Chengalpattu,Sri Multi Speciality Homeopathy Clinic,general_hospital,false,mapped,,"Otteri, Peerakankaranai",600048,false,,,https://www.openstreetmap.org/node/7820874285
+Chengalpattu,Sri Raghav Child Care Centre,general_hospital,false,mapped,,"Srinivasa Nagar, Peerkankaranai",600063,false,,,https://www.openstreetmap.org/node/7820874287
+Chengalpattu,Sri Ram Hospital,general_hospital,false,mapped,,Chromepet,600047,false,opd_clinic,,https://www.openstreetmap.org/node/7822543426
+Chengalpattu,Sri Santhanakrishna Padmavati Health Care and Research Centre,general_hospital,false,mapped,,Nehru Nagar,600044,false,,,https://www.openstreetmap.org/node/7822543416
+Chengalpattu,Sri Siddhalaym Hospital,general_hospital,false,mapped,,Kamarajar Nagar,603001,false,,,https://www.openstreetmap.org/node/7820802389
+Chengalpattu,Sri Venkateshwara Hospital,general_hospital,false,mapped,,"Chandran Nagar, Chromepet",600044,false,opd_clinic,,https://www.openstreetmap.org/node/7822543423
+Chengalpattu,Sri Venkateshwara Hospital,general_hospital,false,mapped,,,603127,false,,,https://www.openstreetmap.org/node/7820652160
+Chengalpattu,Subasree Hospital,general_hospital,false,mapped,,Medavakkam,600100,false,opd_clinic,,https://www.openstreetmap.org/node/7822259988
+Chengalpattu,Sudar Hospital,general_hospital,false,mapped,,Tambaram,600045,false,,,https://www.openstreetmap.org/node/7821906894
+Chengalpattu,Sugam Hospital,general_hospital,false,mapped,,"Mambakkam, Sriperumbudur",600127,false,,,https://www.openstreetmap.org/node/7820874234
+Chengalpattu,Sugam Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/11782793599
+Chengalpattu,Sugam Hospitals,general_hospital,false,mapped,,"No 107 A, Grand Southern Trunk Road, Chrompet",600044,false,,,https://www.openstreetmap.org/way/354562297
+Chengalpattu,Sugam homeopathic hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5087493136
+Chengalpattu,Sulaiman Memorial,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7994263185
+Chengalpattu,Sun Hospital,general_hospital,false,mapped,,"Lakshmi Nagar, Rajaji Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543477
+Chengalpattu,Sundaram Hospital,general_hospital,false,mapped,,Gokulapuram,603001,false,,,https://www.openstreetmap.org/node/7820802426
+Chengalpattu,Supreme Speciality Hospitals,general_hospital,false,mapped,,Padur,603103,false,,,https://www.openstreetmap.org/node/7820874284
+Chengalpattu,Swaram Hospital and Speciality Clinic,general_hospital,false,mapped,,Sholinganallur,600097,false,,,https://www.openstreetmap.org/node/7822260044
+Chengalpattu,TB Hospital,general_hospital,false,mapped,,Tambaram Sanatoruim,600047,false,,,https://www.openstreetmap.org/node/7822543432
+Chengalpattu,Thalir Hospital,general_hospital,false,mapped,,"Ganesh Nagar, Urapakkam",603210,false,,,https://www.openstreetmap.org/node/7820874288
+Chengalpattu,Thangam Hospital,general_hospital,false,mapped,,Guduvanchery,603202,false,,,https://www.openstreetmap.org/node/7820874223
+Chengalpattu,Thomas Health Care Centre,general_hospital,false,mapped,,,600044,false,,,https://www.openstreetmap.org/node/7822543469
+Chengalpattu,Udhayam Maternity and General Hospital,general_hospital,false,mapped,,Tambaram,600045,false,opd_clinic,,https://www.openstreetmap.org/node/7821906861
+Chengalpattu,V Cure Hospital,general_hospital,false,mapped,,Pallikaranai,600100,false,,,https://www.openstreetmap.org/node/7822543501
+Chengalpattu,V.S. Hospital,general_hospital,false,mapped,,Vellakkal,600117,false,,,https://www.openstreetmap.org/node/7822543505
+Chengalpattu,"Vaidhya Neuro, Skin & Cosmetology Clinic",general_hospital,false,mapped,,"Vedachalam Nagar, Gokulapuram",603001,false,opd_clinic,,https://www.openstreetmap.org/node/7820802382
+Chengalpattu,Varam Health Care,general_hospital,false,mapped,,Mahabalipuram,603104,false,,,https://www.openstreetmap.org/node/7820652158
+Chengalpattu,Venus Accupoint,general_hospital,false,mapped,,"Nehru Nagar, Chromepet",600044,false,,,https://www.openstreetmap.org/node/7822543498
+Chengalpattu,Vijay Hospital,general_hospital,false,mapped,,"Thirukallukundram, Kanchipuram",603109,false,,,https://www.openstreetmap.org/node/7820652178
+Chengalpattu,Vithagan Health Care Hospital,general_hospital,false,mapped,,Tambaram,600059,false,,,https://www.openstreetmap.org/node/7821906864
+Chengalpattu,skandan nursing home,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/591555028

@@ -1,0 +1,99 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Cuddalore,Krishna hospital,general_hospital,false,mapped,04142 231 714,"10, Hospital Road,, Cuddalore",607001,false,emergency,,https://www.openstreetmap.org/way/189154731
+Cuddalore,Neocare Maternity and Kids Hospital,general_hospital,false,mapped,+919791552311,"21, Friends Nagar, 2nd Street, Cuddalore",607002,false,emergency,,https://www.openstreetmap.org/node/5224224264
+Cuddalore,New Life Hospital,general_hospital,false,mapped,04142 221 567,"Dharkan Sahib Street, Cuddalore",607001,false,maternity,,https://www.openstreetmap.org/node/5225888321
+Cuddalore,Government Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/3103247014
+Cuddalore,"Government Hospital, Cuddalore",general_hospital,false,mapped,,"Cuddalore - Nellikuppam - Panruti - Thiruvamur - Madapattu - Thirukovilur, Cuddalore",607001,false,emergency,,https://www.openstreetmap.org/way/189154735
+Cuddalore,Mahatma Gandhi Medical College and Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/5250702702
+Cuddalore,RMMCH - Raja Muthiah Medical College Hospital,general_hospital,false,mapped,,"University, Chidambaram., Rmmch,Annamalai Univercity",608002,false,emergency,,https://www.openstreetmap.org/way/267171373
+Cuddalore,Surendra Multi Speciality Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/11799300868
+Cuddalore,A.R.R.Hospital,general_hospital,false,mapped,04142 231 108,"34 B, Allpettai, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/5227602894
+Cuddalore,"Abiraami Hospital, 24-ALC Campus",general_hospital,false,mapped,04142 221 380,Cuddalore,607001,false,opd_clinic,,https://www.openstreetmap.org/node/5227740069
+Cuddalore,Government Hospital Villianur,general_hospital,false,mapped,2618851,Odiyampet Road,605110,false,,,https://www.openstreetmap.org/node/7111517878
+Cuddalore,K R Surgical Clinic,general_hospital,false,mapped,04142 220 394,"S Kavarai St, Rajambal Nagar, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/5227710900
+Cuddalore,Malar Hospital,general_hospital,false,mapped,04142241733,Cuddalore - Nellikuppam - Panruti - Thiruvamur - Madapattu - Thirukovilur,607106,false,,,https://www.openstreetmap.org/node/2052205261
+Cuddalore,SNS Hospital,general_hospital,false,mapped,9444410811,,,false,,,https://www.openstreetmap.org/node/9526185717
+Cuddalore,Saravana Hospital,general_hospital,false,mapped,04142 231 662,"47, Gundusalai Road, Pondy Bye-pass, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/5228331850
+Cuddalore,Sujatha Hospital,general_hospital,false,mapped,04142 230 422,"78, Nethaji Rd, North Venugopalapuram, Allpettai, Cuddalore",607101,false,,,https://www.openstreetmap.org/node/5227929030
+Cuddalore,Surendra Multi-speciality Hospital,general_hospital,false,mapped,04142236999,"9, Imperial Road",,false,,,https://www.openstreetmap.org/node/9392768314
+Cuddalore,Surya Hospital,general_hospital,false,mapped,04142 233 985,"Nethaji Rd, Allpettai, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/5227927823
+Cuddalore,The Zusaanli Acupuncture and Ayurveda Hospital,general_hospital,false,mapped,093676 22256,"11, Bharadhidasan street, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/5227902126
+Cuddalore,A.M.M. Hospital,general_hospital,false,mapped,,"Nellikuppam Main Road, Opp. Kuppalamman Temple",607105,false,,,https://www.openstreetmap.org/node/7262949178
+Cuddalore,Aarupadai Veedu Medical College & Hospital,general_hospital,false,mapped,,"Pondy - Cuddalore Main Road, Kirumampakkam",607403,false,,,https://www.openstreetmap.org/way/645719826
+Cuddalore,Aarupadai Veedu Medical College and Hospital,general_hospital,false,mapped,,"Kirumampakkam, Puducherry",607403,false,,,https://www.openstreetmap.org/node/6908094347
+Cuddalore,Abiraami Hospital,general_hospital,false,mapped,,"# 24, Alc Campus",607001,false,,,https://www.openstreetmap.org/node/6937055897
+Cuddalore,Alagananda Hospital,general_hospital,false,mapped,,"78, Old Police Line Street, Cuddalore Old Town",607003,false,,,https://www.openstreetmap.org/node/6927559650
+Cuddalore,Andal Hospital,general_hospital,false,mapped,,"Allpettai, Manjakuppam",607001,false,opd_clinic,,https://www.openstreetmap.org/node/7262949138
+Cuddalore,Anjalai Hospital,general_hospital,false,mapped,,"Near state Bank Atm, Pattai, Vadalure",607303,false,,,https://www.openstreetmap.org/node/6934267084
+Cuddalore,Annai Hospital,general_hospital,false,mapped,,"Bhuvanagiri - Kurinjipadi Road, Kurinjipadi",607302,false,,,https://www.openstreetmap.org/node/7262919365
+Cuddalore,Annai Hospital,general_hospital,false,mapped,,"Nearpanruti Post Office, East Street, Maligampattu",607106,false,,,https://www.openstreetmap.org/node/7262949182
+Cuddalore,Annai maruthuvamanai,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5658256006
+Cuddalore,Aravind Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/592770878
+Cuddalore,Arcot Hospital,general_hospital,false,mapped,,"# 30 -31, Alc Campus",607001,false,,,https://www.openstreetmap.org/node/6935272545
+Cuddalore,Asha's Speech and Hearing Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1192837985
+Cuddalore,CERTH India,general_hospital,false,mapped,,Gingee road,,false,,,https://www.openstreetmap.org/node/7232510174
+Cuddalore,Child Health Clinic,general_hospital,false,mapped,,"Allpettai, Manjakuppam",607001,false,opd_clinic,,https://www.openstreetmap.org/node/7825396677
+Cuddalore,Community Health Centre,general_hospital,false,mapped,,"Madukarai Road, Karikalampakkam",,false,opd_clinic,,https://www.openstreetmap.org/node/7160176976
+Cuddalore,Deivam Hospital,general_hospital,false,mapped,,Virudhachalam,606001,false,,,https://www.openstreetmap.org/node/7262919382
+Cuddalore,Devaki Hospital,general_hospital,false,mapped,,"Thirupapuliyur, Kesava Nagar",607002,false,,,https://www.openstreetmap.org/node/7825396687
+Cuddalore,Dr. Anbu Kumaresan,general_hospital,false,mapped,,"Rajambal Nagar, Allpettai, Manjakuppam",607001,false,opd_clinic,,https://www.openstreetmap.org/node/7825396719
+Cuddalore,Dr. M. Velumani Clinic,general_hospital,false,mapped,,"Allpettai, Govindasamy Nagar",607001,false,opd_clinic,,https://www.openstreetmap.org/node/7825396691
+Cuddalore,Dr. P. Ram Mohan Hospital,general_hospital,false,mapped,,,607001,false,,,https://www.openstreetmap.org/node/7825396735
+Cuddalore,"Dr.Agarwal Eye Hospital, Neyveli",general_hospital,false,mapped,,"No.47, Cuddalore Main Road,Near Jayaproya Theatre,Mandarakuppam",607802,false,,,https://www.openstreetmap.org/node/6928936155
+Cuddalore,Eye Care Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/1192845057
+Cuddalore,Goverment Hospital Kaludoor,general_hospital,false,mapped,,"Opp Sri Mariyamman Kovil, Kaludoor",606304,false,,,https://www.openstreetmap.org/node/7262919389
+Cuddalore,"Goverment Hospital, Avatty",general_hospital,false,mapped,,"Sri Karuppu Swamy Temple, Avatti",606108,false,,,https://www.openstreetmap.org/node/7262800495
+Cuddalore,"Goverment Hospital, Nallur",general_hospital,false,mapped,,"Near Union Office, Nallur, Main Road",606302,false,,,https://www.openstreetmap.org/node/7262919453
+Cuddalore,Government General Hospital Parangipettai,general_hospital,false,mapped,,"Parangipettai, Mutlur Main Road",608601,false,,,https://www.openstreetmap.org/node/7262800443
+Cuddalore,"Government Hospital, Bhuvanagiri",general_hospital,false,mapped,,"Near Bhuvanagiri Post Office, Bhuvanagiri",608601,false,,,https://www.openstreetmap.org/node/7262800482
+Cuddalore,"Government Hospital, Chakkarapani",general_hospital,false,mapped,,"Near Big Temple, Thittagudi, Main Road",606106,false,,,https://www.openstreetmap.org/node/7262800470
+Cuddalore,"Government Hospital, Kattumannar Koil",general_hospital,false,mapped,,"Near Our Lady Of Immaculate Conception Church, Kattumannarkoil",608301,false,,,https://www.openstreetmap.org/node/7262949110
+Cuddalore,"Government Hospital, Kurinchipadi",general_hospital,false,mapped,,"Kurinjipadi, Cuddalore Main Road",607302,false,,,https://www.openstreetmap.org/node/7262919410
+Cuddalore,"Government Hospital, Kuzhumoor",general_hospital,false,mapped,,"Kulumor, Thittakudi Main Road",621716,false,,,https://www.openstreetmap.org/node/7262949158
+Cuddalore,"Government Hospital, Neyveli",general_hospital,false,mapped,,"Thiruvonam, Neiveli North",614614,false,,,https://www.openstreetmap.org/node/7262919425
+Cuddalore,"Government Hospital, Sendurai",general_hospital,false,mapped,,"Government Hospital Road, Sendurai, Anna Nagar",621714,false,,,https://www.openstreetmap.org/node/7257346752
+Cuddalore,"Government Hospital, Veppur",general_hospital,true,mapped,,Veppur,606304,false,,,https://www.openstreetmap.org/node/7262919448
+Cuddalore,"Government Hospital, Virudhachalam",general_hospital,true,mapped,,"Government Building, Virudachalam, Hospital Road",606001,false,,,https://www.openstreetmap.org/node/7262919456
+Cuddalore,"Government Medical College Hospital, Kallakurichi",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/14320477739
+Cuddalore,JVR Maternity Home,general_hospital,false,mapped,,"St. Marys School, No.2, Leppolier Street, Sorakkalpattu, Cuddalore",607001,false,,,https://www.openstreetmap.org/node/7265222568
+Cuddalore,Jayakodi Hospital,general_hospital,false,mapped,,"Muthaiya Nagar, Thirupapuliyur",607002,false,opd_clinic,,https://www.openstreetmap.org/node/7825396680
+Cuddalore,Jayalakshmi Hospital,general_hospital,false,mapped,,Manjakuppam,607001,false,,,https://www.openstreetmap.org/node/7825396728
+Cuddalore,K. R. Hospital,general_hospital,false,mapped,,"14/15, Muruga Pillai Street, Chidambaram",608001,false,,,https://www.openstreetmap.org/node/6914768026
+Cuddalore,KS Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/13938799962
+Cuddalore,Kamaraj Government Hospital,general_hospital,false,mapped,,"Senkazhani Pillayar Kovil Street(S.P.Kovil), Chidambaram",608001,false,,,https://www.openstreetmap.org/node/6032167267
+Cuddalore,Kandamathan Hospital,general_hospital,false,mapped,,Pattakurichi,606303,false,,,https://www.openstreetmap.org/node/7825396742
+Cuddalore,"Kannan Hospital, Cuddalore",general_hospital,false,mapped,,"17, Bashyam Reddy St,Manjakuppam",607001,false,,,https://www.openstreetmap.org/node/6936817053
+Cuddalore,Kapila Hospital,general_hospital,false,mapped,,Semmandalam,607001,false,,,https://www.openstreetmap.org/node/7825396671
+Cuddalore,Manakudaiyan Government Hospital,general_hospital,false,mapped,,"Manakkudaiyan, Periyanayagi Kovil Street",621719,false,,,https://www.openstreetmap.org/node/7262949129
+Cuddalore,Maruthi Gastro Care Hospital,general_hospital,false,mapped,,"No.42-43,Sekar Nagar,Semmandalam",607001,false,,,https://www.openstreetmap.org/node/6935217377
+Cuddalore,Maternity Hospital,general_hospital,false,mapped,,"Muthaiya Nagar, Thirupapuliyur",607002,false,,,https://www.openstreetmap.org/node/7825396721
+Cuddalore,NLC General Hospital,general_hospital,false,mapped,,"Neyveli Township, Town, Neyveli",607103,false,,,https://www.openstreetmap.org/way/338725613
+Cuddalore,Palayamkottai Government Hospital,general_hospital,false,mapped,,"Palayankottai To Srimushnam Road PHC Campus, Palayamkottai",608701,false,,,https://www.openstreetmap.org/node/7257346792
+Cuddalore,Panruti Government Hospital,general_hospital,false,mapped,,"Nh 45 C, Panruti, Main Road",607106,false,,,https://www.openstreetmap.org/node/7262949107
+Cuddalore,Ponni Hospital,general_hospital,false,mapped,,"Bus Stop, Neyveli Main Road",607801,false,,,https://www.openstreetmap.org/node/7262919354
+Cuddalore,"Ponni Hospital, Cuddalore",general_hospital,false,mapped,,"3/1, Main Road, Neyveli",607802,false,,,https://www.openstreetmap.org/node/6934121902
+Cuddalore,Ponparapi Government Hospital,general_hospital,false,mapped,,"Near Bus Stop, Ponparapi, Main Road",621710,false,,,https://www.openstreetmap.org/node/7257346826
+Cuddalore,R.R Speciality Hospital,general_hospital,false,mapped,,Thirupapuliyur,607002,false,,,https://www.openstreetmap.org/node/7825396709
+Cuddalore,S.M. Hospital,general_hospital,false,mapped,,"Bus Stop, Panruti, Ksrc Nagar",607106,false,,,https://www.openstreetmap.org/node/7262949169
+Cuddalore,S.R. Hospital and E.N.T. Research Foundation,general_hospital,false,mapped,,"# 25, Alc Campus",607001,false,,,https://www.openstreetmap.org/node/6932142092
+Cuddalore,Sharmila Hospital,general_hospital,false,mapped,,"Near Temple, Town, Katcheri Street,K.M.Koil.",608301,false,,,https://www.openstreetmap.org/node/7257346797
+Cuddalore,Sri Annai Hospital,general_hospital,false,mapped,,"Register Office, Cuddalore, Sarswathi Nagar, Cuddalore",607002,false,,,https://www.openstreetmap.org/node/7265222573
+Cuddalore,Sri Dhavamani Siddha Hospital,general_hospital,false,mapped,,"Hospital Road, Manjakuppam",607001,false,,,https://www.openstreetmap.org/node/7825396692
+Cuddalore,"Sri Venkateshwaraa Medical College Hospital and Research Centre, Puducherry",general_hospital,true,mapped,,"13-A, Pondy-Villupuram Main Road,Ariyur",605102,false,,,https://www.openstreetmap.org/node/6908083730
+Cuddalore,Sudha Clinic,general_hospital,false,mapped,,"Allpettai, Manjakuppam",607001,false,opd_clinic,,https://www.openstreetmap.org/node/7825396669
+Cuddalore,Sudha Hospital,general_hospital,false,mapped,,"NVadalur, T.D.M. Nagar, Vadalur",607303,false,,,https://www.openstreetmap.org/node/7262919441
+Cuddalore,Surendra hospital,general_hospital,false,mapped,,Sankara naidu street,607003,false,,,https://www.openstreetmap.org/node/4707058403
+Cuddalore,"Tholar, Government Hospital",general_hospital,false,mapped,,"Panchayat Union, Tholar, Tholar Main Road",606111,false,,,https://www.openstreetmap.org/node/7262800479
+Cuddalore,"Tholudur, Government Hospital",general_hospital,false,mapped,,Tholudur,606303,false,,,https://www.openstreetmap.org/node/7262800436
+Cuddalore,"Thondamanatham, Government Hospital",general_hospital,false,mapped,,Thondamanatham,607301,false,,,https://www.openstreetmap.org/node/7262945619
+Cuddalore,Ulagamathi Hospital,general_hospital,false,mapped,,"1. Maruthi Nagar, Archi Gate Neyveli, Gandhi Nagar Post",607308,false,,,https://www.openstreetmap.org/node/3458596971
+Cuddalore,V.R.K. Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12310097770
+Cuddalore,Vaidhya Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12310097732
+Cuddalore,Vallampadugai Government Hospital,general_hospital,false,mapped,,"Vallampaduagai, Paradesappar Koil Street",608401,false,,,https://www.openstreetmap.org/node/7257346773
+Cuddalore,Valli Vilas Hospital,general_hospital,false,mapped,,"45/2, Valli Vilas, Hospital, 45/2, Bharathy Road",607001,false,,,https://www.openstreetmap.org/node/6914927146
+Cuddalore,Vasantham Hospital,general_hospital,false,mapped,,Sorakalpattu,607001,false,,,https://www.openstreetmap.org/node/7825396683
+Cuddalore,Veludaiyaan Hospital,general_hospital,false,mapped,,Manjakuppam,607001,false,,,https://www.openstreetmap.org/node/7825396679
+Cuddalore,Viruksham test tube baby centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/12763265458
+Cuddalore,Vishnu Multispeciality Hospital,general_hospital,false,mapped,,Main Road,609102,false,,,https://www.openstreetmap.org/node/5658255865
+Cuddalore,hospital ground,general_hospital,false,mapped,,mallapappy,,false,,,https://www.openstreetmap.org/node/7339894592
+Cuddalore,iyyapan hospitel,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2648209950

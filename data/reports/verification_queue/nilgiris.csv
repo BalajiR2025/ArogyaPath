@@ -1,0 +1,136 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Nilgiris,"Taluk Hospital, Sulthan Bathery",general_hospital,true,mapped,+91-4936221200,"Sultan Bathery, Kerala, Sulthan's Bathery",673592,false,emergency;surgery;trauma,,https://www.openstreetmap.org/node/7470718257
+Nilgiris,Government Hospital Mettupalayam,general_hospital,false,mapped,,"ooty road, Mettupalayam",641301,false,emergency,,https://www.openstreetmap.org/node/1470789493
+Nilgiris,Government primary health center,general_hospital,false,mapped,,"Karamadai - Kariyampalayam Road, Karamadai",641104,false,emergency,,https://www.openstreetmap.org/node/5296581883
+Nilgiris,Hindustan Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/node/1470835849
+Nilgiris,M.E.S. Hospital,general_hospital,false,mapped,,Sulthan Bathery,673592,false,emergency,,https://www.openstreetmap.org/node/6957302260
+Nilgiris,Vinayaka Hospital,general_hospital,false,mapped,,"Kattayad Road, Sulthan Bathery",673592,false,emergency,,https://www.openstreetmap.org/way/425744162
+Nilgiris,Government Hospital Mangala,general_hospital,false,mapped,08229-236010,"Behind Grama Panchayath Office, Hangala Hobli, Bandipura Yelachatti Main Road",571126,false,,,https://www.openstreetmap.org/node/7202979459
+Nilgiris,AVM Hospital,general_hospital,false,mapped,,"Chandakunnu, Nilambur",679330,false,,,https://www.openstreetmap.org/node/7724535611
+Nilgiris,Al Salama Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/804328305
+Nilgiris,Albin's House,general_hospital,false,mapped,,Tamil Nadu,643211,false,,,https://www.openstreetmap.org/node/7844009757
+Nilgiris,Amala Hospital,general_hospital,false,mapped,,Munnanad,643240,false,,,https://www.openstreetmap.org/node/7844009756
+Nilgiris,Anupama Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10115878875
+Nilgiris,Assumption Hospital,general_hospital,false,mapped,,Sulthan Bathery,673592,false,,,https://www.openstreetmap.org/way/425744233
+Nilgiris,Attikunna Mini Hospital,general_hospital,false,mapped,,Attikunna,643241,false,,,https://www.openstreetmap.org/node/7844009751
+Nilgiris,B.M. Hospital,general_hospital,false,mapped,,"V. K. Road, Nilambur",679329,false,,,https://www.openstreetmap.org/node/6953070201
+Nilgiris,Blind Society Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/2376659470
+Nilgiris,CFA Hospital,general_hospital,false,mapped,,"Coonoor, Aruvankadu, Nilgiris, Nh-67, Nagapattinam, Coimbatore Gundluput Highway, Ooty",643202,false,,,https://www.openstreetmap.org/node/7257346774
+Nilgiris,CT Scan Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32743332
+Nilgiris,Cantonment Hospital,general_hospital,false,mapped,,Wellington,643231,false,,,https://www.openstreetmap.org/node/7843845300
+Nilgiris,Chaliyar Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/477665996
+Nilgiris,Chamraj Group Hospital,general_hospital,false,mapped,,"Chamraj, Rockland, Balacola",643204,false,,,https://www.openstreetmap.org/node/7262949166
+Nilgiris,Charing Cross Eye Hospital,general_hospital,false,mapped,,"Thalayathimund, Ooty",643002,false,,,https://www.openstreetmap.org/node/7843845244
+Nilgiris,"Community Health Centre, Chungathara",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/799191536
+Nilgiris,Cordite Factory Hospital,general_hospital,false,mapped,,Aruvankadu,643202,false,,,https://www.openstreetmap.org/node/7843845267
+Nilgiris,Devarshola Garden Hospital,general_hospital,false,mapped,,,643225,false,,,https://www.openstreetmap.org/node/7844009705
+Nilgiris,Devi Nursing Home,general_hospital,false,mapped,,Nilambur,679329,false,,,https://www.openstreetmap.org/way/477816585
+Nilgiris,Dhanam Hospital,general_hospital,false,mapped,,"Vannarpet, Coonoor",643101,false,,,https://www.openstreetmap.org/node/7843845249
+Nilgiris,Dr Appukkuttan Memorial Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/546099334
+Nilgiris,"Edapalli, Government Hospital",general_hospital,false,mapped,,"Yedapalli, Coonoor",643103,false,,,https://www.openstreetmap.org/node/7262800441
+Nilgiris,Elamkulam Hospital,general_hospital,false,mapped,,"Hospital Road, Nilampur",679329,false,,,https://www.openstreetmap.org/way/477811086
+Nilgiris,Emmanuel Eye Hospital,general_hospital,false,mapped,,"Ottuppattarai, Coonoor",643102,false,,,https://www.openstreetmap.org/node/7843845303
+Nilgiris,Eranad Hospital,general_hospital,false,mapped,,Edakkara P.O,679331,false,,,https://www.openstreetmap.org/node/6957483364
+Nilgiris,FPA Hospital,general_hospital,false,mapped,,"Alwarpet, Coonoor",643103,false,,,https://www.openstreetmap.org/node/7843845293
+Nilgiris,FWC Kalloor,general_hospital,true,mapped,,"FWC Kalloor, Noolpuzha P.O, Kalloor",673592,false,,,https://www.openstreetmap.org/way/858390002
+Nilgiris,FWC Karassery,general_hospital,true,mapped,,"FWC Karassery, Moolankave P.O, Noolpuzha",673592,false,,,https://www.openstreetmap.org/way/858389223
+Nilgiris,FWC Subcentre Muthanga,general_hospital,true,mapped,,"FWC Subcentre Muthanga, Muthanga, Noolpuzha",673592,false,,,https://www.openstreetmap.org/way/858387958
+Nilgiris,Family Health Centre Cheeral,general_hospital,false,mapped,,Cheeral PHC road,,false,,,https://www.openstreetmap.org/node/7513040511
+Nilgiris,Family Health Centre Noolpuzha,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8998387390
+Nilgiris,"Family Health Centre, Vazhikkadavu",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8998310249
+Nilgiris,Family Welfare Centre Nambiyarkunnu,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/858420863
+Nilgiris,Fathima Hospital,general_hospital,false,mapped,,Chokkad,679339,false,,,https://www.openstreetmap.org/node/7724535521
+Nilgiris,GTMO Hospital,general_hospital,false,mapped,,"Nilgiris, Gudalur",643212,false,,,https://www.openstreetmap.org/node/7844009744
+Nilgiris,Garden Hospital,general_hospital,false,mapped,,Gudalur,643212,false,,,https://www.openstreetmap.org/node/7844009762
+Nilgiris,Government District Hospital Nilambur,general_hospital,true,mapped,,"Hospital road, Nilambur",679329,false,,,https://www.openstreetmap.org/way/477811084
+Nilgiris,Government Hospital,general_hospital,false,mapped,,"Government Head Quarters Hospital, Ooty, Udhagamandalam, Near Ayyappan Temple",643001,false,,,https://www.openstreetmap.org/node/281903680
+Nilgiris,Government Hospital,general_hospital,false,mapped,,Gudalur,643212,false,,,https://www.openstreetmap.org/node/7844009724
+Nilgiris,Government Hospital,general_hospital,false,mapped,,"Kolapalli, Cherangode",643253,false,,,https://www.openstreetmap.org/node/7844009733
+Nilgiris,Government Hospital,general_hospital,false,mapped,,Pandalur,643233,false,,,https://www.openstreetmap.org/node/7844009736
+Nilgiris,Government Hospital Gudalur,general_hospital,false,mapped,,"Coimbatore-Ooty-Gundlupet Highway, Gudalur",643212,false,,,https://www.openstreetmap.org/node/7262800439
+Nilgiris,"Government Hospital, Ithalar",general_hospital,false,mapped,,"Ithalar, Kundah",643004,false,,,https://www.openstreetmap.org/node/7257346794
+Nilgiris,"Government Hospital, Kolapalli",general_hospital,false,mapped,,"Kolapalli, Cherangode",643239,false,,,https://www.openstreetmap.org/node/7262919392
+Nilgiris,"Government Hospital, Kookkalthorsai",general_hospital,false,mapped,,"Udhagamandalam, Kookalthorai",643206,false,,,https://www.openstreetmap.org/node/7262800517
+Nilgiris,"Government Hospital, Kothagiri",general_hospital,false,mapped,,"Near Police Station, Kothagiri",643217,false,,,https://www.openstreetmap.org/node/7262800519
+Nilgiris,Government Public Health Centre Amarambalam,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/7489764471
+Nilgiris,Government Taluk Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10097528057
+Nilgiris,Govt Family Health Centre Chokkad,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/7494661390
+Nilgiris,Govt. Ayurveda dispensary,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10099796686
+Nilgiris,Grace Hospital,general_hospital,false,mapped,,"Kozhikode - Nilambur - Gudallur Road, EDAKKARA",679331,false,opd_clinic,,https://www.openstreetmap.org/node/9038433457
+Nilgiris,Gudalur Adivasi Hospital,general_hospital,false,mapped,,Gudalur,643212,false,,,https://www.openstreetmap.org/node/3718969284
+Nilgiris,HF Hospital,general_hospital,false,mapped,,Kotagiri,643217,false,,,https://www.openstreetmap.org/node/7843845280
+Nilgiris,Health centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/9934268770
+Nilgiris,Herbocare Hospital,general_hospital,false,mapped,,Ooty,643001,false,,,https://www.openstreetmap.org/node/7843845274
+Nilgiris,Holy Family Mission Hospital,general_hospital,false,mapped,,Cotherstone Kotagiri Kotagiri,643217,false,,,https://www.openstreetmap.org/node/7181579330
+Nilgiris,Homoeo Dispensary,general_hospital,true,mapped,,"Fairland, Sulthan's Bathery",673592,false,,,https://www.openstreetmap.org/way/858007565
+Nilgiris,IQRAA Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10115778049
+Nilgiris,Immanuel Eye Hospital,general_hospital,false,mapped,,"Kurumbadi, Coonoor",643101,false,,,https://www.openstreetmap.org/node/7843845242
+Nilgiris,Immanuel Eye Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1473262765
+Nilgiris,Ingrid Kowski Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10727150524
+Nilgiris,Jas Hospital,general_hospital,false,mapped,,Pookottumpadam,679332,false,,,https://www.openstreetmap.org/node/7724535529
+Nilgiris,Kotagiri Medical Fellowship Hospital,general_hospital,false,mapped,,The Nilgiris,643217,false,,,https://www.openstreetmap.org/node/3696223358
+Nilgiris,Kottakkal Arya Vaidyasala,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/4711149012
+Nilgiris,Lawrence School Hospital,general_hospital,false,mapped,,Ooty,643003,false,,,https://www.openstreetmap.org/node/7843845294
+Nilgiris,Liam Ayurveda Health Care Clinic,general_hospital,false,mapped,,Nilambur,679329,false,opd_clinic,,https://www.openstreetmap.org/node/7724535550
+Nilgiris,MCM Hospital,general_hospital,false,mapped,,Devarshola,643225,false,opd_clinic,,https://www.openstreetmap.org/node/7844009723
+Nilgiris,Mangorange Hospital,general_hospital,false,mapped,,"Near Bus stand, Pandalur, Uppatti Road",643233,false,,,https://www.openstreetmap.org/node/7262919386
+Nilgiris,Manjoor Government Hospital,general_hospital,false,mapped,,"Manjoor Road, Bikkatti",643219,false,,,https://www.openstreetmap.org/node/7257346765
+Nilgiris,Mar Thoma Mission Hospital,general_hospital,false,mapped,,"Chugathara, Near Mar Thoma College, Nilambur",679334,false,,,https://www.openstreetmap.org/node/2700967380
+Nilgiris,Meenakshi Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/133851136
+Nilgiris,Melkavatty Hospital,general_hospital,false,mapped,,Ooty,643004,false,,,https://www.openstreetmap.org/node/7843845241
+Nilgiris,Melurhosatty Goverment Hospital,general_hospital,false,mapped,,"Melur Hossatty, Coonoor",643221,false,,,https://www.openstreetmap.org/node/7262949148
+Nilgiris,Nankem Hospital,general_hospital,false,mapped,,Near Y W C A Coonoor,643101,false,,,https://www.openstreetmap.org/node/6934340607
+Nilgiris,Nellakotta Primary Hospital,general_hospital,false,mapped,,Nellakotta,643225,false,,,https://www.openstreetmap.org/node/7844009726
+Nilgiris,Noolpuzha Family Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/857068370
+Nilgiris,PG Medical Trust Hospital,general_hospital,false,mapped,,"V.K Road, Nilambur",679329,false,,,https://www.openstreetmap.org/node/6952963810
+Nilgiris,Pandalur Government Hospital,general_hospital,false,mapped,,"Pandhalur Municipality, Pandhalur, Hospital Road",643233,false,,,https://www.openstreetmap.org/node/7262800490
+Nilgiris,Parls Dental Clinic,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/5273068839
+Nilgiris,Parvathy Nursing Home,general_hospital,false,mapped,,"Parvathy Nursing Home, Ooty, Garden Road",643001,false,,,https://www.openstreetmap.org/node/309864918
+Nilgiris,Pearl Division Hospital,general_hospital,false,mapped,,,643225,false,,,https://www.openstreetmap.org/node/7844009750
+Nilgiris,Peoples Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/803670127
+Nilgiris,"Pothukallu Government Homeo Dispensary, Pothukallu",general_hospital,false,mapped,,,679334,false,,,https://www.openstreetmap.org/node/9352002474
+Nilgiris,"Primary Health Center, Edakkara",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/799617116
+Nilgiris,"Primary Health Centre 24*7, Pothukal",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/974201743
+Nilgiris,Primary Health Centre Cheeral,general_hospital,true,mapped,,"Cheeral, Kerala, Cheeral",673595,false,,,https://www.openstreetmap.org/way/799292778
+Nilgiris,Primary Health Centre Chulliode,general_hospital,false,mapped,,"Chulliyode Road, Chulliyode, Kerala",673595,false,,,https://www.openstreetmap.org/way/858401734
+Nilgiris,"Primary Health Centre, Amarambalam",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/800758320
+Nilgiris,"Primary Health Centre, Karulai",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/981001782
+Nilgiris,"Primary Health Subcentre, Kuttukad",general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/800800842
+Nilgiris,Priya Medical Centre,general_hospital,false,mapped,,"11/299-A9, TK Pet Road, Gudalur, Calicut Road",643212,false,,,https://www.openstreetmap.org/node/7262919470
+Nilgiris,"Pushpa Hospital, The Nilgiris",general_hospital,false,mapped,,"Coonoor-Kattabettu-Kotagiri Road, Alwarpet, Coonoor",643101,false,,,https://www.openstreetmap.org/node/6914896264
+Nilgiris,Pushpagiri Mission Hospital,general_hospital,false,mapped,,"Pushpagiri Mission Hospital, Gudalur",643212,false,,,https://www.openstreetmap.org/node/6914896241
+Nilgiris,Ramachandran's Hospital,general_hospital,false,mapped,,"Vannarpet, Coonoor",643102,false,,,https://www.openstreetmap.org/node/7843845240
+Nilgiris,Rapha Ortho & Spine Ayurvedic Speciality Centre,general_hospital,false,mapped,,Sultan Bathery,673592,false,,,https://www.openstreetmap.org/node/7725963268
+Nilgiris,S C Pazhery,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/861281559
+Nilgiris,"S M Hospital, The Nilgiris",general_hospital,false,mapped,,Coonoor Road,643001,false,,,https://www.openstreetmap.org/node/6935248997
+Nilgiris,SC Pazhery,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8027378116
+Nilgiris,SC Pazhupathoor,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8027321857
+Nilgiris,SC Vakery,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8024678991
+Nilgiris,SC kuppady,general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/way/861277413
+Nilgiris,Sacred Heart Multi Speciality Hospital,general_hospital,false,mapped,,Manimooly P.O.,679333,false,,,https://www.openstreetmap.org/node/6966379089
+Nilgiris,Sagayamatha Hospital,general_hospital,false,mapped,,"Sagayamatha Hospital, Coonoor, Balacola",643101,false,,,https://www.openstreetmap.org/node/6932837713
+Nilgiris,Saint Marys Mission Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/545995107
+Nilgiris,Sait Memorial Hospital,general_hospital,false,mapped,,Ooty,643001,false,,,https://www.openstreetmap.org/node/7843845245
+Nilgiris,Samiritian Hospital,general_hospital,false,mapped,,"12/156, Marthoma nagar, Gudalur, Puthoor vayal",643211,false,,,https://www.openstreetmap.org/node/7262919427
+Nilgiris,Seenai Ayurvedics,general_hospital,false,mapped,,Ayyankolly,643239,false,,,https://www.openstreetmap.org/node/7844009760
+Nilgiris,Shanitha Hospital,general_hospital,false,mapped,,"Dr. Brindha Indrasan, Ooty",643001,false,,,https://www.openstreetmap.org/node/7262800474
+Nilgiris,Shiva Shakthi Hospital,general_hospital,false,mapped,,Blue Mountain School Road,643001,false,,,https://www.openstreetmap.org/node/6934485286
+Nilgiris,SivaShakthi hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/32790741
+Nilgiris,Sivakumar Hospital,general_hospital,false,mapped,,Kotagiri,643217,false,,,https://www.openstreetmap.org/node/7843845254
+Nilgiris,Sutton Estate Group Hospital,general_hospital,false,mapped,,Adikaratti,643213,false,,,https://www.openstreetmap.org/node/7843845288
+Nilgiris,Taj Hospital,general_hospital,false,mapped,,"Near Kalivani Martriculation School, Gudalur, Rajagopalapuram",643211,false,,,https://www.openstreetmap.org/node/7262800458
+Nilgiris,"Taluk Headquarters Hospital,  Nilambur",general_hospital,true,mapped,,,,false,,,https://www.openstreetmap.org/node/8675410335
+Nilgiris,The Eye Foundation,general_hospital,false,mapped,,"Railway Station Road, Mettupalayam",641301,false,,,https://www.openstreetmap.org/node/2320548617
+Nilgiris,"The Eye Foundation, The Nilgiris",general_hospital,false,mapped,,"4/B2, Coonoor Road Elkhill Junction, Ootacamund",643001,false,,,https://www.openstreetmap.org/node/6936339754
+Nilgiris,True Life Hospital Karulai,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/10694905604
+Nilgiris,"Urban Primary Health Centre, Nilambur",general_hospital,true,mapped,,"Mummully, Nilambur",679330,false,,,https://www.openstreetmap.org/node/7724535546
+Nilgiris,Vasan Eye Care-Coonoor,general_hospital,false,mapped,,"75/75-1, Kumaran Nagar, Mount Road,Coonoor",643101,false,,,https://www.openstreetmap.org/node/7257346801
+Nilgiris,Victory Hospital,general_hospital,false,mapped,,"Gandhi Junction, Sulthan Bathery",673592,false,,,https://www.openstreetmap.org/node/6953935603
+Nilgiris,"Vijaya Hospital, Ootacamund",general_hospital,false,mapped,,"39/56, Off Ettines Road Ootacamund",643001,false,,,https://www.openstreetmap.org/node/6914880521
+Nilgiris,Vismaya Hospital & Diabetes Centre,general_hospital,false,mapped,,,673592,false,,,https://www.openstreetmap.org/node/7725963259
+Nilgiris,Webster Memorial Eye Hospital,general_hospital,false,mapped,,"Chevidipet, Gudalur",643212,false,,,https://www.openstreetmap.org/node/7844009758
+Nilgiris,Wellington Cantonment Hospital,general_hospital,false,mapped,,"Balaclava, Coonoor",643231,false,,,https://www.openstreetmap.org/node/7843845236
+Nilgiris,burma doctor hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/7007490376
+Nilgiris,health  centre nambiyarkunne,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/858420864
+Nilgiris,health centre mundakolly,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/858422810
+Nilgiris,health centre thazhathoor,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/858424596

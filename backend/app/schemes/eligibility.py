@@ -4,10 +4,28 @@ from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, model_validator
 import yaml
 
 RULES_DIR = Path(__file__).resolve().parent / "rules"
+PRIVATE_SCHEMES_PATH = Path(__file__).resolve().parent / "private_schemes.yaml"
+
+SchemeSector = Literal["government", "private"]
+SchemeSubType = Literal[
+    "central",
+    "state",
+    "private_insurer",
+    "hospital_programme",
+    "trust_programme",
+]
+SchemeAudience = Literal[
+    "low_income",
+    "maternity",
+    "senior",
+    "children",
+    "employees",
+    "anyone",
+]
 
 
 class SchemeCondition(BaseModel):
@@ -32,6 +50,9 @@ class SchemeRuleSpec(BaseModel):
     name: str = Field(min_length=1)
     name_ta: str | None = None
     level: Literal["central", "state"]
+    scheme_sector: SchemeSector = "government"
+    scheme_sub_type: SchemeSubType | None = None
+    who_is_it_for: list[SchemeAudience] = Field(default_factory=list)
     criteria: SchemeCriteria
     documents_required: list[str] = Field(default_factory=list)
     how_to_apply: str = "TO VERIFY"
@@ -39,6 +60,12 @@ class SchemeRuleSpec(BaseModel):
     last_verified: str = "TO VERIFY"
     status: Literal["draft", "pending_review", "approved", "retired"] = "draft"
     reviewed_by: str | None = None
+
+    @model_validator(mode="after")
+    def _default_sub_type(self) -> "SchemeRuleSpec":
+        if self.scheme_sub_type is None:
+            self.scheme_sub_type = self.level
+        return self
 
 
 class HouseholdProfile(BaseModel):
@@ -81,6 +108,9 @@ class EligibilityVerdict(BaseModel):
     scheme_name: str
     scheme_name_ta: str | None = None
     level: Literal["central", "state"]
+    scheme_sector: SchemeSector = "government"
+    scheme_sub_type: SchemeSubType = "state"
+    who_is_it_for: list[SchemeAudience] = Field(default_factory=list)
     status: Literal["eligible", "not_eligible", "cannot_tell"]
     missing_fields: list[str] = Field(default_factory=list)
     unverified_criteria: list[str] = Field(default_factory=list)
@@ -176,6 +206,9 @@ def evaluate_scheme(
             scheme_name=spec.name,
             scheme_name_ta=spec.name_ta,
             level=spec.level,
+            scheme_sector=spec.scheme_sector,
+            scheme_sub_type=spec.scheme_sub_type or spec.level,
+            who_is_it_for=spec.who_is_it_for,
             status="cannot_tell",
             unverified_criteria=["empty_criteria"],
             reasons=["No verified criteria configured for this scheme."],
@@ -231,6 +264,9 @@ def evaluate_scheme(
         scheme_name=spec.name,
         scheme_name_ta=spec.name_ta,
         level=spec.level,
+        scheme_sector=spec.scheme_sector,
+        scheme_sub_type=spec.scheme_sub_type or spec.level,
+        who_is_it_for=spec.who_is_it_for,
         status=verdict_status,
         missing_fields=missing_fields,
         unverified_criteria=unverified_fields,
@@ -241,6 +277,37 @@ def evaluate_scheme(
         last_verified=spec.last_verified,
         rule_status=spec.status,
     )
+
+
+class PrivateSchemeInfo(BaseModel):
+    """Factual information card for a private insurer, hospital, or trust programme."""
+
+    id: str = Field(min_length=1)
+    name: str = Field(min_length=1)
+    name_ta: str | None = None
+    scheme_sector: Literal["private"] = "private"
+    scheme_sub_type: Literal["private_insurer", "hospital_programme", "trust_programme"]
+    provider: str = Field(min_length=1)
+    who_is_it_for: list[SchemeAudience] = Field(default_factory=list)
+    what_it_covers: str
+    what_it_covers_ta: str | None = None
+    cover_range: str
+    eligibility: str
+    waiting_periods: str
+    exclusions: str
+    documents_required: list[str] = Field(default_factory=list)
+    brochure_url: str
+    source_url: str
+    last_verified: str
+
+
+@lru_cache
+def load_private_schemes(path: Path = PRIVATE_SCHEMES_PATH) -> list[PrivateSchemeInfo]:
+    """Load factual private/hospital/trust scheme cards (no rankings or scores)."""
+    if not path.exists():
+        return []
+    raw = yaml.safe_load(path.read_text(encoding="utf-8")) or {}
+    return [PrivateSchemeInfo.model_validate(item) for item in raw.get("schemes", [])]
 
 
 def evaluate_all_schemes(

@@ -5,12 +5,19 @@ import { setAppLanguage } from "./i18n";
 import { ConsentPage } from "./pages/ConsentPage";
 import { EmergencyPage } from "./pages/EmergencyPage";
 import { HomePage } from "./pages/HomePage";
+import { LandingPage } from "./pages/LandingPage";
 import { SchemesPage } from "./pages/SchemesPage";
 import { SignInPage } from "./pages/SignInPage";
 import { TimelinePage } from "./pages/TimelinePage";
 import { TriageChatPage } from "./pages/TriageChatPage";
 import { getTrustSummary } from "./services/api";
-import { getAshaAuth, getAuthState } from "./services/offlineCache";
+import {
+  getAshaAuth,
+  getAuthState,
+  getStaffAuth,
+  saveStaffAuth,
+  type StaffStoredAuth,
+} from "./services/offlineCache";
 import { flushOfflineQueue } from "./services/offlineQueue";
 import type { AppLanguage, TriageResultResponse, TrustSummaryResponse } from "./types/api";
 
@@ -26,6 +33,9 @@ const AshaPage = lazy(() =>
 const AdminPage = lazy(() =>
   import("./pages/AdminPage").then((m) => ({ default: m.AdminPage }))
 );
+const ClinicianPage = lazy(() =>
+  import("./pages/ClinicianPage").then((m) => ({ default: m.ClinicianPage }))
+);
 const HospitalUpdatePage = lazy(() =>
   import("./pages/HospitalUpdatePage").then((m) => ({ default: m.HospitalUpdatePage }))
 );
@@ -34,6 +44,7 @@ const StudyPage = lazy(() =>
 );
 
 type Screen =
+  | "landing"
   | "home"
   | "emergency"
   | "consent"
@@ -43,10 +54,44 @@ type Screen =
   | "schemes"
   | "signin"
   | "asha"
+  | "clinician"
   | "timeline"
   | "admin"
   | "hospital_update"
   | "study";
+
+const SCREEN_TO_PATH: Partial<Record<Screen, string>> = {
+  landing: "/",
+  home: "/app",
+  emergency: "/app/emergency",
+  triage: "/app/triage",
+  consent: "/app/triage",
+  result: "/app/triage",
+  hospitals: "/app/hospitals",
+  schemes: "/app/schemes",
+  signin: "/app/signin",
+  asha: "/app/asha",
+  clinician: "/app/clinician",
+  timeline: "/app/my-cases",
+  admin: "/app/admin",
+  hospital_update: "/app/hospital-update",
+  study: "/app/study",
+};
+
+const LEGACY_APP_PREFIXES = [
+  "/admin",
+  "/clinician",
+  "/hospital-update",
+  "/study",
+  "/hospitals",
+  "/emergency",
+  "/schemes",
+  "/signin",
+  "/asha",
+  "/my-cases",
+  "/timeline",
+  "/triage",
+];
 
 function screenFromLocation(): {
   screen: Screen;
@@ -58,20 +103,30 @@ function screenFromLocation(): {
   const timelineCaseId = query.get("timeline") || "";
   const shareToken = query.get("share_token");
   const hospitalToken = query.get("token");
-  const pathname = window.location.pathname;
+  let pathname = window.location.pathname;
 
-  let screen: Screen = "home";
-  if (pathname.startsWith("/admin")) screen = "admin";
-  else if (pathname.startsWith("/hospital-update")) screen = "hospital_update";
-  else if (pathname.startsWith("/study")) screen = "study";
-  else if (pathname.startsWith("/hospitals")) screen = "hospitals";
-  else if (pathname.startsWith("/emergency")) screen = "emergency";
-  else if (pathname.startsWith("/schemes")) screen = "schemes";
-  else if (pathname.startsWith("/signin")) screen = "signin";
-  else if (pathname.startsWith("/asha")) screen = "asha";
-  else if (pathname.startsWith("/my-cases") || pathname.startsWith("/timeline") || timelineCaseId) {
+  // Redirect legacy top-level paths (e.g. /hospitals -> /app/hospitals)
+  if (LEGACY_APP_PREFIXES.some((p) => pathname === p || pathname.startsWith(`${p}/`))) {
+    const redirected = `/app${pathname}${window.location.search}`;
+    window.history.replaceState(null, "", redirected);
+    pathname = `/app${pathname}`;
+  }
+
+  let screen: Screen = "landing";
+  if (pathname === "/app" || pathname === "/app/") {
+    screen = "home";
+  } else if (pathname.startsWith("/app/admin")) screen = "admin";
+  else if (pathname.startsWith("/app/clinician")) screen = "clinician";
+  else if (pathname.startsWith("/app/hospital-update")) screen = "hospital_update";
+  else if (pathname.startsWith("/app/study")) screen = "study";
+  else if (pathname.startsWith("/app/hospitals")) screen = "hospitals";
+  else if (pathname.startsWith("/app/emergency")) screen = "emergency";
+  else if (pathname.startsWith("/app/schemes")) screen = "schemes";
+  else if (pathname.startsWith("/app/signin")) screen = "signin";
+  else if (pathname.startsWith("/app/asha")) screen = "asha";
+  else if (pathname.startsWith("/app/my-cases") || pathname.startsWith("/app/timeline") || timelineCaseId) {
     screen = "timeline";
-  } else if (pathname.startsWith("/triage")) {
+  } else if (pathname.startsWith("/app/triage")) {
     const consented = Boolean(getAuthState()?.consented || getAshaAuth()?.token);
     screen = consented ? "triage" : "consent";
   }
@@ -97,10 +152,25 @@ export function App() {
   } | null>(null);
   const [activeCaseId, setActiveCaseId] = useState<string>(initial.caseId);
   const [trustSummary, setTrustSummary] = useState<TrustSummaryResponse | null>(null);
+  const [staffAuth, setStaffAuth] = useState<StaffStoredAuth | null>(() => getStaffAuth());
 
   const navigate = useCallback((nextScreen: Screen) => {
+    setStaffAuth(getStaffAuth());
     setScreen(nextScreen);
+    const targetPath = SCREEN_TO_PATH[nextScreen];
+    if (targetPath && window.location.pathname !== targetPath) {
+      window.history.pushState(null, "", targetPath);
+    }
     window.scrollTo({ top: 0, behavior: "auto" });
+  }, []);
+
+  useEffect(() => {
+    const onPopState = () => {
+      const next = screenFromLocation();
+      setScreen(next.screen);
+    };
+    window.addEventListener("popstate", onPopState);
+    return () => window.removeEventListener("popstate", onPopState);
   }, []);
 
   useEffect(() => {
@@ -146,7 +216,13 @@ export function App() {
       navigate(target);
     } else {
       setPendingTarget(target);
-      navigate("consent");
+      setStaffAuth(getStaffAuth());
+      setScreen("consent");
+      const targetPath = SCREEN_TO_PATH[target];
+      if (targetPath && window.location.pathname !== targetPath) {
+        window.history.pushState(null, "", targetPath);
+      }
+      window.scrollTo({ top: 0, behavior: "auto" });
     }
   }
 
@@ -160,6 +236,22 @@ export function App() {
           : screen === "schemes"
             ? "schemes"
             : "home";
+
+  if (screen === "landing") {
+    return (
+      <LandingPage
+        lang={lang}
+        onToggleLanguage={() => setLang((prev) => (prev === "ta" ? "en" : "ta"))}
+        trustSummary={trustSummary}
+        onStartApp={() => navigate("home")}
+        onOpenEmergency={() => navigate("emergency")}
+        onOpenTriage={() => handleProtectedNavigation("triage")}
+        onOpenHospitals={() => navigate("hospitals")}
+        onOpenSchemes={() => handleProtectedNavigation("schemes")}
+        onOpenSignIn={() => navigate("signin")}
+      />
+    );
+  }
 
   return (
     <Layout
@@ -176,7 +268,8 @@ export function App() {
       onOpenHospitals={() => navigate("hospitals")}
       onOpenSchemes={() => handleProtectedNavigation("schemes")}
       onOpenSignIn={() => navigate("signin")}
-      onOpenAsha={() => navigate("asha")}
+      staffAuth={staffAuth}
+      onOpenStaffDashboard={(role) => navigate(role === "admin" ? "admin" : role === "clinician" ? "clinician" : "asha")}
     >
       <Suspense fallback={<SkeletonCard count={2} />}>
         {screen === "home" ? (
@@ -204,6 +297,7 @@ export function App() {
           <TriageChatPage
             lang={lang}
             prefill={triagePrefill}
+            onRouteTarget={(target) => navigate(target)}
             onComplete={(res, inputText) => {
               setTriageResult(res);
               setTriageInputText(inputText);
@@ -234,22 +328,100 @@ export function App() {
         {screen === "signin" ? (
           <SignInPage
             onOpenAsha={() => navigate("asha")}
+            onOpenClinician={() => navigate("clinician")}
             onOpenAdmin={() => navigate("admin")}
+            onAuthenticated={(auth) => {
+              setStaffAuth(auth);
+              if (auth.role === "admin") navigate("admin");
+              else if (auth.role === "clinician") navigate("clinician");
+              else if (auth.role === "asha") navigate("asha");
+            }}
           />
         ) : null}
 
         {screen === "asha" ? (
-          <AshaPage
-            isOffline={isOffline}
-            onTriageMember={(prefill) => {
-              setTriagePrefill(prefill);
-              navigate("triage");
-            }}
-            onOpenTimeline={(cid) => {
-              setActiveCaseId(cid);
-              navigate("timeline");
-            }}
-          />
+          staffAuth && staffAuth.role !== "asha" && staffAuth.role !== "admin" ? (
+            <div
+              role="alert"
+              data-testid="unauthorized-banner"
+              className="ap-card p-6 max-w-lg mx-auto space-y-3"
+            >
+              <h1 className="text-xl font-extrabold text-slate-900">Access Restricted</h1>
+              <p className="text-sm text-slate-700">
+                Ask your administrator to add your email to the ASHA worker allowlist to access this dashboard.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  saveStaffAuth(null);
+                  setStaffAuth(null);
+                  navigate("signin");
+                }}
+                className="min-h-[48px] px-4 rounded-xl bg-[#0B5D6B] text-white font-bold text-sm"
+              >
+                Back to Sign In
+              </button>
+            </div>
+          ) : (
+            <AshaPage
+              isOffline={isOffline}
+              onTriageMember={(prefill) => {
+                setTriagePrefill(prefill);
+                navigate("triage");
+              }}
+              onOpenTimeline={(cid) => {
+                setActiveCaseId(cid);
+                navigate("timeline");
+              }}
+            />
+          )
+        ) : null}
+
+        {screen === "clinician" ? (
+          !staffAuth ? (
+            <SignInPage
+              onOpenAsha={() => navigate("asha")}
+              onOpenClinician={() => navigate("clinician")}
+              onOpenAdmin={() => navigate("admin")}
+              onAuthenticated={(auth) => {
+                setStaffAuth(auth);
+                if (auth.role === "clinician") navigate("clinician");
+                else if (auth.role === "admin") navigate("admin");
+                else if (auth.role === "asha") navigate("asha");
+              }}
+            />
+          ) : staffAuth.role !== "clinician" ? (
+            <div
+              role="alert"
+              data-testid="unauthorized-banner"
+              className="ap-card p-6 max-w-lg mx-auto space-y-3"
+            >
+              <h1 className="text-xl font-extrabold text-slate-900">Doctor Access Required</h1>
+              <p className="text-sm text-slate-700">
+                Ask your administrator to add your email as a clinician to access the Doctor Dashboard.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  saveStaffAuth(null);
+                  setStaffAuth(null);
+                  navigate("signin");
+                }}
+                className="min-h-[48px] px-4 rounded-xl bg-[#0B5D6B] text-white font-bold text-sm"
+              >
+                Back to Sign In
+              </button>
+            </div>
+          ) : (
+            <ClinicianPage
+              auth={staffAuth}
+              onSignOut={() => {
+                saveStaffAuth(null);
+                setStaffAuth(null);
+                navigate("signin");
+              }}
+            />
+          )
         ) : null}
 
         {screen === "timeline" ? (
@@ -261,7 +433,33 @@ export function App() {
           />
         ) : null}
 
-        {screen === "admin" ? <AdminPage /> : null}
+        {screen === "admin" ? (
+          staffAuth && staffAuth.role !== "admin" && staffAuth.role !== "clinician" ? (
+            <div
+              role="alert"
+              data-testid="unauthorized-banner"
+              className="ap-card p-6 max-w-lg mx-auto space-y-3"
+            >
+              <h1 className="text-xl font-extrabold text-slate-900">Admin Access Required</h1>
+              <p className="text-sm text-slate-700">
+                Ask your administrator to add your email to access this portal.
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  saveStaffAuth(null);
+                  setStaffAuth(null);
+                  navigate("signin");
+                }}
+                className="min-h-[48px] px-4 rounded-xl bg-[#0B5D6B] text-white font-bold text-sm"
+              >
+                Back to Sign In
+              </button>
+            </div>
+          ) : (
+            <AdminPage />
+          )
+        ) : null}
 
         {screen === "hospital_update" && initial.hospitalToken ? (
           <HospitalUpdatePage token={initial.hospitalToken} />

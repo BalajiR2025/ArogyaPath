@@ -1,12 +1,17 @@
 import { useCallback, useEffect, useState } from "react";
 import {
+  addAdminStaff,
   approveRuleVersion,
+  deleteAdminStaff,
   getApprovedRulesCsvUrl,
   getRuleVersionsDiff,
   issueHospitalLink,
   listAdminFacilities,
+  listAdminLLMProviders,
+  listAdminRefusedSchemeQuestions,
   listAdminRules,
   listAdminSchemeDocs,
+  listAdminStaff,
   loginStaffUser,
   queryAdminAudit,
   retireRuleVersion,
@@ -14,6 +19,7 @@ import {
   submitRuleForReview,
   testRuleCandidate,
   updateAdminFacility,
+  updateAdminStaff,
   uploadAdminSchemeDoc,
   verifyAdminAuditChain,
   verifyAdminFacility,
@@ -22,13 +28,17 @@ import type {
   AdminFacilityResponse,
   AuditEntryResponse,
   AuditVerificationResponse,
+  LLMProviderHealthItem,
+  RefusedSchemeQuestionItem,
   RuleTestResponse,
   RuleVersionResponse,
   RuleVersionsDiffResponse,
   SchemeDocSummaryResponse,
+  StaffMemberResponse,
+  StaffRole,
 } from "../types/api";
 
-type AdminTab = "rules" | "facilities" | "schemes" | "audit";
+type AdminTab = "staff" | "rules" | "facilities" | "schemes" | "audit" | "providers";
 
 const ADMIN_AUTH_KEY = "arogyapath_admin_auth";
 
@@ -90,6 +100,7 @@ export function AdminPage() {
 
   // Scheme docs state
   const [schemeDocs, setSchemeDocs] = useState<SchemeDocSummaryResponse[]>([]);
+  const [refusedQuestions, setRefusedQuestions] = useState<RefusedSchemeQuestionItem[]>([]);
   const [docFile, setDocFile] = useState<File | null>(null);
   const [docSchemeCode, setDocSchemeCode] = useState("cmchis");
   const [docTitle, setDocTitle] = useState("");
@@ -105,6 +116,29 @@ export function AdminPage() {
   const [filterFrom, setFilterFrom] = useState("");
   const [filterTo, setFilterTo] = useState("");
 
+  // Staff allowlist state (admin only)
+  const [staffRows, setStaffRows] = useState<StaffMemberResponse[]>([]);
+  const [staffEmail, setStaffEmail] = useState("");
+  const [staffRole, setStaffRole] = useState<StaffRole>("clinician");
+  const [staffName, setStaffName] = useState("");
+  const [staffCouncil, setStaffCouncil] = useState("");
+  const [staffRegNo, setStaffRegNo] = useState("");
+  const [staffVerified, setStaffVerified] = useState(false);
+  const [staffStatus, setStaffStatus] = useState<string | null>(null);
+  const [llmProviders, setLlmProviders] = useState<LLMProviderHealthItem[]>([]);
+
+  const loadProviders = useCallback(async (tok: string) => {
+    setLlmProviders(await listAdminLLMProviders(tok));
+  }, []);
+
+  const loadStaff = useCallback(async (tok: string) => {
+    try {
+      setStaffRows(await listAdminStaff(tok));
+    } catch {
+      setStaffStatus("Could not load staff allowlist.");
+    }
+  }, []);
+
   const loadRules = useCallback(async (tok: string) => {
     const list = await listAdminRules(tok);
     setRules(list);
@@ -115,7 +149,12 @@ export function AdminPage() {
   }, []);
 
   const loadDocs = useCallback(async (tok: string) => {
-    setSchemeDocs(await listAdminSchemeDocs(tok));
+    const [docs, refused] = await Promise.all([
+      listAdminSchemeDocs(tok),
+      listAdminRefusedSchemeQuestions(tok),
+    ]);
+    setSchemeDocs(docs);
+    setRefusedQuestions(refused);
   }, []);
 
   const loadAudit = useCallback(async (tok: string) => {
@@ -132,11 +171,13 @@ export function AdminPage() {
 
   useEffect(() => {
     if (!auth) return;
+    if (tab === "staff" && auth.role === "admin") void loadStaff(auth.token);
     if (tab === "rules") void loadRules(auth.token);
     if (tab === "facilities") void loadFacilities(auth.token);
     if (tab === "schemes") void loadDocs(auth.token);
     if (tab === "audit") void loadAudit(auth.token);
-  }, [auth, tab, loadRules, loadFacilities, loadDocs, loadAudit]);
+    if (tab === "providers") void loadProviders(auth.token);
+  }, [auth, tab, loadStaff, loadRules, loadFacilities, loadDocs, loadAudit, loadProviders]);
 
   async function handleLogin(e: React.FormEvent) {
     e.preventDefault();
@@ -252,10 +293,10 @@ export function AdminPage() {
 
   return (
     <div data-testid="admin-portal" className="space-y-6">
-      <div className="flex flex-wrap items-center justify-between gap-3 bg-white p-4 rounded-2xl border-2 border-slate-300">
+      <div className="flex flex-wrap items-center justify-between gap-3 ap-card p-5">
         <div>
-          <h1 className="text-2xl font-black text-slate-900">ArogyaPath Admin & Clinician Portal</h1>
-          <p className="text-sm font-semibold text-slate-700">
+          <h1 className="text-2xl font-extrabold text-slate-900">ArogyaPath Admin Portal</h1>
+          <p className="text-sm font-semibold text-slate-600">
             Signed in as <strong>{auth.username}</strong> ({auth.role.toUpperCase()})
           </p>
         </div>
@@ -265,29 +306,53 @@ export function AdminPage() {
             window.localStorage.removeItem(ADMIN_AUTH_KEY);
             setAuth(null);
           }}
-          className="px-4 py-2 rounded-xl bg-slate-200 font-bold text-slate-900"
+          className="min-h-[44px] px-4 rounded-xl bg-slate-100 hover:bg-slate-200 border border-slate-300 font-bold text-sm text-slate-900 ap-motion"
         >
           Sign Out
         </button>
       </div>
 
-      <nav className="flex flex-wrap gap-2" aria-label="Admin sections">
+      <div className="grid grid-cols-2 sm:grid-cols-4 gap-3" data-testid="admin-kpi-cards">
+        <div className="ap-card p-4">
+          <div className="text-xs font-bold uppercase text-slate-500">Staff Accounts</div>
+          <div className="text-2xl font-extrabold text-slate-900 mt-1">{staffRows.length}</div>
+        </div>
+        <div className="ap-card p-4">
+          <div className="text-xs font-bold uppercase text-slate-500">Triage Rules</div>
+          <div className="text-2xl font-extrabold text-slate-900 mt-1">{rules.length}</div>
+        </div>
+        <div className="ap-card p-4">
+          <div className="text-xs font-bold uppercase text-slate-500">Facilities</div>
+          <div className="text-2xl font-extrabold text-[#0B5D6B] mt-1">{facilities.length}</div>
+        </div>
+        <div className="ap-card p-4">
+          <div className="text-xs font-bold uppercase text-slate-500">Refused Queries</div>
+          <div className="text-2xl font-extrabold text-amber-800 mt-1">{refusedQuestions.length}</div>
+        </div>
+      </div>
+
+      <nav
+        className="flex flex-wrap gap-2 p-1.5 rounded-2xl bg-slate-100 border border-slate-200"
+        aria-label="Admin sections"
+      >
         {(
           [
+            ...(auth.role === "admin" ? ([["staff", "Staff"]] as const) : []),
             ["rules", "Rules Lifecycle"],
             ["facilities", "Facilities"],
             ["schemes", "Scheme Docs"],
             ["audit", "Audit Viewer"],
+            ["providers", "LLM Providers"],
           ] as const
         ).map(([key, label]) => (
           <button
             key={key}
             type="button"
             onClick={() => setTab(key)}
-            className={`px-4 py-2.5 rounded-xl font-extrabold border-2 ${
+            className={`min-h-[44px] px-4 rounded-xl font-bold text-sm ${
               tab === key
-                ? "bg-emerald-800 text-white border-emerald-950"
-                : "bg-white text-slate-900 border-slate-300"
+                ? "bg-[#084752] text-white shadow-sm"
+                : "text-slate-700 hover:bg-white/80 hover:text-slate-900"
             }`}
           >
             {label}
@@ -686,6 +751,26 @@ export function AdminPage() {
               </li>
             ))}
           </ul>
+
+          <div className="pt-4 border-t border-slate-200 space-y-2" data-testid="admin-refused-questions">
+            <h3 className="text-lg font-black text-slate-900">
+              Refused Scheme Questions (No Personal Data)
+            </h3>
+            {refusedQuestions.length === 0 ? (
+              <p className="text-sm text-slate-600">No refused questions logged yet.</p>
+            ) : (
+              <ul className="space-y-2">
+                {refusedQuestions.map((rq) => (
+                  <li key={rq.id} className="p-3 rounded-xl border border-amber-300 bg-amber-50 text-sm">
+                    <span className="font-bold">[{rq.language}]</span> {rq.question}{" "}
+                    <span className="text-xs text-slate-600">
+                      (sim {rq.best_similarity.toFixed(2)} • {rq.timestamp.slice(0, 16)})
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            )}
+          </div>
         </div>
       ) : null}
 
@@ -771,6 +856,267 @@ export function AdminPage() {
               </li>
             ))}
           </ul>
+        </div>
+      ) : null}
+
+      {tab === "staff" && auth.role === "admin" ? (
+        <div className="space-y-4" data-testid="admin-staff-panel">
+          {staffStatus ? (
+            <div role="status" className="p-3 rounded-xl bg-sky-50 border border-sky-300 text-sky-950 text-sm font-semibold">
+              {staffStatus}
+            </div>
+          ) : null}
+
+          <form
+            onSubmit={async (e) => {
+              e.preventDefault();
+              setStaffStatus(null);
+              try {
+                await addAdminStaff(auth.token, {
+                  email: staffEmail.trim(),
+                  role: staffRole,
+                  full_name: staffName.trim() || null,
+                  council: staffRole === "clinician" ? staffCouncil.trim() || null : null,
+                  registration_number:
+                    staffRole === "clinician" ? staffRegNo.trim() || null : null,
+                  is_verified: staffRole === "clinician" ? staffVerified : false,
+                  is_active: true,
+                });
+                setStaffEmail("");
+                setStaffName("");
+                setStaffCouncil("");
+                setStaffRegNo("");
+                setStaffVerified(false);
+                setStaffStatus("Added staff member to allowlist.");
+                await loadStaff(auth.token);
+              } catch (err) {
+                setStaffStatus(err instanceof Error ? err.message : "Could not add staff.");
+              }
+            }}
+            className="bg-white rounded-2xl border-2 border-slate-300 p-5 space-y-3"
+          >
+            <h2 className="text-lg font-extrabold text-slate-900">Add Staff Allowlist Entry</h2>
+            <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+              <input
+                type="email"
+                aria-label="Staff email"
+                placeholder="staff@example.org"
+                value={staffEmail}
+                onChange={(e) => setStaffEmail(e.target.value)}
+                className="min-h-[48px] px-3 rounded-xl border border-slate-400 text-sm"
+                required
+              />
+              <select
+                aria-label="Staff role"
+                value={staffRole}
+                onChange={(e) => setStaffRole(e.target.value as StaffRole)}
+                className="min-h-[48px] px-3 rounded-xl border border-slate-400 text-sm font-semibold"
+              >
+                <option value="clinician">Clinician (Doctor)</option>
+                <option value="asha">ASHA Worker</option>
+                <option value="admin">Administrator</option>
+              </select>
+              <input
+                type="text"
+                aria-label="Staff full name"
+                placeholder="Full name"
+                value={staffName}
+                onChange={(e) => setStaffName(e.target.value)}
+                className="min-h-[48px] px-3 rounded-xl border border-slate-400 text-sm"
+              />
+              {staffRole === "clinician" ? (
+                <>
+                  <input
+                    type="text"
+                    aria-label="Medical council"
+                    placeholder="Medical council (e.g. TNMC)"
+                    value={staffCouncil}
+                    onChange={(e) => setStaffCouncil(e.target.value)}
+                    className="min-h-[48px] px-3 rounded-xl border border-slate-400 text-sm"
+                  />
+                  <input
+                    type="text"
+                    aria-label="Registration number"
+                    placeholder="Registration number"
+                    value={staffRegNo}
+                    onChange={(e) => setStaffRegNo(e.target.value)}
+                    className="min-h-[48px] px-3 rounded-xl border border-slate-400 text-sm"
+                  />
+                  <label className="flex items-center gap-2 min-h-[48px] px-3 rounded-xl border border-slate-300 bg-slate-50 text-sm font-bold">
+                    <input
+                      type="checkbox"
+                      checked={staffVerified}
+                      onChange={(e) => setStaffVerified(e.target.checked)}
+                    />
+                    <span>Admin verified clinician</span>
+                  </label>
+                </>
+              ) : null}
+            </div>
+            <button
+              type="submit"
+              data-testid="add-staff-btn"
+              className="min-h-[48px] px-5 rounded-xl bg-[#0B5D6B] text-white font-bold text-sm"
+            >
+              Add Staff Member
+            </button>
+          </form>
+
+          <ul className="space-y-2">
+            {staffRows.map((row) => (
+              <li
+                key={row.id}
+                className="bg-white rounded-2xl border border-slate-300 p-4 flex flex-wrap items-center justify-between gap-3"
+              >
+                <div className="space-y-0.5 text-sm">
+                  <div className="font-extrabold text-slate-900">
+                    {row.email}{" "}
+                    <span className="ml-1 px-2 py-0.5 rounded-full text-xs bg-[#E6F3F5] text-[#084752] uppercase">
+                      {row.role}
+                    </span>
+                    {!row.is_active ? (
+                      <span className="ml-1 px-2 py-0.5 rounded-full text-xs bg-red-100 text-red-900">
+                        DISABLED
+                      </span>
+                    ) : null}
+                    {row.role === "clinician" ? (
+                      <span
+                        className={`ml-1 px-2 py-0.5 rounded-full text-xs ${
+                          row.is_verified
+                            ? "bg-emerald-100 text-emerald-900"
+                            : "bg-amber-100 text-amber-950"
+                        }`}
+                      >
+                        {row.is_verified ? "VERIFIED" : "UNVERIFIED"}
+                      </span>
+                    ) : null}
+                  </div>
+                  <div className="text-xs text-slate-600">
+                    {row.full_name || "No name"}
+                    {row.council ? ` · ${row.council}` : ""}
+                    {row.registration_number ? ` · Reg: ${row.registration_number}` : ""}
+                  </div>
+                </div>
+                <div className="flex flex-wrap gap-2">
+                  {row.role === "clinician" ? (
+                    <button
+                      type="button"
+                      data-testid={`toggle-verify-staff-${row.id}`}
+                      onClick={async () => {
+                        await updateAdminStaff(auth.token, row.id, { is_verified: !row.is_verified });
+                        setStaffStatus(
+                          `${row.email} marked ${!row.is_verified ? "verified" : "unverified"}.`
+                        );
+                        await loadStaff(auth.token);
+                      }}
+                      className="min-h-[40px] px-3 rounded-lg bg-emerald-700 text-white text-xs font-bold"
+                    >
+                      {row.is_verified ? "Unverify" : "Verify Clinician"}
+                    </button>
+                  ) : null}
+                  <button
+                    type="button"
+                    data-testid={`toggle-active-staff-${row.id}`}
+                    onClick={async () => {
+                      await updateAdminStaff(auth.token, row.id, { is_active: !row.is_active });
+                      setStaffStatus(`${row.email} ${row.is_active ? "disabled" : "re-enabled"}.`);
+                      await loadStaff(auth.token);
+                    }}
+                    className="min-h-[40px] px-3 rounded-lg bg-amber-100 border border-amber-500 text-amber-950 text-xs font-bold"
+                  >
+                    {row.is_active ? "Disable" : "Enable"}
+                  </button>
+                  <button
+                    type="button"
+                    data-testid={`delete-staff-${row.id}`}
+                    onClick={async () => {
+                      try {
+                        await deleteAdminStaff(auth.token, row.id);
+                        setStaffStatus(`Removed ${row.email}.`);
+                        await loadStaff(auth.token);
+                      } catch (err) {
+                        setStaffStatus(err instanceof Error ? err.message : "Could not remove.");
+                      }
+                    }}
+                    className="min-h-[40px] px-3 rounded-lg bg-red-100 border border-red-400 text-red-950 text-xs font-bold"
+                  >
+                    Remove
+                  </button>
+                </div>
+              </li>
+            ))}
+          </ul>
+        </div>
+      ) : null}
+
+      {tab === "providers" ? (
+        <div className="ap-card p-5 space-y-4" data-testid="admin-providers-health">
+          <div className="flex items-center justify-between gap-3">
+            <div>
+              <h2 className="text-lg font-extrabold text-slate-900">LLM Provider Health</h2>
+              <p className="text-xs text-slate-600">
+                Priority order, daily quota usage, and circuit-breaker status. API keys are never displayed.
+              </p>
+            </div>
+            <button
+              type="button"
+              onClick={() => void loadProviders(auth.token)}
+              className="min-h-[40px] px-3 rounded-lg bg-slate-100 hover:bg-slate-200 border border-slate-300 text-xs font-bold"
+            >
+              Refresh
+            </button>
+          </div>
+          <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+            {llmProviders.map((p) => (
+              <div
+                key={p.name}
+                data-testid={`provider-card-${p.name}`}
+                className="p-4 rounded-xl border border-slate-200 bg-slate-50 space-y-2"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-extrabold text-slate-900 capitalize">
+                    #{p.priority} {p.name}
+                  </span>
+                  <span
+                    className={`px-2 py-0.5 rounded-full text-xs font-bold ${
+                      !p.enabled
+                        ? "bg-slate-200 text-slate-700"
+                        : p.circuit_open
+                          ? "bg-red-100 text-red-900"
+                          : "bg-emerald-100 text-emerald-900"
+                    }`}
+                  >
+                    {!p.enabled ? "Disabled" : p.circuit_open ? "Circuit Open" : "Enabled"}
+                  </span>
+                </div>
+                <div className="text-xs text-slate-700 font-mono break-all">{p.model}</div>
+                <div className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
+                  <span className="px-2 py-0.5 rounded bg-white border border-slate-200">
+                    Key: {p.has_api_key ? "Configured" : "Not set"}
+                  </span>
+                  {p.external_synthetic_only ? (
+                    <span className="px-2 py-0.5 rounded bg-amber-100 text-amber-950">
+                      Synthetic-only
+                    </span>
+                  ) : null}
+                </div>
+                <div className="grid grid-cols-2 gap-2 text-xs pt-1">
+                  <div>
+                    <span className="text-slate-500">Used today:</span>{" "}
+                    <strong>
+                      {p.requests_used_today} / {p.rpd_limit}
+                    </strong>
+                  </div>
+                  <div>
+                    <span className="text-slate-500">Failures:</span>{" "}
+                    <strong className={p.recent_failures > 0 ? "text-red-700" : ""}>
+                      {p.recent_failures}
+                    </strong>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
         </div>
       ) : null}
     </div>

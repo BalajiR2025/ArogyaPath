@@ -234,7 +234,14 @@ def approve_rule(
     principal: Principal = Depends(require_roles(Role.CLINICIAN)),
     db: Session = Depends(get_db),
 ) -> RuleVersionResponse:
-    """Clinician-only approval transitioning in_review -> approved."""
+    """Verified clinician-only approval transitioning in_review -> approved."""
+    reviewer = db.get(User, principal.subject_id)
+    if reviewer is None or not reviewer.verified_by_admin:
+        raise HTTPException(
+            status_code=status.HTTP_403_FORBIDDEN,
+            detail="Only an admin-verified clinician can approve rules",
+        )
+
     row = db.get(Rule, rule_id)
     if row is None:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail="Rule not found")

@@ -52,13 +52,41 @@ class User(Base):
 
     id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
     username: Mapped[str] = mapped_column(String(64), unique=True, nullable=False, index=True)
+    email: Mapped[str | None] = mapped_column(String(255), unique=True, nullable=True, index=True)
+    google_sub: Mapped[str | None] = mapped_column(String(128), unique=True, nullable=True, index=True)
     role: Mapped[str] = mapped_column(String(20), nullable=False, index=True)
     password_hash: Mapped[str] = mapped_column(String(255), nullable=False)
     display_label: Mapped[str | None] = mapped_column(String(100), nullable=True)
+    council: Mapped[str | None] = mapped_column(String(120), nullable=True)
     registration_number: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    verified_by_admin: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
     created_at: Mapped[datetime] = mapped_column(
         DateTime(timezone=True), default=utc_now, nullable=False
+    )
+
+
+class RoleAllowlist(Base):
+    """Admin-managed staff allowlist mapping normalized email addresses to staff roles."""
+
+    __tablename__ = "role_allowlist"
+
+    id: Mapped[str] = mapped_column(String(36), primary_key=True, default=new_uuid)
+    email: Mapped[str] = mapped_column(String(255), unique=True, nullable=False, index=True)
+    role: Mapped[str] = mapped_column(String(20), nullable=False, index=True)
+    full_name: Mapped[str | None] = mapped_column(String(120), nullable=True)
+    council: Mapped[str | None] = mapped_column(String(120), nullable=True)
+    registration_number: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    is_verified: Mapped[bool] = mapped_column(Boolean, default=False, nullable=False)
+    is_active: Mapped[bool] = mapped_column(Boolean, default=True, nullable=False)
+    added_by: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    verified_by: Mapped[str | None] = mapped_column(String(64), nullable=True)
+    verified_at: Mapped[datetime | None] = mapped_column(DateTime(timezone=True), nullable=True)
+    created_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, nullable=False
+    )
+    updated_at: Mapped[datetime] = mapped_column(
+        DateTime(timezone=True), default=utc_now, onupdate=utc_now, nullable=False
     )
 
 

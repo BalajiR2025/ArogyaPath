@@ -1,0 +1,41 @@
+district,name,facility_class,is_major,confidence_tier,phone,address,pincode,open_24x7,capabilities,schemes_accepted,source_url
+Ranipet,Aayurdhaa Hospital,general_hospital,false,mapped,+914172290943,"9, Naraikula Medu Street, Pandianallore Road, Sholinghur",631102,false,emergency;maternity;paediatric;surgery,,https://www.openstreetmap.org/node/8628650091
+Ranipet,Christian Medical College Hospital,general_hospital,false,mapped,0416-2281000;+91 9498760000,"Ida Scudder Road, Vellore",632004,false,maternity;paediatric;surgery;trauma,,https://www.openstreetmap.org/way/120272987
+Ranipet,Anjugam Hospital,general_hospital,false,mapped,,"Little Flower Convent, Ranipet",632401,false,maternity;surgery,,https://www.openstreetmap.org/node/6934267079
+Ranipet,CHAD (CMC) Hospital,general_hospital,false,mapped,,Bagayam,,false,emergency,,https://www.openstreetmap.org/node/1754861232
+Ranipet,CMC Ranipet,general_hospital,false,mapped,,,,false,cardiology;dialysis;neurology;surgery;trauma,,https://www.openstreetmap.org/relation/17951167
+Ranipet,Christian Medical College Hospital,general_hospital,false,mapped,,,,false,emergency,,https://www.openstreetmap.org/way/1167606851
+Ranipet,Nathan dental clinic,general_hospital,false,mapped,,"9, Venkatraman Nagar 1st st.,, vellore",632006,false,trauma,,https://www.openstreetmap.org/node/10735185863
+Ranipet,"Suraksha Childrens Hospital, Chittoor",general_hospital,false,mapped,,"2-47,Gurunagar Colony, Kongareddy Palli, Chittoor - Puttur Road, Beside Ravindra Bharathi School, Chittoor",517001,false,emergency;paediatric,,https://www.openstreetmap.org/node/7807280429
+Ranipet,Dr Thirumal Babu,general_hospital,false,mapped,9003070065,Thennamara Theru,,false,,,https://www.openstreetmap.org/node/7200398285
+Ranipet,Ravi Nursing Home - Chitoor,general_hospital,false,mapped,232235,"H.No: 2-55/1, Municipal Office Road, Near New Rtc Bus Stand",517001,false,,,https://www.openstreetmap.org/node/6768769654
+Ranipet,Sreelatha Modern Eye Hospital And Research Centre,general_hospital,false,mapped,08577222121,"H.No: 2-63/1, Officers Lane, Opp. Municipal Office",517001,false,,,https://www.openstreetmap.org/node/6768815407
+Ranipet,Aarogya Hospital,general_hospital,false,mapped,,KR Palli,517001,false,,,https://www.openstreetmap.org/node/7807338535
+Ranipet,Aashraya Multi Speciality Hospital,general_hospital,false,mapped,,Kattamanchi,517001,false,,,https://www.openstreetmap.org/node/7807338510
+Ranipet,Appolo,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/6367916008
+Ranipet,BHEL Hospital,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/3480870619
+Ranipet,Balaji ENT & Dental Care Hospital,general_hospital,false,mapped,,Arakkonam,631001,false,,,https://www.openstreetmap.org/node/7820443288
+Ranipet,Chittoor Eye Hospital,general_hospital,false,mapped,,"SBI Colony, Muruganpalli",517001,false,,,https://www.openstreetmap.org/node/7807338505
+Ranipet,Christian Mission Hospital,general_hospital,false,mapped,,Peyanapalle,517132,false,,,https://www.openstreetmap.org/node/8771380736
+Ranipet,Dr. Natarajan Multi Speciality Hospital & Kidney Care Centre,general_hospital,false,mapped,,Nemili,631051,false,,,https://www.openstreetmap.org/node/7820443278
+Ranipet,Dr. V. K. R. Nursing Home and Scan Centre,general_hospital,false,mapped,,"H.No: 20-142/1, Near Raghava Theatre, Naidu Building",517001,true,,,https://www.openstreetmap.org/node/6758417361
+Ranipet,Dr.Ganesh Hospital,general_hospital,false,mapped,,Walajapet,632513,false,,,https://www.openstreetmap.org/node/7820443284
+Ranipet,Dr.Pandiyakumar Children Hospital,general_hospital,false,mapped,,Arcot,632503,false,,,https://www.openstreetmap.org/node/7820443289
+Ranipet,"Government Hospital,Thugundram",general_hospital,false,mapped,,,517421,false,,,https://www.openstreetmap.org/node/7113926815
+Ranipet,Hajirabi Hospital,general_hospital,false,mapped,,,632503,false,,,https://www.openstreetmap.org/node/7820443330
+Ranipet,Happy Smile Speciality Dental Hospital,general_hospital,false,mapped,,Walajapet,632513,false,,,https://www.openstreetmap.org/node/7820443286
+Ranipet,Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/way/370765052
+Ranipet,Ida Sophia Scudder Urban Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/14067828491
+Ranipet,Kavitha Hospital,general_hospital,false,mapped,,,632513,false,,,https://www.openstreetmap.org/node/7820443301
+Ranipet,Lakshmi Prasad Hospital,general_hospital,false,mapped,,"Nagarathpete, Walajapet",632513,false,,,https://www.openstreetmap.org/node/7820443282
+Ranipet,Lavanya Hospital,general_hospital,false,mapped,,Walajapet,632513,false,,,https://www.openstreetmap.org/node/7820443328
+Ranipet,Life Line Hospitals,general_hospital,false,mapped,,Thotapalyam,517001,false,,,https://www.openstreetmap.org/node/7807338528
+Ranipet,MHC Mental Health Centre,general_hospital,false,mapped,,,,false,,,https://www.openstreetmap.org/node/1754861222
+Ranipet,Murthy Hospital,general_hospital,false,mapped,,Arakkonam,631001,false,,,https://www.openstreetmap.org/node/7820443306
+Ranipet,Police Medicare Centre,general_hospital,false,mapped,,Mittoor,517001,false,,,https://www.openstreetmap.org/node/7807338506
+Ranipet,S. Mohan Reddy Child Care Hospital,general_hospital,false,mapped,,"Nalandha Nagar, KR Palli",517001,false,opd_clinic,,https://www.openstreetmap.org/node/7807338489
+Ranipet,S.M.Clinic,general_hospital,false,mapped,,"H.No: 2-1250, Officers Lane",517001,false,,,https://www.openstreetmap.org/node/6768411524
+Ranipet,Shrishti Hospital,general_hospital,false,mapped,,Vannivedu,632513,false,,,https://www.openstreetmap.org/node/7820443280
+Ranipet,Thirumalai Mission Hospital,general_hospital,false,mapped,,"Thirumalai Mission Hospital, Ranipet, Thirumalai Nagar, Vanapadi Road & P.O",632404,false,,,https://www.openstreetmap.org/node/7257421604
+Ranipet,Vishnu Children's Hospital,general_hospital,false,mapped,,KR Palli,517001,false,,,https://www.openstreetmap.org/node/7807338468
+Ranipet,paranji Govt Hospital,general_hospital,false,mapped,,"Paranji Road, paranji",,false,,,https://www.openstreetmap.org/node/2976876418

@@ -16,12 +16,15 @@ REPO_ROOT = BACKEND_DIR.parent
 if str(BACKEND_DIR) not in sys.path:
     sys.path.insert(0, str(BACKEND_DIR))
 
+from datetime import datetime, timezone
+
 from app.core.config import get_settings  # noqa: E402
 from app.core.database import create_db_engine, create_session_factory  # noqa: E402
 from app.core.security import Principal, Role  # noqa: E402
 from app.facilities.importer import DEFAULT_DISTRICTS_CSV, import_facilities_csv  # noqa: E402
-from app.models.auth import Consent  # noqa: E402
+from app.models.auth import Consent, User  # noqa: E402
 from app.models.household import Household, Member  # noqa: E402
+from app.models.pathway import Reminder  # noqa: E402
 from app.models.triage import Case  # noqa: E402
 from app.schemas.triage import TriageStartRequest  # noqa: E402
 from app.schemes.embeddings import HashingEmbeddingBackend  # noqa: E402
@@ -105,31 +108,93 @@ def seed_demo_data(db: Session, *, index_dir: Path | None = None) -> dict[str, i
         embedding_backend=HashingEmbeddingBackend(dimension=256),
     )
 
-    # Synthetic household & member for scheme / ASHA demo
-    existing_hh = db.execute(
-        select(Household).where(Household.household_code == "HH-DEMO-TN-001")
-    ).scalar_one_or_none()
-    if existing_hh is None:
-        hh = Household(
-            household_code="HH-DEMO-TN-001",
-            district="Tiruchirappalli",
-            block="Manapparai",
-            ration_card_type="PHH",
-            income_band="below_72k",
-        )
-        db.add(hh)
-        db.flush()
-        db.add(
-            Member(
-                household_id=hh.id,
-                pseudonym="Demo-Member-A",
-                age_years=25,
-                sex="f",
-                pregnancy_status="pregnant",
-                chronic_flags_json=["maternal_check"],
+    # 2 synthetic households owned by the seeded ASHA worker + due-today reminder
+    asha_username = os.environ.get("SEED_ASHA_USERNAME", "asha1")
+    asha_user = db.execute(select(User).where(User.username == asha_username)).scalar_one_or_none()
+    asha_user_id = asha_user.id if asha_user is not None else None
+
+    demo_households = [
+        {
+            "code": "HH-DEMO-TN-001",
+            "district": "Chennai",
+            "block": "Teynampet",
+            "ration_card_type": "PHH",
+            "income_band": "below_72k",
+            "members": [
+                ("Demo-Member-A", 25, "f", "pregnant", ["maternal_check"]),
+                ("Demo-Member-B", 4, "m", "not_pregnant", ["immunisation_due"]),
+            ],
+        },
+        {
+            "code": "HH-DEMO-TN-002",
+            "district": "Kancheepuram",
+            "block": "Sriperumbudur",
+            "ration_card_type": "AAY",
+            "income_band": "below_72k",
+            "members": [
+                ("Demo-Member-C", 64, "m", "not_pregnant", ["hypertension_followup"]),
+            ],
+        },
+    ]
+
+    first_member_id: str | None = None
+    for hh_spec in demo_households:
+        existing_hh = db.execute(
+            select(Household).where(Household.household_code == hh_spec["code"])
+        ).scalar_one_or_none()
+        if existing_hh is None:
+            existing_hh = Household(
+                household_code=hh_spec["code"],
+                asha_user_id=asha_user_id,
+                district=hh_spec["district"],
+                block=hh_spec["block"],
+                ration_card_type=hh_spec["ration_card_type"],
+                income_band=hh_spec["income_band"],
             )
-        )
-        db.commit()
+            db.add(existing_hh)
+            db.flush()
+            for pseudo, age, sex, preg, flags in hh_spec["members"]:
+                m = Member(
+                    household_id=existing_hh.id,
+                    pseudonym=pseudo,
+                    age_years=age,
+                    sex=sex,
+                    pregnancy_status=preg,
+                    chronic_flags_json=flags,
+                )
+                db.add(m)
+                db.flush()
+                if first_member_id is None:
+                    first_member_id = m.id
+        elif existing_hh.asha_user_id is None and asha_user_id is not None:
+            existing_hh.asha_user_id = asha_user_id
+    db.commit()
+
+    if asha_user is not None and first_member_id is not None:
+        existing_asha_case = db.execute(
+            select(Case).where(Case.member_id == first_member_id)
+        ).scalar_one_or_none()
+        if existing_asha_case is None:
+            c = Case(
+                subject_id=f"asha_member_{first_member_id[:8]}",
+                member_id=first_member_id,
+                created_by_user_id=asha_user.id,
+                language="ta",
+                current_triage_level="AMBER",
+                status="open",
+            )
+            db.add(c)
+            db.flush()
+            db.add(
+                Reminder(
+                    case_id=c.id,
+                    due_at=datetime.now(timezone.utc),
+                    channel="in_app",
+                    message="Follow up on antenatal check-up and blood pressure today.",
+                    status="scheduled",
+                )
+            )
+            db.commit()
 
     # Seed the 5 scenarios idempotently
     triage_svc = TriageService(llm_provider=None, allow_draft_rules=True)
@@ -171,6 +236,57 @@ def seed_demo_data(db: Session, *, index_dir: Path | None = None) -> dict[str, i
     }
 
 
+def _write_demo_accounts_doc() -> Path:
+    """Write local gitignored docs/demo-accounts.md with current seeded staff credentials."""
+    accounts = [
+        (
+            "Admin",
+            os.environ.get("SEED_ADMIN_USERNAME", "admin"),
+            os.environ.get("SEED_ADMIN_EMAIL", "admin@arogyapath.local"),
+            os.environ.get("SEED_ADMIN_PASSWORD", ""),
+            "/admin",
+            "Verified (Bootstrap)",
+        ),
+        (
+            "Clinician (Doctor)",
+            os.environ.get("SEED_CLINICIAN_USERNAME", "clinician1"),
+            os.environ.get("SEED_CLINICIAN_EMAIL", "clinician1@arogyapath.local"),
+            os.environ.get("SEED_CLINICIAN_PASSWORD", ""),
+            "/clinician",
+            "Verified (Tamil Nadu Medical Council — TNMC-DEMO-001)",
+        ),
+        (
+            "ASHA Worker",
+            os.environ.get("SEED_ASHA_USERNAME", "asha1"),
+            os.environ.get("SEED_ASHA_EMAIL", "asha1@arogyapath.local"),
+            os.environ.get("SEED_ASHA_PASSWORD", ""),
+            "/asha",
+            "Active (2 sample households assigned)",
+        ),
+    ]
+    lines = [
+        "# ArogyaPath Local Demo Accounts (Gitignored)",
+        "",
+        "Generated by `make demo` (`backend/scripts/seed_demo.py`). **Do not commit this file.**",
+        "Password login works only when `ALLOW_PASSWORD_LOGIN=true` outside production.",
+        "",
+        "| Role | Username | Email | Password | Dashboard | Status |",
+        "|---|---|---|---|---|---|",
+    ]
+    for role, uname, email, pwd, route, status_txt in accounts:
+        lines.append(f"| {role} | `{uname}` | `{email}` | `{pwd}` | `{route}` | {status_txt} |")
+    lines.append("")
+
+    out_path = REPO_ROOT / "docs" / "demo-accounts.md"
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    out_path.write_text("\n".join(lines), encoding="utf-8")
+
+    print("\nDemo Staff Sign-In Details (also written to docs/demo-accounts.md):")
+    for role, uname, email, pwd, route, _ in accounts:
+        print(f"  [{role}] username={uname} email={email} password={pwd} dashboard={route}")
+    return out_path
+
+
 def main() -> int:
     """CLI entrypoint for `make demo`."""
     parser = argparse.ArgumentParser(description="Seed ArogyaPath demo database and indexes.")
@@ -198,10 +314,9 @@ def main() -> int:
         engine.dispose()
 
     print(f"Demo seed complete: {stats}")
+    _write_demo_accounts_doc()
     if generated:
-        print("Ephemeral demo credentials generated for unset env vars:")
-        for k, v in generated.items():
-            print(f"  {k}={v}")
+        print("(Random ephemeral passwords were generated for unset env vars above.)")
     return 0
 
 

@@ -1,0 +1,42 @@
+complaint_area: ear_nose_throat
+questions:
+  - id: ql_ent_stridor
+    text_en: "Is there a high-pitched harsh noise when breathing in (stridor)?"
+    text_ta: "மூச்சு இழுக்கும்போது தொண்டையில் கரகரப்பான சத்தம் வருகிறதா?"
+    answer_type: yes_no
+    ontology_feature: stridor
+    informs_rules: [BREATH_002, BREATH_004]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_ent_choking
+    text_en: "Is anything stuck in the throat or causing sudden choking?"
+    text_ta: "தொண்டையில் ஏதேனும் சிக்கி மூச்சுத் திணறுகிறதா?"
+    answer_type: yes_no
+    ontology_feature: choking_airway_obstruction
+    informs_rules: [BREATH_002]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_ent_ear_child
+    text_en: "Does the child have ear pain, tugging at the ear, or ear discharge?"
+    text_ta: "குழந்தைக்கு காது வலி அல்லது காதில் சீழ்/திரவம் வருகிறதா?"
+    answer_type: yes_no
+    ontology_feature: ear_pain_discharge_child
+    informs_rules: [PED_006]
+    applies_when: {age_group: child, sex: any, pregnant: null}
+    priority: 30
+    is_red_flag: false
+    review: needed
+  - id: ql_ent_sore_throat
+    text_en: "Do they only have a mild sore throat or scratchy throat?"
+    text_ta: "லேசான தொண்டை வலி அல்லது கரகரப்பு மட்டுமே உள்ளதா?"
+    answer_type: choice
+    ontology_feature: mild_sore_throat
+    informs_rules: [OTHER_006]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 50
+    is_red_flag: false
+    review: needed

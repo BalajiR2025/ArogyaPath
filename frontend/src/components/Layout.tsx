@@ -8,6 +8,7 @@ import {
 } from "lucide-react";
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
+import type { StaffStoredAuth } from "../services/offlineCache";
 import type { AppLanguage } from "../types/api";
 import { BrandMark } from "./BrandMark";
 import { PrivacyModal } from "./UiPrimitives";
@@ -29,7 +30,8 @@ interface LayoutProps {
   onOpenHospitals: () => void;
   onOpenSchemes: () => void;
   onOpenSignIn: () => void;
-  onOpenAsha?: () => void;
+  staffAuth?: StaffStoredAuth | null;
+  onOpenStaffDashboard?: (role: "admin" | "clinician" | "asha") => void;
   children: ReactNode;
 }
 
@@ -47,7 +49,8 @@ export function Layout({
   onOpenHospitals,
   onOpenSchemes,
   onOpenSignIn,
-  onOpenAsha,
+  staffAuth = null,
+  onOpenStaffDashboard,
   children,
 }: LayoutProps) {
   const { t } = useTranslation();
@@ -132,14 +135,24 @@ export function Layout({
               {lang === "ta" ? "English" : "தமிழ்"}
             </button>
 
-            {onOpenAsha ? (
+            {staffAuth && staffAuth.role !== "patient" && onOpenStaffDashboard ? (
               <button
                 type="button"
-                onClick={onOpenAsha}
-                data-testid="asha-mode-btn"
-                className="hidden md:inline-flex min-h-[48px] px-3 rounded-xl border border-slate-300 bg-white hover:bg-slate-50 text-slate-800 font-semibold text-sm items-center ap-motion"
+                onClick={() => onOpenStaffDashboard(staffAuth.role as "admin" | "clinician" | "asha")}
+                data-testid={
+                  staffAuth.role === "asha"
+                    ? "asha-mode-btn"
+                    : staffAuth.role === "clinician"
+                      ? "clinician-dashboard-link"
+                      : "admin-dashboard-link"
+                }
+                className="inline-flex min-h-[48px] px-3 rounded-xl border border-[#99CDD6] bg-[#E6F3F5] hover:bg-[#D4ECF0] text-[#084752] font-bold text-sm items-center ap-motion"
               >
-                {t("app.ashaMode")}
+                {staffAuth.role === "admin"
+                  ? "Admin Dashboard"
+                  : staffAuth.role === "clinician"
+                    ? "Doctor Dashboard"
+                    : "ASHA Dashboard"}
               </button>
             ) : null}
 
@@ -202,14 +215,14 @@ export function Layout({
 
       <main
         id="main-content"
-        className="flex-1 max-w-5xl w-full mx-auto px-4 py-6 pb-8"
+        className="flex-1 max-w-5xl w-full mx-auto px-4 py-6 pb-24 md:pb-8"
       >
         {children}
       </main>
 
       <footer
         data-testid="disclaimer-footer"
-        className="bg-white border-t border-slate-200 px-4 py-5 text-sm text-slate-700"
+        className="bg-white border-t border-slate-200 px-4 py-5 pb-20 md:pb-5 text-sm text-slate-700"
       >
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div className="space-y-1">
@@ -235,7 +248,7 @@ export function Layout({
       <nav
         aria-label="Mobile quick navigation"
         data-testid="mobile-bottom-nav"
-        className="md:hidden sticky bottom-0 z-30 bg-white border-t border-slate-200 shadow-[0_-2px_10px_rgba(15,23,42,0.06)] grid grid-cols-4"
+        className="md:hidden fixed bottom-0 left-0 right-0 z-30 bg-white border-t border-slate-200 shadow-[0_-2px_10px_rgba(15,23,42,0.06)] grid grid-cols-4"
       >
         <button
           type="button"

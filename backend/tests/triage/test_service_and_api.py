@@ -168,16 +168,20 @@ def test_api_end_to_end_red_amber_green_and_audit_i4(test_settings: Settings) ->
         amber_body = start_green.json()
         assert amber_body["level"] == "AMBER"
         assert amber_body["llm_used"] is True
-        assert len(amber_body["open_questions"]) == 3
+        assert 3 <= len(amber_body["open_questions"]) <= 8
 
-        answers = [{"question_id": q["id"], "answer": False} for q in amber_body["open_questions"]]
-        ans_resp = client.post(
-            f"/triage/{amber_body['session_id']}/answer",
-            headers=headers,
-            json={"answers": answers},
-        )
-        assert ans_resp.status_code == 200
-        green_body = ans_resp.json()
+        green_body = amber_body
+        for _ in range(8):
+            if not green_body["open_questions"]:
+                break
+            answers = [{"question_id": q["id"], "answer": False} for q in green_body["open_questions"]]
+            ans_resp = client.post(
+                f"/triage/{amber_body['session_id']}/answer",
+                headers=headers,
+                json={"answers": answers},
+            )
+            assert ans_resp.status_code == 200
+            green_body = ans_resp.json()
         assert green_body["level"] == "GREEN"
         assert green_body["open_questions"] == []
 

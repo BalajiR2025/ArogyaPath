@@ -1,0 +1,42 @@
+complaint_area: eye
+questions:
+  - id: ql_eye_penetrating_injury
+    text_en: "Has a sharp object, chemical, or severe blow injured the eye?"
+    text_ta: "கண்ணில் கூர்மையான பொருள், ரசாயனம் அல்லது பலமான அடி பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: penetrating_eye_injury
+    informs_rules: [OTHER_001]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 5
+    is_red_flag: true
+    review: needed
+  - id: ql_eye_vision_loss
+    text_en: "Is there sudden vision loss, double vision, or inability to see clearly?"
+    text_ta: "திடீரென்று பார்வை இழப்பு அல்லது மங்கலான பார்வை ஏற்பட்டதா?"
+    answer_type: yes_no
+    ontology_feature: sudden_vision_loss
+    informs_rules: [OTHER_001, BRAIN_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 10
+    is_red_flag: true
+    review: needed
+  - id: ql_eye_photophobia
+    text_en: "Do bright lights hurt the eyes severely along with headache?"
+    text_ta: "தலைவலியுடன் வெளிச்சத்தைப் பார்க்கும்போது கண்களில் கடுமையான வலி உள்ளதா?"
+    answer_type: yes_no
+    ontology_feature: photophobia
+    informs_rules: [BRAIN_005]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 25
+    is_red_flag: true
+    review: needed
+  - id: ql_eye_jaundice
+    text_en: "Have the whites of the eyes turned yellow?"
+    text_ta: "கண்களின் வெள்ளைப் பகுதி மஞ்சள் நிறமாக மாறியுள்ளதா?"
+    answer_type: choice
+    ontology_feature: jaundice_yellow_eyes
+    informs_rules: [OTHER_003]
+    applies_when: {age_group: any, sex: any, pregnant: null}
+    priority: 45
+    is_red_flag: false
+    review: needed

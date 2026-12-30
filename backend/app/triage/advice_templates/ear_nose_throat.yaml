@@ -1,0 +1,38 @@
+complaint_area: ear_nose_throat
+review: needed
+levels:
+  RED:
+    level_and_why_en: "Emergency (RED): Throat swelling, trouble swallowing saliva/breathing, or heavy nose/ear bleeding needs immediate emergency care."
+    level_and_why_ta: "அவசரம் (சிவப்பு): தொண்டை வீக்கம், விழுங்க/மூச்சு விட முடியாமை அல்லது அதிக இரத்தப்போக்கிற்கு உடனடி அவசர சிகிச்சை தேவை."
+    what_to_do_now_en: "Call 108 immediately or go to the nearest 24x7 emergency hospital. Sit upright and lean slightly forward if bleeding from the nose."
+    what_to_do_now_ta: "உடனடியாக 108-க்கு அழைக்கவும் அல்லது 24x7 அவசர மருத்துவமனைக்குச் செல்லவும்."
+    warning_signs_en: "Noisy breathing, drooling, inability to swallow, facial/neck swelling, or continuous nosebleed."
+    warning_signs_ta: "மூச்சுச் சத்தம், எச்சில் விழுங்க முடியாமை, முகம்/கழுத்து வீக்கம் அல்லது நிற்காத மூக்கு இரத்தப்போக்கு."
+    when_to_go_to_hospital_en: "Immediately — go to emergency care right now."
+    when_to_go_to_hospital_ta: "உடனடியாக — இப்போதே அவசர சிகிச்சைக்குச் செல்லவும்."
+    facility_type_en: "24x7 Emergency & ENT Hospital"
+    facility_type_ta: "24x7 அவசர மற்றும் காது-மூக்கு-தொண்டை (ENT) மருத்துவமனை"
+  AMBER:
+    level_and_why_en: "Urgent (AMBER): Severe ear pain, high fever with sore throat, or sinus pain needs a same-day doctor check."
+    level_and_why_ta: "அவசரப் பரிசோதனை (மஞ்சள்): கடுமையான காது வலி, காய்ச்சலுடன் தொண்டை வலி ஆகியவற்றிற்கு இன்று மருத்துவர் பரிசோதனை தேவை."
+    what_to_do_now_en: "Keep hydrated and visit a clinic or ENT OPD today."
+    what_to_do_now_ta: "போதுமான நீர் அருந்தி, இன்றுக்குள் கிளினிக் அல்லது ENT பிரிவிற்குச் செல்லவும்."
+    warning_signs_en: "Difficulty breathing or swallowing, neck swelling, dizziness, or ear discharge with high fever."
+    warning_signs_ta: "மூச்சு அல்லது விழுங்குவதில் சிரமம், கழுத்து வீக்கம், தலைசுற்றல் அல்லது காய்ச்சலுடன் காது வடிதல்."
+    when_to_go_to_hospital_en: "Today within a few hours, or immediately via 108 if breathing/swallowing becomes hard."
+    when_to_go_to_hospital_ta: "இன்று சில மணி நேரத்திற்குள் செல்லவும்; மூச்சு/விழுங்குவதில் சிரமம் ஏற்பட்டால் உடனே 108-க்கு அழைக்கவும்."
+    facility_type_en: "Primary Health Centre (PHC) / CHC / ENT Clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) / CHC / ENT கிளினிக்"
+  GREEN:
+    level_and_why_en: "Routine (GREEN): Mild sore throat, blocked nose, or mild ear discomfort without fever or breathing warning signs."
+    level_and_why_ta: "சாதாரண நிலை (பச்சை): காய்ச்சல் அல்லது சுவாச அபாய அறிகுறிகள் இல்லாத லேசான தொண்டை/மூக்கு/காது அசௌகரியம்."
+    what_to_do_now_en: "Monitor symptoms and consult a clinic if pain or congestion lasts more than a few days."
+    what_to_do_now_ta: "அறிகுறிகளைக் கவனிக்கவும்; வலி அல்லது அடைப்பு சில நாட்களுக்கு மேல் நீடித்தால் மருத்துவரை அணுகவும்."
+    warning_signs_en: "High fever, severe pain, ear discharge, trouble swallowing, or breathing difficulty."
+    warning_signs_ta: "அதிக காய்ச்சல், கடுமையான வலி, காது வடிதல், விழுங்க முடியாமை அல்லது மூச்சுத் திணறல்."
+    when_to_go_to_hospital_en: "If fever starts, pain worsens, or symptoms last over 3–4 days."
+    when_to_go_to_hospital_ta: "காய்ச்சல் வந்தால், வலி அதிகரித்தால் அல்லது அறிகுறிகள் 3–4 நாட்களுக்கு மேல் நீடித்தால்."
+    facility_type_en: "Primary Health Centre (PHC) or local clinic"
+    facility_type_ta: "ஆரம்ப சுகாதார நிலையம் (PHC) அல்லது அருகிலுள்ள கிளினிக்"
+    home_care_en: "Gargle with warm salt water, drink warm fluids, and rest your voice."
+    home_care_ta: "வெதுவெதுப்பான உப்பு நீரில் வாய் கொப்பளிக்கவும், வெதுவெதுப்பான நீர் அருந்தி ஓய்வெடுக்கவும்."
