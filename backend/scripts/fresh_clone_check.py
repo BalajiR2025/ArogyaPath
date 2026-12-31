@@ -66,7 +66,6 @@ def main() -> int:
         run_env["JWT_SECRET"] = "fresh-clone-check-jwt-secret-0123456789abcdef0123456789abcdef"
         run_env["ENVIRONMENT"] = "development"
         run_env["LLM_PROVIDER"] = "none"
-        run_env["ALLOW_EXTERNAL_LLM"] = "false"
 
         _run([py_exe, "-m", "alembic", "upgrade", "head"], cwd=backend_dir, env=run_env)
         _run([py_exe, "scripts/fetch_models.py"], cwd=backend_dir, env=run_env)

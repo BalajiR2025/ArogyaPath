@@ -33,6 +33,15 @@ jobs:
           DATABASE_URL=sqlite:///./_ci_alembic_check.db alembic check
           rm -f _ci_alembic_check.db
 
+      - name: Cache ONNX models
+        uses: actions/cache@v4
+        with:
+          path: backend/app/schemes/models
+          key: onnx-models-${{ hashFiles('backend/app/schemes/models_manifest.json') }}
+
+      - name: Fetch and verify ONNX models
+        run: python scripts/fetch_models.py
+
       - name: Run pytest
         run: pytest
 
