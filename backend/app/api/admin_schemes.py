@@ -16,6 +16,7 @@ from app.core.database import get_db
 from app.core.security import Principal, Role, require_roles
 from app.models.auth import AuditLog
 from app.models.scheme import Scheme, SchemeChunk
+from app.schemes.eligibility import load_scheme_rules, verify_scheme_rule_yaml
 from app.schemes.embeddings import EmbeddingBackend, get_sentence_transformer_backend
 from app.schemes.indexer import (
     DEFAULT_CORPUS_DIR,
@@ -205,3 +206,55 @@ def list_refused_scheme_questions(
         if len(out) >= limit:
             break
     return out
+
+
+@router.get("/rules")
+def list_scheme_rules_admin(
+    _principal: Principal = Depends(require_roles(Role.ADMIN, Role.CLINICIAN)),
+) -> list[dict[str, object]]:
+    """List all scheme eligibility YAML rules with draft/approved verification status."""
+    load_scheme_rules.cache_clear()
+    return [
+        {
+            "scheme_id": r.id,
+            "name": r.name,
+            "level": r.level,
+            "source_url": r.source_url,
+            "last_verified": r.last_verified,
+            "rule_status": r.status,
+            "verified_by": r.verified_by,
+            "verified_at": r.verified_at,
+        }
+        for r in load_scheme_rules()
+    ]
+
+
+@router.post("/rules/{scheme_id}/verify")
+def verify_scheme_rule(
+    scheme_id: str,
+    principal: Principal = Depends(require_roles(Role.ADMIN)),
+    db: Session = Depends(get_db),
+) -> dict[str, object]:
+    """Mark a scheme eligibility YAML rule as Verified (approved) and audit-log."""
+    try:
+        spec = verify_scheme_rule_yaml(scheme_id, verified_by=principal.subject_id)
+    except FileNotFoundError as exc:
+        raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=str(exc)) from exc
+
+    AuditRepository(db).log(
+        actor=principal.subject_id,
+        actor_role=principal.role.value,
+        action="admin.scheme_rule_verified",
+        payload={
+            "scheme_id": spec.id,
+            "verified_by": spec.verified_by,
+            "verified_at": spec.verified_at,
+        },
+    )
+    db.commit()
+    return {
+        "scheme_id": spec.id,
+        "rule_status": spec.status,
+        "verified_by": spec.verified_by,
+        "verified_at": spec.verified_at,
+    }

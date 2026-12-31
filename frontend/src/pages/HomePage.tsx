@@ -215,7 +215,7 @@ export function HomePage({
             </h2>
             <p className="text-sm font-bold text-[#084752]" data-testid="trust-review-status">
               {hasApprovedReviewers
-                ? t("home.trustReviewedBy", { reviewers: reviewerText })
+                ? `${trustSummary!.approved_rule_count} of ${trustSummary!.total_rule_count ?? trustSummary!.approved_rule_count} rules clinician-approved (${reviewerText})`
                 : t("home.trustInProgress")}
             </p>
             <p className="text-sm text-slate-700 leading-relaxed">

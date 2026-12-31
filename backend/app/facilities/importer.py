@@ -16,6 +16,12 @@ from sqlalchemy.orm import Session
 
 from app.core.config import get_settings
 from app.core.database import create_db_engine, create_session_factory
+from app.facilities.districts import (
+    check_point_in_district,
+    is_within_tamil_nadu,
+    normalise_district,
+)
+from app.facilities.manifest_guard import UNKNOWN_SOURCE_LABEL, check_import_manifest
 from app.models.facility import Facility, FacilityCapability
 
 ALLOWED_FACILITY_TYPES = {"PHC", "CHC", "taluk", "district", "private", "medical_college"}
@@ -251,6 +257,16 @@ class FacilityCSVRow(BaseModel):
             verified_by=self.verified_by,
             verified_at=self.verified_at,
         )
+
+        canonical = normalise_district(self.district)
+        if canonical is None:
+            raise ValueError(f"Unmapped Tamil Nadu district: '{self.district}'")
+        self.district = canonical
+
+        if not is_within_tamil_nadu(self.lat, self.lon):
+            raise ValueError(
+                f"Facility '{self.name}' coordinates ({self.lat}, {self.lon}) are outside Tamil Nadu"
+            )
         return self
 
 
@@ -278,9 +294,30 @@ def parse_facility_csv(csv_path: Path) -> list[FacilityCSVRow]:
     return rows
 
 
-def import_facilities_csv(db: Session, csv_path: Path = DEFAULT_DISTRICTS_CSV) -> ImportSummary:
+def import_facilities_csv(
+    db: Session,
+    csv_path: Path = DEFAULT_DISTRICTS_CSV,
+    *,
+    allow_unknown_source: bool = False,
+    manifest_path: Path | None = None,
+) -> ImportSummary:
     """Validate and upsert facilities and their capabilities into the database."""
+    manifest_res = check_import_manifest(
+        csv_path,
+        allow_unknown_source=allow_unknown_source,
+        manifest_path=manifest_path,
+    )
     validated_rows = parse_facility_csv(csv_path)
+    if manifest_res.use_unknown_source_label:
+        for row in validated_rows:
+            row.source_url = UNKNOWN_SOURCE_LABEL
+            row.sources_json = [
+                {
+                    "name": UNKNOWN_SOURCE_LABEL,
+                    "url": UNKNOWN_SOURCE_LABEL,
+                    "retrieved_at": row.last_verified.isoformat(),
+                }
+            ]
     created = 0
     updated = 0
 
@@ -373,6 +410,11 @@ def main(argv: Sequence[str] | None = None) -> int:
         default=str(DEFAULT_DISTRICTS_CSV),
         help="Path to facilities CSV (defaults to facilities_districts.csv)",
     )
+    parser.add_argument(
+        "--allow-unknown-source",
+        action="store_true",
+        help="Allow importing from data/imports/ with unfilled MANIFEST.yaml (labels rows 'Source unknown')",
+    )
     args = parser.parse_args(argv)
 
     settings = get_settings()
@@ -380,7 +422,11 @@ def main(argv: Sequence[str] | None = None) -> int:
     session_factory = create_session_factory(engine)
     try:
         with session_factory() as db:
-            summary = import_facilities_csv(db, Path(args.csv_path))
+            summary = import_facilities_csv(
+                db,
+                Path(args.csv_path),
+                allow_unknown_source=args.allow_unknown_source,
+            )
             print(
                 f"Imported {summary.total_rows} rows (created={summary.created}, updated={summary.updated})"
             )

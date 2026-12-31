@@ -1,0 +1,31 @@
+id: scheme_c07
+name: Pradhan Mantri Matru Vandana Yojana (PMMVY)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- maternity
+- children
+- employees
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: pregnant
+    op: is_true
+documents_required:
+- Identity proof
+- Bank or post-office account details
+- Pregnancy and ANC record
+- Birth record
+- Immunization record
+how_to_apply: Register your pregnancy early at the nearest Anganwadi Centre or health
+  facility and obtain your MCP (Mother & Child Protection) Card. | Submit the PMMVY
+  form via your Anganwadi/ASHA worker or https://pmmvy.wcd.gov.in/ with Aadhaar and
+  Aadhaar-seeded bank/post-office account. | Complete antenatal checkups, institutional
+  delivery, and child immunization milestones to receive DBT instalments directly
+  in your account.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

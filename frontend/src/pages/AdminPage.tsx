@@ -3,6 +3,7 @@ import {
   addAdminStaff,
   approveRuleVersion,
   deleteAdminStaff,
+  getAdminCoverageReport,
   getApprovedRulesCsvUrl,
   getRuleVersionsDiff,
   issueHospitalLink,
@@ -11,6 +12,7 @@ import {
   listAdminRefusedSchemeQuestions,
   listAdminRules,
   listAdminSchemeDocs,
+  listAdminSchemeRules,
   listAdminStaff,
   loginStaffUser,
   queryAdminAudit,
@@ -23,22 +25,25 @@ import {
   uploadAdminSchemeDoc,
   verifyAdminAuditChain,
   verifyAdminFacility,
+  verifyAdminSchemeRule,
 } from "../services/api";
 import type {
   AdminFacilityResponse,
   AuditEntryResponse,
   AuditVerificationResponse,
+  CoverageReportResponse,
   LLMProviderHealthItem,
   RefusedSchemeQuestionItem,
   RuleTestResponse,
   RuleVersionResponse,
   RuleVersionsDiffResponse,
   SchemeDocSummaryResponse,
+  SchemeRuleAdminItem,
   StaffMemberResponse,
   StaffRole,
 } from "../types/api";
 
-type AdminTab = "staff" | "rules" | "facilities" | "schemes" | "audit" | "providers";
+type AdminTab = "staff" | "rules" | "facilities" | "schemes" | "coverage" | "audit" | "providers";
 
 const ADMIN_AUTH_KEY = "arogyapath_admin_auth";
 
@@ -126,6 +131,13 @@ export function AdminPage() {
   const [staffVerified, setStaffVerified] = useState(false);
   const [staffStatus, setStaffStatus] = useState<string | null>(null);
   const [llmProviders, setLlmProviders] = useState<LLMProviderHealthItem[]>([]);
+  const [coverage, setCoverage] = useState<CoverageReportResponse | null>(null);
+  const [schemeRules, setSchemeRules] = useState<SchemeRuleAdminItem[]>([]);
+  const [schemeRuleStatus, setSchemeRuleStatus] = useState<string | null>(null);
+
+  const loadCoverage = useCallback(async (tok: string) => {
+    setCoverage(await getAdminCoverageReport(tok));
+  }, []);
 
   const loadProviders = useCallback(async (tok: string) => {
     setLlmProviders(await listAdminLLMProviders(tok));
@@ -149,12 +161,14 @@ export function AdminPage() {
   }, []);
 
   const loadDocs = useCallback(async (tok: string) => {
-    const [docs, refused] = await Promise.all([
+    const [docs, refused, sRules] = await Promise.all([
       listAdminSchemeDocs(tok),
       listAdminRefusedSchemeQuestions(tok),
+      listAdminSchemeRules(tok),
     ]);
     setSchemeDocs(docs);
     setRefusedQuestions(refused);
+    setSchemeRules(sRules);
   }, []);
 
   const loadAudit = useCallback(async (tok: string) => {
@@ -175,9 +189,10 @@ export function AdminPage() {
     if (tab === "rules") void loadRules(auth.token);
     if (tab === "facilities") void loadFacilities(auth.token);
     if (tab === "schemes") void loadDocs(auth.token);
+    if (tab === "coverage") void loadCoverage(auth.token);
     if (tab === "audit") void loadAudit(auth.token);
     if (tab === "providers") void loadProviders(auth.token);
-  }, [auth, tab, loadStaff, loadRules, loadFacilities, loadDocs, loadAudit, loadProviders]);
+  }, [auth, tab, loadStaff, loadRules, loadFacilities, loadDocs, loadCoverage, loadAudit, loadProviders]);
 
   async function handleLogin(e: React.FormEvent) {
     e.preventDefault();
@@ -341,6 +356,7 @@ export function AdminPage() {
             ["rules", "Rules Lifecycle"],
             ["facilities", "Facilities"],
             ["schemes", "Scheme Docs"],
+            ["coverage", "Coverage Report"],
             ["audit", "Audit Viewer"],
             ["providers", "LLM Providers"],
           ] as const
@@ -752,6 +768,56 @@ export function AdminPage() {
             ))}
           </ul>
 
+          <div className="pt-4 border-t border-slate-200 space-y-2" data-testid="admin-scheme-rules-verify">
+            <h3 className="text-lg font-black text-slate-900">
+              Scheme Eligibility Rules Verification ({schemeRules.length})
+            </h3>
+            {schemeRuleStatus ? (
+              <p className="text-sm font-bold text-[#084752]">{schemeRuleStatus}</p>
+            ) : null}
+            <ul className="space-y-2">
+              {schemeRules.map((sr) => (
+                <li
+                  key={sr.scheme_id}
+                  className="p-3 rounded-xl border border-slate-300 flex flex-wrap items-center justify-between gap-2 text-sm"
+                >
+                  <div>
+                    <div className="font-extrabold text-slate-900">
+                      {sr.name} ({sr.scheme_id})
+                    </div>
+                    <div className="text-xs text-slate-600">
+                      Status: <span className="font-bold">{sr.rule_status}</span>
+                      {sr.verified_by ? ` · Verified by ${sr.verified_by}` : ""}
+                      {sr.source_url ? ` · ${sr.source_url}` : ""}
+                    </div>
+                  </div>
+                  {sr.rule_status !== "verified" ? (
+                    <button
+                      type="button"
+                      onClick={async () => {
+                        setSchemeRuleStatus(null);
+                        try {
+                          const res = await verifyAdminSchemeRule(auth.token, sr.scheme_id);
+                          setSchemeRuleStatus(`Marked ${res.scheme_id} verified.`);
+                          await loadDocs(auth.token);
+                        } catch (err) {
+                          setSchemeRuleStatus(err instanceof Error ? err.message : "Verify failed");
+                        }
+                      }}
+                      className="min-h-[38px] px-3 rounded-xl bg-emerald-700 text-white font-bold text-xs"
+                    >
+                      Mark Verified
+                    </button>
+                  ) : (
+                    <span className="px-2.5 py-1 rounded-full bg-emerald-100 text-emerald-900 text-xs font-bold">
+                      Verified
+                    </span>
+                  )}
+                </li>
+              ))}
+            </ul>
+          </div>
+
           <div className="pt-4 border-t border-slate-200 space-y-2" data-testid="admin-refused-questions">
             <h3 className="text-lg font-black text-slate-900">
               Refused Scheme Questions (No Personal Data)
@@ -771,6 +837,63 @@ export function AdminPage() {
               </ul>
             )}
           </div>
+        </div>
+      ) : null}
+
+      {tab === "coverage" ? (
+        <div className="bg-white rounded-2xl border-2 border-slate-300 p-5 space-y-4" data-testid="admin-coverage-panel">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <h2 className="text-xl font-black text-slate-900">Verification Coverage Report</h2>
+            <button
+              type="button"
+              onClick={() => void loadCoverage(auth.token)}
+              className="min-h-[40px] px-4 rounded-xl bg-slate-900 text-white font-bold text-xs"
+            >
+              Refresh
+            </button>
+          </div>
+          {!coverage ? (
+            <p className="text-sm text-slate-600">Loading coverage report...</p>
+          ) : (
+            <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+              <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                <div className="text-xs font-bold uppercase text-slate-600">Triage Rules Approved</div>
+                <div className="text-2xl font-extrabold text-[#084752] mt-1">
+                  {coverage.triage_rules.percent}%
+                </div>
+                <div className="text-xs text-slate-700 mt-1">
+                  {coverage.triage_rules.approved} of {coverage.triage_rules.total} rules
+                </div>
+              </div>
+              <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                <div className="text-xs font-bold uppercase text-slate-600">Scheme Rules Verified</div>
+                <div className="text-2xl font-extrabold text-[#084752] mt-1">
+                  {coverage.scheme_rules.percent}%
+                </div>
+                <div className="text-xs text-slate-700 mt-1">
+                  {coverage.scheme_rules.verified} of {coverage.scheme_rules.total} schemes
+                </div>
+              </div>
+              <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                <div className="text-xs font-bold uppercase text-slate-600">Major Hospitals Verified</div>
+                <div className="text-2xl font-extrabold text-[#084752] mt-1">
+                  {coverage.major_hospitals.percent}%
+                </div>
+                <div className="text-xs text-slate-700 mt-1">
+                  {coverage.major_hospitals.verified} of {coverage.major_hospitals.total} major hospitals
+                </div>
+              </div>
+              <div className="p-4 rounded-xl border border-slate-200 bg-slate-50">
+                <div className="text-xs font-bold uppercase text-slate-600">All Facilities Verified</div>
+                <div className="text-2xl font-extrabold text-[#084752] mt-1">
+                  {coverage.all_facilities.percent}%
+                </div>
+                <div className="text-xs text-slate-700 mt-1">
+                  {coverage.all_facilities.verified} of {coverage.all_facilities.total} facilities
+                </div>
+              </div>
+            </div>
+          )}
         </div>
       ) : null}
 
@@ -1114,6 +1237,34 @@ export function AdminPage() {
                     </strong>
                   </div>
                 </div>
+                {p.keys && p.keys.length > 0 ? (
+                  <div className="pt-2 border-t border-slate-200 space-y-1.5">
+                    <div className="text-[11px] font-bold uppercase text-slate-500">Key Pool</div>
+                    {p.keys.map((k) => (
+                      <div
+                        key={k.alias}
+                        data-testid={`provider-key-${k.alias}`}
+                        className="flex items-center justify-between gap-2 text-xs bg-white px-2.5 py-1.5 rounded-lg border border-slate-200"
+                      >
+                        <span className="font-mono font-bold text-slate-800">{k.alias}</span>
+                        <span className="text-slate-600">{k.requests_used_today} today</span>
+                        <span
+                          className={`px-2 py-0.5 rounded-full text-[10px] font-bold ${
+                            k.status === "healthy"
+                              ? "bg-emerald-100 text-emerald-900"
+                              : k.status === "cooling_down"
+                                ? "bg-amber-100 text-amber-950"
+                                : "bg-red-100 text-red-900"
+                          }`}
+                        >
+                          {k.status === "cooling_down" && k.cooldown_until
+                            ? `cooling until ${k.cooldown_until.slice(11, 16)}Z`
+                            : k.status}
+                        </span>
+                      </div>
+                    ))}
+                  </div>
+                ) : null}
               </div>
             ))}
           </div>

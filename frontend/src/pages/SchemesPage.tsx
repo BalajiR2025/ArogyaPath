@@ -8,11 +8,13 @@ import {
   getSchemeCardPdfUrl,
   getSchemeCatalog,
   getSchemeChecklist,
+  searchFacilityDirectory,
   submitSchemeAskFeedback,
 } from "../services/api";
 import type {
   AppLanguage,
   EligibilityVerdict,
+  FacilityDetailResponse,
   SchemeAskResponse,
   SchemeAudience,
   SchemeCatalogItem,
@@ -55,6 +57,8 @@ export function SchemesPage({ lang }: SchemesPageProps) {
   const [ageGroup, setAgeGroup] = useState("adult");
 
   const [verdicts, setVerdicts] = useState<EligibilityVerdict[]>([]);
+  const [schemeHospitals, setSchemeHospitals] = useState<Record<string, FacilityDetailResponse[]>>({});
+  const [loadingHospitalsFor, setLoadingHospitalsFor] = useState<string | null>(null);
   const [question, setQuestion] = useState("");
   const [askResponse, setAskResponse] = useState<SchemeAskResponse | null>(null);
   const [feedbackSent, setFeedbackSent] = useState<"yes" | "no" | null>(null);
@@ -262,21 +266,36 @@ export function SchemesPage({ lang }: SchemesPageProps) {
                       {v.last_verified}
                     </p>
                   </div>
-                  <span
-                    className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full border font-bold text-sm ${badgeStyle}`}
-                  >
-                    {v.status === "eligible" ? (
-                      <CheckCircleIcon className="w-4 h-4" />
-                    ) : (
-                      <InfoIcon className="w-4 h-4" />
-                    )}
-                    <span>{statusLabel}</span>
-                  </span>
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      data-testid="rule-status-badge"
+                      className={`px-2.5 py-1 rounded-full text-xs font-bold border ${
+                        v.rule_status === "approved"
+                          ? "bg-emerald-50 text-emerald-900 border-emerald-300"
+                          : "bg-amber-50 text-amber-900 border-amber-300"
+                      }`}
+                    >
+                      {v.rule_status === "approved"
+                        ? `Verified${v.verified_by ? ` (${v.verified_by})` : ""}`
+                        : "Draft"}
+                    </span>
+                    <span
+                      className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full border font-bold text-sm ${badgeStyle}`}
+                    >
+                      {v.status === "eligible" ? (
+                        <CheckCircleIcon className="w-4 h-4" />
+                      ) : (
+                        <InfoIcon className="w-4 h-4" />
+                      )}
+                      <span>{statusLabel}</span>
+                    </span>
+                  </div>
                 </div>
 
                 {v.missing_fields.length > 0 ? (
-                  <p className="text-sm font-semibold text-amber-900">
-                    {t("schemes.missingLabel")}: {v.missing_fields.join(", ")}
+                  <p className="text-sm font-semibold text-amber-900" data-testid="missing-fields-prompt">
+                    {t("schemes.missingLabel")}: {v.missing_fields.join(", ")} — please enter{" "}
+                    {v.missing_fields.map((f) => f.replace(/_/g, " ")).join(", ")} above to check eligibility.
                   </p>
                 ) : null}
 
@@ -296,7 +315,55 @@ export function SchemesPage({ lang }: SchemesPageProps) {
                   >
                     {t("schemes.downloadCardBtn")}
                   </a>
+                  {v.hospital_scheme_name ? (
+                    <button
+                      type="button"
+                      data-testid={`hospitals-for-${v.scheme_id}`}
+                      onClick={async () => {
+                        setLoadingHospitalsFor(v.scheme_id);
+                        try {
+                          const res = await searchFacilityDirectory({
+                            scheme: v.hospital_scheme_name ?? undefined,
+                            limit: 5,
+                          });
+                          setSchemeHospitals((prev) => ({ ...prev, [v.scheme_id]: res.facilities }));
+                        } finally {
+                          setLoadingHospitalsFor(null);
+                        }
+                      }}
+                      className="min-h-[56px] px-4 rounded-xl bg-emerald-50 hover:bg-emerald-100 text-emerald-950 border border-emerald-300 font-bold"
+                    >
+                      {loadingHospitalsFor === v.scheme_id
+                        ? "Loading hospitals..."
+                        : `Hospitals near me (${v.hospital_scheme_name})`}
+                    </button>
+                  ) : null}
                 </div>
+                {schemeHospitals[v.scheme_id] ? (
+                  <div className="pt-2 border-t border-slate-200 space-y-1.5 text-xs">
+                    <div className="font-bold text-slate-800">
+                      Hospitals accepting {v.hospital_scheme_name}:
+                    </div>
+                    {schemeHospitals[v.scheme_id].length === 0 ? (
+                      <p className="text-slate-600">No matching hospitals found in directory.</p>
+                    ) : (
+                      <ul className="space-y-1">
+                        {schemeHospitals[v.scheme_id].map((h) => (
+                          <li key={h.id} className="flex flex-wrap justify-between gap-2 bg-slate-50 px-3 py-1.5 rounded-lg">
+                            <span className="font-semibold text-slate-900">
+                              {h.name} ({h.district})
+                            </span>
+                            {h.phone ? (
+                              <a href={`tel:${h.phone}`} className="font-bold text-[#0B5D6B] underline">
+                                {h.phone}
+                              </a>
+                            ) : null}
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </div>
+                ) : null}
               </li>
             );
           })}

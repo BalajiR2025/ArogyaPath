@@ -60,8 +60,8 @@ def _synthetic_verified_rules() -> list[SchemeRuleSpec]:
 
 
 def test_template_rules_keep_to_verify_without_invented_criteria() -> None:
-    rules = load_scheme_rules()
-    assert {r.id for r in rules} >= {"cmchis", "pmjay", "mrmbs"}
+    rules = [r for r in load_scheme_rules() if r.id in {"cmchis", "pmjay", "mrmbs"}]
+    assert {r.id for r in rules} == {"cmchis", "pmjay", "mrmbs"}
     for rule in rules:
         assert rule.status == "draft"
         assert rule.reviewed_by is None

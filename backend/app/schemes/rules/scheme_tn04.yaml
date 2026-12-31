@@ -1,0 +1,24 @@
+id: scheme_tn04
+name: Amma Arokiya Scheme
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Identity proof where required
+- Health or screening record
+how_to_apply: Visit your nearest Tamil Nadu Government PHC, Upgraded PHC, or Government
+  Hospital (especially if aged 30 years or above). | Present identity proof (if requested)
+  at the outpatient/NCD screening counter. | Undergo free blood pressure, diabetes,
+  and basic preventive health screening tests.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

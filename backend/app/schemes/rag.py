@@ -18,6 +18,7 @@ from app.schemes.eligibility import load_private_schemes, load_scheme_rules
 from app.schemes.embeddings import EmbeddingBackend
 from app.schemes.indexer import ChunkRecord
 from app.schemes.query_rewrite import rewrite_scheme_query
+from app.schemes.reranker import OnnxCrossEncoderReranker, rerank_candidates
 
 TOKEN_RE = re.compile(r"[\w\u0B80-\u0BFF]+", flags=re.UNICODE)
 
@@ -131,18 +132,20 @@ def retrieve_hybrid_chunks(
     faiss_index: "faiss.Index",
     records: list[ChunkRecord],
     embedding_backend: EmbeddingBackend,
-    top_k: int = 4,
+    top_k: int = 3,
     scheme_code: str | None = None,
     semantic_weight: float = 0.65,
     llm_provider: LLMProvider | None = None,
+    use_reranker: bool = True,
+    reranker: OnnxCrossEncoderReranker | None = None,
 ) -> tuple[list[tuple[ChunkRecord, float, float]], float]:
-    """Retrieve top chunks using rewritten query + FAISS cosine similarity + BM25 hybrid fusion."""
+    """Retrieve top-8 via FAISS+BM25 hybrid fusion, then cross-encoder rerank to top-3."""
     if not records or faiss_index.ntotal == 0:
         return [], 0.0
 
     rewritten = rewrite_scheme_query(query, llm_provider=llm_provider)
     q_vec = embedding_backend.encode([rewritten])
-    search_k = min(len(records), max(top_k * 3, 10))
+    search_k = min(len(records), max(top_k * 5, 25))
     distances, indices = faiss_index.search(np.ascontiguousarray(q_vec, dtype=np.float32), search_k)
 
     semantic_scores: dict[int, float] = {}
@@ -164,7 +167,17 @@ def retrieve_hybrid_chunks(
         scored.append((rec, sem, hybrid))
 
     scored.sort(key=lambda item: (item[2], item[1]), reverse=True)
-    top_items = scored[:top_k]
+    if use_reranker and scored:
+        pool = scored[: max(8, top_k)]
+        reranked = rerank_candidates(
+            rewritten,
+            [((rec, sem, hyb), hyb, rec.content) for rec, sem, hyb in pool],
+            top_k=top_k,
+            reranker=reranker,
+        )
+        top_items = [(rec, sem, hyb) for (rec, sem, hyb), _ce_score in reranked]
+    else:
+        top_items = scored[:top_k]
     best_similarity = max((item[1] for item in top_items), default=0.0)
     return top_items, round(best_similarity, 4)
 

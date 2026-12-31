@@ -266,8 +266,20 @@ def run_collection(
     reports_dir: Path = DEFAULT_REPORTS_DIR,
     out_csv: Path = DEFAULT_OUTPUT_CSV,
     use_cache: bool = True,
+    allow_unknown_source: bool = False,
 ) -> DedupeResult:
     """Run Overpass + Wikidata + data/raw parsers, merge/dedupe, check completeness, write CSV & reports."""
+    from app.facilities.manifest_guard import check_import_manifest
+
+    imports_dir = REPO_ROOT / "data" / "imports"
+    unknown_source_files: list[str] = []
+    if imports_dir.exists():
+        for f in sorted(imports_dir.iterdir()):
+            if f.is_file() and f.name not in {"MANIFEST.yaml", "README.md"}:
+                chk = check_import_manifest(f, allow_unknown_source=allow_unknown_source)
+                if chk.use_unknown_source_label:
+                    unknown_source_files.append(f.name)
+
     settings = get_settings()
     districts = settings.facility_districts
     allowed_set = set(districts)
@@ -277,7 +289,6 @@ def run_collection(
         collect_osm_overpass(
             districts,
             cache_dir=raw_dir / "cache",
-            overpass_url=settings.overpass_url,
             user_agent=settings.collector_user_agent,
             use_cache=use_cache,
         )
@@ -302,16 +313,30 @@ def run_collection(
     )
     write_facilities_csv(result.merged, out_csv)
     write_reports(result, reports_dir, completeness=completeness)
+    if unknown_source_files:
+        report_path = reports_dir / "data_quality_report.md"
+        if report_path.exists():
+            note = (
+                "\n## Unverified Imports (`--allow-unknown-source`)\n"
+                f"- Files imported without completed `MANIFEST.yaml` (labelled **Source unknown**): "
+                f"{', '.join(unknown_source_files)}\n"
+            )
+            report_path.write_text(report_path.read_text(encoding="utf-8") + note, encoding="utf-8")
     return result
 
 
 def main() -> int:
-    """CLI entrypoint for building the 5-district facility dataset and quality reports."""
+    """CLI entrypoint for building the 20-district facility dataset and quality reports."""
     parser = argparse.ArgumentParser(description="Collect and deduplicate Tamil Nadu district facilities.")
     parser.add_argument("--raw-dir", type=Path, default=DEFAULT_RAW_DIR)
     parser.add_argument("--reports-dir", type=Path, default=DEFAULT_REPORTS_DIR)
     parser.add_argument("--out-csv", type=Path, default=DEFAULT_OUTPUT_CSV)
     parser.add_argument("--refresh-osm", action="store_true", help="Ignore cached Overpass JSON and re-fetch.")
+    parser.add_argument(
+        "--allow-unknown-source",
+        action="store_true",
+        help="Allow running when data/imports/MANIFEST.yaml has TO FILL fields (labels records 'Source unknown').",
+    )
     args = parser.parse_args()
 
     res = run_collection(
@@ -319,6 +344,7 @@ def main() -> int:
         reports_dir=args.reports_dir,
         out_csv=args.out_csv,
         use_cache=not args.refresh_osm,
+        allow_unknown_source=args.allow_unknown_source,
     )
     print(
         f"Collected {len(res.merged)} canonical facilities "

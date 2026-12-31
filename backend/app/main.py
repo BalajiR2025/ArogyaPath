@@ -40,6 +40,7 @@ from app.models.auth import User
 from app.models.facility import Facility
 from app.models.triage import Rule
 from app.pathway.reminders import ReminderScheduler, create_notification_provider
+from app.triage.loader import load_rules
 
 logger = logging.getLogger("arogyapath.api")
 _UNSET = object()
@@ -219,8 +220,13 @@ def create_app(
                     seen_keys.add(key)
                     reviewers.append({"name": name, "registration_number": reg})
         latest_fac_dt = db.execute(select(func.max(Facility.last_verified))).scalar_one_or_none()
+        all_db_codes = db.execute(
+            select(Rule.rule_code).where(Rule.status != "retired").distinct()
+        ).scalars().all()
+        total_rules = len(all_db_codes) if all_db_codes else len(load_rules())
         return {
             "approved_rule_count": len(approved_rules),
+            "total_rule_count": total_rules,
             "reviewers": reviewers,
             "data_updated_at": latest_fac_dt.isoformat() if latest_fac_dt is not None else None,
         }

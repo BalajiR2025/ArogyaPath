@@ -8,6 +8,7 @@ from sqlalchemy.orm import Session
 
 from app.core.config import Settings
 from app.core.database import get_db
+from app.facilities.districts import normalise_district
 from app.facilities.index import FacilityIndex
 from app.facilities.need_mapper import FacilityNeed
 from app.facilities.recommender import (
@@ -100,9 +101,10 @@ def list_directory_facilities(
         index.refresh_from_db(db)
         records = index.all_records()
 
+    norm_district = (normalise_district(district) or district.strip()) if district else None
     matched = []
     for rec in records:
-        if district and rec.district.lower() != district.strip().lower():
+        if norm_district and rec.district.lower() != norm_district.lower():
             continue
         if facility_class and rec.facility_class.lower() != facility_class.strip().lower():
             continue

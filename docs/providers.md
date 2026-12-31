@@ -1,14 +1,19 @@
-# External LLM Providers: Free-Tier Limits & Data-Use Terms
+# External LLM Providers: Free-Tier Limits, Quota Scope & Terms
 
-Last verified: **2026-12-30**
+Last verified: **2026-12-31**
 
 > [!IMPORTANT]
-> **Privacy & Synthetic-Only Rule:** Before any text leaves the server, `redact_pii` strips names, phone numbers, emails, addresses, and ID-like digit strings. In addition, providers whose free tier allows prompt logging or model training are marked **`external-synthetic-only: true`** in `backend/app/llm/providers.yaml` and must **never** receive real patient data. Set `ALLOW_EXTERNAL_LLM=false` in `.env` to disable all external LLM network calls.
+> **Privacy & Synthetic-Only Rule:** Before any text leaves the server, `scrub_for_external_llm` strips names, phone numbers, emails, addresses, and ID-like digit strings. Set `ALLOW_EXTERNAL_LLM=false` in `.env` to disable all external LLM network calls.
 
-| Provider | Free-Tier Rate Limits | Data-Use / Training Terms | Official Docs | Status in `providers.yaml` |
+## 1. Provider Summary
+
+| Provider | Free-Tier Limits (Current Docs) | How Quotas Are Counted | Terms on Multiple Keys / Accounts | Official Docs |
 |---|---|---|---|---|
-| **Gemini** (`ai.google.dev`) | Model-dependent (typically ~5–15 RPM for Flash, ~250–1,000 RPD depending on model; resets midnight PT). | **Free Tier trains on prompts/outputs** (human review & model improvement unless on a Paid/Billing tier). | [Gemini API Rate Limits](https://ai.google.dev/gemini-api/docs/rate-limits) · [Gemini API Terms](https://ai.google.dev/gemini-api/terms) | `external_synthetic_only: true`, enabled when `GEMINI_API_KEY` is set |
-| **Groq** (`console.groq.com`) | Model-dependent (typically ~10–30 RPM, ~100–1,000 RPD, ~8K TPM, ~200K TPD on free tier). | API inputs/outputs are **not** used to train Groq or third-party models under standard API terms (temporary ~30-day abuse/safety retention). | [Groq Rate Limits](https://console.groq.com/docs/rate-limits) · [Groq Privacy](https://groq.com/privacy-policy/) | `external_synthetic_only: false`, enabled when `GROQ_API_KEY` is set |
-| **OpenRouter** (`openrouter.ai`) | Free (`:free`) models: **20 RPM**; **50 RPD** (or **1,000 RPD** with $10+ lifetime credits). | **Depends on upstream provider**; some `:free` providers may log or train on prompts unless account privacy opt-out is enabled. | [OpenRouter Limits](https://openrouter.ai/docs/api-reference/limits) · [OpenRouter Privacy](https://openrouter.ai/docs/features/privacy-and-logging) | `external_synthetic_only: true`, enabled when `OPENROUTER_API_KEY` is set |
-| **Cerebras** (`cloud.cerebras.ai`) | Free trial tier: dual-bucket RPM/RPD + TPM/TPD (~1M tokens/day, model-dependent RPM/TPM). | Fair-use developer trial terms; check Console Limits & Terms for retention details before production use. | [Cerebras Rate Limits](https://inference-docs.cerebras.ai/support/rate-limits) · [Cerebras Cloud](https://cloud.cerebras.ai/) | `external_synthetic_only: true`, enabled when `CEREBRAS_API_KEY` is set |
-| **Mistral** (`docs.mistral.ai`) | Dynamic spend-based Rate Limit Groups; **default Free mode returns HTTP 402 on raw API calls** unless pay-as-you-go billing is enabled. | Pay-as-you-go/paid tiers support opt-out & ZDR (stateless); Labs/experimental models do not support opt-out. | [Mistral Rate Limits](https://docs.mistral.ai/deployment/laplateforme/tier/) · [Mistral Privacy](https://docs.mistral.ai/getting-started/privacy/) | `enabled: false` by default (requires pay-as-you-go) |
+| **Groq** (`console.groq.com`) | `openai/gpt-oss-120b` & `openai/gpt-oss-20b`: **10 RPM**, **100 RPD**, **8,000 TPM**, **200,000 TPD** (Developer tier raises to 1,000 RPM / 500,000 RPD / 250,000 TPM). | **Per Organization** — all API keys in the same Groq organization/workspace share one rate-limit and spend bucket. | Creating multiple free/personal accounts to circumvent rate limits violates Groq's Terms of Service; Groq has no obligation to provision multiple accounts. | [Groq Rate Limits](https://console.groq.com/docs/rate-limits) · [Groq Terms](https://groq.com/terms-of-use/) |
+| **Gemini** (`ai.google.dev`) | Model-dependent (e.g. Flash ~5–15 RPM, ~250–1,000 RPD; resets midnight PT). **Free Tier trains on prompts/outputs** unless on a Paid billing tier. | **Per Google Cloud / AI Studio Project** — multiple API keys under the same project share one singular RPM/TPM/RPD pool. | Artificially creating multiple free-tier projects or dummy accounts to bypass rate limits violates fair-use policies; scaling requires upgrading a project to a paid tier or separate authorized projects. | [Gemini Rate Limits](https://ai.google.dev/gemini-api/docs/rate-limits) · [Gemini Terms](https://ai.google.dev/gemini-api/terms) |
+
+## 2. Per-Task Routing & Key-Pool Behaviour in ArogyaPath
+- **Triage & intake** (symptom extraction, question phrasing, escalation check): routes to **Groq** (`openai/gpt-oss-120b`, falling back to `openai/gpt-oss-20b` if missing from `/models`).
+- **RAG & schemes** (query rewrite, grounded scheme answers): routes to **Gemini** (`GEMINI_MODEL`, default `gemini-2.0-flash`).
+- **Key pool (`1` to `5` keys per provider):** configured via `GROQ_API_KEY`..`GROQ_API_KEY_5` and `GEMINI_API_KEY`..`GEMINI_API_KEY_5` (aliases `groq-1`..`groq-5`, `gemini-1`..`gemini-5`). Keys from the **same** project/organization share that project/org's quota; pooling helps when distinct authorized workspaces/projects are configured or when one key is invalid (`401`/`403`) or cooling down (`429`).
+- **Cross-provider fallback:** configurable per task (`allow_cross_provider_fallback`), applied only to scrubbed text, with deterministic rules + keywords (`AMBER` minimum, `I2`) as the final fallback.

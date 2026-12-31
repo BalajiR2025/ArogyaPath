@@ -27,6 +27,12 @@ jobs:
           python -m pip install --upgrade pip
           if [ -f pyproject.toml ]; then pip install -e ".[dev]"; elif [ -f requirements.txt ]; then pip install -r requirements.txt; fi
 
+      - name: Check Alembic migrations match models
+        run: |
+          DATABASE_URL=sqlite:///./_ci_alembic_check.db alembic upgrade head
+          DATABASE_URL=sqlite:///./_ci_alembic_check.db alembic check
+          rm -f _ci_alembic_check.db
+
       - name: Run pytest
         run: pytest
 

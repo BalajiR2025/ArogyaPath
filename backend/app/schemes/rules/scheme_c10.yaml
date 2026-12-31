@@ -1,0 +1,28 @@
+id: scheme_c10
+name: Janani Suraksha Yojana (JSY)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- maternity
+- employees
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: pregnant
+    op: is_true
+documents_required:
+- Identity proof
+- MCH or pregnancy record
+- BPL or category document where required
+- Bank account details
+how_to_apply: Register your pregnancy with the local ASHA worker or ANM/VHN and obtain
+  an MCH/MCP card. | Deliver at a Government hospital or JSY-accredited private institution
+  with your identity, MCH card, and BPL/category proof (where applicable). | Ensure
+  Aadhaar-linked bank account details are recorded with the facility so JSY cash assistance
+  is transferred via DBT.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

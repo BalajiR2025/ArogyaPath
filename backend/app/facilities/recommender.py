@@ -2,6 +2,7 @@
 
 from datetime import datetime, timedelta, timezone
 import math
+from typing import Literal
 
 import httpx
 from pydantic import BaseModel, Field
@@ -38,6 +39,8 @@ class FacilityRecommendation(BaseModel):
     is_major: bool = False
     distance_km: float
     estimated_minutes: float
+    travel_time_estimated: bool = True
+    travel_time_source: Literal["osrm", "estimated"] = "estimated"
     capabilities: list[str]
     schemes_accepted: list[str]
     scheme_matched: bool = False
@@ -127,6 +130,34 @@ def _query_osrm_route(
         return None
 
 
+def estimate_travel_details(
+    *,
+    from_lat: float,
+    from_lon: float,
+    to_lat: float,
+    to_lon: float,
+    road_factor: float = DEFAULT_ROAD_FACTOR,
+    avg_speed_kmph: float = DEFAULT_SPEED_KMPH,
+    osrm_url: str = "",
+) -> tuple[float, float, float, bool]:
+    """Return (straight_km, road_km, minutes, is_estimated) using OSRM if configured, else road factor."""
+    straight_km = haversine_km(from_lat, from_lon, to_lat, to_lon)
+    if osrm_url.strip():
+        osrm_result = _query_osrm_route(
+            osrm_url=osrm_url,
+            from_lat=from_lat,
+            from_lon=from_lon,
+            to_lat=to_lat,
+            to_lon=to_lon,
+        )
+        if osrm_result is not None:
+            return straight_km, round(osrm_result[0], 2), round(osrm_result[1], 1), False
+
+    road_km = round(straight_km * road_factor, 2)
+    minutes = round((road_km / avg_speed_kmph) * 60.0, 1)
+    return straight_km, road_km, minutes, True
+
+
 def estimate_travel(
     *,
     from_lat: float,
@@ -138,20 +169,15 @@ def estimate_travel(
     osrm_url: str = "",
 ) -> tuple[float, float, float]:
     """Return (straight_km, road_km, estimated_minutes) using OSRM only if configured."""
-    straight_km = haversine_km(from_lat, from_lon, to_lat, to_lon)
-    if osrm_url.strip():
-        osrm_result = _query_osrm_route(
-            osrm_url=osrm_url,
-            from_lat=from_lat,
-            from_lon=from_lon,
-            to_lat=to_lat,
-            to_lon=to_lon,
-        )
-        if osrm_result is not None:
-            return straight_km, osrm_result[0], osrm_result[1]
-
-    road_km = round(straight_km * road_factor, 2)
-    minutes = round((road_km / avg_speed_kmph) * 60.0, 1)
+    straight_km, road_km, minutes, _ = estimate_travel_details(
+        from_lat=from_lat,
+        from_lon=from_lon,
+        to_lat=to_lat,
+        to_lon=to_lon,
+        road_factor=road_factor,
+        avg_speed_kmph=avg_speed_kmph,
+        osrm_url=osrm_url,
+    )
     return straight_km, road_km, minutes
 
 
@@ -165,6 +191,7 @@ def _to_recommendation(
     is_stale: bool,
     reason: str,
     call_to_confirm: bool = False,
+    travel_time_estimated: bool = True,
 ) -> FacilityRecommendation:
     return FacilityRecommendation(
         id=record.id,
@@ -173,6 +200,8 @@ def _to_recommendation(
         facility_type=record.facility_type,
         facility_class=record.facility_class,
         confidence_tier=record.confidence_tier,
+        travel_time_estimated=travel_time_estimated,
+        travel_time_source="estimated" if travel_time_estimated else "osrm",
         district=record.district,
         address=record.address,
         pincode=record.pincode,
@@ -238,7 +267,7 @@ def recommend_facilities(
                 or "emergency" in rec.capabilities
                 or rec.facility_class in {"medical_college", "multispeciality_hospital", "general_hospital", "chc"}
             ):
-                _, road_km, minutes = estimate_travel(
+                _, road_km, minutes, is_est = estimate_travel_details(
                     from_lat=lat,
                     from_lon=lon,
                     to_lat=rec.lat,
@@ -250,7 +279,7 @@ def recommend_facilities(
                 scheme_hit = bool(
                     target_scheme and target_scheme in {s.upper() for s in rec.schemes_accepted}
                 )
-                mapped_candidates.append((road_km, rec, road_km, minutes, scheme_hit))
+                mapped_candidates.append((road_km, rec, road_km, minutes, scheme_hit, is_est))
             continue
 
         if not req_caps_set.issubset(rec.capabilities):
@@ -258,7 +287,7 @@ def recommend_facilities(
         if level == TriageLevel.RED and not rec.is_24x7:
             continue
 
-        _, road_km, minutes = estimate_travel(
+        _, road_km, minutes, is_est = estimate_travel_details(
             from_lat=lat,
             from_lon=lon,
             to_lat=rec.lat,
@@ -280,13 +309,15 @@ def recommend_facilities(
                 road_km,
                 minutes,
                 scheme_hit,
+                is_est,
             )
         )
 
     mapped_candidates.sort(key=lambda item: (item[0], item[1].name))
     mapped_items: list[FacilityRecommendation] = []
-    for _, rec, road_km, minutes, scheme_hit in mapped_candidates[:limit]:
+    for _, rec, road_km, minutes, scheme_hit, is_est in mapped_candidates[:limit]:
         stale = is_last_verified_stale(rec.last_verified, stale_days=stale_days, now=now)
+        est_tag = "estimated" if is_est else "OSRM"
         mapped_items.append(
             _to_recommendation(
                 rec,
@@ -296,22 +327,24 @@ def recommend_facilities(
                 capability_matched=req_caps_set.issubset(rec.capabilities),
                 is_stale=stale,
                 call_to_confirm=True,
-                reason=f"Call to confirm — mapped facility ({road_km} km, ~{minutes} min)",
+                travel_time_estimated=is_est,
+                reason=f"Call to confirm — mapped facility ({road_km} km, ~{minutes} min {est_tag})",
             )
         )
 
     if qualified_candidates:
         qualified_candidates.sort(key=lambda item: (item[0], item[1], item[2], item[3], item[4].name))
         items: list[FacilityRecommendation] = []
-        for _, _, _, _, rec, road_km, minutes, scheme_hit in qualified_candidates[:limit]:
+        for _, _, _, _, rec, road_km, minutes, scheme_hit, is_est in qualified_candidates[:limit]:
             stale = is_last_verified_stale(rec.last_verified, stale_days=stale_days, now=now)
             caps_str = ", ".join(req_caps) if req_caps else "general care"
+            est_tag = "estimated" if is_est else "OSRM"
             parts = [f"Matched {caps_str}", f"tier: {rec.confidence_tier}"]
             if level == TriageLevel.RED:
                 parts.append("open 24x7")
             if scheme_hit and target_scheme:
                 parts.append(f"accepts {target_scheme}")
-            parts.append(f"{road_km} km (~{minutes} min)")
+            parts.append(f"{road_km} km (~{minutes} min {est_tag})")
             if stale:
                 parts.append("verification stale")
             items.append(
@@ -323,6 +356,7 @@ def recommend_facilities(
                     capability_matched=True,
                     is_stale=stale,
                     call_to_confirm=(rec.confidence_tier == "mapped"),
+                    travel_time_estimated=is_est,
                     reason="; ".join(parts),
                 )
             )

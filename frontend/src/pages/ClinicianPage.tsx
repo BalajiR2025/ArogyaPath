@@ -2,12 +2,15 @@ import { useCallback, useEffect, useState } from "react";
 import {
   approveRuleVersion,
   downloadBlindVignettesCsv,
+  getAllRulesCsvUrl,
+  getRuleReviewPacketUrl,
   getRuleVersionsDiff,
   labelBlindVignette,
   listAdminRules,
   listBlindVignettes,
   listClinicianCases,
   retireRuleVersion,
+  submitBulkRuleDecision,
   submitClinicianCaseFeedback,
   submitRuleForReview,
   testRuleCandidate,
@@ -23,7 +26,7 @@ import type {
   TriageLevel,
 } from "../types/api";
 
-type ClinicianTab = "rules" | "cases" | "vignettes";
+type ClinicianTab = "rules" | "bulk" | "cases" | "vignettes";
 
 interface ClinicianPageProps {
   auth: StaffStoredAuth;
@@ -41,6 +44,13 @@ export function ClinicianPage({ auth, onSignOut }: ClinicianPageProps) {
   const [ruleMessage, setRuleMessage] = useState<string | null>(null);
   const [testText, setTestText] = useState("");
   const [testResult, setTestResult] = useState<RuleTestResponse | null>(null);
+
+  // (a2) Bulk review mode
+  const [bulkIdx, setBulkIdx] = useState(0);
+  const [bulkComment, setBulkComment] = useState("");
+  const [bulkSource, setBulkSource] = useState("");
+  const [bulkStatus, setBulkStatus] = useState<string | null>(null);
+  const [packetCategory, setPacketCategory] = useState("all");
 
   // (b) Anonymised case review
   const [cases, setCases] = useState<ClinicianCaseItem[]>([]);
@@ -93,7 +103,7 @@ export function ClinicianPage({ auth, onSignOut }: ClinicianPageProps) {
   }, [auth.token]);
 
   useEffect(() => {
-    if (tab === "rules") void loadRules();
+    if (tab === "rules" || tab === "bulk") void loadRules();
     if (tab === "cases") void loadCases();
     if (tab === "vignettes") void loadVignettes();
   }, [tab, loadRules, loadCases, loadVignettes]);
@@ -200,6 +210,51 @@ export function ClinicianPage({ auth, onSignOut }: ClinicianPageProps) {
     }
   }
 
+  function extractSourceFromYaml(yamlStr: string): string {
+    const match = yamlStr.match(/^source:\s*(.+)$/m);
+    if (!match) return "";
+    return match[1].trim().replace(/^["']|["']$/g, "");
+  }
+
+  async function handleDownloadPacket(kind: "pdf" | "csv") {
+    const url = kind === "pdf" ? getRuleReviewPacketUrl(packetCategory) : getAllRulesCsvUrl();
+    try {
+      const res = await fetch(url, { headers: { Authorization: `Bearer ${auth.token}` } });
+      if (!res.ok) throw new Error(`HTTP ${res.status}`);
+      const blob = await res.blob();
+      const objUrl = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = objUrl;
+      a.download = kind === "pdf" ? `rule_review_packet_${packetCategory}.pdf` : "all_rules.csv";
+      a.click();
+      URL.revokeObjectURL(objUrl);
+    } catch (err) {
+      setBulkStatus(err instanceof Error ? err.message : "Download failed");
+    }
+  }
+
+  async function handleBulkDecision(decision: "approve" | "change" | "reject") {
+    const rule = rules[bulkIdx];
+    if (!rule) return;
+    setBulkStatus(null);
+    try {
+      const updated = await submitBulkRuleDecision(auth.token, rule.id, {
+        decision,
+        comment: bulkComment.trim() || undefined,
+        source: bulkSource.trim() || undefined,
+      });
+      setBulkStatus(`Saved ${decision} for ${updated.rule_code} (v${updated.version}, ${updated.status}).`);
+      setBulkComment("");
+      setBulkSource("");
+      await loadRules();
+      if (bulkIdx + 1 < rules.length) {
+        setBulkIdx(bulkIdx + 1);
+      }
+    } catch (err) {
+      setBulkStatus(err instanceof Error ? err.message : "Decision failed");
+    }
+  }
+
   const activeVig = vignettes[activeVignetteIdx] || null;
   const isVerified = Boolean(auth.verifiedByAdmin);
 
@@ -262,10 +317,51 @@ export function ClinicianPage({ auth, onSignOut }: ClinicianPageProps) {
         onChange={setTab}
         items={[
           { id: "rules", label: "Rule Review Queue", testId: "clinician-tab-rules" },
+          { id: "bulk", label: "Bulk Review Mode", testId: "clinician-tab-bulk" },
           { id: "cases", label: "Case Review", testId: "clinician-tab-cases" },
           { id: "vignettes", label: "Vignette Labelling", testId: "clinician-tab-vignettes" },
         ]}
       />
+
+      <div className="ap-card p-4 flex flex-wrap items-center justify-between gap-3" data-testid="review-packet-bar">
+        <div className="text-sm font-bold text-slate-800">
+          Rule Review Packet &amp; Export
+        </div>
+        <div className="flex flex-wrap items-center gap-2">
+          <select
+            aria-label="Complaint area for PDF packet"
+            value={packetCategory}
+            onChange={(e) => setPacketCategory(e.target.value)}
+            className="min-h-[40px] px-3 rounded-xl border border-slate-300 text-xs font-semibold bg-white"
+          >
+            <option value="all">All complaint areas</option>
+            <option value="chest">Chest</option>
+            <option value="breathing">Breathing</option>
+            <option value="abdomen">Abdomen</option>
+            <option value="neuro">Head &amp; Nerves</option>
+            <option value="fever">Fever &amp; Infection</option>
+            <option value="trauma">Injury &amp; Bleeding</option>
+            <option value="maternal">Pregnancy</option>
+            <option value="pediatric">Child under 5</option>
+          </select>
+          <button
+            type="button"
+            data-testid="download-review-packet-pdf"
+            onClick={() => void handleDownloadPacket("pdf")}
+            className="min-h-[40px] px-3 rounded-xl bg-[#0B5D6B] text-white font-bold text-xs"
+          >
+            Download Review Packet (PDF)
+          </button>
+          <button
+            type="button"
+            data-testid="download-all-rules-csv"
+            onClick={() => void handleDownloadPacket("csv")}
+            className="min-h-[40px] px-3 rounded-xl bg-slate-800 text-white font-bold text-xs"
+          >
+            Export All Rules (CSV)
+          </button>
+        </div>
+      </div>
 
       {tab === "rules" ? (
         <div className="grid gap-4 lg:grid-cols-3">
@@ -388,6 +484,131 @@ export function ClinicianPage({ auth, onSignOut }: ClinicianPageProps) {
               </>
             )}
           </div>
+        </div>
+      ) : null}
+
+      {tab === "bulk" ? (
+        <div className="ap-card p-5 space-y-4" data-testid="clinician-bulk-panel">
+          {bulkStatus ? (
+            <div role="status" className="p-3 rounded-xl bg-sky-50 border border-sky-300 text-sky-950 text-sm font-semibold">
+              {bulkStatus}
+            </div>
+          ) : null}
+
+          {rules.length === 0 ? (
+            <p className="text-sm text-slate-600">No rules in queue.</p>
+          ) : (() => {
+            const rule = rules[Math.min(bulkIdx, rules.length - 1)];
+            const detectedSource = extractSourceFromYaml(rule.yaml_body);
+            const isToVerify = !detectedSource || detectedSource.toUpperCase().includes("TO VERIFY");
+            return (
+              <>
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <span className="text-xs font-extrabold uppercase tracking-wide text-[#0B5D6B]">
+                      Rule {Math.min(bulkIdx, rules.length - 1) + 1} of {rules.length}
+                    </span>
+                    <h2 className="text-xl font-extrabold text-slate-900">
+                      {rule.rule_code} (v{rule.version}) · {rule.severity} · {rule.status}
+                    </h2>
+                    <p className="text-sm text-slate-700">{rule.title}</p>
+                  </div>
+                  <div className="flex gap-2">
+                    <button
+                      type="button"
+                      disabled={bulkIdx <= 0}
+                      onClick={() => {
+                        setBulkIdx((i) => Math.max(0, i - 1));
+                        setBulkSource("");
+                        setBulkComment("");
+                      }}
+                      className="min-h-[40px] px-3 rounded-xl border border-slate-300 text-xs font-bold disabled:opacity-40"
+                    >
+                      Previous
+                    </button>
+                    <button
+                      type="button"
+                      disabled={bulkIdx + 1 >= rules.length}
+                      onClick={() => {
+                        setBulkIdx((i) => Math.min(rules.length - 1, i + 1));
+                        setBulkSource("");
+                        setBulkComment("");
+                      }}
+                      className="min-h-[40px] px-3 rounded-xl border border-slate-300 text-xs font-bold disabled:opacity-40"
+                    >
+                      Next
+                    </button>
+                  </div>
+                </div>
+
+                <pre className="p-3 rounded-xl bg-slate-50 border border-slate-200 font-mono text-xs overflow-x-auto max-h-[260px]">
+                  {rule.yaml_body}
+                </pre>
+
+                {isToVerify ? (
+                  <div className="p-3 rounded-xl bg-amber-50 border border-amber-400 space-y-2">
+                    <p className="text-xs font-bold text-amber-950">
+                      Source is currently {detectedSource || "missing"} — enter a verified clinical source before approving.
+                    </p>
+                    <input
+                      type="text"
+                      aria-label="Clinical source"
+                      placeholder="e.g. WHO IMAI / MoHFW STG 2024"
+                      value={bulkSource}
+                      onChange={(e) => setBulkSource(e.target.value)}
+                      className="w-full min-h-[44px] px-3 rounded-xl border border-amber-400 bg-white text-sm"
+                    />
+                  </div>
+                ) : (
+                  <p className="text-xs font-semibold text-slate-600">
+                    Source: {detectedSource}
+                  </p>
+                )}
+
+                <div>
+                  <label htmlFor="bulk-review-comment" className="block text-sm font-bold text-slate-800 mb-1">
+                    Review comment (required for Change or Reject)
+                  </label>
+                  <textarea
+                    id="bulk-review-comment"
+                    rows={2}
+                    value={bulkComment}
+                    onChange={(e) => setBulkComment(e.target.value)}
+                    placeholder="Enter clinical rationale or requested change..."
+                    className="w-full p-3 rounded-xl border border-slate-300 text-sm"
+                  />
+                </div>
+
+                <div className="flex flex-wrap gap-3">
+                  <button
+                    type="button"
+                    data-testid="bulk-approve-btn"
+                    disabled={!isVerified}
+                    onClick={() => void handleBulkDecision("approve")}
+                    className="min-h-[48px] px-5 rounded-xl bg-emerald-700 disabled:bg-slate-300 text-white disabled:text-slate-600 font-bold text-sm"
+                  >
+                    Approve &amp; Next
+                  </button>
+                  <button
+                    type="button"
+                    data-testid="bulk-change-btn"
+                    onClick={() => void handleBulkDecision("change")}
+                    className="min-h-[48px] px-5 rounded-xl bg-amber-600 text-white font-bold text-sm"
+                  >
+                    Request Change (New Version)
+                  </button>
+                  <button
+                    type="button"
+                    data-testid="bulk-reject-btn"
+                    onClick={() => void handleBulkDecision("reject")}
+                    className="min-h-[48px] px-5 rounded-xl bg-rose-700 text-white font-bold text-sm"
+                  >
+                    Reject
+                  </button>
+                </div>
+              </>
+            );
+          })()}
         </div>
       ) : null}
 

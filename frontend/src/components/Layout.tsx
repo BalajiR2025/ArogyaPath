@@ -9,7 +9,7 @@ import {
 import { useState, type ReactNode } from "react";
 import { useTranslation } from "react-i18next";
 import type { StaffStoredAuth } from "../services/offlineCache";
-import type { AppLanguage } from "../types/api";
+import type { AppLanguage, TrustSummaryResponse } from "../types/api";
 import { BrandMark } from "./BrandMark";
 import { PrivacyModal } from "./UiPrimitives";
 
@@ -24,6 +24,7 @@ interface LayoutProps {
   isOffline: boolean;
   activeNav?: NavTarget;
   dataUpdatedAt?: string | null;
+  trustSummary?: TrustSummaryResponse | null;
   onGoHome: () => void;
   onOpenEmergency: () => void;
   onOpenTriage: () => void;
@@ -43,6 +44,7 @@ export function Layout({
   isOffline,
   activeNav = "home",
   dataUpdatedAt,
+  trustSummary,
   onGoHome,
   onOpenEmergency,
   onOpenTriage,
@@ -227,6 +229,19 @@ export function Layout({
         <div className="max-w-5xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
           <div className="space-y-1">
             <p className="font-semibold text-slate-900">{t("app.disclaimer")}</p>
+            <p className="text-xs font-semibold text-[#084752]" data-testid="footer-review-status">
+              {trustSummary && trustSummary.approved_rule_count > 0 && trustSummary.reviewers.length > 0
+                ? lang === "ta"
+                  ? `${trustSummary.approved_rule_count} / ${trustSummary.total_rule_count} விதிகள் மருத்துவர் ஒப்புதல் பெற்றவை (${trustSummary.reviewers
+                      .map((r) => (r.registration_number ? `${r.name} (${r.registration_number})` : r.name))
+                      .join(", ")})`
+                  : `${trustSummary.approved_rule_count} of ${trustSummary.total_rule_count} rules clinician-approved (${trustSummary.reviewers
+                      .map((r) => (r.registration_number ? `${r.name} (${r.registration_number})` : r.name))
+                      .join(", ")})`
+                : lang === "ta"
+                  ? "மருத்துவ விதி ஆய்வு நடைபெற்று வருகிறது"
+                  : "Clinical review in progress"}
+            </p>
             <p className="text-xs text-slate-600">
               {t("app.osmAttribution")} · {t("app.dataUpdated")}: {formattedUpdateDate}
             </p>

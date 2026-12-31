@@ -1,0 +1,31 @@
+id: scheme_tn07
+name: Chief Minister's Elderly Health Insurance Scheme
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- senior
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+  - field: age_years
+    op: gte
+    value: 70
+documents_required:
+- Identity proof
+- Age proof
+- Residence proof
+- Scheme enrollment/registration as per official process
+how_to_apply: Verify Tamil Nadu residence and age (70 years or above) with Aadhaar
+  / age proof and residence/ration card. | Complete scheme registration at the designated
+  TN enrollment kiosk or empanelled hospital help desk (no income limit required).
+  | Present your enrollment card/ID at empanelled hospitals for cashless super-speciality
+  packages.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

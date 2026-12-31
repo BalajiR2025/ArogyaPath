@@ -1,0 +1,29 @@
+id: scheme_c04
+name: Employees' State Insurance Scheme (ESIC)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- maternity
+- employees
+- low_income
+hospital_scheme_name: ESIC
+criteria:
+  mode: all
+  conditions:
+  - field: annual_income_inr
+    op: lte
+    value: 21000.0
+documents_required:
+- ESIC number / IP number
+- Aadhaar
+- Employer details
+- Bank account details
+how_to_apply: Ask your employer (in an ESIC-covered establishment) to register you
+  on the ESIC portal (https://www.esic.gov.in/) and generate your 17-digit Insurance
+  Number (IP Number). | Submit Aadhaar, bank details, and family photographs to link
+  your family and obtain your ESIC e-Pehchan Card. | Visit your mapped ESIC Dispensary
+  or ESIC Hospital with your e-Pehchan Card for cashless care and referrals.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

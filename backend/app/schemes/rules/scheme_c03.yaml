@@ -1,0 +1,29 @@
+id: scheme_c03
+name: Central Government Health Scheme (CGHS)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- senior
+- employees
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- CGHS card or electronic record
+- Employee or pension documentation
+- Identity proof
+- Dependency proof where applicable
+how_to_apply: Submit the CGHS card application online through https://cghs.nic.in/
+  or via your Ministry/Department administration. | Attach employee ID or Pension
+  Payment Order (PPO), Aadhaar/ID proof, photographs, and dependency proofs for family
+  members. | Collect your CGHS Plastic Card / digital card and register with your
+  local CGHS Wellness Centre for OPD and empanelled hospital referrals.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

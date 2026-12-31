@@ -1,0 +1,26 @@
+id: scheme_c01
+name: Ayushman Bharat - Pradhan Mantri Jan Arogya Yojana (AB-PMJAY)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- low_income
+hospital_scheme_name: PM-JAY
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Aadhaar or approved identity proof
+- Ration card / family card where applicable
+- Ayushman beneficiary record / card
+how_to_apply: Check your eligibility online at https://beneficiary.nha.gov.in/ using
+  your mobile number, Aadhaar, or ration card / SECC details. | If listed, complete
+  Aadhaar e-KYC online or at an Ayushman Mitra / CSC kiosk to generate your Ayushman
+  Card. | Present your Ayushman Card and Aadhaar/ID proof at an empanelled public
+  or private hospital for cashless admission.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

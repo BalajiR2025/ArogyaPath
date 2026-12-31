@@ -1,6 +1,6 @@
 # ArogyaPath
 
-Care navigation research prototype for rural and underserved patients across five Tamil Nadu districts (`Chennai`, `Tiruvallur`, `Kancheepuram`, `Chengalpattu`, `Ranipet`).
+Care navigation research prototype for rural and underserved patients across 20 northern Tamil Nadu districts (`SERVICE_DISTRICTS`: `Chennai`, `Tiruvallur`, `Kancheepuram`, `Chengalpattu`, `Ranipet`, `Vellore`, `Tirupathur`, `Tiruvannamalai`, `Villupuram`, `Kallakurichi`, `Cuddalore`, `Krishnagiri`, `Dharmapuri`, `Salem`, `Namakkal`, `Erode`, `Tiruppur`, `Coimbatore`, `Nilgiris`, `Perambalur`).
 Decision-support research prototype only — **not a medical device**. All patient, triage, scheme, and evaluation cohorts are synthetic (no real patient data), and bundled clinical/scheme YAML rules remain unapproved drafts.
 
 **Facility Data & Attribution:** Real facility directory entries (`backend/app/facilities/seed/facilities_districts.csv`, `2,166` mapped facilities) are derived from OpenStreetMap via the Overpass API — **Map data © OpenStreetMap contributors** ([https://www.openstreetmap.org/copyright](https://www.openstreetmap.org/copyright)), made available under the Open Database License (ODbL).

@@ -34,8 +34,27 @@ export interface TrustReviewerSummary {
 
 export interface TrustSummaryResponse {
   approved_rule_count: number;
+  total_rule_count?: number;
   reviewers: TrustReviewerSummary[];
   data_updated_at: string | null;
+}
+
+export interface CoverageReportResponse {
+  triage_rules: { approved: number; total: number; percent: number };
+  scheme_rules: { verified: number; total: number; percent: number };
+  major_hospitals: { verified: number; total: number; percent: number };
+  all_facilities: { verified: number; total: number; percent: number };
+}
+
+export interface SchemeRuleAdminItem {
+  scheme_id: string;
+  name: string;
+  level: string;
+  source_url: string;
+  last_verified: string;
+  rule_status: string;
+  verified_by: string | null;
+  verified_at: string | null;
 }
 
 export interface RuleHitSummary {
@@ -324,6 +343,8 @@ export interface FacilityRecommendation {
   is_24x7: boolean;
   distance_km: number;
   estimated_minutes: number;
+  travel_time_estimated?: boolean;
+  travel_time_source?: "osrm" | "estimated";
   capabilities: string[];
   schemes_accepted: string[];
   scheme_matched: boolean;
@@ -406,6 +427,7 @@ export interface EligibilityVerdict {
   scheme_name: string;
   scheme_name_ta: string | null;
   level: "central" | "state";
+  hospital_scheme_name?: string | null;
   status: "eligible" | "not_eligible" | "cannot_tell";
   missing_fields: string[];
   unverified_criteria: string[];
@@ -415,6 +437,8 @@ export interface EligibilityVerdict {
   source_url: string;
   last_verified: string;
   rule_status: string;
+  verified_by?: string | null;
+  verified_at?: string | null;
 }
 
 export interface SchemeCitation {
@@ -613,6 +637,14 @@ export interface AshaDashboardResponse {
   case_summary: AshaCaseSummary;
 }
 
+export interface LLMKeyStatusItem {
+  alias: string;
+  status: "healthy" | "cooling_down" | "invalid";
+  cooldown_until: string | null;
+  requests_used_today: number;
+  recent_failures: number;
+}
+
 export interface LLMProviderHealthItem {
   name: string;
   model: string;
@@ -620,10 +652,12 @@ export interface LLMProviderHealthItem {
   enabled: boolean;
   external_synthetic_only: boolean;
   has_api_key: boolean;
+  tasks?: string[];
   rpm_limit: number;
   rpd_limit: number;
   requests_used_today: number;
   recent_failures: number;
   circuit_open: boolean;
   cooldown_remaining_seconds: number;
+  keys?: LLMKeyStatusItem[];
 }

@@ -1,15 +1,21 @@
-"""Lightweight embedding backends (zero PyTorch) for scheme chunk indexing and hybrid RAG."""
+"""Swappable embedding backends (ONNX quantised multilingual, Gemini API, lightweight, hashing)."""
+
+from __future__ import annotations
 
 from functools import lru_cache
 import hashlib
 import math
+from pathlib import Path
 import re
 from typing import Protocol
 
 import httpx
 import numpy as np
 
+from app.llm.redaction import scrub_for_external_llm
+
 TOKEN_RE = re.compile(r"[\w\u0B80-\u0BFF]+", flags=re.UNICODE)
+DEFAULT_ONNX_EMBED_DIR = Path(__file__).resolve().parent / "models" / "embed_multilingual_int8"
 
 
 class EmbeddingBackend(Protocol):
@@ -21,8 +27,62 @@ class EmbeddingBackend(Protocol):
         """Encode texts into an (N, dimension) L2-normalized float32 array."""
 
 
+class OnnxMultilingualEmbeddingBackend:
+    """Quantised INT8 multilingual MiniLM sentence-embedding backend via ONNX Runtime (no PyTorch)."""
+
+    def __init__(self, model_dir: Path = DEFAULT_ONNX_EMBED_DIR, max_length: int = 256) -> None:
+        import onnxruntime as ort
+        from tokenizers import Tokenizer
+
+        model_path = model_dir / "model_quantized.onnx"
+        tok_path = model_dir / "tokenizer.json"
+        if not model_path.exists() or not tok_path.exists():
+            raise FileNotFoundError(f"ONNX embedding model files not found in {model_dir}")
+
+        self.model_dir = model_dir
+        self._tokenizer = Tokenizer.from_file(str(tok_path))
+        self._tokenizer.enable_truncation(max_length=max_length)
+        self._tokenizer.enable_padding(pad_id=0, pad_token="<pad>")
+        opts = ort.SessionOptions()
+        opts.inter_op_num_threads = 1
+        opts.intra_op_num_threads = 2
+        self._session = ort.InferenceSession(
+            str(model_path), sess_options=opts, providers=["CPUExecutionProvider"]
+        )
+        self._input_names = {inp.name for inp in self._session.get_inputs()}
+        self.dimension = 384
+
+    def encode(self, texts: list[str]) -> np.ndarray:
+        """Encode texts into L2-normalized 384-d float32 vectors."""
+        if not texts:
+            return np.zeros((0, self.dimension), dtype=np.float32)
+
+        encodings = self._tokenizer.encode_batch(texts)
+        input_ids = np.asarray([e.ids for e in encodings], dtype=np.int64)
+        attention_mask = np.asarray([e.attention_mask for e in encodings], dtype=np.int64)
+
+        feed: dict[str, np.ndarray] = {
+            "input_ids": input_ids,
+            "attention_mask": attention_mask,
+        }
+        if "token_type_ids" in self._input_names:
+            feed["token_type_ids"] = np.zeros_like(input_ids, dtype=np.int64)
+
+        outputs = self._session.run(None, feed)
+        token_embeddings = np.asarray(outputs[0], dtype=np.float32)
+        mask_expanded = np.expand_dims(attention_mask.astype(np.float32), axis=-1)
+        summed = np.sum(token_embeddings * mask_expanded, axis=1)
+        counts = np.clip(np.sum(mask_expanded, axis=1), a_min=1e-9, a_max=None)
+        pooled = summed / counts
+        norms = np.linalg.norm(pooled, axis=1, keepdims=True)
+        norms[norms == 0] = 1.0
+        mat = (pooled / norms).astype(np.float32)
+        self.dimension = int(mat.shape[1])
+        return mat
+
+
 class LightweightMultilingualBackend:
-    """Zero-PyTorch multilingual (English/Tamil/Tanglish) char-ngram + token embedding backend."""
+    """Zero-model multilingual (English/Tamil/Tanglish) char-ngram + token embedding backend."""
 
     def __init__(self, dimension: int = 384) -> None:
         self.dimension = dimension
@@ -55,45 +115,68 @@ class LightweightMultilingualBackend:
 
 
 class GeminiEmbeddingBackend:
-    """Optional API-based multilingual embeddings via Gemini REST API (0 MB local model)."""
+    """API-based multilingual embeddings via Gemini key pool (0 MB local model)."""
 
     def __init__(
         self,
         *,
-        api_key: str,
+        api_keys: list[str] | str,
         model: str = "text-embedding-004",
         dimension: int = 768,
         timeout: float = 8.0,
+        allow_external_llm: bool = True,
+        client: httpx.Client | None = None,
     ) -> None:
-        self.api_key = api_key
+        self.api_keys = [api_keys] if isinstance(api_keys, str) else [k for k in api_keys if k]
         self.model = model
         self.dimension = dimension
         self.timeout = timeout
+        self.allow_external_llm = allow_external_llm
+        self._client = client
 
     def encode(self, texts: list[str]) -> np.ndarray:
-        """Encode texts via Gemini embedContent API and return L2-normalized float32 vectors."""
+        """Encode scrubbed texts via Gemini embedContent key pool and L2-normalize."""
         if not texts:
             return np.zeros((0, self.dimension), dtype=np.float32)
-        if not self.api_key:
-            raise RuntimeError("GEMINI_API_KEY is required for GeminiEmbeddingBackend")
+        if not self.allow_external_llm:
+            raise RuntimeError("External LLM/embeddings disabled by ALLOW_EXTERNAL_LLM=false")
+        if not self.api_keys:
+            raise RuntimeError("No GEMINI_API_KEY configured for GeminiEmbeddingBackend")
+
         vectors: list[list[float]] = []
         url = f"https://generativelanguage.googleapis.com/v1beta/models/{self.model}:embedContent"
-        headers = {"Content-Type": "application/json", "x-goog-api-key": self.api_key}
-        with httpx.Client(timeout=self.timeout) as client:
-            for text in texts:
-                resp = client.post(
-                    url,
-                    headers=headers,
-                    json={"content": {"parts": [{"text": text[:2000]}]}},
-                )
-                resp.raise_for_status()
-                vec = resp.json()["embedding"]["values"]
-                vectors.append(vec)
+
+        def _embed_one(text: str) -> list[float]:
+            scrubbed = scrub_for_external_llm(text)[:2000]
+            last_err: Exception | None = None
+            for key in self.api_keys:
+                headers = {"Content-Type": "application/json", "x-goog-api-key": key}
+                try:
+                    if self._client is not None:
+                        resp = self._client.post(
+                            url, headers=headers, json={"content": {"parts": [{"text": scrubbed}]}}, timeout=self.timeout
+                        )
+                    else:
+                        with httpx.Client(timeout=self.timeout) as c:
+                            resp = c.post(url, headers=headers, json={"content": {"parts": [{"text": scrubbed}]}})
+                    if resp.status_code == 429 or resp.status_code in {401, 403}:
+                        last_err = RuntimeError(f"HTTP {resp.status_code}")
+                        continue
+                    resp.raise_for_status()
+                    return list(resp.json()["embedding"]["values"])
+                except Exception as exc:
+                    last_err = exc
+                    continue
+            raise RuntimeError(f"All Gemini embedding keys failed: {last_err}")
+
+        for text in texts:
+            vectors.append(_embed_one(text))
+
         mat = np.asarray(vectors, dtype=np.float32)
         self.dimension = int(mat.shape[1])
         norms = np.linalg.norm(mat, axis=1, keepdims=True)
         norms[norms == 0] = 1.0
-        return mat / norms
+        return (mat / norms).astype(np.float32)
 
 
 class HashingEmbeddingBackend:
@@ -124,11 +207,30 @@ class HashingEmbeddingBackend:
 
 @lru_cache
 def get_lightweight_embedding_backend(dimension: int = 384) -> LightweightMultilingualBackend:
-    """Return a cached zero-PyTorch LightweightMultilingualBackend instance."""
+    """Return a cached LightweightMultilingualBackend instance."""
     return LightweightMultilingualBackend(dimension=dimension)
 
 
 @lru_cache
-def get_sentence_transformer_backend(model_name: str = "") -> LightweightMultilingualBackend:
-    """Backwards-compatible factory returning the lightweight zero-PyTorch backend."""
+def get_onnx_embedding_backend() -> OnnxMultilingualEmbeddingBackend:
+    """Return a cached OnnxMultilingualEmbeddingBackend instance."""
+    return OnnxMultilingualEmbeddingBackend()
+
+
+def get_embedding_backend(kind: str = "onnx", *, api_keys: list[str] | None = None) -> EmbeddingBackend:
+    """Swappable embedding backend factory ('onnx' | 'gemini' | 'lightweight')."""
+    k = kind.strip().lower()
+    if k == "gemini" and api_keys:
+        return GeminiEmbeddingBackend(api_keys=api_keys)
+    if k == "onnx":
+        try:
+            return get_onnx_embedding_backend()
+        except Exception:
+            return get_lightweight_embedding_backend(384)
     return get_lightweight_embedding_backend(384)
+
+
+@lru_cache
+def get_sentence_transformer_backend(model_name: str = "") -> EmbeddingBackend:
+    """Backwards-compatible factory preferring ONNX multilingual embeddings with lightweight fallback."""
+    return get_embedding_backend("onnx")

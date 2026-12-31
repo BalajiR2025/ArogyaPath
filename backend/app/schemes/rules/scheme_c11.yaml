@@ -1,0 +1,26 @@
+id: scheme_c11
+name: National Health Mission (NHM)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- children
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Identity proof where required
+- Programme-specific health or beneficiary record
+how_to_apply: Visit your nearest Government Health & Wellness Centre, PHC, or Urban
+  Primary Health Centre. | Carry basic identity proof and any existing health records
+  for programme registration (maternal, child immunization, TB, NCD, etc.). | Receive
+  free or subsidized public primary care, essential medicines, diagnostics, and referrals
+  under the applicable NHM programme.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

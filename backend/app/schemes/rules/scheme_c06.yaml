@@ -1,0 +1,28 @@
+id: scheme_c06
+name: Rashtriya Arogya Nidhi (RAN)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- RAN application
+- Medical report and treatment estimate
+- BPL or ration card
+- Income certificate
+- Identity proof
+how_to_apply: Obtain a diagnosis and itemized treatment cost estimate from the Head
+  of Department at the treating Government hospital. | Complete the RAN application
+  form and attach your BPL/ration card, income certificate, and identity proof. |
+  Submit through the Medical Superintendent of the hospital, who forwards the verified
+  case to MoHFW for direct grant release to the hospital.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

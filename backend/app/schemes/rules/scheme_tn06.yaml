@@ -1,0 +1,26 @@
+id: scheme_tn06
+name: Nalam 360 - Annual Free Health Check-up for All
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- low_income
+- anyone
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Identity proof where required
+- Health or screening record
+how_to_apply: If you are a Tamil Nadu resident aged 30 years or above, visit a designated
+  Tamil Nadu Government PHC or hospital (or book via the Nalam 360 app once launched).
+  | Carry basic identity proof for registration at the preventive screening desk.
+  | Complete the 14 annual preventive diagnostic tests (BP, ECG, blood sugar, kidney/liver/lipid
+  profile, CBC, urine, VIA screening) free of cost.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

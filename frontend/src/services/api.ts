@@ -10,6 +10,7 @@ import type {
   CaseTimelineResponse,
   ClinicianCaseItem,
   ClinicianFeedbackResponse,
+  CoverageReportResponse,
   EligibilityVerdict,
   EmergencyNearestResponse,
   FacilityDirectoryResponse,
@@ -27,6 +28,7 @@ import type {
   SchemeAskResponse,
   SchemeCatalogResponse,
   SchemeChecklistResponse,
+  SchemeRuleAdminItem,
   SchemeSector,
   RefusedSchemeQuestionItem,
   SchemeDocSummaryResponse,
@@ -691,4 +693,51 @@ export async function listAdminLLMProviders(token: string): Promise<LLMProviderH
   return apiFetch("/admin/llm-providers", {
     headers: { Authorization: `Bearer ${token}` },
   });
+}
+
+export async function getAdminCoverageReport(token: string): Promise<CoverageReportResponse> {
+  return apiFetch("/admin/coverage-report", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function listAdminSchemeRules(token: string): Promise<SchemeRuleAdminItem[]> {
+  return apiFetch("/admin/schemes/rules", {
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function verifyAdminSchemeRule(
+  token: string,
+  schemeId: string
+): Promise<{ scheme_id: string; rule_status: string; verified_by: string; verified_at: string }> {
+  return apiFetch(`/admin/schemes/rules/${encodeURIComponent(schemeId)}/verify`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+  });
+}
+
+export async function submitBulkRuleDecision(
+  token: string,
+  ruleId: string,
+  payload: {
+    decision: "approve" | "change" | "reject";
+    comment?: string;
+    source?: string;
+    yaml_body?: string;
+  }
+): Promise<RuleVersionResponse> {
+  return apiFetch(`/admin/rules/${encodeURIComponent(ruleId)}/review-decision`, {
+    method: "POST",
+    headers: { Authorization: `Bearer ${token}` },
+    body: JSON.stringify(payload),
+  });
+}
+
+export function getRuleReviewPacketUrl(category = "all"): string {
+  return `${API_BASE}/admin/rules/review-packet.pdf?category=${encodeURIComponent(category)}`;
+}
+
+export function getAllRulesCsvUrl(): string {
+  return `${API_BASE}/admin/rules/export.csv?status=all`;
 }

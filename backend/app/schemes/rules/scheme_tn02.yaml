@@ -1,0 +1,32 @@
+id: scheme_tn02
+name: Dr. Muthulakshmi Reddy Maternity Benefit Scheme (MRMBS)
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- maternity
+- children
+- low_income
+hospital_scheme_name: MRMBS
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+  - field: pregnant
+    op: is_true
+documents_required:
+- Aadhaar or identity proof
+- PICME registration
+- Antenatal record
+- Bank account details
+- Birth and immunization records
+how_to_apply: Register your pregnancy before 12 weeks at your nearest PHC or through
+  https://picme.tn.gov.in/ to receive your 12-digit PICME / RCH ID. | Submit Aadhaar,
+  Tamil Nadu ration/residence details, and bank passbook linked to Aadhaar with your
+  VHN/UHN. | Complete scheduled ANC visits, receive nutrition kits, and deliver/immunize
+  as per schedule to receive ₹18,000 in phased DBT instalments.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

@@ -13,6 +13,7 @@ from app.core.database import get_db
 from app.core.security import bearer_scheme, decode_access_token
 from app.llm.base import LLMProvider
 from app.llm.redaction import redact_pii
+from app.llm.router import TaskScopedLLMProvider
 from app.schemes.card import generate_scheme_card_pdf
 from app.schemes.eligibility import (
     HouseholdProfile,
@@ -181,7 +182,10 @@ def ask_scheme_question(
 ) -> SchemeAskResponse:
     """Answer a Tamil or English scheme question using grounded hybrid RAG."""
     settings: Settings = request.app.state.settings
-    llm_provider: LLMProvider | None = getattr(request.app.state, "llm_provider", None)
+    raw_llm: LLMProvider | None = getattr(request.app.state, "llm_provider", None)
+    llm_provider: LLMProvider | None = (
+        TaskScopedLLMProvider(raw_llm, task_type="rag") if raw_llm is not None else None
+    )
 
     scheme_index_tuple: tuple[object, list[ChunkRecord]] | None = getattr(
         request.app.state, "scheme_index_data", None

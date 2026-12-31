@@ -369,8 +369,8 @@ export function LandingPage({
             <span>
               {hasApprovedReviewers
                 ? isTa
-                  ? `விதிகள் சரிபார்த்தவர்: ${reviewerText}`
-                  : `Rules reviewed by ${reviewerText}`
+                  ? `${trustSummary?.approved_rule_count ?? 0} / ${trustSummary?.total_rule_count ?? 0} விதிகள் மருத்துவர் ஒப்புதல் பெற்றவை (${reviewerText})`
+                  : `${trustSummary?.approved_rule_count ?? 0} of ${trustSummary?.total_rule_count ?? 0} rules clinician-approved (${reviewerText})`
                 : isTa
                   ? "மருத்துவ விதி ஆய்வு நடைபெற்று வருகிறது (Clinical review in progress)"
                   : "Clinical review in progress"}

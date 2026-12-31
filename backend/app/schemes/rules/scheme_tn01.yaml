@@ -1,0 +1,31 @@
+id: scheme_tn01
+name: Chief Minister's Comprehensive Health Insurance Scheme (CMCHIS)
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- low_income
+hospital_scheme_name: CMCHIS
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+  - field: annual_income_inr
+    op: lte
+    value: 120000.0
+documents_required:
+- Tamil Nadu family or ration card
+- Income certificate
+- Aadhaar or identity proof
+- Residence proof
+how_to_apply: Obtain an Income Certificate from the Village Administrative Officer
+  (VAO) / Tahsildar (via e-Sevai) confirming family income below the CMCHIS ceiling.
+  | Visit the District CMCHIS Enrollment Kiosk with your Tamil Nadu Ration/Family
+  Card, VAO Income Certificate, and Aadhaar cards of family members. | Complete biometric
+  enrollment to get your CMCHIS Smart Card / e-card and present it at empanelled hospitals
+  for cashless treatment.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

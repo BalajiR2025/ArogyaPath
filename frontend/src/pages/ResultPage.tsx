@@ -252,7 +252,7 @@ export function ResultPage({
                     <div>
                       <h3 className="text-lg font-extrabold text-slate-900">{fac.name}</h3>
                       <p className="text-sm font-semibold text-slate-700">
-                        {fac.distance_km} km (~{fac.estimated_minutes} min) · {fac.district}
+                        {fac.distance_km} km (~{fac.estimated_minutes} min{fac.travel_time_estimated === false ? "" : " est."}) · {fac.district}
                       </p>
                     </div>
                     <div className="flex flex-wrap items-center gap-1.5">

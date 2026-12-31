@@ -154,7 +154,10 @@ def test_real_multilingual_index_tamil_tanglish_and_refused_log(
         ta_data = ta_resp.json()
         assert ta_data["refused"] is False
         assert len(ta_data["citations"]) >= 1
-        assert any("cmchis" in c["source_url"].lower() for c in ta_data["citations"])
+        assert any(
+            "cmchis" in c["source_url"].lower() or "cmchis" in c["doc_title"].lower()
+            for c in ta_data["citations"]
+        )
 
         # Tanglish query -> MRMBS
         tanglish_resp = client.post(

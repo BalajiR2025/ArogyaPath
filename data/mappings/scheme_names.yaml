@@ -1,0 +1,16 @@
+# Controlled scheme vocabulary and alias normalization for facility imports.
+schemes:
+  cmchis: CMCHIS
+  chief_ministers_comprehensive_health_insurance_scheme: CMCHIS
+  pmjay: PM-JAY
+  pm-jay: PM-JAY
+  pm_jay: PM-JAY
+  ab-pmjay: PM-JAY
+  ayushman_bharat: PM-JAY
+  namai_kaakum: Nammai Kaakkum
+  nammai_kaakkum: Nammai Kaakkum
+  nammai_kaakkum_48: Nammai Kaakkum
+  mrmbs: MRMBS
+  dr_muthulakshmi_reddy: MRMBS
+  esic: ESIC
+  esi: ESIC

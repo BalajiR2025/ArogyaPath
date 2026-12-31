@@ -262,6 +262,7 @@ export function App() {
       isOffline={isOffline}
       activeNav={activeNav}
       dataUpdatedAt={trustSummary?.data_updated_at ?? null}
+      trustSummary={trustSummary}
       onGoHome={() => navigate("home")}
       onOpenEmergency={() => navigate("emergency")}
       onOpenTriage={() => handleProtectedNavigation("triage")}

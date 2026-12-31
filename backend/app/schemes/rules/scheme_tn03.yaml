@@ -1,0 +1,27 @@
+id: scheme_tn03
+name: Amma Baby Care Kit
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- maternity
+- children
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Delivery record
+- Mother and child health record
+- Identity proof where required
+how_to_apply: Deliver your baby at an eligible Tamil Nadu Government hospital or Primary
+  Health Centre. | Provide your delivery and Mother & Child Health (PICME/MCH) record
+  at the maternity ward. | Collect the Amma Baby Care Kit directly from the hospital
+  authorities before discharge.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

@@ -5,6 +5,8 @@ from functools import lru_cache
 from pydantic import Field
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
+from app.facilities.districts import SERVICE_DISTRICTS_DEFAULT
+
 
 class Settings(BaseSettings):
     """Runtime settings for the ArogyaPath backend.
@@ -44,9 +46,20 @@ class Settings(BaseSettings):
 
     llm_provider: str = "ollama"
     allow_external_llm: bool = True
+    llm_key_pool_size: int = 5
+    llm_key_cooldown_seconds: int = 60
+    llm_cross_provider_fallback: bool = True
     gemini_api_key: str = ""
+    gemini_api_key_2: str = ""
+    gemini_api_key_3: str = ""
+    gemini_api_key_4: str = ""
+    gemini_api_key_5: str = ""
     gemini_model: str = "gemini-2.0-flash"
     groq_api_key: str = ""
+    groq_api_key_2: str = ""
+    groq_api_key_3: str = ""
+    groq_api_key_4: str = ""
+    groq_api_key_5: str = ""
     openrouter_api_key: str = ""
     mistral_api_key: str = ""
     cerebras_api_key: str = ""
@@ -63,36 +76,22 @@ class Settings(BaseSettings):
     osrm_url: str = ""
     facility_max_radius_km: float = 60.0
     facility_stale_days: int = 90
-    facility_districts: list[str] = Field(
-        default_factory=lambda: [
-            "Chennai",
-            "Tiruvallur",
-            "Kancheepuram",
-            "Chengalpattu",
-            "Ranipet",
-            "Vellore",
-            "Tirupathur",
-            "Tiruvannamalai",
-            "Villupuram",
-            "Kallakurichi",
-            "Cuddalore",
-            "Krishnagiri",
-            "Dharmapuri",
-            "Salem",
-            "Namakkal",
-            "Erode",
-            "Tiruppur",
-            "Coimbatore",
-            "Nilgiris",
-            "Perambalur",
-        ]
+    service_districts: list[str] = Field(
+        default_factory=lambda: list(SERVICE_DISTRICTS_DEFAULT)
     )
-    overpass_url: str = "https://overpass-api.de/api/interpreter"
     collector_user_agent: str = "ArogyaPathResearch/0.1 (non-commercial research prototype)"
+    nominatim_contact_email: str = "arogyapath-research@example.org"
 
-    schemes_embedding_model: str = "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+    @property
+    def facility_districts(self) -> list[str]:
+        """Backwards-compatible alias for service_districts."""
+        return self.service_districts
+
+    schemes_embedding_model: str = "Xenova/paraphrase-multilingual-MiniLM-L12-v2"
+    schemes_embedding_backend: str = "onnx"
+    schemes_reranker_enabled: bool = True
     schemes_index_dir: str = "app/schemes/index_data"
-    schemes_similarity_threshold: float = 0.42
+    schemes_similarity_threshold: float = 0.52
     schemes_helpline: str = "104 (Tamil Nadu Health Helpline) / 1800-425-3993 (CMCHIS)"
 
     reminder_scheduler_enabled: bool = False

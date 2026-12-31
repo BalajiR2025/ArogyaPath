@@ -1,0 +1,27 @@
+id: scheme_c08
+name: Pradhan Mantri Surakshit Matritva Abhiyan (PMSMA)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- maternity
+- children
+- low_income
+- anyone
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: pregnant
+    op: is_true
+documents_required:
+- Identity proof where available
+- Pregnancy record / MCH card
+how_to_apply: Visit any designated Government hospital or Primary Health Centre on
+  the 9th day of the month during pregnancy (especially 2nd/3rd trimester). | Carry
+  your Mother & Child Protection (MCP) Card / ANC record and identity proof if available.
+  | Receive free doctor-led antenatal check-up, blood/urine tests, ultrasound, and
+  high-risk pregnancy follow-up with no prior online fee.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

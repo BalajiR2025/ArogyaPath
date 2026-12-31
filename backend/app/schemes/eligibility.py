@@ -1,5 +1,6 @@
 """Deterministic YAML-backed scheme eligibility evaluator (no LLM used)."""
 
+from datetime import datetime, timezone
 from functools import lru_cache
 from pathlib import Path
 from typing import Any, Literal
@@ -53,6 +54,7 @@ class SchemeRuleSpec(BaseModel):
     scheme_sector: SchemeSector = "government"
     scheme_sub_type: SchemeSubType | None = None
     who_is_it_for: list[SchemeAudience] = Field(default_factory=list)
+    hospital_scheme_name: str | None = None
     criteria: SchemeCriteria
     documents_required: list[str] = Field(default_factory=list)
     how_to_apply: str = "TO VERIFY"
@@ -60,6 +62,8 @@ class SchemeRuleSpec(BaseModel):
     last_verified: str = "TO VERIFY"
     status: Literal["draft", "pending_review", "approved", "retired"] = "draft"
     reviewed_by: str | None = None
+    verified_by: str | None = None
+    verified_at: str | None = None
 
     @model_validator(mode="after")
     def _default_sub_type(self) -> "SchemeRuleSpec":
@@ -111,6 +115,7 @@ class EligibilityVerdict(BaseModel):
     scheme_sector: SchemeSector = "government"
     scheme_sub_type: SchemeSubType = "state"
     who_is_it_for: list[SchemeAudience] = Field(default_factory=list)
+    hospital_scheme_name: str | None = None
     status: Literal["eligible", "not_eligible", "cannot_tell"]
     missing_fields: list[str] = Field(default_factory=list)
     unverified_criteria: list[str] = Field(default_factory=list)
@@ -120,14 +125,17 @@ class EligibilityVerdict(BaseModel):
     source_url: str
     last_verified: str
     rule_status: str
+    verified_by: str | None = None
+    verified_at: str | None = None
 
 
 @lru_cache
-def load_scheme_rules(rules_dir: Path = RULES_DIR) -> list[SchemeRuleSpec]:
+def load_scheme_rules(rules_dir: Path | None = None) -> list[SchemeRuleSpec]:
     """Load and Pydantic-validate all scheme YAML files in schemes/rules/."""
+    resolved_dir = rules_dir or RULES_DIR
     loaded: list[SchemeRuleSpec] = []
     seen_ids: set[str] = set()
-    for path in sorted(rules_dir.glob("*.yaml")):
+    for path in sorted(resolved_dir.glob("*.yaml")):
         with path.open("r", encoding="utf-8") as fh:
             data = yaml.safe_load(fh)
         spec = SchemeRuleSpec.model_validate(data)
@@ -267,6 +275,7 @@ def evaluate_scheme(
         scheme_sector=spec.scheme_sector,
         scheme_sub_type=spec.scheme_sub_type or spec.level,
         who_is_it_for=spec.who_is_it_for,
+        hospital_scheme_name=spec.hospital_scheme_name,
         status=verdict_status,
         missing_fields=missing_fields,
         unverified_criteria=unverified_fields,
@@ -276,6 +285,8 @@ def evaluate_scheme(
         source_url=spec.source_url,
         last_verified=spec.last_verified,
         rule_status=spec.status,
+        verified_by=spec.verified_by,
+        verified_at=spec.verified_at,
     )
 
 
@@ -320,3 +331,40 @@ def evaluate_all_schemes(
         r for r in (rules if rules is not None else load_scheme_rules()) if r.status != "retired"
     ]
     return [evaluate_scheme(rule, profile) for rule in active_rules]
+
+
+def verify_scheme_rule_yaml(
+    scheme_id: str,
+    *,
+    verified_by: str,
+    rules_dir: Path | None = None,
+) -> SchemeRuleSpec:
+    """Mark a scheme eligibility YAML rule as verified (approved) after admin review."""
+    resolved_dir = rules_dir or RULES_DIR
+    target_path: Path | None = None
+    target_raw: dict[str, Any] | None = None
+    for path in sorted(resolved_dir.glob("*.yaml")):
+        raw = yaml.safe_load(path.read_text(encoding="utf-8"))
+        if isinstance(raw, dict) and str(raw.get("id", "")).lower() == scheme_id.strip().lower():
+            target_path = path
+            target_raw = raw
+            break
+
+    if target_path is None or target_raw is None:
+        raise FileNotFoundError(f"Scheme rule '{scheme_id}' not found in {resolved_dir}")
+
+    now_iso = datetime.now(timezone.utc).isoformat()
+    target_raw["status"] = "approved"
+    target_raw["reviewed_by"] = verified_by
+    target_raw["verified_by"] = verified_by
+    target_raw["verified_at"] = now_iso
+    if str(target_raw.get("last_verified") or "").strip().upper() == "TO VERIFY":
+        target_raw["last_verified"] = now_iso[:10]
+
+    spec = SchemeRuleSpec.model_validate(target_raw)
+    target_path.write_text(
+        yaml.safe_dump(target_raw, sort_keys=False, allow_unicode=True),
+        encoding="utf-8",
+    )
+    load_scheme_rules.cache_clear()
+    return spec

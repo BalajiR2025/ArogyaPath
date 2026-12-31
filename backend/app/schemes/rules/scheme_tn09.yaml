@@ -1,0 +1,28 @@
+id: scheme_tn09
+name: Tamil Nadu New Health Insurance Scheme (Pensioners)
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- senior
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Pension Payment Order (PPO) number
+- Pension disbursing office and bank details
+- Identity and age proofs
+- Photographs and dependency proofs as per enrollment form
+how_to_apply: Confirm NHIS 2026 pensioner coverage via your Pension Payment Order
+  (PPO) with your Pension Disbursing / Treasury Office (or submit the option form
+  if in an optional category). | Update dependent details, Aadhaar, and photographs
+  with the Treasury / Sub-Treasury office. | Use your NHIS Pensioner Card at empanelled
+  hospitals for cashless treatment under approved packages.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

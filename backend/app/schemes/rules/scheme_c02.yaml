@@ -1,0 +1,27 @@
+id: scheme_c02
+name: Ayushman Vay Vandana Card (PM-JAY for 70+)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- senior
+- low_income
+- anyone
+hospital_scheme_name: PM-JAY
+criteria:
+  mode: all
+  conditions:
+  - field: age_years
+    op: gte
+    value: 70
+documents_required:
+- Aadhaar
+- Age proof
+- Mobile number for OTP
+how_to_apply: Visit https://beneficiary.nha.gov.in/ or open the Ayushman App and select
+  the 70+ senior citizen (Vay Vandana) option. | Verify age (70 years or above) via
+  Aadhaar e-KYC and OTP on your linked mobile number. | Download your Ayushman Vay
+  Vandana Card and show it at any PM-JAY empanelled hospital for cashless care.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

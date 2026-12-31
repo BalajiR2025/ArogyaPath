@@ -1,5 +1,5 @@
 # ArogyaPath specification
-Purpose: care navigation for rural and underserved patients in Tamil Nadu (pilot district). Decision-support research prototype, not a medical device. Synthetic data only.
+Purpose: care navigation for rural and underserved patients across 20 northern districts of Tamil Nadu (`SERVICE_DISTRICTS` in config). Decision-support research prototype, not a medical device. Synthetic patient data only.
 Problem: fragmented systems, language and literacy barriers, low scheme awareness, no guided path from symptom to treatment.
 Core idea: a deterministic safety layer decides emergencies; the LLM only extracts symptoms and can only ESCALATE; schemes and facilities come from verified data with sources.
 

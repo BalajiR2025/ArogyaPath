@@ -1,0 +1,58 @@
+files:
+  - file_name: empanelment_registry.csv
+    size_bytes: 904502
+    sha256: 87f018d346b6901c3bceea297d1af62609a14e510b252c1d7201e7c408b2749e
+    last_modified: "2026-12-31T09:46:14.886392+00:00"
+    record_count: 3171
+    fields:
+      - name
+      - district
+      - lat
+      - lon
+      - address
+      - phone
+      - hospital_type
+      - grade_level
+      - capabilities
+      - schemes_accepted
+      - sources
+    data_description: "Tamil Nadu hospital/facility empanelment directory rows (names, districts, coordinates, addresses, phone numbers, hospital types, grades, capabilities, accepted schemes, and source tags)."
+    source_name: TO FILL
+    source_url: TO FILL
+    date_retrieved: TO FILL
+    permission_or_licence: TO FILL
+    collected_by: TO FILL
+    notes: TO FILL
+
+  - file_name: healthcare_schemes.json
+    size_bytes: 126509
+    sha256: 7e08c4f8e48f03df14b4014fb560cfd404a0d4589971a7c8cb42c89918e68c77
+    last_modified: "2026-12-31T09:46:15.260292+00:00"
+    record_count: 20
+    fields:
+      - scheme_id
+      - scheme_name
+      - department
+      - state
+      - official_url
+      - benefits_summary
+      - coverage_amount_inr
+      - cashless
+      - eligibility_criteria
+      - key_covered_conditions
+      - key_exclusions
+      - chunks
+      - portal_url
+      - guidelines_url
+      - verification_status
+      - application_mode
+      - where_to_apply
+      - helpline
+      - how_to_apply_steps
+    data_description: "Healthcare scheme records (central and state schemes with eligibility criteria, coverage amounts, exclusions, text chunks, official URLs, and application steps)."
+    source_name: TO FILL
+    source_url: TO FILL
+    date_retrieved: TO FILL
+    permission_or_licence: TO FILL
+    collected_by: TO FILL
+    notes: TO FILL

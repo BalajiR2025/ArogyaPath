@@ -113,6 +113,65 @@ def verify_audit_log(
     )
 
 
+@router.get("/coverage-report")
+def get_admin_coverage_report(
+    _principal: Principal = Depends(require_roles(Role.ADMIN, Role.CLINICIAN)),
+    db: Session = Depends(get_db),
+) -> dict[str, Any]:
+    """Return exact counts and never-rounded-up percentages of approved/verified items."""
+    from math import floor
+    from app.models.facility import Facility
+    from app.models.triage import Rule
+    from app.schemes.eligibility import load_scheme_rules
+    from app.triage.loader import load_rules
+
+    def _pct_floor(num: int, den: int) -> float:
+        if den <= 0:
+            return 0.0
+        return floor((num / den) * 1000.0) / 10.0
+
+    db_codes = db.execute(select(Rule.rule_code).where(Rule.status != "retired").distinct()).scalars().all()
+    total_rules = len(db_codes) if db_codes else len(load_rules())
+    approved_rules = len(
+        db.execute(select(Rule.rule_code).where(Rule.status == "approved").distinct()).scalars().all()
+    )
+
+    load_scheme_rules.cache_clear()
+    scheme_rules = [r for r in load_scheme_rules() if r.status != "retired"]
+    total_schemes = len(scheme_rules)
+    verified_schemes = sum(1 for r in scheme_rules if r.status == "approved")
+
+    all_facs = db.execute(select(Facility)).scalars().all()
+    total_facs = len(all_facs)
+    verified_facs = sum(1 for f in all_facs if f.confidence_tier == "verified")
+    major_facs = [f for f in all_facs if f.is_major]
+    total_major = len(major_facs)
+    verified_major = sum(1 for f in major_facs if f.confidence_tier == "verified")
+
+    return {
+        "triage_rules": {
+            "approved": approved_rules,
+            "total": total_rules,
+            "percent": _pct_floor(approved_rules, total_rules),
+        },
+        "scheme_rules": {
+            "verified": verified_schemes,
+            "total": total_schemes,
+            "percent": _pct_floor(verified_schemes, total_schemes),
+        },
+        "major_hospitals": {
+            "verified": verified_major,
+            "total": total_major,
+            "percent": _pct_floor(verified_major, total_major),
+        },
+        "all_facilities": {
+            "verified": verified_facs,
+            "total": total_facs,
+            "percent": _pct_floor(verified_facs, total_facs),
+        },
+    }
+
+
 @router.get("/llm-providers")
 def list_llm_provider_health(
     request: Request,
@@ -129,12 +188,14 @@ def list_llm_provider_health(
     configs = load_providers_config(settings.llm_providers_config or None)
     out: list[dict[str, Any]] = []
     for cfg in configs:
-        row = db.execute(
+        rows = db.execute(
             select(LLMDailyUsage).where(
                 LLMDailyUsage.provider == cfg.name,
                 LLMDailyUsage.usage_date == today,
             )
-        ).scalar_one_or_none()
+        ).scalars().all()
+        used_total = sum(int(r.request_count) for r in rows)
+        fail_total = sum(int(r.failure_count) for r in rows)
         env_attr = cfg.api_key_env.lower()
         has_key = bool(
             (getattr(settings, env_attr, "") if cfg.api_key_env and hasattr(settings, env_attr) else "")
@@ -148,12 +209,23 @@ def list_llm_provider_health(
                 "enabled": cfg.enabled,
                 "external_synthetic_only": cfg.external_synthetic_only,
                 "has_api_key": has_key,
+                "tasks": list(cfg.tasks),
                 "rpm_limit": cfg.rpm,
                 "rpd_limit": cfg.rpd,
-                "requests_used_today": int(row.request_count) if row else 0,
-                "recent_failures": int(row.failure_count) if row else 0,
+                "requests_used_today": used_total,
+                "recent_failures": fail_total,
                 "circuit_open": False,
                 "cooldown_remaining_seconds": 0.0,
+                "keys": [
+                    {
+                        "alias": r.key_alias,
+                        "status": r.status,
+                        "cooldown_until": r.cooldown_until.isoformat() if r.cooldown_until else None,
+                        "requests_used_today": int(r.request_count),
+                        "recent_failures": int(r.failure_count),
+                    }
+                    for r in rows
+                ],
             }
         )
     return out

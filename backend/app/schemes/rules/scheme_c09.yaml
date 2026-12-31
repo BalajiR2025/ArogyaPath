@@ -1,0 +1,27 @@
+id: scheme_c09
+name: Janani Shishu Suraksha Karyakram (JSSK)
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- maternity
+- children
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: pregnant
+    op: is_true
+documents_required:
+- Identity proof where available
+- Pregnancy or delivery record
+- Newborn health record where applicable
+how_to_apply: Register for antenatal care and choose a Government health facility
+  for delivery or sick newborn treatment. | Present your Mother & Child Protection
+  (MCP) / pregnancy record at admission (no prior insurance card purchase needed).
+  | Avail free normal/C-section delivery, medicines, diagnostics, blood, diet, and
+  free home-to-hospital/return transport.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

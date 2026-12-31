@@ -1,0 +1,29 @@
+id: scheme_tn08
+name: Tamil Nadu New Health Insurance Scheme (Employees)
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- senior
+- employees
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Employee code / GPF / TPF / CPS number
+- Aadhaar or identity proof
+- Details of eligible family members
+- Photographs and dependency proofs as per enrollment form
+how_to_apply: Verify your enrollment in Tamil Nadu NHIS 2026 through your department
+  DDO and the IFHRMS payroll system. | Submit updated details of eligible family members,
+  Aadhaar, and dependency proofs to your DDO/Head of Office. | Download your NHIS
+  e-card and present it at any NHIS-empanelled hospital for cashless inpatient/day-care
+  treatment.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

@@ -1,0 +1,26 @@
+id: scheme_tn05
+name: Nammai Kaakkum 48
+level: state
+scheme_sector: government
+scheme_sub_type: state
+who_is_it_for:
+- low_income
+hospital_scheme_name: Nammai Kaakkum
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Identity proof where available
+- Accident or emergency record
+- Hospital admission and treatment records
+how_to_apply: In a road-traffic accident or eligible medical emergency in Tamil Nadu,
+  call 108 or go immediately to the nearest notified Government or empanelled hospital.
+  | Hospital emergency desk registers the trauma/accident case immediately without
+  demanding upfront payment or pre-approval. | Hospital coordinates with the CMCHIS/NK48
+  portal for cashless stabilization and treatment during the first 48 hours.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

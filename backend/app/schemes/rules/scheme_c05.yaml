@@ -1,0 +1,28 @@
+id: scheme_c05
+name: Niramaya Health Insurance Scheme
+level: central
+scheme_sector: government
+scheme_sub_type: central
+who_is_it_for:
+- low_income
+hospital_scheme_name: null
+criteria:
+  mode: all
+  conditions:
+  - field: state
+    op: eq
+    value: Tamil Nadu
+documents_required:
+- Disability certificate
+- UDID card
+- Identity proof
+- Bank account details
+how_to_apply: Obtain a valid Disability Certificate and UDID card confirming Autism,
+  Cerebral Palsy, Mental Retardation, or Multiple Disabilities. | Apply online via
+  https://thenationaltrust.gov.in/content/scheme/niramaya.php or through a National
+  Trust Registered Organization with ID, address, and bank details. | Pay the nominal
+  annual enrollment fee (as applicable), receive your Niramaya Health Card, and submit
+  medical bills for reimbursement.
+source_url: Source unknown
+last_verified: TO VERIFY
+status: draft

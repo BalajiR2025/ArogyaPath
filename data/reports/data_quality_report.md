@@ -1,77 +1,64 @@
-# ArogyaPath Facility Data Quality Report
+# Facility Data Quality Report
 
-**Generated at (UTC):** 2026-12-29T10:35:44.431488+00:00
-**Total canonical facilities:** 6688
-**Major hospitals (`is_major=true`):** 61
-**Merged duplicates (<= 100 m):** 3721
-**Uncertain pairs for manual review:** 139
-**Share with phone number:** 259/6688 (3.9%)
-**Share with explicit capabilities:** 3158/6688 (47.2%)
-**Share explicitly marked 24x7:** 51/6688 (0.8%)
+- Total merged facilities with coordinates: **7002**
+- Facilities with phone numbers: **549** (7.8%)
+- Empanelment rows with coordinates (before / after geocode): **424 / 424**
+- Out-of-service-area rows skipped: **1280**
+- Uncertain duplicate pairs for review: **173**
+- **Provenance notice:** Imported with `--allow-unknown-source` — empanelled records labelled **`Source unknown`**.
+
+## Counts by Tier
+- `listed`: 442
+- `mapped`: 6560
+
+## Counts by Scheme
+- `Nammai Kaakkum`: 426
+- `CMCHIS`: 352
+- `PM-JAY`: 299
+
+## Counts by Capability
+- `opd_clinic`: 3081
+- `surgery`: 376
+- `trauma`: 327
+- `general_medicine`: 313
+- `maternity`: 288
+- `emergency`: 284
+- `paediatric`: 265
+- `neurology`: 261
+- `cemonc`: 257
+- `dialysis`: 255
+- `cardiology`: 225
+- `respiratory`: 180
+- `icu`: 175
 
 ## Counts by District
-| District | Count |
-| --- | ---: |
-| Chengalpattu | 452 |
-| Chennai | 918 |
-| Coimbatore | 655 |
-| Cuddalore | 253 |
-| Dharmapuri | 185 |
-| Erode | 527 |
-| Kallakurichi | 69 |
-| Kancheepuram | 345 |
-| Krishnagiri | 372 |
-| Namakkal | 194 |
-| Nilgiris | 216 |
-| Perambalur | 151 |
-| Ranipet | 67 |
-| Salem | 535 |
-| Tirupathur | 125 |
-| Tiruppur | 238 |
-| Tiruvallur | 505 |
-| Tiruvannamalai | 208 |
-| Vellore | 290 |
-| Villupuram | 383 |
+- `Chengalpattu`: 475
+- `Chennai`: 924
+- `Coimbatore`: 697
+- `Cuddalore`: 273
+- `Dharmapuri`: 195
+- `Erode`: 559
+- `Kallakurichi`: 81
+- `Kancheepuram`: 357
+- `Krishnagiri`: 393
+- `Namakkal`: 204
+- `Nilgiris`: 222
+- `Perambalur`: 156
+- `Ranipet`: 76
+- `Salem`: 561
+- `Tirupathur`: 131
+- `Tiruppur`: 263
+- `Tiruvallur`: 536
+- `Tiruvannamalai`: 215
+- `Vellore`: 297
+- `Villupuram`: 387
 
-## Counts by Facility Class
-| Class | Count |
-| --- | ---: |
-| clinic | 2867 |
-| general_hospital | 3821 |
-
-## Counts by Confidence Tier
-| Tier | Count |
-| --- | ---: |
-| mapped | 6688 |
-
-## Major Hospitals Completeness
-- Expected checklist hospitals: 33
-- Matched in dataset: 23
-- Still missing (see `missing_major_hospitals.csv`): 10
-
-| District | Missing Major Hospitals |
-| --- | ---: |
-| Chengalpattu | 1 |
-| Chennai | 1 |
-| Coimbatore | 0 |
-| Cuddalore | 1 |
-| Dharmapuri | 0 |
-| Erode | 0 |
-| Kallakurichi | 0 |
-| Kancheepuram | 0 |
-| Krishnagiri | 0 |
-| Namakkal | 2 |
-| Nilgiris | 2 |
-| Perambalur | 0 |
-| Ranipet | 1 |
-| Salem | 0 |
-| Tirupathur | 1 |
-| Tiruppur | 0 |
-| Tiruvallur | 1 |
-| Tiruvannamalai | 0 |
-| Vellore | 0 |
-| Villupuram | 0 |
-
-## Permitted & Refused Sources
-- **Used:** OpenStreetMap via Overpass API (Map data © OpenStreetMap contributors, ODbL); Wikidata SPARQL (CC0 1.0); manual official files in `data/raw/` if supplied (CMCHIS, PM-JAY, TN Health DH/CHC/PHC, ABDM HFR).
-- **Not Permitted / Excluded:** Automated scraping of `pmjay.gov.in`, `cmchistn.com`, `tnhealth.tn.gov.in`, anonymous bulk scraping of `facility.abdm.gov.in`, Google Maps, and paid/aggregator directories.
+## Unmapped Specialties (Never Guessed)
+- `follow_up_procedure`: 494
+- `medical_oncology`: 340
+- `radiation_oncology`: 240
+- `interventional_radiology`: 217
+- `haemotology`: 203
+- `ofms`: 194
+- `pmr`: 65
+- `rehabilitation`: 39

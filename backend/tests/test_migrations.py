@@ -76,5 +76,25 @@ def test_alembic_upgrade_and_downgrade(tmp_path: Path) -> None:
         command.upgrade(alembic_cfg, "head")
         tables_reup = set(inspect(engine).get_table_names())
         assert EXPECTED_TABLES.issubset(tables_reup)
+        assert {"llm_daily_usage", "llm_call_logs"}.issubset(tables_reup)
+
+        # Verify zero unmigrated model drift via `alembic check`
+        command.check(alembic_cfg)
     finally:
         engine.dispose()
+
+
+def test_alembic_postgresql_sql_generation(capsys) -> None:
+    """Verify PostgreSQL DDL compiles cleanly from empty database to head."""
+    backend_dir = Path(__file__).resolve().parents[1]
+    pg_cfg = Config(str(backend_dir / "alembic.ini"))
+    pg_cfg.set_main_option("script_location", str(backend_dir / "alembic"))
+    pg_cfg.set_main_option(
+        "sqlalchemy.url",
+        "postgresql+psycopg://arogyapath:arogyapath@localhost:5432/arogyapath",
+    )
+    command.upgrade(pg_cfg, "head", sql=True)
+    rendered = capsys.readouterr().out
+    assert "CREATE TABLE facilities" in rendered
+    assert "CREATE TABLE llm_daily_usage" in rendered
+    assert "CREATE TABLE llm_call_logs" in rendered

@@ -67,7 +67,7 @@ const SPECIALITIES = [
   "general_medicine",
   "opd_clinic",
 ];
-const SCHEMES = ["CMCHIS", "PMJAY", "MUDHALVAR"];
+const SCHEMES = ["CMCHIS", "PM-JAY", "Nammai Kaakkum", "MRMBS", "ESIC"];
 
 export function FindHospitalsPage() {
   const { t } = useTranslation();
@@ -418,20 +418,30 @@ export function FindHospitalsPage() {
                         <span>{t("hospitals.open24Badge")}</span>
                       </span>
                     ) : null}
-                    {fac.capabilities.map((cap) => (
+                    {fac.capabilities.length > 0 ? (
+                      fac.capabilities.map((cap) => (
+                        <span
+                          key={cap}
+                          className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-200"
+                        >
+                          {cap.replace(/_/g, " ")}
+                        </span>
+                      ))
+                    ) : (
                       <span
-                        key={cap}
-                        className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-slate-100 text-slate-800 border border-slate-200"
+                        data-testid="capabilities-unconfirmed"
+                        className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-50 text-amber-900 border border-amber-200"
                       >
-                        {cap.replace(/_/g, " ")}
+                        Capabilities not confirmed, please call
                       </span>
-                    ))}
+                    )}
                     {fac.schemes_accepted.map((sc) => (
                       <span
                         key={sc}
+                        data-testid={`accepts-scheme-${sc}`}
                         className="px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-50 text-emerald-900 border border-emerald-200"
                       >
-                        {sc}
+                        Accepts {sc}
                       </span>
                     ))}
                   </div>

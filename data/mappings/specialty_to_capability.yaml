@@ -1,0 +1,58 @@
+# Maps empanelment specialty tokens to ArogyaPath's 16-item capability vocabulary.
+# Null entries are intentionally unmapped and reported in data_quality_report.md (never guessed).
+specialties:
+  bariatric_surgery: [surgery]
+  burns: [trauma, surgery]
+  cardiology: [cardiology]
+  cardiothoracic_surgeries: [cardiology, surgery]
+  cardiothoracic_surgery: [cardiology, surgery]
+  consultation_procedure: [opd_clinic]
+  dermatology: [general_medicine, opd_clinic]
+  emergency_room: [emergency]
+  endocrinology: [general_medicine]
+  ent: [general_medicine, surgery]
+  follow_up_procedure: null
+  gastroenterology: [general_medicine]
+  general_medicine: [general_medicine]
+  general_surgery: [surgery]
+  genitourinary_surgery: [surgery]
+  gynaecology_obstetric_surgery: [maternity, cemonc, surgery]
+  haemotology: null
+  hepatology: [general_medicine]
+  infectious_diseases: [general_medicine]
+  interventional_cardiology: [cardiology]
+  interventional_neuroradiology: [neurology]
+  interventional_radiology: null
+  joint_replacement: [surgery]
+  medical_oncology: null
+  mental_health: [general_medicine]
+  neonatology: [paediatric, icu]
+  nephrology: [dialysis, general_medicine]
+  neurology: [neurology]
+  neurosurgery: [neurology, surgery]
+  obstetrics_gynaecology: [maternity, cemonc]
+  ofms: null
+  opd_consultation: [opd_clinic]
+  ophthalmology: [opd_clinic]
+  ophthalmology_surgeries: [surgery]
+  oral_maxillofacial: [surgery]
+  orthopaedics: [trauma, surgery]
+  orthopedics: [trauma, surgery]
+  paediatric_cancer: [paediatric]
+  paediatric_intensive_care: [paediatric, icu]
+  paediatric_surgeries: [paediatric, surgery]
+  paediatric_surgery: [paediatric, surgery]
+  paediatrics: [paediatric]
+  plastic_surgery: [surgery]
+  pmr: null
+  polytrauma: [trauma, emergency]
+  psychiatry: [general_medicine]
+  pulmonology: [respiratory]
+  radiation_oncology: null
+  rehabilitation: null
+  rheumatology: [general_medicine]
+  spine: [neurology, surgery]
+  surgical_gastro_enterology: [surgery]
+  surgical_oncology: [surgery]
+  urology: [surgery]
+  vascular_surgeries: [surgery]
