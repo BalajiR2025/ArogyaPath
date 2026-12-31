@@ -1,4 +1,4 @@
-.PHONY: dev demo test eval index
+.PHONY: dev demo test eval models index
 
 dev:
 	docker compose up --build
@@ -12,6 +12,9 @@ test:
 
 eval:
 	python -m evaluation.run_eval
+
+models:
+	cd backend && python scripts/fetch_models.py
 
 index:
 	cd backend && python -m app.schemes.indexer

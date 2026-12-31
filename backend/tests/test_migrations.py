@@ -98,3 +98,79 @@ def test_alembic_postgresql_sql_generation(capsys) -> None:
     assert "CREATE TABLE facilities" in rendered
     assert "CREATE TABLE llm_daily_usage" in rendered
     assert "CREATE TABLE llm_call_logs" in rendered
+
+
+def test_alembic_upgrade_head_twice_and_preexisting_0007_objects(tmp_path: Path) -> None:
+    """Running upgrade head twice or on a DB with preexisting 0007 objects succeeds idempotently."""
+    import os
+
+    backend_dir = Path(__file__).resolve().parents[1]
+    db_file = tmp_path / "idempotent_0007.db"
+    db_url = f"sqlite:///{db_file.as_posix()}"
+
+    alembic_cfg = Config(str(backend_dir / "alembic.ini"))
+    alembic_cfg.set_main_option("script_location", str(backend_dir / "alembic"))
+    alembic_cfg.set_main_option("sqlalchemy.url", db_url)
+
+    # Upgrade to 0006, then manually add 0007 objects before running upgrade head
+    command.upgrade(alembic_cfg, "0006_staff_and_clinician_dashboards")
+    engine = create_engine(db_url)
+    try:
+        with engine.begin() as conn:
+            conn.execute(
+                text("ALTER TABLE facilities ADD COLUMN is_major BOOLEAN NOT NULL DEFAULT 0")
+            )
+            conn.execute(
+                text(
+                    """
+                    CREATE TABLE llm_daily_usage (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        provider VARCHAR(64) NOT NULL,
+                        usage_date VARCHAR(10) NOT NULL,
+                        request_count INTEGER NOT NULL DEFAULT 0,
+                        failure_count INTEGER NOT NULL DEFAULT 0,
+                        last_error VARCHAR(256),
+                        updated_at DATETIME NOT NULL,
+                        CONSTRAINT uq_llm_daily_provider_date UNIQUE (provider, usage_date)
+                    )
+                    """
+                )
+            )
+            conn.execute(
+                text(
+                    """
+                    CREATE TABLE llm_call_logs (
+                        id INTEGER PRIMARY KEY AUTOINCREMENT,
+                        provider VARCHAR(64) NOT NULL,
+                        model VARCHAR(128) NOT NULL,
+                        latency_ms FLOAT NOT NULL,
+                        outcome VARCHAR(64) NOT NULL,
+                        created_at DATETIME NOT NULL
+                    )
+                    """
+                )
+            )
+    finally:
+        engine.dispose()
+
+    # Now upgrade head twice in a row
+    command.upgrade(alembic_cfg, "head")
+    command.upgrade(alembic_cfg, "head")
+
+    engine2 = create_engine(db_url)
+    try:
+        insp = inspect(engine2)
+        assert "is_major" in {c["name"] for c in insp.get_columns("facilities")}
+        assert "key_alias" in {c["name"] for c in insp.get_columns("llm_daily_usage")}
+        assert "key_alias" in {c["name"] for c in insp.get_columns("llm_call_logs")}
+    finally:
+        engine2.dispose()
+
+    # Optional PostgreSQL check if TEST_POSTGRES_URL is provided
+    pg_url = os.environ.get("TEST_POSTGRES_URL", "").strip()
+    if pg_url:
+        pg_cfg = Config(str(backend_dir / "alembic.ini"))
+        pg_cfg.set_main_option("script_location", str(backend_dir / "alembic"))
+        pg_cfg.set_main_option("sqlalchemy.url", pg_url)
+        command.upgrade(pg_cfg, "head")
+        command.upgrade(pg_cfg, "head")

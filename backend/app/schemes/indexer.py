@@ -21,7 +21,11 @@ import yaml
 from app.core.config import get_settings
 from app.core.database import create_db_engine, create_session_factory
 from app.models.scheme import Scheme, SchemeChunk
-from app.schemes.embeddings import EmbeddingBackend, get_sentence_transformer_backend
+from app.schemes.embeddings import (
+    CANARY_SENTENCES,
+    EmbeddingBackend,
+    get_embedding_backend,
+)
 
 SCHEMES_DIR = Path(__file__).resolve().parent
 DEFAULT_CORPUS_DIR = SCHEMES_DIR / "corpus"
@@ -251,7 +255,70 @@ def build_scheme_index(
         json.dumps(meta_payload, ensure_ascii=False, indent=2),
         encoding="utf-8",
     )
+    canary_vecs = embedding_backend.encode(list(CANARY_SENTENCES))
+    index_meta = {
+        "embedding_backend": getattr(
+            embedding_backend, "backend_id", embedding_backend.__class__.__name__
+        ),
+        "model_name": getattr(embedding_backend, "model_name", ""),
+        "model_sha256": getattr(embedding_backend, "model_sha256", ""),
+        "dimension": int(embedding_backend.dimension),
+        "canary_sentences": list(CANARY_SENTENCES),
+        "canary_vectors": canary_vecs.tolist(),
+    }
+    (index_dir / "index_meta.json").write_text(
+        json.dumps(index_meta, ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
     return len(chunk_records)
+
+
+def verify_index_compatibility(
+    index_dir: Path, embedding_backend: EmbeddingBackend
+) -> tuple[bool, str]:
+    """Verify index_meta.json matches the active embedding backend and canary vectors."""
+    meta_path = index_dir / "index_meta.json"
+    if not meta_path.exists():
+        return False, f"index_meta.json missing in {index_dir}; run 'make index' to rebuild."
+
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except Exception as exc:
+        return False, f"Invalid index_meta.json: {exc}"
+
+    active_id = getattr(embedding_backend, "backend_id", embedding_backend.__class__.__name__)
+    stored_id = str(meta.get("embedding_backend", ""))
+    if stored_id != active_id:
+        return (
+            False,
+            f"Embedding backend mismatch: index built with {stored_id!r}, active is {active_id!r}.",
+        )
+
+    stored_dim = int(meta.get("dimension", -1))
+    if stored_dim != int(embedding_backend.dimension):
+        return (
+            False,
+            f"Embedding dimension mismatch: index has {stored_dim}, active has {embedding_backend.dimension}.",
+        )
+
+    sentences = meta.get("canary_sentences") or []
+    stored_vecs = meta.get("canary_vectors") or []
+    if not sentences or len(sentences) != len(stored_vecs):
+        return False, "index_meta.json canary vectors missing or malformed."
+
+    current_vecs = embedding_backend.encode([str(s) for s in sentences])
+    stored_arr = np.asarray(stored_vecs, dtype=np.float32)
+    if current_vecs.shape != stored_arr.shape:
+        return False, f"Canary shape mismatch: {current_vecs.shape} != {stored_arr.shape}"
+
+    sims = np.sum(current_vecs * stored_arr, axis=1)
+    min_sim = float(np.min(sims))
+    if min_sim < 0.999:
+        return (
+            False,
+            f"Canary vector mismatch (min cosine similarity {min_sim:.4f} < 0.999); run 'make index'.",
+        )
+    return True, "ok"
 
 
 def load_saved_index(index_dir: Path = DEFAULT_INDEX_DIR) -> tuple["faiss.Index", list[ChunkRecord]]:
@@ -279,7 +346,18 @@ def main(argv: Sequence[str] | None = None) -> int:
     settings = get_settings()
     engine = create_db_engine(settings.database_url)
     session_factory = create_session_factory(engine)
-    backend = get_sentence_transformer_backend(settings.schemes_embedding_model)
+    api_keys = [
+        k
+        for k in (
+            settings.gemini_api_key,
+            settings.gemini_api_key_2,
+            settings.gemini_api_key_3,
+            settings.gemini_api_key_4,
+            settings.gemini_api_key_5,
+        )
+        if k and "replace-with" not in k
+    ]
+    backend = get_embedding_backend(settings.embedding_backend, api_keys=api_keys)
     try:
         with session_factory() as db:
             count = build_scheme_index(

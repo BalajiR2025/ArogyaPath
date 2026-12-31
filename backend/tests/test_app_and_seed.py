@@ -16,7 +16,12 @@ from scripts.seed_users import seed_default_users
 def test_health_request_id_and_cors(client: TestClient) -> None:
     resp = client.get("/health", headers={"Origin": "http://localhost:5173"})
     assert resp.status_code == 200
-    assert resp.json() == {"status": "ok", "service": "arogyapath-backend"}
+    body = resp.json()
+    assert body["status"] == "ok"
+    assert body["service"] == "arogyapath-backend"
+    assert "rules_loaded" in body
+    assert "rules_draft_used" in body
+    assert "degraded" in body
     assert resp.headers.get("X-Request-ID")
     assert resp.headers.get("access-control-allow-origin") == "http://localhost:5173"
 

@@ -262,8 +262,42 @@ export function SchemesPage({ lang }: SchemesPageProps) {
                       {lang === "ta" && v.scheme_name_ta ? v.scheme_name_ta : v.scheme_name}
                     </h3>
                     <p className="text-xs font-semibold text-slate-600">
-                      {t("schemes.sourceLabel")}: {v.source_url} • {t("schemes.verifiedLabel")}:{" "}
-                      {v.last_verified}
+                      {t("schemes.sourceLabel")}:{" "}
+                      {v.source_url.startsWith("http") ? (
+                        <a
+                          href={v.source_url}
+                          target="_blank"
+                          rel="noreferrer"
+                          className="underline text-[#0B5D6B]"
+                        >
+                          {v.source_url}
+                        </a>
+                      ) : (
+                        v.source_url
+                      )}{" "}
+                      • {t("schemes.verifiedLabel")}: {v.last_verified}
+                      {v.proposed_source_url && !v.source_url.startsWith("http") ? (
+                        <>
+                          {" "}
+                          • Proposed source:{" "}
+                          <a
+                            href={v.proposed_source_url}
+                            target="_blank"
+                            rel="noreferrer"
+                            className="underline text-[#0B5D6B]"
+                          >
+                            {v.proposed_source_url}
+                          </a>
+                        </>
+                      ) : null}
+                    </p>
+                    <p
+                      data-testid="verdict-provenance-label"
+                      className={`text-xs font-bold mt-1 ${
+                        v.rule_status === "approved" ? "text-emerald-900" : "text-amber-900"
+                      }`}
+                    >
+                      {v.provenance_label}
                     </p>
                   </div>
                   <div className="flex flex-wrap items-center gap-2">
@@ -275,9 +309,7 @@ export function SchemesPage({ lang }: SchemesPageProps) {
                           : "bg-amber-50 text-amber-900 border-amber-300"
                       }`}
                     >
-                      {v.rule_status === "approved"
-                        ? `Verified${v.verified_by ? ` (${v.verified_by})` : ""}`
-                        : "Draft"}
+                      {v.provenance_label}
                     </span>
                     <span
                       className={`inline-flex items-center gap-1.5 px-3 py-1 rounded-full border font-bold text-sm ${badgeStyle}`}
@@ -627,6 +659,19 @@ export function SchemesPage({ lang }: SchemesPageProps) {
             }`}
           >
             <p className="font-bold whitespace-pre-line">{askResponse.answer}</p>
+            <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
+              {askResponse.retrieval_notice ? (
+                <span
+                  data-testid="scheme-retrieval-notice"
+                  className="px-2.5 py-0.5 rounded-full bg-amber-100 border border-amber-400 text-amber-950"
+                >
+                  {askResponse.retrieval_notice}
+                </span>
+              ) : null}
+              <span className="text-slate-600">
+                Confidence: {((askResponse.confidence ?? askResponse.best_similarity) * 100).toFixed(0)}%
+              </span>
+            </div>
             <p className="text-sm font-semibold">
               {t("schemes.helplineLabel")}: {askResponse.helpline}
             </p>

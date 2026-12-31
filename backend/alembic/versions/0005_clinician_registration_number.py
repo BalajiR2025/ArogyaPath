@@ -16,11 +16,24 @@ branch_labels: Union[str, Sequence[str], None] = None
 depends_on: Union[str, Sequence[str], None] = None
 
 
+def _inspector() -> sa.Inspector | None:
+    try:
+        return sa.inspect(op.get_bind())
+    except sa.exc.NoInspectionAvailable:
+        return None
+
+
 def upgrade() -> None:
-    """Add nullable registration_number column to users."""
-    op.add_column("users", sa.Column("registration_number", sa.String(64), nullable=True))
+    """Add nullable registration_number column to users idempotently."""
+    insp = _inspector()
+    cols = {c["name"] for c in insp.get_columns("users")} if insp else set()
+    if "registration_number" not in cols:
+        op.add_column("users", sa.Column("registration_number", sa.String(64), nullable=True))
 
 
 def downgrade() -> None:
-    """Remove registration_number column from users."""
-    op.drop_column("users", "registration_number")
+    """Remove registration_number column from users idempotently."""
+    insp = _inspector()
+    cols = {c["name"] for c in insp.get_columns("users")} if insp else {"registration_number"}
+    if "registration_number" in cols:
+        op.drop_column("users", "registration_number")

@@ -2,7 +2,7 @@
 
 from functools import lru_cache
 
-from pydantic import Field
+from pydantic import AliasChoices, Field, model_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 from app.facilities.districts import SERVICE_DISTRICTS_DEFAULT
@@ -88,10 +88,18 @@ class Settings(BaseSettings):
         return self.service_districts
 
     schemes_embedding_model: str = "Xenova/paraphrase-multilingual-MiniLM-L12-v2"
-    schemes_embedding_backend: str = "onnx"
+    embedding_backend: str = Field(
+        default="onnx",
+        validation_alias=AliasChoices("EMBEDDING_BACKEND", "SCHEMES_EMBEDDING_BACKEND"),
+    )
     schemes_reranker_enabled: bool = True
+
+    @property
+    def schemes_embedding_backend(self) -> str:
+        """Backwards-compatible alias for embedding_backend."""
+        return self.embedding_backend
     schemes_index_dir: str = "app/schemes/index_data"
-    schemes_similarity_threshold: float = 0.52
+    schemes_similarity_threshold: float = 0.45
     schemes_helpline: str = "104 (Tamil Nadu Health Helpline) / 1800-425-3993 (CMCHIS)"
 
     reminder_scheduler_enabled: bool = False
@@ -101,7 +109,13 @@ class Settings(BaseSettings):
     twilio_auth_token: str = ""
     twilio_from_number: str = ""
     public_app_url: str = "http://localhost:5173"
-    allow_draft_rules: bool = False
+    allow_draft_rules: bool | None = None
+
+    @model_validator(mode="after")
+    def _default_allow_draft_rules(self) -> "Settings":
+        if self.allow_draft_rules is None:
+            self.allow_draft_rules = self.environment.strip().lower() == "development"
+        return self
 
     app_version: str = "0.1.0"
     rate_limit_enabled: bool = True

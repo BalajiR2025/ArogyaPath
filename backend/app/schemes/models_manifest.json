@@ -1,0 +1,40 @@
+{
+  "models": [
+    {
+      "id": "embed_multilingual_int8",
+      "repo": "Xenova/paraphrase-multilingual-MiniLM-L12-v2",
+      "files": [
+        {
+          "local_path": "embed_multilingual_int8/model_quantized.onnx",
+          "url": "https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/resolve/main/onnx/model_quantized.onnx",
+          "size_bytes": 118308126,
+          "sha256": "66fc00f5f29afcaff34092e1bdd20008ca3918265a82fb9695a551e510cc4ebc"
+        },
+        {
+          "local_path": "embed_multilingual_int8/tokenizer.json",
+          "url": "https://huggingface.co/Xenova/paraphrase-multilingual-MiniLM-L12-v2/resolve/main/tokenizer.json",
+          "size_bytes": 17082913,
+          "sha256": "b60b6b43406a48bf3638526314f3d232d97058bc93472ff2de930d43686fa441"
+        }
+      ]
+    },
+    {
+      "id": "rerank_msmarco_int8",
+      "repo": "Xenova/ms-marco-MiniLM-L-6-v2",
+      "files": [
+        {
+          "local_path": "rerank_msmarco_int8/model_quantized.onnx",
+          "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/main/onnx/model_quantized.onnx",
+          "size_bytes": 23143499,
+          "sha256": "e9d8ebf845c413e981c175bfe49a3bfa9b3dcce2a3ba54875ee5df5a58639fbe"
+        },
+        {
+          "local_path": "rerank_msmarco_int8/tokenizer.json",
+          "url": "https://huggingface.co/Xenova/ms-marco-MiniLM-L-6-v2/resolve/main/tokenizer.json",
+          "size_bytes": 711396,
+          "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+        }
+      ]
+    }
+  ]
+}

@@ -66,6 +66,14 @@ def get_onnx_reranker() -> OnnxCrossEncoderReranker | None:
         return None
 
 
+def get_reranker_status() -> tuple[OnnxCrossEncoderReranker | None, str | None]:
+    """Return (reranker, error_message) without silently hiding missing model files."""
+    try:
+        return OnnxCrossEncoderReranker(), None
+    except Exception as exc:
+        return None, str(exc)
+
+
 def rerank_candidates(
     query_en: str,
     candidates: list[tuple[TItem, float, str]],
@@ -74,12 +82,26 @@ def rerank_candidates(
     reranker: OnnxCrossEncoderReranker | None = None,
 ) -> list[tuple[TItem, float]]:
     """Rerank top-N candidates (item, base_score, text) down to top_k using cross-encoder."""
+    results, _ = rerank_candidates_detailed(
+        query_en, candidates, top_k=top_k, reranker=reranker
+    )
+    return results
+
+
+def rerank_candidates_detailed(
+    query_en: str,
+    candidates: list[tuple[TItem, float, str]],
+    *,
+    top_k: int = 3,
+    reranker: OnnxCrossEncoderReranker | None = None,
+) -> tuple[list[tuple[TItem, float]], bool]:
+    """Rerank top-N candidates and return ([(item, fused_score), ...], reranker_used)."""
     if not candidates:
-        return []
+        return [], False
     active = reranker if reranker is not None else get_onnx_reranker()
     if active is None:
         ordered = sorted(candidates, key=lambda c: c[1], reverse=True)
-        return [(item, base_score) for item, base_score, _ in ordered[:top_k]]
+        return [(item, round(base_score, 4)) for item, base_score, _ in ordered[:top_k]], False
 
     scores = active.score_pairs(query_en, [text for _, _, text in candidates])
     rescored = [
@@ -87,4 +109,4 @@ def rerank_candidates(
         for (item, base_score, _), ce_score in zip(candidates, scores, strict=True)
     ]
     rescored.sort(key=lambda x: x[1], reverse=True)
-    return rescored[:top_k]
+    return rescored[:top_k], True

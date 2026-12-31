@@ -60,6 +60,9 @@ class SchemeRuleSpec(BaseModel):
     how_to_apply: str = "TO VERIFY"
     source_url: str = "TO VERIFY"
     last_verified: str = "TO VERIFY"
+    proposed_source_url: str | None = None
+    proposed_quote: str | None = None
+    proposed_on: str | None = None
     status: Literal["draft", "pending_review", "approved", "retired"] = "draft"
     reviewed_by: str | None = None
     verified_by: str | None = None
@@ -124,9 +127,24 @@ class EligibilityVerdict(BaseModel):
     how_to_apply: str
     source_url: str
     last_verified: str
+    proposed_source_url: str | None = None
+    provenance_label: str
     rule_status: str
     verified_by: str | None = None
     verified_at: str | None = None
+
+
+def _build_provenance_label(spec: SchemeRuleSpec) -> str:
+    if spec.status == "approved":
+        date_str = (spec.verified_at or spec.last_verified or "").split("T")[0] or "unknown date"
+        by_str = spec.verified_by or spec.reviewed_by or "admin"
+        return f"Verified on {date_str} by {by_str}"
+    date_hint = spec.proposed_on or (
+        spec.last_verified if spec.last_verified.strip().upper() != "TO VERIFY" else None
+    )
+    if date_hint:
+        return f"Based on unverified criteria (proposed {date_hint})"
+    return "Based on unverified criteria"
 
 
 @lru_cache
@@ -224,7 +242,11 @@ def evaluate_scheme(
             how_to_apply=spec.how_to_apply,
             source_url=spec.source_url,
             last_verified=spec.last_verified,
+            proposed_source_url=spec.proposed_source_url,
+            provenance_label=_build_provenance_label(spec),
             rule_status=spec.status,
+            verified_by=spec.verified_by,
+            verified_at=spec.verified_at,
         )
 
     outcomes: list[bool | None] = []
@@ -284,6 +306,8 @@ def evaluate_scheme(
         how_to_apply=spec.how_to_apply,
         source_url=spec.source_url,
         last_verified=spec.last_verified,
+        proposed_source_url=spec.proposed_source_url,
+        provenance_label=_build_provenance_label(spec),
         rule_status=spec.status,
         verified_by=spec.verified_by,
         verified_at=spec.verified_at,
@@ -337,6 +361,7 @@ def verify_scheme_rule_yaml(
     scheme_id: str,
     *,
     verified_by: str,
+    source_url: str | None = None,
     rules_dir: Path | None = None,
 ) -> SchemeRuleSpec:
     """Mark a scheme eligibility YAML rule as verified (approved) after admin review."""
@@ -354,12 +379,18 @@ def verify_scheme_rule_yaml(
         raise FileNotFoundError(f"Scheme rule '{scheme_id}' not found in {resolved_dir}")
 
     now_iso = datetime.now(timezone.utc).isoformat()
+    if source_url and source_url.strip():
+        target_raw["source_url"] = source_url.strip()
+    elif str(target_raw.get("source_url") or "").strip().lower() in {"", "source unknown", "to verify"}:
+        proposed = str(target_raw.get("proposed_source_url") or "").strip()
+        if proposed:
+            target_raw["source_url"] = proposed
+
     target_raw["status"] = "approved"
     target_raw["reviewed_by"] = verified_by
     target_raw["verified_by"] = verified_by
     target_raw["verified_at"] = now_iso
-    if str(target_raw.get("last_verified") or "").strip().upper() == "TO VERIFY":
-        target_raw["last_verified"] = now_iso[:10]
+    target_raw["last_verified"] = now_iso[:10]
 
     spec = SchemeRuleSpec.model_validate(target_raw)
     target_path.write_text(

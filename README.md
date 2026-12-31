@@ -48,6 +48,11 @@ cp .env.example .env
 # PowerShell: Copy-Item .env.example .env
 ```
 
+- **Fetch quantised ONNX models & build scheme index (~152 MB):**
+  ```bash
+  make models
+  make index
+  ```
 - **Seed synthetic demo database, facilities, scheme index, and 5 scenarios:**
   ```bash
   make demo
@@ -58,6 +63,7 @@ cp .env.example .env
   make dev
   # or: docker compose up --build
   ```
+  `VITE_API_BASE_URL` (default `http://127.0.0.1:8000`) is passed as a build arg to the frontend Dockerfile so the nginx-served PWA reaches the backend. Override it in `.env` if deploying behind a different host.
 - **Run all tests (backend pytest, frontend lint & build, Playwright E2E, evaluation tests):**
   ```bash
   cd backend && pytest

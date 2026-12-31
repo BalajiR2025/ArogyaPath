@@ -21,7 +21,7 @@ COPY --from=builder /wheels /wheels
 RUN pip install --no-cache-dir --no-index --find-links=/wheels /wheels/* && rm -rf /wheels
 
 COPY . .
-RUN chown -R arogyapath:arogyapath /app
+RUN python scripts/fetch_models.py && chown -R arogyapath:arogyapath /app
 USER arogyapath
 
 EXPOSE 8000

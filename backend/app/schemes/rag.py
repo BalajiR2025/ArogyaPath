@@ -1,6 +1,7 @@
 """Hybrid BM25 + FAISS RAG for scheme questions with strict grounding and citations."""
 
 from collections import Counter
+import logging
 import math
 import re
 from typing import TYPE_CHECKING, Literal
@@ -18,7 +19,9 @@ from app.schemes.eligibility import load_private_schemes, load_scheme_rules
 from app.schemes.embeddings import EmbeddingBackend
 from app.schemes.indexer import ChunkRecord
 from app.schemes.query_rewrite import rewrite_scheme_query
-from app.schemes.reranker import OnnxCrossEncoderReranker, rerank_candidates
+from app.schemes.reranker import OnnxCrossEncoderReranker, rerank_candidates_detailed
+
+logger = logging.getLogger("arogyapath.schemes.rag")
 
 TOKEN_RE = re.compile(r"[\w\u0B80-\u0BFF]+", flags=re.UNICODE)
 
@@ -60,7 +63,13 @@ class SchemeAskResponse(BaseModel):
     refused: bool
     extractive: bool = False
     helpline: str
-    best_similarity: float
+    confidence: float = 0.0
+    best_similarity: float = 0.0
+    semantic_score: float = 0.0
+    keyword_score: float = 0.0
+    retrieval_mode: str = "hybrid_reranked"
+    reranker_used: bool = False
+    retrieval_notice: str | None = None
     citations: list[SchemeCitation] = Field(default_factory=list)
     used_chunk_ids: list[str] = Field(default_factory=list)
     closest_schemes: list[SchemeSuggestion] = Field(default_factory=list)
@@ -129,57 +138,141 @@ class BM25Scorer:
 def retrieve_hybrid_chunks(
     query: str,
     *,
-    faiss_index: "faiss.Index",
+    faiss_index: "faiss.Index | None",
     records: list[ChunkRecord],
-    embedding_backend: EmbeddingBackend,
+    embedding_backend: EmbeddingBackend | None,
     top_k: int = 3,
     scheme_code: str | None = None,
     semantic_weight: float = 0.65,
     llm_provider: LLMProvider | None = None,
     use_reranker: bool = True,
     reranker: OnnxCrossEncoderReranker | None = None,
+    semantic_available: bool = True,
 ) -> tuple[list[tuple[ChunkRecord, float, float]], float]:
-    """Retrieve top-8 via FAISS+BM25 hybrid fusion, then cross-encoder rerank to top-3."""
-    if not records or faiss_index.ntotal == 0:
-        return [], 0.0
+    """Retrieve top-8 via FAISS+BM25 (or BM25-only), then cross-encoder rerank to top-3.
+
+    Returns ([(rec, semantic_score, decision_score), ...], top_decision_score) where
+    decision_score is the fused cross-encoder score when reranked, hybrid score when not
+    reranked, or normalized BM25 score when semantic_available=False.
+    """
+    top_items, decision_score, _ = retrieve_hybrid_chunks_with_meta(
+        query,
+        faiss_index=faiss_index,
+        records=records,
+        embedding_backend=embedding_backend,
+        top_k=top_k,
+        scheme_code=scheme_code,
+        semantic_weight=semantic_weight,
+        llm_provider=llm_provider,
+        use_reranker=use_reranker,
+        reranker=reranker,
+        semantic_available=semantic_available,
+    )
+    return top_items, decision_score
+
+
+def retrieve_hybrid_chunks_with_meta(
+    query: str,
+    *,
+    faiss_index: "faiss.Index | None",
+    records: list[ChunkRecord],
+    embedding_backend: EmbeddingBackend | None,
+    top_k: int = 3,
+    scheme_code: str | None = None,
+    semantic_weight: float = 0.65,
+    llm_provider: LLMProvider | None = None,
+    use_reranker: bool = True,
+    reranker: OnnxCrossEncoderReranker | None = None,
+    semantic_available: bool = True,
+) -> tuple[list[tuple[ChunkRecord, float, float]], float, dict[str, object]]:
+    """Retrieve top-k chunks plus debug scores and retrieval-mode metadata."""
+    if not records:
+        return [], 0.0, {
+            "semantic_score": 0.0,
+            "keyword_score": 0.0,
+            "retrieval_mode": "bm25_only" if not semantic_available else "hybrid",
+            "reranker_used": False,
+            "retrieval_notice": "Keyword search only" if not semantic_available else None,
+        }
 
     rewritten = rewrite_scheme_query(query, llm_provider=llm_provider)
-    q_vec = embedding_backend.encode([rewritten])
-    search_k = min(len(records), max(top_k * 5, 25))
-    distances, indices = faiss_index.search(np.ascontiguousarray(q_vec, dtype=np.float32), search_k)
 
     semantic_scores: dict[int, float] = {}
-    for score, idx in zip(distances[0], indices[0]):
-        if 0 <= int(idx) < len(records):
-            semantic_scores[int(idx)] = max(0.0, float(score))
+    use_semantic = bool(
+        semantic_available
+        and faiss_index is not None
+        and getattr(faiss_index, "ntotal", 0) > 0
+        and embedding_backend is not None
+    )
+    if use_semantic:
+        q_vec = embedding_backend.encode([rewritten])  # type: ignore[union-attr]
+        search_k = min(len(records), max(top_k * 5, 25))
+        distances, indices = faiss_index.search(  # type: ignore[union-attr]
+            np.ascontiguousarray(q_vec, dtype=np.float32), search_k
+        )
+        for score, idx in zip(distances[0], indices[0]):
+            if 0 <= int(idx) < len(records):
+                semantic_scores[int(idx)] = max(0.0, float(score))
 
     bm25_raw = BM25Scorer([r.content for r in records]).score_all(rewritten)
     max_bm25 = max(bm25_raw) if bm25_raw else 0.0
 
-    scored: list[tuple[ChunkRecord, float, float]] = []
+    # (rec, sem_score, kw_score, base_score)
+    scored: list[tuple[ChunkRecord, float, float, float]] = []
     target_code = scheme_code.strip().lower() if scheme_code else None
     for idx, rec in enumerate(records):
         if target_code and rec.scheme_code.lower() != target_code:
             continue
         sem = semantic_scores.get(idx, 0.0)
         bm25_norm = min(1.0, bm25_raw[idx] / max(max_bm25, 6.0)) if max_bm25 > 0 else 0.0
-        hybrid = semantic_weight * sem + (1.0 - semantic_weight) * bm25_norm
-        scored.append((rec, sem, hybrid))
+        base = (
+            semantic_weight * sem + (1.0 - semantic_weight) * bm25_norm
+            if use_semantic
+            else bm25_norm
+        )
+        scored.append((rec, sem, bm25_norm, base))
 
-    scored.sort(key=lambda item: (item[2], item[1]), reverse=True)
+    scored.sort(key=lambda item: (item[3], item[1]), reverse=True)
+
+    reranker_used = False
     if use_reranker and scored:
         pool = scored[: max(8, top_k)]
-        reranked = rerank_candidates(
+        reranked, reranker_used = rerank_candidates_detailed(
             rewritten,
-            [((rec, sem, hyb), hyb, rec.content) for rec, sem, hyb in pool],
+            [((rec, sem, kw), base, rec.content) for rec, sem, kw, base in pool],
             top_k=top_k,
             reranker=reranker,
         )
-        top_items = [(rec, sem, hyb) for (rec, sem, hyb), _ce_score in reranked]
+        if not reranker_used:
+            logger.error("reranker_unavailable: ONNX cross-encoder model missing; using base scores.")
+        top_full = [(rec, sem, kw, fused) for (rec, sem, kw), fused in reranked]
     else:
-        top_items = scored[:top_k]
-    best_similarity = max((item[1] for item in top_items), default=0.0)
-    return top_items, round(best_similarity, 4)
+        top_full = [(rec, sem, kw, base) for rec, sem, kw, base in scored[:top_k]]
+
+    top_items = [(rec, sem, decision) for rec, sem, _kw, decision in top_full]
+    decision_score = round(max((d for _, _, _, d in top_full), default=0.0), 4)
+    top_sem = round(max((s for _, s, _, _ in top_full), default=0.0), 4)
+    top_kw = round(max((k for _, _, k, _ in top_full), default=0.0), 4)
+
+    notices: list[str] = []
+    if not use_semantic:
+        notices.append("Keyword search only")
+        mode = "bm25_only"
+    elif reranker_used:
+        mode = "hybrid_reranked"
+    else:
+        mode = "hybrid"
+    if use_reranker and not reranker_used:
+        notices.append("Reranker unavailable")
+
+    meta = {
+        "semantic_score": top_sem,
+        "keyword_score": top_kw,
+        "retrieval_mode": mode,
+        "reranker_used": reranker_used,
+        "retrieval_notice": " · ".join(notices) if notices else None,
+    }
+    return top_items, decision_score, meta
 
 
 def _closest_schemes_and_examples(
@@ -252,7 +345,8 @@ def _refusal_response(
     *,
     language: Literal["en", "ta"],
     helpline: str,
-    best_similarity: float,
+    decision_score: float,
+    meta: dict[str, object],
     top_chunks: list[tuple[ChunkRecord, float, float]] | None = None,
 ) -> SchemeAskResponse:
     if language == "ta":
@@ -272,7 +366,13 @@ def _refusal_response(
         refused=True,
         extractive=False,
         helpline=helpline,
-        best_similarity=best_similarity,
+        confidence=decision_score,
+        best_similarity=decision_score,
+        semantic_score=float(meta.get("semantic_score", 0.0)),  # type: ignore[arg-type]
+        keyword_score=float(meta.get("keyword_score", 0.0)),  # type: ignore[arg-type]
+        retrieval_mode=str(meta.get("retrieval_mode", "hybrid")),
+        reranker_used=bool(meta.get("reranker_used", False)),
+        retrieval_notice=meta.get("retrieval_notice"),  # type: ignore[arg-type]
         citations=[],
         used_chunk_ids=[],
         closest_schemes=closest,
@@ -285,7 +385,8 @@ def _extractive_response(
     *,
     language: Literal["en", "ta"],
     helpline: str,
-    best_similarity: float,
+    decision_score: float,
+    meta: dict[str, object],
 ) -> SchemeAskResponse:
     selected = top_chunks[:2]
     snippets: list[str] = []
@@ -320,7 +421,13 @@ def _extractive_response(
         refused=False,
         extractive=True,
         helpline=helpline,
-        best_similarity=best_similarity,
+        confidence=decision_score,
+        best_similarity=decision_score,
+        semantic_score=float(meta.get("semantic_score", 0.0)),  # type: ignore[arg-type]
+        keyword_score=float(meta.get("keyword_score", 0.0)),  # type: ignore[arg-type]
+        retrieval_mode=str(meta.get("retrieval_mode", "hybrid")),
+        reranker_used=bool(meta.get("reranker_used", False)),
+        retrieval_notice=meta.get("retrieval_notice"),  # type: ignore[arg-type]
         citations=citations,
         used_chunk_ids=used_ids,
     )
@@ -331,19 +438,22 @@ def answer_scheme_question(
     *,
     language: Literal["en", "ta"] = "en",
     scheme_code: str | None = None,
-    faiss_index: "faiss.Index",
+    faiss_index: "faiss.Index | None",
     records: list[ChunkRecord],
-    embedding_backend: EmbeddingBackend,
+    embedding_backend: EmbeddingBackend | None,
     llm_provider: LLMProvider | None,
     similarity_threshold: float = 0.35,
     helpline: str = "104 (Tamil Nadu Health Helpline) / 1800-425-3993 (CMCHIS)",
     top_k: int = 4,
     timeout: float = DEFAULT_TIMEOUT_SECONDS,
     extractive_fallback: bool = False,
+    use_reranker: bool = True,
+    reranker: OnnxCrossEncoderReranker | None = None,
+    semantic_available: bool = True,
 ) -> SchemeAskResponse:
     """Answer a Tamil or English scheme question strictly from retrieved official chunks."""
     safe_question = redact_pii(question)
-    top_chunks, best_similarity = retrieve_hybrid_chunks(
+    top_chunks, decision_score, meta = retrieve_hybrid_chunks_with_meta(
         safe_question,
         faiss_index=faiss_index,
         records=records,
@@ -351,16 +461,17 @@ def answer_scheme_question(
         top_k=top_k,
         scheme_code=scheme_code,
         llm_provider=llm_provider,
+        use_reranker=use_reranker,
+        reranker=reranker,
+        semantic_available=semantic_available,
     )
 
-    best_hybrid = max((item[2] for item in top_chunks), default=0.0)
-    effective_score = best_hybrid
-
-    if not top_chunks or effective_score < similarity_threshold:
+    if not top_chunks or decision_score < similarity_threshold:
         return _refusal_response(
             language=language,
             helpline=helpline,
-            best_similarity=best_similarity,
+            decision_score=decision_score,
+            meta=meta,
             top_chunks=top_chunks,
         )
 
@@ -370,12 +481,14 @@ def answer_scheme_question(
                 top_chunks,
                 language=language,
                 helpline=helpline,
-                best_similarity=best_similarity,
+                decision_score=decision_score,
+                meta=meta,
             )
         return _refusal_response(
             language=language,
             helpline=helpline,
-            best_similarity=best_similarity,
+            decision_score=decision_score,
+            meta=meta,
             top_chunks=top_chunks,
         )
 
@@ -399,12 +512,14 @@ def answer_scheme_question(
                 top_chunks,
                 language=language,
                 helpline=helpline,
-                best_similarity=best_similarity,
+                decision_score=decision_score,
+                meta=meta,
             )
         return _refusal_response(
             language=language,
             helpline=helpline,
-            best_similarity=best_similarity,
+            decision_score=decision_score,
+            meta=meta,
             top_chunks=top_chunks,
         )
 
@@ -415,12 +530,14 @@ def answer_scheme_question(
                 top_chunks,
                 language=language,
                 helpline=helpline,
-                best_similarity=best_similarity,
+                decision_score=decision_score,
+                meta=meta,
             )
         return _refusal_response(
             language=language,
             helpline=helpline,
-            best_similarity=best_similarity,
+            decision_score=decision_score,
+            meta=meta,
             top_chunks=top_chunks,
         )
 
@@ -440,7 +557,13 @@ def answer_scheme_question(
         language=language,
         refused=False,
         helpline=helpline,
-        best_similarity=best_similarity,
+        confidence=decision_score,
+        best_similarity=decision_score,
+        semantic_score=float(meta.get("semantic_score", 0.0)),  # type: ignore[arg-type]
+        keyword_score=float(meta.get("keyword_score", 0.0)),  # type: ignore[arg-type]
+        retrieval_mode=str(meta.get("retrieval_mode", "hybrid")),
+        reranker_used=bool(meta.get("reranker_used", False)),
+        retrieval_notice=meta.get("retrieval_notice"),  # type: ignore[arg-type]
         citations=citations,
         used_chunk_ids=valid_used_ids,
     )

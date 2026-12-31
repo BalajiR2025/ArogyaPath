@@ -24,6 +24,8 @@ import type {
   RuleTestResponse,
   RuleVersionResponse,
   RuleVersionsDiffResponse,
+  RuntimeHealthResponse,
+  RuntimeVersionResponse,
   SchemeAudience,
   SchemeAskResponse,
   SchemeCatalogResponse,
@@ -695,6 +697,14 @@ export async function listAdminLLMProviders(token: string): Promise<LLMProviderH
   });
 }
 
+export async function getRuntimeVersion(): Promise<RuntimeVersionResponse> {
+  return apiFetch("/version");
+}
+
+export async function getRuntimeHealth(): Promise<RuntimeHealthResponse> {
+  return apiFetch("/health");
+}
+
 export async function getAdminCoverageReport(token: string): Promise<CoverageReportResponse> {
   return apiFetch("/admin/coverage-report", {
     headers: { Authorization: `Bearer ${token}` },
@@ -709,11 +719,20 @@ export async function listAdminSchemeRules(token: string): Promise<SchemeRuleAdm
 
 export async function verifyAdminSchemeRule(
   token: string,
-  schemeId: string
-): Promise<{ scheme_id: string; rule_status: string; verified_by: string; verified_at: string }> {
+  schemeId: string,
+  sourceUrl?: string
+): Promise<{
+  scheme_id: string;
+  source_url?: string;
+  last_verified?: string;
+  rule_status: string;
+  verified_by: string;
+  verified_at: string;
+}> {
   return apiFetch(`/admin/schemes/rules/${encodeURIComponent(schemeId)}/verify`, {
     method: "POST",
     headers: { Authorization: `Bearer ${token}` },
+    body: sourceUrl ? JSON.stringify({ source_url: sourceUrl }) : undefined,
   });
 }
 

@@ -5,26 +5,30 @@ level: state
 scheme_sector: government
 scheme_sub_type: state
 who_is_it_for:
-  - low_income
-  - maternity
-  - senior
-  - children
+- low_income
+- maternity
+- senior
+- children
 criteria:
   mode: all
   conditions:
-    - field: state
-      op: to_verify
-      value: TO VERIFY
-    - field: income_band
-      op: to_verify
-      value: TO VERIFY
-    - field: ration_card_type
-      op: to_verify
-      value: TO VERIFY
+  - field: state
+    op: to_verify
+    value: TO VERIFY
+  - field: income_band
+    op: to_verify
+    value: TO VERIFY
+  - field: ration_card_type
+    op: to_verify
+    value: TO VERIFY
 documents_required:
-  - TO VERIFY
+- TO VERIFY
 how_to_apply: TO VERIFY
 source_url: TO VERIFY
 last_verified: TO VERIFY
 status: draft
 reviewed_by: null
+proposed_source_url: https://www.cmchistn.com/
+proposed_quote: Not found — cmchistn.com returned JS-rendered shell only ('Chief Minister's
+  Comprehensive Health Insurance Scheme').
+proposed_on: '2026-12-31'

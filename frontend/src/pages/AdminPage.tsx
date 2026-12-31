@@ -6,6 +6,8 @@ import {
   getAdminCoverageReport,
   getApprovedRulesCsvUrl,
   getRuleVersionsDiff,
+  getRuntimeHealth,
+  getRuntimeVersion,
   issueHospitalLink,
   listAdminFacilities,
   listAdminLLMProviders,
@@ -37,6 +39,8 @@ import type {
   RuleTestResponse,
   RuleVersionResponse,
   RuleVersionsDiffResponse,
+  RuntimeHealthResponse,
+  RuntimeVersionResponse,
   SchemeDocSummaryResponse,
   SchemeRuleAdminItem,
   StaffMemberResponse,
@@ -134,13 +138,20 @@ export function AdminPage() {
   const [coverage, setCoverage] = useState<CoverageReportResponse | null>(null);
   const [schemeRules, setSchemeRules] = useState<SchemeRuleAdminItem[]>([]);
   const [schemeRuleStatus, setSchemeRuleStatus] = useState<string | null>(null);
+  const [runtimeVersion, setRuntimeVersion] = useState<RuntimeVersionResponse | null>(null);
+  const [runtimeHealth, setRuntimeHealth] = useState<RuntimeHealthResponse | null>(null);
 
   const loadCoverage = useCallback(async (tok: string) => {
     setCoverage(await getAdminCoverageReport(tok));
   }, []);
 
   const loadProviders = useCallback(async (tok: string) => {
-    setLlmProviders(await listAdminLLMProviders(tok));
+    const [providers, health] = await Promise.all([
+      listAdminLLMProviders(tok),
+      getRuntimeHealth().catch(() => null),
+    ]);
+    setLlmProviders(providers);
+    setRuntimeHealth(health);
   }, []);
 
   const loadStaff = useCallback(async (tok: string) => {
@@ -185,6 +196,7 @@ export function AdminPage() {
 
   useEffect(() => {
     if (!auth) return;
+    void getRuntimeVersion().then(setRuntimeVersion).catch(() => setRuntimeVersion(null));
     if (tab === "staff" && auth.role === "admin") void loadStaff(auth.token);
     if (tab === "rules") void loadRules(auth.token);
     if (tab === "facilities") void loadFacilities(auth.token);
@@ -326,6 +338,19 @@ export function AdminPage() {
           Sign Out
         </button>
       </div>
+
+      {runtimeVersion && (runtimeVersion.degraded || runtimeVersion.rules_loaded === 0) ? (
+        <div
+          role="alert"
+          data-testid="admin-degraded-banner"
+          className="p-4 rounded-2xl border-2 border-red-500 bg-red-50 text-red-950 text-sm font-bold"
+        >
+          Degraded Triage Mode: {runtimeVersion.rules_loaded} active triage rules loaded
+          (environment: {runtimeVersion.environment}, allow_draft_rules:{" "}
+          {String(runtimeVersion.allow_draft_rules)}). Triage enforces AMBER minimum until approved
+          rules are active.
+        </div>
+      ) : null}
 
       <div className="grid grid-cols-2 sm:grid-cols-4 gap-3" data-testid="admin-kpi-cards">
         <div className="ap-card p-4">
@@ -789,15 +814,25 @@ export function AdminPage() {
                       Status: <span className="font-bold">{sr.rule_status}</span>
                       {sr.verified_by ? ` · Verified by ${sr.verified_by}` : ""}
                       {sr.source_url ? ` · ${sr.source_url}` : ""}
+                      {sr.proposed_source_url ? ` · Proposed: ${sr.proposed_source_url}` : ""}
                     </div>
+                    {sr.proposed_quote ? (
+                      <div className="text-[11px] text-slate-700 mt-1 italic">
+                        Proposed quote: “{sr.proposed_quote}”
+                      </div>
+                    ) : null}
                   </div>
-                  {sr.rule_status !== "verified" ? (
+                  {sr.rule_status !== "approved" && sr.rule_status !== "verified" ? (
                     <button
                       type="button"
                       onClick={async () => {
                         setSchemeRuleStatus(null);
                         try {
-                          const res = await verifyAdminSchemeRule(auth.token, sr.scheme_id);
+                          const res = await verifyAdminSchemeRule(
+                            auth.token,
+                            sr.scheme_id,
+                            sr.proposed_source_url || undefined
+                          );
                           setSchemeRuleStatus(`Marked ${res.scheme_id} verified.`);
                           await loadDocs(auth.token);
                         } catch (err) {
@@ -1189,8 +1224,55 @@ export function AdminPage() {
               Refresh
             </button>
           </div>
+          {runtimeHealth ? (
+            <div className="grid gap-3 sm:grid-cols-2" data-testid="retrieval-health-cards">
+              <div className="p-3 rounded-xl border border-slate-200 bg-slate-50 text-xs space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-extrabold text-slate-900">Scheme Semantic Search</span>
+                  <span
+                    className={`px-2 py-0.5 rounded-full font-bold ${
+                      runtimeHealth.semantic_search_available
+                        ? "bg-emerald-100 text-emerald-900"
+                        : "bg-red-100 text-red-900"
+                    }`}
+                  >
+                    {runtimeHealth.semantic_search_available
+                      ? "Available"
+                      : "Unavailable (BM25-only)"}
+                  </span>
+                </div>
+                {runtimeHealth.semantic_search_error ? (
+                  <p className="text-red-800">{runtimeHealth.semantic_search_error}</p>
+                ) : null}
+              </div>
+              <div className="p-3 rounded-xl border border-slate-200 bg-slate-50 text-xs space-y-1">
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-extrabold text-slate-900">Cross-Encoder Reranker</span>
+                  <span
+                    className={`px-2 py-0.5 rounded-full font-bold ${
+                      runtimeHealth.reranker_available
+                        ? "bg-emerald-100 text-emerald-900"
+                        : "bg-amber-100 text-amber-950"
+                    }`}
+                  >
+                    {runtimeHealth.reranker_available ? "Available" : "Unavailable"}
+                  </span>
+                </div>
+                {runtimeHealth.reranker_error ? (
+                  <p className="text-amber-900">{runtimeHealth.reranker_error}</p>
+                ) : null}
+              </div>
+            </div>
+          ) : null}
           <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-            {llmProviders.map((p) => (
+            {llmProviders.map((p) => {
+              const allKeysExhausted = Boolean(
+                p.enabled &&
+                  p.keys &&
+                  p.keys.length > 0 &&
+                  p.keys.every((k) => k.status !== "healthy")
+              );
+              return (
               <div
                 key={p.name}
                 data-testid={`provider-card-${p.name}`}
@@ -1204,14 +1286,28 @@ export function AdminPage() {
                     className={`px-2 py-0.5 rounded-full text-xs font-bold ${
                       !p.enabled
                         ? "bg-slate-200 text-slate-700"
-                        : p.circuit_open
+                        : allKeysExhausted || p.circuit_open
                           ? "bg-red-100 text-red-900"
                           : "bg-emerald-100 text-emerald-900"
                     }`}
                   >
-                    {!p.enabled ? "Disabled" : p.circuit_open ? "Circuit Open" : "Enabled"}
+                    {!p.enabled
+                      ? "Disabled"
+                      : allKeysExhausted
+                        ? "Degraded — all keys exhausted"
+                        : p.circuit_open
+                          ? "Circuit Open"
+                          : "Enabled"}
                   </span>
                 </div>
+                {allKeysExhausted ? (
+                  <p
+                    data-testid={`provider-degraded-${p.name}`}
+                    className="text-xs font-bold text-red-800 bg-red-50 border border-red-300 rounded-lg px-2.5 py-1.5"
+                  >
+                    All keys for {p.name} are cooling down or invalid; requests are failing over.
+                  </p>
+                ) : null}
                 <div className="text-xs text-slate-700 font-mono break-all">{p.model}</div>
                 <div className="flex flex-wrap gap-1.5 text-[11px] font-semibold">
                   <span className="px-2 py-0.5 rounded bg-white border border-slate-200">
@@ -1266,7 +1362,8 @@ export function AdminPage() {
                   </div>
                 ) : null}
               </div>
-            ))}
+              );
+            })}
           </div>
         </div>
       ) : null}

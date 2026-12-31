@@ -52,6 +52,9 @@ export interface SchemeRuleAdminItem {
   level: string;
   source_url: string;
   last_verified: string;
+  proposed_source_url?: string | null;
+  proposed_quote?: string | null;
+  proposed_on?: string | null;
   rule_status: string;
   verified_by: string | null;
   verified_at: string | null;
@@ -436,6 +439,8 @@ export interface EligibilityVerdict {
   how_to_apply: string;
   source_url: string;
   last_verified: string;
+  proposed_source_url?: string | null;
+  provenance_label: string;
   rule_status: string;
   verified_by?: string | null;
   verified_at?: string | null;
@@ -503,7 +508,13 @@ export interface SchemeAskResponse {
   refused: boolean;
   extractive?: boolean;
   helpline: string;
+  confidence?: number;
   best_similarity: number;
+  semantic_score?: number;
+  keyword_score?: number;
+  retrieval_mode?: string;
+  reranker_used?: boolean;
+  retrieval_notice?: string | null;
   citations: SchemeCitation[];
   used_chunk_ids: string[];
   closest_schemes?: SchemeSuggestion[];
@@ -635,6 +646,29 @@ export interface AshaDashboardResponse {
   households: HouseholdResponse[];
   reminders_due_today: AshaReminderItem[];
   case_summary: AshaCaseSummary;
+}
+
+export interface RuntimeHealthResponse {
+  status: string;
+  service: string;
+  rules_loaded: number;
+  rules_draft_used: boolean;
+  degraded: boolean;
+  semantic_search_available: boolean;
+  semantic_search_error: string | null;
+  reranker_available: boolean;
+  reranker_error: string | null;
+}
+
+export interface RuntimeVersionResponse {
+  service: string;
+  version: string;
+  environment: string;
+  llm_provider: string;
+  allow_draft_rules: boolean;
+  rules_loaded: number;
+  rules_draft_used: boolean;
+  degraded: boolean;
 }
 
 export interface LLMKeyStatusItem {

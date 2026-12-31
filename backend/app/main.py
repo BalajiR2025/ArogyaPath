@@ -2,6 +2,7 @@
 
 from contextlib import asynccontextmanager
 import logging
+from pathlib import Path
 import time
 from typing import AsyncIterator
 import uuid
@@ -38,12 +39,78 @@ from app.llm.base import LLMProvider
 from app.llm.factory import create_llm_provider
 from app.models.auth import User
 from app.models.facility import Facility
+from app.models.scheme import SchemeChunk
 from app.models.triage import Rule
 from app.pathway.reminders import ReminderScheduler, create_notification_provider
+from app.schemes.eligibility import load_scheme_rules
+from app.schemes.embeddings import get_embedding_backend
+from app.schemes.indexer import verify_index_compatibility
+from app.schemes.reranker import get_reranker_status
 from app.triage.loader import load_rules
+from app.triage.service import load_effective_rules, resolve_allow_draft_rules
 
 logger = logging.getLogger("arogyapath.api")
 _UNSET = object()
+
+
+def _compute_triage_status(db: Session, settings_obj: Settings) -> dict[str, int | bool]:
+    """Compute loaded rule count, draft usage, and degraded flag from DB + YAML."""
+    allow_drafts = resolve_allow_draft_rules(settings_obj)
+    active_rules, draft_used = load_effective_rules(db, allow_drafts=allow_drafts)
+    rules_loaded = len(active_rules)
+    return {
+        "rules_loaded": rules_loaded,
+        "rules_draft_used": draft_used,
+        "degraded": rules_loaded == 0,
+    }
+
+
+def _compute_data_readiness(
+    db: Session, app_state: object, settings_obj: Settings
+) -> dict[str, object]:
+    """Return honest data-readiness summary across scheme rules, facilities, and scheme index."""
+    scheme_rules = [r for r in load_scheme_rules() if r.status != "retired"]
+    sr_verified = sum(1 for r in scheme_rules if r.status == "approved")
+    sr_draft = len(scheme_rules) - sr_verified
+
+    tier_rows = db.execute(
+        select(Facility.confidence_tier, func.count(Facility.id)).group_by(Facility.confidence_tier)
+    ).all()
+    by_tier = {"verified": 0, "listed": 0, "mapped": 0}
+    total_fac = 0
+    for tier, cnt in tier_rows:
+        c = int(cnt)
+        total_fac += c
+        t_key = str(tier or "mapped").lower()
+        if t_key in by_tier:
+            by_tier[t_key] += c
+
+    empanelment_imported = by_tier["listed"] > 0 or by_tier["verified"] > 0
+
+    index_dir = Path(settings_obj.schemes_index_dir)
+    index_present = (index_dir / "schemes.faiss").exists()
+    chunks_indexed = int(db.execute(select(func.count(SchemeChunk.id))).scalar_one() or 0)
+
+    return {
+        "scheme_rules": {
+            "verified": sr_verified,
+            "draft": sr_draft,
+            "total": len(scheme_rules),
+        },
+        "facilities_by_tier": {
+            **by_tier,
+            "total": total_fac,
+        },
+        "empanelment_imported": empanelment_imported,
+        "embedding_index": {
+            "semantic_search_available": bool(
+                getattr(app_state, "semantic_search_available", False)
+            ),
+            "index_present": index_present,
+            "chunks_indexed": chunks_indexed,
+            "reranker_available": bool(getattr(app_state, "reranker_available", False)),
+        },
+    }
 
 
 def create_app(
@@ -77,8 +144,90 @@ def create_app(
                         purge_expired_triage_pii(
                             session, retention_days=resolved_settings.triage_retention_days
                         )
+                    triage_status = _compute_triage_status(session, resolved_settings)
+                    status_counts: dict[str, int] = {}
+                    for r in load_rules():
+                        status_counts[r.status] = status_counts.get(r.status, 0) + 1
+                    if triage_status["degraded"]:
+                        logger.error(
+                            "triage_rules_degraded: 0 active triage rules loaded "
+                            "(environment=%s, allow_draft_rules=%s, yaml_statuses=%s) — AMBER minimum enforced",
+                            resolved_settings.environment,
+                            resolved_settings.allow_draft_rules,
+                            status_counts,
+                        )
+                    elif triage_status["rules_draft_used"]:
+                        logger.warning(
+                            "triage_rules_drafts_active: loaded %d active triage rules including drafts "
+                            "(environment=%s, yaml_statuses=%s)",
+                            triage_status["rules_loaded"],
+                            resolved_settings.environment,
+                            status_counts,
+                        )
+                    else:
+                        logger.info(
+                            "triage_rules_loaded: loaded %d approved triage rules",
+                            triage_status["rules_loaded"],
+                        )
                 except SQLAlchemyError:
                     pass
+
+            # Verify scheme embedding backend + FAISS index canary vectors + reranker availability
+            sem_available = True
+            sem_error: str | None = None
+            loaded_backend = None
+            api_keys = [
+                k
+                for k in (
+                    resolved_settings.gemini_api_key,
+                    resolved_settings.gemini_api_key_2,
+                    resolved_settings.gemini_api_key_3,
+                    resolved_settings.gemini_api_key_4,
+                    resolved_settings.gemini_api_key_5,
+                )
+                if k and "replace-with" not in k
+            ]
+            try:
+                loaded_backend = get_embedding_backend(
+                    resolved_settings.embedding_backend, api_keys=api_keys
+                )
+                index_dir = Path(resolved_settings.schemes_index_dir)
+                if (index_dir / "schemes.faiss").exists():
+                    ok, reason = verify_index_compatibility(index_dir, loaded_backend)
+                    if not ok:
+                        sem_available = False
+                        sem_error = reason
+                        loaded_backend = None
+                        logger.error("semantic_search_unavailable: %s", reason)
+            except Exception as exc:
+                sem_available = False
+                sem_error = str(exc)
+                loaded_backend = None
+                logger.error("semantic_search_unavailable: %s", exc)
+
+            app_instance.state.semantic_search_available = sem_available
+            app_instance.state.semantic_search_error = sem_error
+            app_instance.state.scheme_embedding_backend = loaded_backend
+
+            if resolved_settings.schemes_reranker_enabled:
+                reranker_obj, rerank_err = get_reranker_status()
+                app_instance.state.reranker_available = reranker_obj is not None
+                app_instance.state.reranker_error = rerank_err
+                if reranker_obj is None:
+                    logger.error("reranker_unavailable: %s", rerank_err)
+            else:
+                app_instance.state.reranker_available = False
+                app_instance.state.reranker_error = "Disabled by configuration"
+
+            with app_instance.state.session_factory() as readiness_session:
+                try:
+                    readiness = _compute_data_readiness(
+                        readiness_session, app_instance.state, resolved_settings
+                    )
+                    logger.info("data_readiness: %s", readiness)
+                except SQLAlchemyError:
+                    pass
+
             if resolved_settings.reminder_scheduler_enabled:
                 provider = create_notification_provider(resolved_settings)
                 scheduler = ReminderScheduler(
@@ -177,21 +326,47 @@ def create_app(
         )
 
     @app.get("/health", tags=["system"])
-    def health_check(db: Session = Depends(get_db)) -> dict[str, str]:
-        """Verify application and database liveness."""
+    def health_check(
+        request: Request, db: Session = Depends(get_db)
+    ) -> dict[str, object]:
+        """Verify application and database liveness and report rule/retrieval/data readiness."""
         db.execute(text("SELECT 1"))
-        return {"status": "ok", "service": "arogyapath-backend"}
+        settings_obj: Settings = request.app.state.settings
+        triage_status = _compute_triage_status(db, settings_obj)
+        data_readiness = _compute_data_readiness(db, request.app.state, settings_obj)
+        return {
+            "status": "ok",
+            "service": "arogyapath-backend",
+            "rules_loaded": triage_status["rules_loaded"],
+            "rules_draft_used": triage_status["rules_draft_used"],
+            "degraded": triage_status["degraded"],
+            "semantic_search_available": bool(
+                getattr(request.app.state, "semantic_search_available", False)
+            ),
+            "semantic_search_error": getattr(request.app.state, "semantic_search_error", None),
+            "reranker_available": bool(
+                getattr(request.app.state, "reranker_available", False)
+            ),
+            "reranker_error": getattr(request.app.state, "reranker_error", None),
+            "data_readiness": data_readiness,
+        }
 
     @app.get("/version", tags=["system"])
-    def version_info(request: Request) -> dict[str, str | bool]:
+    def version_info(
+        request: Request, db: Session = Depends(get_db)
+    ) -> dict[str, str | int | bool | None]:
         """Expose non-secret runtime version and safety mode metadata."""
         settings_obj: Settings = request.app.state.settings
+        triage_status = _compute_triage_status(db, settings_obj)
         return {
             "service": "arogyapath-backend",
             "version": settings_obj.app_version,
             "environment": settings_obj.environment,
             "llm_provider": settings_obj.llm_provider,
-            "allow_draft_rules": settings_obj.allow_draft_rules,
+            "allow_draft_rules": bool(settings_obj.allow_draft_rules),
+            "rules_loaded": triage_status["rules_loaded"],
+            "rules_draft_used": triage_status["rules_draft_used"],
+            "degraded": triage_status["degraded"],
         }
 
     @app.get("/trust-summary", tags=["system"])

@@ -5,6 +5,7 @@ fastapi==0.141.1
 google-auth==2.58.0
 httpx==0.28.1
 hypothesis==6.170.28
+numpy==2.2.6
 onnxruntime==1.32.0
 psycopg[binary]==3.2.6
 pydantic==2.13.4
@@ -17,4 +18,5 @@ qrcode==7.4.2
 reportlab==4.1.0
 requests==2.32.3
 SQLAlchemy==2.0.54
+tokenizers==0.23.3
 uvicorn==0.53.0

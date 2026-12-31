@@ -36,6 +36,23 @@ jobs:
       - name: Run pytest
         run: pytest
 
+  fresh-clone-check:
+    name: Fresh Clone Check
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Run fresh-clone check
+        run: python backend/scripts/fresh_clone_check.py --source .
+
   frontend-lint-build:
     name: Frontend (lint and build)
     runs-on: ubuntu-latest

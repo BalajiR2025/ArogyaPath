@@ -5,7 +5,8 @@ import json
 from pathlib import Path
 import re
 
-from fastapi import APIRouter, Depends, File, Form, HTTPException, Request, UploadFile, status
+from fastapi import APIRouter, Body, Depends, File, Form, HTTPException, Request, UploadFile, status
+from pydantic import BaseModel
 from sqlalchemy import func, select
 from sqlalchemy.orm import Session
 import yaml
@@ -208,11 +209,15 @@ def list_refused_scheme_questions(
     return out
 
 
+class VerifySchemeRuleBody(BaseModel):
+    source_url: str | None = None
+
+
 @router.get("/rules")
 def list_scheme_rules_admin(
     _principal: Principal = Depends(require_roles(Role.ADMIN, Role.CLINICIAN)),
 ) -> list[dict[str, object]]:
-    """List all scheme eligibility YAML rules with draft/approved verification status."""
+    """List all scheme eligibility YAML rules with draft/approved verification status and proposals."""
     load_scheme_rules.cache_clear()
     return [
         {
@@ -221,6 +226,9 @@ def list_scheme_rules_admin(
             "level": r.level,
             "source_url": r.source_url,
             "last_verified": r.last_verified,
+            "proposed_source_url": r.proposed_source_url,
+            "proposed_quote": r.proposed_quote,
+            "proposed_on": r.proposed_on,
             "rule_status": r.status,
             "verified_by": r.verified_by,
             "verified_at": r.verified_at,
@@ -232,12 +240,17 @@ def list_scheme_rules_admin(
 @router.post("/rules/{scheme_id}/verify")
 def verify_scheme_rule(
     scheme_id: str,
+    body: VerifySchemeRuleBody | None = Body(default=None),
     principal: Principal = Depends(require_roles(Role.ADMIN)),
     db: Session = Depends(get_db),
 ) -> dict[str, object]:
     """Mark a scheme eligibility YAML rule as Verified (approved) and audit-log."""
     try:
-        spec = verify_scheme_rule_yaml(scheme_id, verified_by=principal.subject_id)
+        spec = verify_scheme_rule_yaml(
+            scheme_id,
+            verified_by=principal.subject_id,
+            source_url=body.source_url if body else None,
+        )
     except FileNotFoundError as exc:
         raise HTTPException(status_code=status.HTTP_404_NOT_FOUND, detail=str(exc)) from exc
 
@@ -247,6 +260,8 @@ def verify_scheme_rule(
         action="admin.scheme_rule_verified",
         payload={
             "scheme_id": spec.id,
+            "source_url": spec.source_url,
+            "last_verified": spec.last_verified,
             "verified_by": spec.verified_by,
             "verified_at": spec.verified_at,
         },
@@ -254,6 +269,8 @@ def verify_scheme_rule(
     db.commit()
     return {
         "scheme_id": spec.id,
+        "source_url": spec.source_url,
+        "last_verified": spec.last_verified,
         "rule_status": spec.status,
         "verified_by": spec.verified_by,
         "verified_at": spec.verified_at,

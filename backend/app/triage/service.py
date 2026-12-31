@@ -419,6 +419,8 @@ class TriageService:
                 extraction_complete=merged_features.extraction_complete,
                 open_questions=open_questions,
             )
+            if not active_rules:
+                final_level = max_level(final_level, TriageLevel.AMBER)
             i3_upgraded = combined_level == TriageLevel.GREEN and final_level == TriageLevel.AMBER
 
         reasons = _localize_reasons(

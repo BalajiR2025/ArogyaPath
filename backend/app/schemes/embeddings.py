@@ -16,12 +16,30 @@ from app.llm.redaction import scrub_for_external_llm
 
 TOKEN_RE = re.compile(r"[\w\u0B80-\u0BFF]+", flags=re.UNICODE)
 DEFAULT_ONNX_EMBED_DIR = Path(__file__).resolve().parent / "models" / "embed_multilingual_int8"
+CANARY_SENTENCES: tuple[str, ...] = (
+    "Chief Minister Comprehensive Health Insurance Scheme coverage for surgery",
+    "முதலமைச்சர் விரிவான மருத்துவக் காப்பீட்டுத் திட்டம் தகுதி மற்றும் ஆவணங்கள்",
+    "PMJAY Ayushman Bharat hospitalisation cashless treatment limit",
+    "maternity benefit MRMBS pregnant women financial assistance Tamil Nadu",
+    "emergency 108 ambulance trauma care government hospital",
+)
+
+
+def _sha256_file(path: Path) -> str:
+    h = hashlib.sha256()
+    with path.open("rb") as f:
+        for chunk in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(chunk)
+    return h.hexdigest()
 
 
 class EmbeddingBackend(Protocol):
     """Protocol for text embedding backends returning L2-normalized float32 vectors."""
 
     dimension: int
+    backend_id: str
+    model_name: str
+    model_sha256: str
 
     def encode(self, texts: list[str]) -> np.ndarray:
         """Encode texts into an (N, dimension) L2-normalized float32 array."""
@@ -29,6 +47,9 @@ class EmbeddingBackend(Protocol):
 
 class OnnxMultilingualEmbeddingBackend:
     """Quantised INT8 multilingual MiniLM sentence-embedding backend via ONNX Runtime (no PyTorch)."""
+
+    backend_id = "onnx"
+    model_name = "Xenova/paraphrase-multilingual-MiniLM-L12-v2"
 
     def __init__(self, model_dir: Path = DEFAULT_ONNX_EMBED_DIR, max_length: int = 256) -> None:
         import onnxruntime as ort
@@ -40,6 +61,7 @@ class OnnxMultilingualEmbeddingBackend:
             raise FileNotFoundError(f"ONNX embedding model files not found in {model_dir}")
 
         self.model_dir = model_dir
+        self.model_sha256 = _sha256_file(model_path)
         self._tokenizer = Tokenizer.from_file(str(tok_path))
         self._tokenizer.enable_truncation(max_length=max_length)
         self._tokenizer.enable_padding(pad_id=0, pad_token="<pad>")
@@ -84,6 +106,10 @@ class OnnxMultilingualEmbeddingBackend:
 class LightweightMultilingualBackend:
     """Zero-model multilingual (English/Tamil/Tanglish) char-ngram + token embedding backend."""
 
+    backend_id = "lightweight"
+    model_name = "lightweight-ngram-v1"
+    model_sha256 = "deterministic"
+
     def __init__(self, dimension: int = 384) -> None:
         self.dimension = dimension
 
@@ -117,6 +143,9 @@ class LightweightMultilingualBackend:
 class GeminiEmbeddingBackend:
     """API-based multilingual embeddings via Gemini key pool (0 MB local model)."""
 
+    backend_id = "gemini"
+    model_sha256 = "api"
+
     def __init__(
         self,
         *,
@@ -129,6 +158,7 @@ class GeminiEmbeddingBackend:
     ) -> None:
         self.api_keys = [api_keys] if isinstance(api_keys, str) else [k for k in api_keys if k]
         self.model = model
+        self.model_name = model
         self.dimension = dimension
         self.timeout = timeout
         self.allow_external_llm = allow_external_llm
@@ -182,6 +212,10 @@ class GeminiEmbeddingBackend:
 class HashingEmbeddingBackend:
     """Lightweight deterministic n-gram hashing backend for offline unit tests."""
 
+    backend_id = "hashing"
+    model_name = "hashing-ngram-v1"
+    model_sha256 = "deterministic"
+
     def __init__(self, dimension: int = 256) -> None:
         self.dimension = dimension
 
@@ -218,19 +252,25 @@ def get_onnx_embedding_backend() -> OnnxMultilingualEmbeddingBackend:
 
 
 def get_embedding_backend(kind: str = "onnx", *, api_keys: list[str] | None = None) -> EmbeddingBackend:
-    """Swappable embedding backend factory ('onnx' | 'gemini' | 'lightweight')."""
+    """Explicit embedding backend factory ('onnx' | 'gemini' | 'lightweight' | 'hashing').
+
+    Never silently falls back from 'onnx' or 'gemini' to another vector space.
+    """
     k = kind.strip().lower()
-    if k == "gemini" and api_keys:
-        return GeminiEmbeddingBackend(api_keys=api_keys)
     if k == "onnx":
-        try:
-            return get_onnx_embedding_backend()
-        except Exception:
-            return get_lightweight_embedding_backend(384)
-    return get_lightweight_embedding_backend(384)
+        return get_onnx_embedding_backend()
+    if k == "gemini":
+        if not api_keys:
+            raise RuntimeError("GEMINI_API_KEY is required when EMBEDDING_BACKEND=gemini")
+        return GeminiEmbeddingBackend(api_keys=api_keys)
+    if k == "lightweight":
+        return get_lightweight_embedding_backend(384)
+    if k == "hashing":
+        return HashingEmbeddingBackend(256)
+    raise ValueError(f"Unsupported EMBEDDING_BACKEND: {kind!r}")
 
 
 @lru_cache
 def get_sentence_transformer_backend(model_name: str = "") -> EmbeddingBackend:
-    """Backwards-compatible factory preferring ONNX multilingual embeddings with lightweight fallback."""
+    """Backwards-compatible factory for the ONNX embedding backend (no silent fallback)."""
     return get_embedding_backend("onnx")

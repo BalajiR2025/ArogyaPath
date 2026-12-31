@@ -27,9 +27,9 @@ from app.schemes.eligibility import (
 from app.schemes.embeddings import (
     EmbeddingBackend,
     HashingEmbeddingBackend,
-    get_sentence_transformer_backend,
+    get_embedding_backend,
 )
-from app.schemes.indexer import ChunkRecord, load_saved_index
+from app.schemes.indexer import ChunkRecord, load_saved_index, verify_index_compatibility
 from app.schemes.rag import SchemeAskResponse, answer_scheme_question
 from app.schemas.scheme import (
     SchemeAskFeedbackRequest,
@@ -214,15 +214,48 @@ def ask_scheme_question(
         )
     else:
         faiss_idx, records = scheme_index_tuple
+        semantic_available = bool(
+            getattr(request.app.state, "semantic_search_available", True)
+        )
         backend: EmbeddingBackend | None = getattr(
             request.app.state, "scheme_embedding_backend", None
         )
-        if backend is None:
+        if backend is None and semantic_available:
             if getattr(faiss_idx, "d", None) == 256:
                 backend = HashingEmbeddingBackend(dimension=256)
             else:
-                backend = get_sentence_transformer_backend(settings.schemes_embedding_model)
-            request.app.state.scheme_embedding_backend = backend
+                try:
+                    api_keys = [
+                        k
+                        for k in (
+                            settings.gemini_api_key,
+                            settings.gemini_api_key_2,
+                            settings.gemini_api_key_3,
+                            settings.gemini_api_key_4,
+                            settings.gemini_api_key_5,
+                        )
+                        if k and "replace-with" not in k
+                    ]
+                    candidate = get_embedding_backend(
+                        settings.embedding_backend, api_keys=api_keys
+                    )
+                    index_dir = Path(settings.schemes_index_dir)
+                    if (index_dir / "index_meta.json").exists():
+                        ok, reason = verify_index_compatibility(index_dir, candidate)
+                        if not ok:
+                            semantic_available = False
+                            request.app.state.semantic_search_available = False
+                            request.app.state.semantic_search_error = reason
+                        else:
+                            backend = candidate
+                    else:
+                        backend = candidate
+                except Exception as exc:
+                    semantic_available = False
+                    request.app.state.semantic_search_available = False
+                    request.app.state.semantic_search_error = str(exc)
+            if backend is not None:
+                request.app.state.scheme_embedding_backend = backend
 
         resp = answer_scheme_question(
             body.question,
@@ -236,6 +269,8 @@ def ask_scheme_question(
             helpline=settings.schemes_helpline,
             timeout=settings.llm_timeout_seconds,
             extractive_fallback=True,
+            use_reranker=settings.schemes_reranker_enabled,
+            semantic_available=semantic_available,
         )
 
     actor_id, actor_role = actor_info
