@@ -92,19 +92,19 @@ def test_proposals_never_change_status_or_source_url() -> None:
         assert r.last_verified == "TO VERIFY"
 
 
-def test_import_refuses_incomplete_manifest() -> None:
+def test_import_accepts_completed_manifest() -> None:
     repo_root = Path(__file__).resolve().parents[3]
     import_csv = repo_root / "data" / "imports" / "empanelment_registry.csv"
     manifest_yaml = repo_root / "data" / "imports" / "MANIFEST.yaml"
     if not import_csv.exists() or not manifest_yaml.exists():
         pytest.skip("data/imports files not present")
 
-    with pytest.raises(ValueError, match="TO FILL"):
-        check_import_manifest(
-            import_csv,
-            allow_unknown_source=False,
-            manifest_path=manifest_yaml,
-        )
+    res = check_import_manifest(
+        import_csv,
+        allow_unknown_source=False,
+        manifest_path=manifest_yaml,
+    )
+    assert not res.use_unknown_source_label
 
 
 def test_health_data_readiness_matches_database(tmp_path: Path) -> None:

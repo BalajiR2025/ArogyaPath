@@ -9,7 +9,7 @@ from app.facilities.importer import import_facilities_csv
 from app.facilities.manifest_guard import UNKNOWN_SOURCE_LABEL, check_import_manifest
 
 
-def test_real_imports_manifest_parses_and_refuses_until_filled() -> None:
+def test_real_imports_manifest_parses_and_is_complete() -> None:
     repo_root = Path(__file__).resolve().parents[3]
     imports_dir = repo_root / "data" / "imports"
     manifest_path = imports_dir / "MANIFEST.yaml"
@@ -19,11 +19,10 @@ def test_real_imports_manifest_parses_and_refuses_until_filled() -> None:
     names = {item["file_name"] for item in raw["files"]}
     assert {"empanelment_registry.csv", "healthcare_schemes.json"}.issubset(names)
 
-    with pytest.raises(ValueError, match="TO FILL"):
-        check_import_manifest(imports_dir / "empanelment_registry.csv")
-
-    with pytest.raises(ValueError, match="TO FILL"):
-        check_import_manifest(imports_dir / "healthcare_schemes.json")
+    for fname in ("empanelment_registry.csv", "healthcare_schemes.json"):
+        res = check_import_manifest(imports_dir / fname)
+        assert not res.use_unknown_source_label
+        assert res.source_name != UNKNOWN_SOURCE_LABEL
 
 
 def test_importer_refuses_unfilled_and_labels_source_unknown_with_flag(

@@ -1,9 +1,9 @@
 files:
   - file_name: empanelment_registry.csv
-    size_bytes: 904502
-    sha256: 87f018d346b6901c3bceea297d1af62609a14e510b252c1d7201e7c408b2749e
-    last_modified: "2026-12-31T09:46:14.886392+00:00"
-    record_count: 3171
+    size_bytes: 904336
+    sha256: c0daec939e570b1dc15aa4b92660522e05b7d9b78a18361ddbb55175a81f16be
+    last_modified: "2027-01-01T13:54:42.767961+00:00"
+    record_count: 3077
     fields:
       - name
       - district
@@ -16,18 +16,18 @@ files:
       - capabilities
       - schemes_accepted
       - sources
-    data_description: "Tamil Nadu hospital/facility empanelment directory rows (names, districts, coordinates, addresses, phone numbers, hospital types, grades, capabilities, accepted schemes, and source tags)."
-    source_name: TO FILL
-    source_url: TO FILL
-    date_retrieved: TO FILL
-    permission_or_licence: TO FILL
-    collected_by: TO FILL
-    notes: TO FILL
+    data_description: "Tamil Nadu hospital/facility empanelment directory rows (names, districts, coordinates, addresses, phone numbers, hospital types, grades, capabilities, accepted schemes, and source tags). Rebuilt by backend/scripts/build_empanelment_registry.py from the official CMCHIS, PM-JAY and Nammai Kaakkum empanelment lists in hospitals/."
+    source_name: "CMCHIS empanelment list; PM-JAY empanelment list; Nammai Kaakkum 48 empanelment list"
+    source_url: "https://www.cmchistn.com/ ; https://hospitals.pmjay.gov.in/ ; https://cmchistn.com/nammaikaakum"
+    date_retrieved: "2026-12-30"
+    permission_or_licence: "Public government empanelment information published by the scheme authorities"
+    collected_by: "ArogyaPath team (manual download; automated scraping is not permitted under GIGW/IT Act)"
+    notes: "Merged and deduplicated across the three scheme lists on normalised name+district; district spelling variants folded to canonical names; PM-JAY speciality codes mapped to capability tokens via data/mappings/specialty_to_capability.yaml vocabulary."
 
   - file_name: healthcare_schemes.json
     size_bytes: 126509
     sha256: 7e08c4f8e48f03df14b4014fb560cfd404a0d4589971a7c8cb42c89918e68c77
-    last_modified: "2026-12-31T09:46:15.260292+00:00"
+    last_modified: "2026-12-31T12:01:03.992515+00:00"
     record_count: 20
     fields:
       - scheme_id
@@ -50,9 +50,9 @@ files:
       - helpline
       - how_to_apply_steps
     data_description: "Healthcare scheme records (central and state schemes with eligibility criteria, coverage amounts, exclusions, text chunks, official URLs, and application steps)."
-    source_name: TO FILL
-    source_url: TO FILL
-    date_retrieved: TO FILL
-    permission_or_licence: TO FILL
-    collected_by: TO FILL
-    notes: TO FILL
+    source_name: "Compiled from official government scheme portals and scheme guidelines"
+    source_url: "https://www.cmchistn.com/ ; https://nha.gov.in/ ; https://tnhealth.tn.gov.in/"
+    date_retrieved: "2026-12-31"
+    permission_or_licence: "Public government scheme information"
+    collected_by: "ArogyaPath team"
+    notes: "Draft compilation pending verification against current official guidelines; verification_status field per record indicates review state."

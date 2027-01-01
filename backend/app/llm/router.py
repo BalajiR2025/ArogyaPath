@@ -301,27 +301,33 @@ class LLMRouterProvider(LLMProvider):
             return
         today = self._today_str()
         now = self._wall_clock()
-        with self._session_factory() as db:
-            rows = db.execute(
-                select(LLMDailyUsage).where(LLMDailyUsage.usage_date == today)
-            ).scalars().all()
-            by_key = {(r.provider, r.key_alias): r for r in rows}
-            for pname, slots in self._pools.items():
-                for slot in slots:
-                    row = by_key.get((pname, slot.alias))
-                    if row is None:
-                        continue
-                    self._mem_daily_counts[(pname, slot.alias, today)] = int(row.request_count)
-                    self._mem_daily_failures[(pname, slot.alias, today)] = int(row.failure_count)
-                    if row.status == "cooling_down" and row.cooldown_until is not None:
-                        cu = (
-                            row.cooldown_until.replace(tzinfo=timezone.utc)
-                            if row.cooldown_until.tzinfo is None
-                            else row.cooldown_until.astimezone(timezone.utc)
-                        )
-                        if cu > now:
-                            slot.status = "cooling_down"
-                            slot.cooldown_until = cu
+        try:
+            with self._session_factory() as db:
+                rows = db.execute(
+                    select(LLMDailyUsage).where(LLMDailyUsage.usage_date == today)
+                ).scalars().all()
+                by_key = {(r.provider, r.key_alias): r for r in rows}
+                for pname, slots in self._pools.items():
+                    for slot in slots:
+                        row = by_key.get((pname, slot.alias))
+                        if row is None:
+                            continue
+                        self._mem_daily_counts[(pname, slot.alias, today)] = int(row.request_count)
+                        self._mem_daily_failures[(pname, slot.alias, today)] = int(row.failure_count)
+                        if row.status == "cooling_down" and row.cooldown_until is not None:
+                            cu = (
+                                row.cooldown_until.replace(tzinfo=timezone.utc)
+                                if row.cooldown_until.tzinfo is None
+                                else row.cooldown_until.astimezone(timezone.utc)
+                            )
+                            if cu > now:
+                                slot.status = "cooling_down"
+                                slot.cooldown_until = cu
+        except Exception:
+            # Tables may not exist yet on a fresh database (migrations run at
+            # container start; tests create tables after app construction).
+            # Start with empty in-memory state rather than crashing startup.
+            logger.warning("llm_usage_state_load_failed: starting with empty key state", exc_info=True)
 
     def validate_models_at_startup(self) -> list[str]:
         """Check configured models against provider /models endpoints; fall back if missing."""
